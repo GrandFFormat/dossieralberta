@@ -26,6 +26,9 @@
     votes: $("#stat-votes"),
     when: $("#session-when"),
     rail: $("#place-rail"),
+    lead: $("#lead"),
+    asked: $("#asked"),
+    floor: $("#floor-head"),
     flagged: $("#flagged"),
     flaggedCount: $("#flagged-count"),
     docket: $("#docket"),
@@ -96,32 +99,35 @@
       </button>`).join("");
   }
 
-  function row(bill, compact) {
+  function leadBill(bill) {
     const challenged = state.challenges.has(bill.number);
-    if (compact) {
-      return `
-        <article class="asked-card">
-          <span class="bill-num">${bill.number}</span>
-          <h3><button type="button" data-open="${bill.number}">${escapeHtml(bill.title)}</button></h3>
-          <p class="blurb">${escapeHtml(bill.summary)}</p>
-          <button type="button" class="text-btn" data-challenge="${bill.number}" aria-pressed="${challenged}">
-            ${challenged ? "Question noted" : "Question this"}
-          </button>
-        </article>`;
-    }
     return `
-      <article class="bill">
-        <div class="bill-num">${bill.number}</div>
-        <div>
-          <h3><button type="button" data-open="${bill.number}">${escapeHtml(bill.title)}</button></h3>
-          <p class="blurb">${escapeHtml(bill.summary)}</p>
-          <p class="meta">
-            ${bill.clear ? '<span class="mark">Plain sheet</span> · ' : ""}
-            ${escapeHtml(bill.stage)} · reaches ${escapeHtml(reaches(bill))}
-            · ${escapeHtml(bill.sponsor)}
-          </p>
-        </div>
-        <div class="stage">${escapeHtml(bill.status)}</div>
+      <article class="lead-bill">
+        <p class="eyebrow">Bill ${bill.number} · ${escapeHtml(bill.status)}</p>
+        <h3><button type="button" data-open="${bill.number}">${escapeHtml(bill.title)}</button></h3>
+        <p class="blurb">${escapeHtml(bill.summary)}</p>
+        <p class="meta">${bill.clear ? '<span class="mark">Plain sheet</span> · ' : ""}${escapeHtml(bill.stage)} · reaches ${escapeHtml(reaches(bill))} · ${escapeHtml(bill.sponsor)}</p>
+        <button type="button" class="text-btn" data-challenge="${bill.number}" aria-pressed="${challenged}">
+          ${challenged ? "Question noted" : "Question this reading"}
+        </button>
+      </article>`;
+  }
+
+  function askedBill(bill) {
+    return `
+      <article class="ask">
+        <p class="eyebrow">Bill ${bill.number}</p>
+        <h3><button type="button" data-open="${bill.number}">${escapeHtml(bill.title)}</button></h3>
+        <p class="meta">${escapeHtml(bill.summary)}</p>
+      </article>`;
+  }
+
+  function lineBill(bill) {
+    return `
+      <article class="bill-line">
+        <button type="button" class="title" data-open="${bill.number}">${escapeHtml(bill.title)}</button>
+        <span class="stage">${escapeHtml(bill.status)}</span>
+        <p class="meta">Bill ${bill.number} · ${escapeHtml(bill.stage)} · ${escapeHtml(reaches(bill))}</p>
       </article>`;
   }
 
@@ -131,17 +137,23 @@
     const recent = visible.filter((bill) => bill.active);
     const narrowed = state.place !== "all" || state.query.trim() !== "";
     const shown = state.seeAll || narrowed ? visible : recent;
+    const lead = shown[0];
+    const flaggedRest = flagged.filter((bill) => !lead || bill.number !== lead.number);
+    const rest = shown.slice(1);
 
-    els.flagged.innerHTML = flagged.map((bill) => row(bill, true)).join("");
-    els.flaggedCount.textContent = flagged.length
+    els.lead.innerHTML = lead ? leadBill(lead) : "";
+    els.asked.hidden = flaggedRest.length === 0;
+    els.flagged.innerHTML = flaggedRest.map(askedBill).join("");
+    els.flaggedCount.textContent = flaggedRest.length
       ? `${flagged.length} ${flagged.length === 1 ? "bill" : "bills"} readers asked to see in plain language.`
-      : "No reader-flagged bill matches this view.";
-    els.docket.innerHTML = shown.map((bill) => row(bill, false)).join("");
+      : "";
+    els.docket.innerHTML = rest.map(lineBill).join("");
     els.docketEmpty.hidden = shown.length > 0;
     els.docketEmpty.innerHTML = shown.length
       ? ""
-      : 'Nothing on the docket matches. <button type="button" id="clear-filter">Clear the filter</button>';
+      : 'No bill matches. <button type="button" id="clear-filter">Clear the filter</button>';
     els.seeAll.hidden = state.seeAll || narrowed || visible.length <= recent.length;
+    els.floor.hidden = rest.length === 0 && els.seeAll.hidden;
 
     if (state.place === "all" && !state.query.trim()) {
       els.docketCount.textContent = `${DOSSIER.billsIntroduced} bills this sitting. ${visible.length} are on this demo.`;

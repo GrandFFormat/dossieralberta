@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip" href="#bills">Skip to the docket</a>
+  <a class="skip" href="#bills">Skip to the bills</a>
   <p class="sr-only" id="ticker-text"></p>
   <div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker-track"></div></div>
 
@@ -26,14 +26,14 @@
       </button>
       <nav class="site-nav" id="site-nav" aria-label="Primary">
         <a href="#house">The House</a>
-        <a href="#bills">The docket</a>
+        <a href="#bills">Bills</a>
         <a href="#members">Members</a>
         <a href="#lexicon">Lexicon</a>
         <a href="#record">The record</a>
       </nav>
       <form class="search" id="search-form" role="search">
-        <label class="sr-only" for="q">Search the docket</label>
-        <input id="q" type="search" placeholder="Search the docket" autocomplete="off">
+        <label class="sr-only" for="q">Search bills</label>
+        <input id="q" type="search" placeholder="Search bills" autocomplete="off">
       </form>
       <button type="button" class="contrast-btn" id="contrast-btn" aria-pressed="false">
         <span aria-hidden="true">Aa</span>
@@ -76,8 +76,8 @@
     <section class="paths wrap" aria-label="Ways into the record">
       <a href="#bills">
         <span>01</span>
-        <h2>The docket</h2>
-        <p>Bills for this sitting, each one turned into a short sheet a person can finish.</p>
+        <h2>Bills</h2>
+        <p>Each one turned into a short sheet a person can finish.</p>
       </a>
       <a href="#members">
         <span>02</span>
@@ -91,26 +91,27 @@
       </a>
     </section>
 
-    <section class="docket" id="bills">
+    <section class="bills" id="bills">
       <div class="wrap">
         <header class="section-head">
           <div>
-            <p class="eyebrow">West to east</p>
-            <h2>The docket</h2>
+            <p class="eyebrow">This sitting</p>
+            <h2>Bills</h2>
           </div>
           <p id="docket-count">Bills in this sitting.</p>
         </header>
         <p class="fine">Sheets on this demo are illustrative. They are not legal opinions, and they do not record how any real member voted. The official text lives at <a href="https://www.assembly.ab.ca/" rel="noopener noreferrer">assembly.ab.ca</a>.</p>
         <div class="rail" id="place-rail" role="group" aria-label="Filter by place"></div>
+        <div id="lead"></div>
 
-        <div class="asked">
+        <div class="asked" id="asked">
           <h3>Asked for in plain language</h3>
           <p id="flagged-count"></p>
           <div class="asked-list" id="flagged"></div>
         </div>
 
-        <div class="floor-head">
-          <h3>On the floor lately</h3>
+        <div class="floor-head" id="floor-head">
+          <h3>Also this sitting</h3>
           <button type="button" class="text-btn" id="see-all" hidden>The rest of the sitting</button>
         </div>
         <div id="docket"></div>
@@ -175,7 +176,7 @@
             <p class="eyebrow">House words</p>
             <h2>The lexicon</h2>
           </div>
-          <p>Said once, in the open, so the docket does not have to keep explaining itself.</p>
+          <p>Said once, in the open, so a bill does not have to keep explaining itself.</p>
         </header>
         <dl id="lexicon-list"></dl>
       </div>
@@ -194,7 +195,7 @@
       </a>
       <nav aria-label="Footer">
         <a href="#house">The House</a>
-        <a href="#bills">The docket</a>
+        <a href="#bills">Bills</a>
         <a href="#members">Members</a>
         <a href="#lexicon">Lexicon</a>
         <a href="#record">The record</a>
