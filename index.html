@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dossier Alberta — The legislature in plain language</title>
+  <meta name="description" content="The Legislative Assembly of Alberta, set out by person and turned into plain language. An independent reading of the public record, from the prairies to the Rockies.">
+  <meta name="theme-color" content="#003DA5">
+  <link rel="icon" href="assets/wildrose.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#overview">Skip to the record</a>
+
+  <p class="sr-only" id="ticker-text"></p>
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track" id="ticker-track"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#overview">
+        <img src="assets/wildrose.svg" width="26" height="26" alt="">
+        <span>Dossier<strong>Alberta</strong></span>
+      </a>
+
+      <div class="places">
+        <button type="button" class="places-btn" id="places-btn" aria-expanded="false" aria-controls="places-menu">
+          Places
+        </button>
+        <div class="places-menu" id="places-menu" hidden></div>
+      </div>
+
+      <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#overview">Overview</a>
+        <a href="#ministries">Ministries</a>
+        <a href="#bills">Bills</a>
+        <a href="#mlas">MLAs</a>
+        <a href="#archives">Archives</a>
+        <a href="#lexicon">Lexicon</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <form class="search" role="search" id="search-form">
+        <label class="sr-only" for="q">Search bills</label>
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <input id="q" type="search" placeholder="Search bills" autocomplete="off">
+      </form>
+
+      <button type="button" class="contrast-btn" id="contrast-btn" aria-pressed="false" title="Higher contrast">
+        <span aria-hidden="true">Aa</span>
+        <span class="sr-only">Toggle higher contrast</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="overview">
+      <div class="hero-poster">
+        <p class="kicker">31st Legislature · 2nd Session</p>
+        <h1>The Alberta Legislature in plain language</h1>
+        <p class="tagline">Who sits.<br>Who legislates.<br>Who votes what.</p>
+        <img class="hero-rose" src="assets/wildrose.svg" alt="">
+        <img class="hero-mountains" src="assets/mountains.svg" alt="">
+      </div>
+
+      <div class="hero-copy">
+        <p>
+          The Legislative Assembly of Alberta, set out
+          <mark>by person</mark> and turned into
+          <mark>plain language</mark> —
+          <mark>without judgment</mark> or spin.
+          An independent site for a free province. Real public records, from the prairies to the Rockies.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-red" href="#bills">Explore</a>
+          <a class="btn btn-ghost" href="#mlas">The MLAs</a>
+        </div>
+      </div>
+
+      <aside class="stat-panel" aria-label="Session figures">
+        <p class="stat">
+          <strong id="stat-count">–</strong>
+          <span id="stat-unit">Days</span>
+        </p>
+        <p class="stat">
+          <strong id="stat-bills">101</strong>
+          <span>Bills</span>
+        </p>
+        <p class="stat">
+          <strong id="stat-votes">32</strong>
+          <span>Votes recorded</span>
+        </p>
+      </aside>
+    </section>
+
+    <p class="session-bar wrap" id="session-bar">
+      <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 3.5V7M16 3.5V7M4 10h16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span id="session-text">Next sitting 17 November 2026.</span>
+    </p>
+
+    <div class="notice wrap" id="notice">
+      <p>
+        Dossier Alberta keeps your place and your challenges on this device only.
+        No advertising network is loaded. Figures on this demo are illustrative.
+        You can refuse and keep reading.
+      </p>
+      <div class="notice-actions">
+        <button type="button" class="btn btn-dark" id="notice-accept">Accept</button>
+        <button type="button" class="btn btn-ghost" id="notice-refuse">Refuse</button>
+      </div>
+    </div>
+
+    <section class="band wrap" id="bills">
+      <header class="band-head">
+        <h2><i class="sq" aria-hidden="true"></i> Bills flagged by readers</h2>
+        <p class="filter-line" id="filter-line" hidden></p>
+      </header>
+      <p class="band-note">
+        <button type="button" class="info-btn" id="info-btn" aria-expanded="false" aria-controls="info-pop">
+          <span aria-hidden="true">i</span>
+          <span class="sr-only">About these sheets</span>
+        </button>
+        <span id="flagged-count">Bills readers asked to see in plain language.</span>
+      </p>
+      <div class="info-pop" id="info-pop" hidden>
+        Each sheet is a plain-language reading of a public bill. It is not a verdict, a whip count, or a legal opinion. The official text of the Legislative Assembly of Alberta is the record. Numbers on this demo are illustrative.
+      </div>
+      <div class="card-grid" id="flagged-grid"></div>
+      <p class="empty" id="flagged-empty" hidden>No flagged bill in this demo matches that search.</p>
+    </section>
+
+    <section class="band wrap active-band" aria-labelledby="active-title">
+      <div class="active-layout">
+        <div>
+          <header class="band-head">
+            <h2 id="active-title">Recently active bills</h2>
+            <button type="button" class="text-link" id="see-all">See all</button>
+          </header>
+          <p class="band-note quiet">Click a title to open the plain-language sheet. Sponsor lines say “a member” — this demo does not assign a real voting record.</p>
+          <div id="active-list"></div>
+          <p class="empty" id="active-empty" hidden>No active bill in this demo matches that search.</p>
+          <p class="source-line">Official source: <a href="https://www.assembly.ab.ca/" rel="noopener noreferrer">assembly.ab.ca</a>. Summaries here are illustrative.</p>
+        </div>
+
+        <aside class="side-stack">
+          <form class="side-card follow" id="follow-form">
+            <img src="assets/wildrose.svg" alt="" class="side-rose">
+            <h3>Follow the bills that reach you</h3>
+            <p>One note when a bill touches your town — land, school, work, or the Rockies. A short list. Nothing is sold.</p>
+            <label class="sr-only" for="follow-email">Email</label>
+            <input id="follow-email" type="email" required placeholder="Your email" autocomplete="email">
+            <button type="submit" class="btn btn-red">Send the link</button>
+            <p class="form-note" id="follow-note" role="status"></p>
+          </form>
+
+          <form class="side-card sponsor" id="sponsor-form">
+            <h3>Sponsor your town</h3>
+            <p>A town, a campus, or a civic room can carry the plain-language record. The record stays open.</p>
+            <label class="sr-only" for="sponsor-town">Town or campus</label>
+            <input id="sponsor-town" type="text" required placeholder="Town, campus, or newsroom" maxlength="80">
+            <button type="submit" class="btn btn-red">Sponsor</button>
+            <p class="form-note" id="sponsor-note" role="status"></p>
+            <p class="side-foot">Edmonton, Calgary, the Rockies. Still an open record.</p>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section class="activity" id="archives">
+      <div class="wrap activity-grid">
+        <div class="activity-intro">
+          <p class="eyebrow">From the record</p>
+          <h2>Latest real activity at the Assembly</h2>
+          <p>A chronology, newest first. Dates follow the illustrative 2026 sitting calendar.</p>
+        </div>
+        <div>
+          <ol class="timeline" id="timeline"></ol>
+          <button type="button" class="btn btn-ghost on-dark" id="more-activity" hidden>See more</button>
+        </div>
+      </div>
+      <img class="activity-mountains" src="assets/mountains.svg" alt="">
+    </section>
+
+    <section class="mission wrap" id="about">
+      <div>
+        <p class="eyebrow red">Our mission</p>
+        <h2>The official record is the most reliable source. That is what makes it fairer.</h2>
+      </div>
+      <div>
+        <h3>How it works</h3>
+        <ul>
+          <li>Organized entirely from official documents.</li>
+          <li>The legal source, named and left intact.</li>
+          <li>Neutral — we compare, and we do not judge.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>This site is made to</h3>
+        <ul>
+          <li>Organize the House by person: one sheet, the files they touch.</li>
+          <li>Turn jargon into plain language: the Lexicon.</li>
+          <li>Show what a bill reaches — a town, a job, a slope of the Rockies — without a verdict.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="directory" aria-label="Directory">
+      <div class="wrap directory-grid">
+        <div id="mlas">
+          <h2>The MLAs</h2>
+          <p class="dir-lead">Seat cards for the map, not biographies. Each one is “a member.” No real vote is claimed.</p>
+          <ul class="mla-list" id="mla-list"></ul>
+        </div>
+        <div id="ministries">
+          <h2>Ministries</h2>
+          <p class="dir-lead">Where a bill tends to land. Mandates are one line, so you can see the door.</p>
+          <ul class="ministry-list" id="ministry-list"></ul>
+        </div>
+        <div id="lexicon">
+          <h2>Lexicon</h2>
+          <p class="dir-lead">House words, said once, in the open.</p>
+          <dl id="lexicon-list"></dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <nav aria-label="Footer">
+        <a href="#overview">Overview</a>
+        <a href="#ministries">Ministries</a>
+        <a href="#bills">Bills</a>
+        <a href="#mlas">MLAs</a>
+        <a href="#archives">Archives</a>
+        <a href="#lexicon">Lexicon</a>
+        <a href="#about">About</a>
+        <a href="https://www.assembly.ab.ca/" rel="noopener noreferrer">Legislative Assembly</a>
+      </nav>
+      <p>Dossier Alberta is an independent plain-language reading. It is not the official site of the Legislative Assembly of Alberta or the Government of Alberta. Bills, counts, and dates on this demo are illustrative.</p>
+      <img src="assets/mountains.svg" alt="" class="footer-mountains">
+    </div>
+  </footer>
+
+  <dialog class="sheet" id="sheet">
+    <form method="dialog">
+      <button class="sheet-close" id="sheet-close" value="close" aria-label="Close the sheet">×</button>
+    </form>
+    <div id="sheet-body"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
