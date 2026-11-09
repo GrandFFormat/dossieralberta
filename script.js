@@ -3,10 +3,10 @@
 
   const $ = (sel, root = document) => root.querySelector(sel);
   const placeName = (id) => (DOSSIER.places.find((place) => place.id === id) || {}).name || id;
-  const railOrder = ["all", "rockies", "banff", "canmore", "jasper", "grande-prairie", "edmonton", "red-deer", "calgary", "lethbridge", "medicine-hat", "fort-mcmurray"];
+  const railOrder = ["all", "rockies"];
 
   const state = {
-    place: localStorage.getItem("da-place") || "all",
+    place: railOrder.includes(localStorage.getItem("da-place")) ? localStorage.getItem("da-place") : "all",
     query: "",
     seeAll: false,
     moreActivity: false,
@@ -77,9 +77,7 @@
   }
 
   function reaches(bill) {
-    const names = bill.places.map(placeName);
-    if (names.length > 3) return `${names.slice(0, 3).join(", ")} +${names.length - 3}`;
-    return names.join(", ");
+    return bill.places.includes("rockies") ? "The Rockies" : "";
   }
 
   function renderTicker() {
@@ -106,7 +104,7 @@
         <p class="eyebrow">Bill ${bill.number} · ${escapeHtml(bill.status)}</p>
         <h3><button type="button" data-open="${bill.number}">${escapeHtml(bill.title)}</button></h3>
         <p class="blurb">${escapeHtml(bill.summary)}</p>
-        <p class="meta">${bill.clear ? '<span class="mark">Plain sheet</span> · ' : ""}${escapeHtml(bill.stage)} · reaches ${escapeHtml(reaches(bill))} · ${escapeHtml(bill.sponsor)}</p>
+        <p class="meta">${bill.clear ? '<span class="mark">Plain sheet</span> · ' : ""}${escapeHtml(bill.stage)}${reaches(bill) ? ` · ${escapeHtml(reaches(bill))}` : ""} · ${escapeHtml(bill.sponsor)}</p>
         <button type="button" class="text-btn" data-challenge="${bill.number}" aria-pressed="${challenged}">
           ${challenged ? "Question noted" : "Question this reading"}
         </button>
@@ -127,7 +125,7 @@
       <article class="bill-line">
         <button type="button" class="title" data-open="${bill.number}">${escapeHtml(bill.title)}</button>
         <span class="stage">${escapeHtml(bill.status)}</span>
-        <p class="meta">Bill ${bill.number} · ${escapeHtml(bill.stage)} · ${escapeHtml(reaches(bill))}</p>
+        <p class="meta">Bill ${bill.number} · ${escapeHtml(bill.stage)}${reaches(bill) ? ` · ${escapeHtml(reaches(bill))}` : ""}</p>
       </article>`;
   }
 
@@ -232,7 +230,7 @@
       <p>${escapeHtml(bill.summary)}</p>
       <h4>What it would change</h4>
       <ul>${bill.changes.map((line) => `<li>${escapeHtml(line)}</li>`).join("")}</ul>
-      <p class="sheet-meta">Brought by ${escapeHtml(bill.sponsor)} · Updated ${escapeHtml(bill.updated)} · Reaches ${escapeHtml(bill.places.map(placeName).join(", "))}</p>
+      <p class="sheet-meta">Brought by ${escapeHtml(bill.sponsor)} · Updated ${escapeHtml(bill.updated)}${reaches(bill) ? ` · ${escapeHtml(reaches(bill))}` : ""}</p>
       <p class="disclaimer">Illustrative sheet. Not a legal opinion, and not a record of how any real member voted. The official text is the Assembly’s.</p>
       <div class="sheet-actions">
         <button type="button" class="btn" data-challenge="${bill.number}" aria-pressed="${pressed}">

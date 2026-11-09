@@ -7,10 +7,10 @@ const DOSSIER = {
   ticker: [
     "Next sitting of the Legislative Assembly of Alberta: 17 November 2026",
     "Bill 14 on property assessment reform tabled 4 November 2026",
-    "Bill 11 on drinking-water permits touches mountain towns along the Rockies",
+    "Bill 11 on drinking-water permits follows the Rockies",
     "Three members nominated to the Assembly, 30 October 2026",
     "Bill 9 sets out public access on the eastern slopes",
-    "Plain-language sheets carry the record from prairie towns to the high Rockies",
+    "Plain-language sheets carry the record from the prairie to the high Rockies",
   ],
   places: [
     { id: "all", name: "All of Alberta" },
@@ -31,7 +31,7 @@ const DOSSIER = {
       number: 14,
       title: "Reform of property assessment",
       summary:
-        "Changes how a town values homes and businesses, and how that roll is shared with the province.",
+        "Changes how homes and businesses are valued, and how that roll is shared with the province.",
       changes: [
         "Municipalities would file assessment rolls on one shared calendar.",
         "A homeowner could see the class of their property on a single page.",
@@ -95,10 +95,10 @@ const DOSSIER = {
       number: 11,
       title: "Permits for drinking-water services",
       summary:
-        "Says who may run a water-treatment service, including plants that serve towns in the Rockies.",
+        "Says who may run a water-treatment service, including plants along the Rockies.",
       changes: [
         "An operator would need a permit that names the plant and the tests it must pass.",
-        "A boil-water notice would be filed where the town can find it.",
+        "A boil-water notice would be filed where people can find it.",
         "Mountain systems and prairie systems sit under the same rule, with room for a smaller plant.",
       ],
       status: "Second reading",
@@ -266,7 +266,7 @@ const DOSSIER = {
     { name: "Energy and Minerals", mandate: "Oil, gas, minerals, and the royalty record." },
     { name: "Environment and Protected Areas", mandate: "Air, water, parks, and the eastern slopes." },
     { name: "Forestry and Parks", mandate: "Forests, trails, and campgrounds in the public land." },
-    { name: "Municipal Affairs", mandate: "Cities, towns, and the assessment system." },
+    { name: "Municipal Affairs", mandate: "Cities and the assessment system." },
     { name: "Education", mandate: "Schools and the boards that run them." },
     { name: "Advanced Education", mandate: "Universities, colleges, and apprenticeships." },
     { name: "Jobs, Economy and Trade", mandate: "Workplaces, employment standards, and trade." },
