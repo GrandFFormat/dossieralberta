@@ -60,8 +60,8 @@
   --nb-filet:rgba(29,31,32,.16);
   --nb-titre:'Barlow Condensed', system-ui, sans-serif;
   /* ALBERTA (Martin, 3 déc. 2026) : la fleur de lys du drapeau franco-albertain remplace l'étoile
-     acadienne ; la rose sauvage remplace les vagues du N.-B. en anglais. Dessins maison, en masque. Anglais (Martin) : les Rocheuses. */
-  --nb-lys:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='%23000'%3E %3Cpath d='M50 3C39 16 33 32 40 52h20C67 32 61 16 50 3z'/%3E %3Cpath d='M38 55C31 38 16 31 7 40c-7 8-3 21 8 21-6-6-4-14 4-13 8 1 13 8 15 14z'/%3E %3Cpath d='M62 55C69 38 84 31 93 40c7 8 3 21-8 21 6-6 4-14-4-13-8 1-13 8-15 14z'/%3E %3Crect x='28' y='56' width='44' height='9' rx='2'/%3E %3Cpath d='M41 67c-1 12-6 21-15 27h13c6-6 9-15 9-27z'/%3E %3Cpath d='M59 67c1 12 6 21 15 27H61c-6-6-9-15-9-27z'/%3E %3Cpath d='M46 67h8l-1 30h-6z'/%3E%3C/g%3E%3C/svg%3E");
+     acadienne ; la rose sauvage remplace les vagues du N.-B. en anglais. Fleur de lys et rose découpées dans le drapeau franco-albertain officiel ; Rocheuses : dessin maison. Anglais (Martin) : les Rocheuses. */
+  --nb-lys:url("/commun/lys-franco-albertain.png");   /* découpée dans le drapeau officiel (alberta.ca) */
   --nb-roc:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 100'%3E%3Cdefs%3E%3Cmask id='m'%3E%3Crect width='200' height='100' fill='%23fff'/%3E%3Cg fill='none' stroke='%23000' stroke-width='3.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M28 54l6-4 5 5 5-6 5 5'/%3E%3Cpath d='M71 32l7-5 6 6 6-6 7 6 5-4'/%3E%3Cpath d='M120 46l5-3 4 4 5-4 5 4'/%3E%3C/g%3E%3C/mask%3E%3C/defs%3E%3Cpath mask='url(%23m)' fill='%23000' d='M0 100L40 36 58 58 86 10 116 48 130 30 166 76 178 64 200 100z'/%3E%3C/svg%3E");
   /* Français : la rose dans l'affiche, la fleur de lys dans la boîte et devant le nom (les 2 fleurs du drapeau). */
   --nb-hero-symbole:none;   /* la rose en couleur : voir la fin du fichier */
@@ -910,13 +910,14 @@ html[data-theme="dark"]:not([lang="en"]){--nb-surligne:#2546c8;}
 html[data-theme="dark"]:not([lang="en"]) #view-apercu .hero-manifesto p b{color:#fff;}
 
 /* Alberta FR (Martin, 3 déc. 2026) : la fleur de lys blanche dans l'affiche bleue ; la rose sauvage
-   (dessinée comme sur le drapeau franco-albertain) dans le bloc bleu des chiffres, à droite. */
-html:not([lang="en"]) #view-apercu .hero-h1::after{background:#fff; opacity:1;
+   (découpée dans le drapeau franco-albertain) dans le bloc bleu des chiffres, à droite. */
+html:not([lang="en"]) #view-apercu .hero-h1::after{background:#fff; opacity:1; right:36px; bottom:36px; width:118px; height:171px;
   -webkit-mask:var(--nb-lys) center / contain no-repeat; mask:var(--nb-lys) center / contain no-repeat;}
 html:not([lang="en"]) #view-apercu .stat-band{position:relative; overflow:hidden;}
 html:not([lang="en"]) #view-apercu .stat-band > *{position:relative; z-index:1;}
 html:not([lang="en"]) #view-apercu .stat-band::after{
-  content:''; position:absolute; right:-45px; bottom:-45px; width:240px; height:240px; pointer-events:none;
-  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='%23ca3766'%3E%3Ccircle cx='50' cy='50' r='27'/%3E%3Ccircle cx='45.5' cy='21.4' r='15.5'/%3E%3Ccircle cx='62.3' cy='23.7' r='15.5'/%3E%3Ccircle cx='75.8' cy='36.8' r='15.5'/%3E%3Ccircle cx='78.8' cy='53.5' r='15.5'/%3E%3Ccircle cx='70.5' cy='70.5' r='15.5'/%3E%3Ccircle cx='55.5' cy='78.5' r='15.5'/%3E%3Ccircle cx='36.8' cy='75.8' r='15.5'/%3E%3Ccircle cx='24.6' cy='64.1' r='15.5'/%3E%3Ccircle cx='21.4' cy='45.5' r='15.5'/%3E%3Ccircle cx='28.8' cy='30.2' r='15.5'/%3E%3C/g%3E%3Cg fill='%23fff'%3E%3Ccircle cx='50' cy='50' r='3.6'/%3E%3Ccircle cx='58.7' cy='55.0' r='1.8'/%3E%3Ccircle cx='50.0' cy='60.0' r='1.8'/%3E%3Ccircle cx='41.3' cy='55.0' r='1.8'/%3E%3Ccircle cx='41.3' cy='45.0' r='1.8'/%3E%3Ccircle cx='50.0' cy='40.0' r='1.8'/%3E%3Ccircle cx='58.7' cy='45.0' r='1.8'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
+  content:''; position:absolute; right:32px; bottom:32px; width:150px; height:148px; pointer-events:none;
+  background:url("/commun/rose-franco-albertain.png") center / contain no-repeat;
 }
-@media (max-width:900px){ html:not([lang="en"]) #view-apercu .stat-band::after{width:120px; height:120px; right:-24px; bottom:-24px;} }
+@media (max-width:900px){ html:not([lang="en"]) #view-apercu .stat-band::after{width:70px; height:69px; right:16px; bottom:16px;}
+  html:not([lang="en"]) #view-apercu .hero-h1::after{width:70px; height:102px; right:16px; bottom:16px;} }
