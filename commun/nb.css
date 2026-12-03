@@ -399,6 +399,8 @@ nav.tabs a, .nav-villes{padding:6px 5px;}
   #view-apercu > *{grid-column:1 / -1; min-width:0;}
   #view-apercu > .hero-poster{grid-column:1; margin-inline:0;}
   #view-apercu > .stat-band{grid-column:2; margin-inline:0; padding-inline:44px;}
+  /* Les 3 colonnes (bleu, blanc, rouge) forment un drapeau : 9 de large pour 5 de haut (Martin, 3 déc. 2026). */
+  #view-apercu > .hero-poster.hero-poster{min-height:calc(100cqw * 5 / 9);}
 }
 #view-apercu .hero-poster{
   display:grid; grid-template-columns:1fr 1fr; grid-template-rows:auto 1fr; padding:0; min-height:460px;
