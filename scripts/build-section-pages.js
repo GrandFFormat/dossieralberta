@@ -182,7 +182,7 @@ function extraireDonnees() {
 // affiche les trois compteurs partout. Elle les comptait dans les jeux complets, que la plupart
 // des pages ne chargent plus — elle affichait « 0 vote nominatif » depuis le découpage.
 //
-// RÉFÉRENCEMENT (21 sept. 2026). `title` suit la formule « Sujet — DossierNBrunswick », 65 caractères
+// RÉFÉRENCEMENT (21 sept. 2026). `title` suit la formule « Sujet — DossierAlberta », 65 caractères
 // au plus ; `desc` fait entre 120 et 165 caractères. Le <h1> de chaque page s'ouvre sur le même
 // sujet (span .hero-sujet dans gabarit.html). `fil` est le nom de la page dans le fil d'Ariane
 // (visible et JSON-LD) ; `cle` sa traduction. `frequence` et `priorite` vont au sitemap. Les
@@ -192,21 +192,21 @@ const PAGES = [
   {
     fichier: 'index.html', vue: 'apercu', onglet: 'apercu', url: '/',
     donnees: ['newsItems', 'petitions', 'apercuBills', 'deputesRaw', 'stats'],
-    title: "L'Assemblée du Nouveau-Brunswick en clair — DossierNBrunswick",
+    title: "L'Assemblée du Nouveau-Brunswick en clair — DossierAlberta",
     desc: "Suivez l'Assemblée législative du Nouveau-Brunswick en langage clair : projets de loi et leurs étapes, votes nominatifs de chaque député·e, Conseil exécutif.",
     frequence: 'daily', priorite: '1.0',
   },
   {
     fichier: 'ministres.html', vue: 'ministres', onglet: 'ministres', url: '/ministres',
     donnees: ['ministers', 'deputesRaw', 'deputeEmails', 'presences', 'historiqueLeg', 'billsParrains'],
-    title: 'Le Conseil exécutif du Nouveau-Brunswick — DossierNBrunswick',
+    title: 'Le Conseil exécutif du Nouveau-Brunswick — DossierAlberta',
     desc: "Qui siège au Conseil exécutif du Nouveau-Brunswick : chaque ministre et ses portefeuilles, puis les 49 député·e·s de l'Assemblée législative, parti par parti.",
     fil: 'Ministres et député·e·s', cle: 'fil.ministres', frequence: 'weekly', priorite: '0.8',
   },
   {
     fichier: 'projets-de-loi.html', vue: 'projets', onglet: 'projets', url: '/projets-de-loi',
     donnees: ['bills', 'deputesRaw'],
-    title: 'Projets de loi du Nouveau-Brunswick — DossierNBrunswick',
+    title: 'Projets de loi du Nouveau-Brunswick — DossierAlberta',
     desc: "Les projets de loi de l'Assemblée législative du Nouveau-Brunswick, avec leur étape réelle et la date de chaque lecture, et le lien vers le texte officiel.",
     fil: 'Projets de loi', cle: 'fil.projets', frequence: 'daily', priorite: '0.9',
   },
@@ -215,7 +215,7 @@ const PAGES = [
     // La page reste en ligne et indexée, liée du pied de page et de /projets-de-loi.
     fichier: 'votes.html', vue: 'votes', onglet: null, url: '/votes',
     donnees: ['votes', 'deputesRaw', 'billsTitres'],
-    title: "Votes nominatifs au Nouveau-Brunswick — DossierNBrunswick",
+    title: "Votes nominatifs au Nouveau-Brunswick — DossierAlberta",
     desc: "Les votes nominatifs de l'Assemblée législative du Nouveau-Brunswick, lus dans ses Journaux : qui a voté pour ou contre, député·e par député·e, sans interprétation.",
     fil: 'Votes', cle: 'fil.votes', frequence: 'daily', priorite: '0.9',
   },
@@ -225,8 +225,8 @@ const PAGES = [
     // une liste de villes québécoises.
     fichier: 'represente-ta-ville.html', vue: 'represente', onglet: null, url: '/represente-ta-ville',
     donnees: [],
-    title: 'Représentez votre ville — DossierNBrunswick',
-    desc: "Mettez les décisions de votre conseil municipal en langage clair sur DossierNBrunswick : comment ça marche, ce que ça coûte, et le prix de chaque ville.",
+    title: 'Représentez votre ville — DossierAlberta',
+    desc: "Mettez les décisions de votre conseil municipal en langage clair sur DossierAlberta : comment ça marche, ce que ça coûte, et le prix de chaque ville.",
     fil: 'Représentez votre ville', cle: 'fil.rtv', frequence: 'monthly', priorite: '0.6',
   },
   {
@@ -234,14 +234,14 @@ const PAGES = [
     // votes. La liste se dessine depuis data/archives/index.json ; vide jusqu'à la 62e législature.
     fichier: 'archives.html', vue: 'archives', onglet: 'archives', url: '/archives',
     donnees: [],
-    title: "Archives de l'Assemblée législative — DossierNBrunswick",
+    title: "Archives de l'Assemblée législative — DossierAlberta",
     desc: "Les législatures terminées de l'Assemblée législative du Nouveau-Brunswick : leurs projets de loi et leurs votes nominaux, tels qu'ils étaient à la dernière séance.",
     fil: 'Archives', cle: 'fil.archives', frequence: 'monthly', priorite: '0.5',
   },
   {
     fichier: 'lexique.html', vue: 'lexique', onglet: 'lexique', url: '/lexique',
     donnees: [],
-    title: "Lexique de l'Assemblée législative — DossierNBrunswick",
+    title: "Lexique de l'Assemblée législative — DossierAlberta",
     desc: "Première lecture, sanction royale, vote par appel nominal : le vocabulaire de l'Assemblée législative du Nouveau-Brunswick expliqué simplement, sources à l'appui.",
     fil: 'Lexique', cle: 'fil.lexique', frequence: 'monthly', priorite: '0.6',
   },
@@ -253,7 +253,7 @@ const PAGES = [
     // séparés ».
     fichier: 'mon-dossier.html', vue: 'mondossier', onglet: 'mondossier', url: '/mon-dossier', prive: true,
     donnees: ['bills'],
-    title: 'Mon dossier — DossierNBrunswick',
+    title: 'Mon dossier — DossierAlberta',
     desc: "Votre espace à l'Assemblée législative : les projets de loi que vous suivez, les ministres et député·e·s suivis, vos mots-clés et votre alerte du matin.",
     fil: 'Mon dossier', cle: 'fil.mondossier', frequence: 'weekly', priorite: '0.1',
   },
@@ -262,23 +262,23 @@ const PAGES = [
     // hors du sitemap.
     fichier: '404.html', vue: 'introuvable', onglet: null, url: '/404', prive: true,
     donnees: [],
-    title: 'Page introuvable (404) — DossierNBrunswick',
-    desc: "Cette page n'existe pas sur DossierNBrunswick, ou son adresse a changé. Les projets de loi, les votes et le Conseil exécutif sont à un clic d'ici.",
+    title: 'Page introuvable (404) — DossierAlberta',
+    desc: "Cette page n'existe pas sur DossierAlberta, ou son adresse a changé. Les projets de loi, les votes et le Conseil exécutif sont à un clic d'ici.",
     fil: 'Page introuvable', cle: 'fil.introuvable', frequence: 'yearly', priorite: '0.1',
   },
   {
     // Les règles de sources du site (5 oct. 2026), lien dans le pied de page.
     fichier: 'regles.html', vue: 'regles', onglet: null, url: '/regles',
     donnees: [],
-    title: 'Les règles de sources du site — DossierNBrunswick',
-    desc: "Les neuf règles de DossierNBrunswick sur ses sources : jamais de donnée inventée, sources primaires seulement, aucun média, citations mot pour mot, aucun verdict.",
+    title: 'Les règles de sources du site — DossierAlberta',
+    desc: "Les neuf règles de DossierAlberta sur ses sources : jamais de donnée inventée, sources primaires seulement, aucun média, citations mot pour mot, aucun verdict.",
     fil: 'Les règles', cle: 'fil.regles', frequence: 'monthly', priorite: '0.5',
   },
   {
     // N.-B. (Martin, 23 nov. 2026) : la page des bénévoles, ouverte par l'icône V de l'en-tête.
     fichier: 'benevoles.html', vue: 'benevoles', onglet: null, url: '/benevoles',
     donnees: [],
-    title: 'Bénévoles : résumés de projets de loi — DossierNBrunswick',
+    title: 'Bénévoles : résumés de projets de loi — DossierAlberta',
     desc: "Aidez à remplacer les résumés IA des projets de loi du Nouveau-Brunswick par des résumés écrits et relus par des personnes, sur r/DossierCanada.",
     fil: 'Bénévoles', cle: 'fil.benevoles', frequence: 'monthly', priorite: '0.4',
   },
@@ -286,8 +286,8 @@ const PAGES = [
   {
     fichier: 'sources.html', vue: 'bd', onglet: null, url: '/sources',
     donnees: ['journal'],
-    title: 'Mises à jour du site — DossierNBrunswick',
-    desc: "Ce qui change sur DossierNBrunswick, site citoyen indépendant qui rend lisible l'Assemblée législative du Nouveau-Brunswick, et qui est derrière le projet.",
+    title: 'Mises à jour du site — DossierAlberta',
+    desc: "Ce qui change sur DossierAlberta, site citoyen indépendant qui rend lisible l'Assemblée législative du Nouveau-Brunswick, et qui est derrière le projet.",
     fil: 'Mises à jour du site', cle: 'fil.bd', frequence: 'weekly', priorite: '0.4',
   },
 ];
@@ -305,7 +305,7 @@ const ht = (x) => String(x ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<'
 const ORGANISATION = {
   '@type': 'Organization',
   '@id': `${BASE}/#organisation`,
-  name: 'DossierNBrunswick',
+  name: 'DossierAlberta',
   url: `${BASE}/`,
   logo: { '@type': 'ImageObject', url: `${BASE}/commun/nb-512.png`, width: 512, height: 512 },
   sameAs: ['https://github.com/GrandFFormat/dossiernbrunswick'],
@@ -316,7 +316,7 @@ function jsonLd(page) {
       '@context': 'https://schema.org',
       '@graph': [
         {
-          '@type': 'WebSite', '@id': `${BASE}/#site`, name: 'DossierNBrunswick', url: `${BASE}/`,
+          '@type': 'WebSite', '@id': `${BASE}/#site`, name: 'DossierAlberta', url: `${BASE}/`,
           description: page.desc, inLanguage: 'fr-CA', publisher: { '@id': `${BASE}/#organisation` },
         },
         ORGANISATION,
@@ -668,7 +668,7 @@ for (const { page, html } of produites) {
     const f = page.fichier;
     const titre = (html.match(/<title>([^<]*)<\/title>/) || [])[1];
     must(titre === page.title, `${f} : <title> inattendu`);
-    must(titre.length <= 65 && titre.endsWith(' — DossierNBrunswick'), `${f} : le titre doit suivre « Sujet — DossierNBrunswick » en 65 caractères au plus (${titre.length})`);
+    must(titre.length <= 65 && titre.endsWith(' — DossierAlberta'), `${f} : le titre doit suivre « Sujet — DossierAlberta » en 65 caractères au plus (${titre.length})`);
     must(page.desc.length >= 120 && page.desc.length <= 165, `${f} : description de ${page.desc.length} caractères (attendu 120 à 165)`);
     const h1 = html.match(/<h1[\s>][\s\S]*?<\/h1>/g) || [];
     must(h1.length === 1, `${f} : ${h1.length} <h1> (attendu 1)`);
@@ -819,16 +819,16 @@ console.log(`✓ sitemap.xml : ${sitemap.n} adresses (${sitemap.n - sitemap.vill
 // scripts/build-en.js à la fin du build. Titre et description anglais ici ; les listes écrites dans
 // le HTML, dans leur version anglaise (preEn).
 const EN = {
-  "/": ["New Brunswick’s Legislative Assembly in plain language — DossierNBrunswick", "Follow New Brunswick’s Legislative Assembly in plain language: bills and their stages, how each MLA voted on recorded divisions, and the Executive Council."],
-  "/ministres": ["New Brunswick’s Executive Council and MLAs — DossierNBrunswick", "Who sits on New Brunswick’s Executive Council: each minister and their portfolios, then the 49 MLAs of the Legislative Assembly, party by party."],
-  "/projets-de-loi": ["New Brunswick bills — DossierNBrunswick", "Bills before New Brunswick’s Legislative Assembly, with their actual stage, the date of each reading and a link to the official text on legnb.ca."],
-  "/votes": ["Recorded divisions in New Brunswick — DossierNBrunswick", "Recorded divisions of New Brunswick’s Legislative Assembly, read from its Journals: who voted for or against, MLA by MLA, without interpretation."],
-  "/represente-ta-ville": ["Represent your city — DossierNBrunswick", "Put your city council’s decisions in plain language on DossierNBrunswick: how it works, what it costs, and the price for every New Brunswick city."],
-  "/archives": ["Legislative Assembly archives — DossierNBrunswick", "Past legislatures of New Brunswick’s Legislative Assembly: their bills and recorded divisions, as they stood at the last sitting."],
-  "/lexique": ["Legislative Assembly glossary — DossierNBrunswick", "First reading, royal assent, recorded division: the vocabulary of New Brunswick’s Legislative Assembly explained simply, with sources."],
-  "/benevoles": ["Volunteers: bill summaries — DossierNBrunswick", "Help replace AI summaries of New Brunswick bills with summaries written and reviewed by people, on r/DossierCanada."],
-  "/regles": ["DossierNBrunswick’s sourcing rules — DossierNBrunswick", "DossierNBrunswick’s nine sourcing rules: never invented data, primary sources only, no media, word-for-word quotes, no verdict."],
-  "/sources": ["Site updates — DossierNBrunswick", "What changes on DossierNBrunswick, an independent citizen site that makes New Brunswick’s Legislative Assembly readable, and who is behind it."],
+  "/": ["New Brunswick’s Legislative Assembly in plain language — DossierAlberta", "Follow New Brunswick’s Legislative Assembly in plain language: bills and their stages, how each MLA voted on recorded divisions, and the Executive Council."],
+  "/ministres": ["New Brunswick’s Executive Council and MLAs — DossierAlberta", "Who sits on New Brunswick’s Executive Council: each minister and their portfolios, then the 49 MLAs of the Legislative Assembly, party by party."],
+  "/projets-de-loi": ["New Brunswick bills — DossierAlberta", "Bills before New Brunswick’s Legislative Assembly, with their actual stage, the date of each reading and a link to the official text on legnb.ca."],
+  "/votes": ["Recorded divisions in New Brunswick — DossierAlberta", "Recorded divisions of New Brunswick’s Legislative Assembly, read from its Journals: who voted for or against, MLA by MLA, without interpretation."],
+  "/represente-ta-ville": ["Represent your city — DossierAlberta", "Put your city council’s decisions in plain language on DossierAlberta: how it works, what it costs, and the price for every New Brunswick city."],
+  "/archives": ["Legislative Assembly archives — DossierAlberta", "Past legislatures of New Brunswick’s Legislative Assembly: their bills and recorded divisions, as they stood at the last sitting."],
+  "/lexique": ["Legislative Assembly glossary — DossierAlberta", "First reading, royal assent, recorded division: the vocabulary of New Brunswick’s Legislative Assembly explained simply, with sources."],
+  "/benevoles": ["Volunteers: bill summaries — DossierAlberta", "Help replace AI summaries of New Brunswick bills with summaries written and reviewed by people, on r/DossierCanada."],
+  "/regles": ["DossierAlberta’s sourcing rules — DossierAlberta", "DossierAlberta’s nine sourcing rules: never invented data, primary sources only, no media, word-for-word quotes, no verdict."],
+  "/sources": ["Site updates — DossierAlberta", "What changes on DossierAlberta, an independent citizen site that makes New Brunswick’s Legislative Assembly readable, and who is behind it."],
 };
 const JEU_DE = { apercuBills: "apercuBills", newsList: "newsItems", ministresGrid: "ministers", deputesList: "deputesRaw", billsList: "bills", votesList: "votes", journal: "journal" };
 for (const { page, html } of produites) {

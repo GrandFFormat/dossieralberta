@@ -120,8 +120,8 @@ export function construirePagesProjets() {
     // Un numéro repris d'une session à l'autre porte sa session, sinon deux pages auraient le même titre.
     const nomFr = `Projet de loi ${b.num}`;
     const nomEn = `Bill ${b.num}`;
-    const titre = `${nomFr} (N.-B.${doublon ? `, ${ordFr(b.introSession)} session` : ''}) : ${couper(b.title, 60)} — DossierNBrunswick`;
-    const titreEnPage = `${nomEn} (N.B.${doublon ? `, ${ordEn(b.introSession)} session` : ''}): ${couper(titreEn, 60)} — DossierNBrunswick`;
+    const titre = `${nomFr} (N.-B.${doublon ? `, ${ordFr(b.introSession)} session` : ''}) : ${couper(b.title, 60)} — DossierAlberta`;
+    const titreEnPage = `${nomEn} (N.B.${doublon ? `, ${ordEn(b.introSession)} session` : ''}): ${couper(titreEn, 60)} — DossierAlberta`;
     const parrain = nomDuParrain(b.sponsor);
     const etapeFr = (b.note || '').replace(/ le (\d{4}-\d{2}-\d{2})/g, (_, d) => ` le ${dateFr(d)}`);
     const etapeEn = (b.noteEn || '').replace(/ on (\d{4}-\d{2}-\d{2})/g, (_, d) => ` on ${dateEn(d)}`);

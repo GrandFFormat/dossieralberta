@@ -45,8 +45,8 @@
     b.setAttribute('role', 'dialog');
     b.setAttribute('aria-label', en ? 'Cookies' : 'Témoins');
     b.innerHTML = '<p>' + (en
-      ? 'DossierNBrunswick would like to use <strong>Google Analytics</strong> to count visits. It sets cookies. Nothing else changes if you decline.'
-      : 'DossierNBrunswick aimerait utiliser <strong>Google Analytics</strong> pour compter les visites. Il dépose des témoins (cookies). Rien d’autre ne change si vous refusez.')
+      ? 'DossierAlberta would like to use <strong>Google Analytics</strong> to count visits. It sets cookies. Nothing else changes if you decline.'
+      : 'DossierAlberta aimerait utiliser <strong>Google Analytics</strong> pour compter les visites. Il dépose des témoins (cookies). Rien d’autre ne change si vous refusez.')
       + '</p><div class="dq-temoins-boutons"><button type="button" data-choix="oui">' + (en ? 'Accept' : 'Accepter')
       + '</button><button type="button" data-choix="non">' + (en ? 'Decline' : 'Refuser') + '</button></div>';
     b.addEventListener('click', function (e) {

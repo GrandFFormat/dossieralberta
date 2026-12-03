@@ -1,4 +1,4 @@
--- DossierNBrunswick : le compteur des projets de loi les plus consultés (3 déc. 2026).
+-- DossierAlberta : le compteur des projets de loi les plus consultés (3 déc. 2026).
 -- À exécuter UNE FOIS dans le projet Supabase de DossierQuébec : SQL Editor → coller → Run.
 -- Re-exécutable sans erreur. Aucune donnée sur la personne : un total par projet et par jour.
 create table if not exists public.nb_vues_projets (

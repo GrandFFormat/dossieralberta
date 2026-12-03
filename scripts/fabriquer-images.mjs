@@ -1,4 +1,4 @@
-// Fabrique l'icône et l'image de partage de DossierNBrunswick, avec Chromium (Playwright).
+// Fabrique l'icône et l'image de partage de DossierAlberta, avec Chromium (Playwright).
 //
 //   commun/nb.svg                        l'icône vectorielle (onglet du navigateur)
 //   commun/nb-48.png, nb-180.png, nb-512.png
@@ -19,7 +19,7 @@ const BLEU = '#0033a0', ROUGE = '#e4002b', JAUNE = '#ffd100', ENCRE = '#131313',
 const ETOILE = '50,0 61,35 98,35 68,57 79,91 50,70 21,91 32,57 2,35 39,35';
 
 // L'icône : l'étoile jaune sur la tuile bleue, coins carrés comme le monogramme de DQ.
-const ICONE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="DossierNBrunswick">
+const ICONE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="DossierAlberta">
   <rect width="64" height="64" fill="${BLEU}"/>
   <rect y="52" width="64" height="12" fill="${ROUGE}"/>
   <polygon transform="translate(10 4) scale(.44)" points="${ETOILE}" fill="${JAUNE}"/>

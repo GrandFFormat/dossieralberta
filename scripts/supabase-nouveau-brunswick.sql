@@ -1,4 +1,4 @@
--- DossierNBrunswick : le challenge et la campagne, dans le projet Supabase de DossierQuébec.
+-- DossierAlberta : le challenge et la campagne, dans le projet Supabase de DossierQuébec.
 -- À exécuter UNE FOIS : SQL Editor → coller → Run. Re-exécutable sans erreur.
 -- Tables PRÉFIXÉES nb_ (même modèle que bc_ et on_) : avant, le site écrivait dans
 -- bill_flags et bill_campaign de DQ, où le PL 1 du N.-B. se mêlait au PL 1 du Québec.

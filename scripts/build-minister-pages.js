@@ -156,11 +156,11 @@ export function construirePagesMinistres() {
 
     const ligne = (lbl, val) => `<div class="m-row"><span class="m-label">${lbl}</span><span class="m-val">${val}</span></div>`;
     const titreCourt = roles[0]?.length && `${m.name}, ${roles[0]}`.length <= 46 ? `${m.name}, ${roles[0]}` : `${m.name}, ministre`;
-    const titre = `${titreCourt} — DossierNBrunswick`;
+    const titre = `${titreCourt} — DossierAlberta`;
     let desc = `${m.name} (${m.party}${riding ? `, ${riding}` : ''}) : ${roles[0]}. Ses fonctions, ses projets de loi, sa présence aux votes et sa biographie.`;
     if (desc.length > 165) desc = `${m.name} : ${roles[0]}`.slice(0, 100).replace(/\s+\S*$/, '') + '. Fonctions, projets de loi, votes, biographie.';
     if (desc.length < 120) desc += ' Gouvernement du Nouveau-Brunswick.';
-    if (desc.length < 120) desc += ' Fiche à jour sur DossierNBrunswick.';
+    if (desc.length < 120) desc += ' Fiche à jour sur DossierAlberta.';
 
     // N.-B. : le portrait officiel de l'Assemblée législative (legnb.ca), en WebP à 200 et 400 px
     // (ministres/photos/<slug>.webp, repris de la version du 7 nov. 2026), sinon Wikimedia Commons.
@@ -169,7 +169,7 @@ export function construirePagesMinistres() {
     const photo = photoParti ? `<figure class="min-photo"><img src="${photoParti.replace(/.jpg$/, '.webp')}" srcset="${photoParti.replace(/.jpg$/, '.webp')} 1x, ${photoParti.replace(/.jpg$/, '@2x.webp')} 2x" width="200" height="200" alt="${esc(m.name)}"><figcaption>${deux('Photo :', 'Photo:')} <a href="https://www.legnb.ca/" rel="noopener">${deux('Assemblée législative du Nouveau-Brunswick', 'Legislative Assembly of New Brunswick')}</a></figcaption></figure>`
       : w.photo ?`<figure class="min-photo"><img src="${esc(w.photo.src)}" width="${w.photo.largeur}" height="${w.photo.hauteur}" alt="${esc(m.name)}"><figcaption>${esc(w.photo.auteur)}, ${w.photo.licenceUrl ? `<a href="${esc(w.photo.licenceUrl)}" rel="noopener license">${esc(w.photo.licence)}</a>` : esc(w.photo.licence)} · <a href="${esc(w.photo.fiche)}" rel="noopener">Wikimedia Commons</a></figcaption></figure>` : '';
 
-    const fiche = `<section class="view active" id="view-ministre" data-titre-en="${esc(`${m.name}, minister — DossierNBrunswick`)}">
+    const fiche = `<section class="view active" id="view-ministre" data-titre-en="${esc(`${m.name}, minister — DossierAlberta`)}">
     <nav class="fil-ariane" aria-label="Fil d'Ariane"><a href="/" data-i18n="fil.accueil">Accueil</a><span class="sep" aria-hidden="true">›</span><a href="/ministres" data-i18n="fil.ministres">Ministres et député·e·s</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">${esc(m.name)}</span></nav>
     <div class="view-hero min-hero">
       <div class="min-colphoto">${photo}${(reseaux[slug] || []).length ? `<p class="min-reseaux">${reseaux[slug].map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener" title="${nomReseau(u)}" aria-label="${nomReseau(u)}">${ICONES_RESEAUX[nomReseau(u)] || nomReseau(u)}</a>`).join('')}</p>` : ''}</div>
@@ -250,7 +250,7 @@ export function construirePagesMinistres() {
     if (descEn.length < 120) descEn += ' Government of New Brunswick.';
     const urlEn = `${SITE}/en/${DOSSIER}/${slug}`;
     PAGES_EN.set(`${DOSSIER}/${slug}.html`, {
-      title: `${m.name}, ${roleEn}`.length <= 46 ? `${m.name}, ${roleEn} — DossierNBrunswick` : `${m.name}, minister — DossierNBrunswick`,
+      title: `${m.name}, ${roleEn}`.length <= 46 ? `${m.name}, ${roleEn} — DossierAlberta` : `${m.name}, minister — DossierAlberta`,
       desc: descEn,
       ld: JSON.stringify({ '@context': 'https://schema.org', '@graph': [
         { '@type': 'BreadcrumbList', itemListElement: [

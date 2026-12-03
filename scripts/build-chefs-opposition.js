@@ -80,8 +80,8 @@ export function construirePagesChefs() {
     bioEn.push(`MLA for ${riding} (${partiEn})${mandats ? `, ${mandats === 1 ? 'first term' : `term no. ${mandats}`}` : ''}.`);
 
     const ligne = (lbl, val) => `<div class="m-row"><span class="m-label">${lbl}</span><span class="m-val">${val}</span></div>`;
-    const long = `${c.name}, ${c.bandeau[0].charAt(0).toLowerCase() + c.bandeau[0].slice(1)} — DossierNBrunswick`;
-    const titre = long.length <= 65 ? long : `${c.name}, ${c.party} — DossierNBrunswick`;
+    const long = `${c.name}, ${c.bandeau[0].charAt(0).toLowerCase() + c.bandeau[0].slice(1)} — DossierAlberta`;
+    const titre = long.length <= 65 ? long : `${c.name}, ${c.party} — DossierAlberta`;
     // N.-B. : pas de promesses (section retirée, Martin, 7 nov. 2026).
     let desc = `${c.name} (${c.party}, ${riding}) : ${c.roles[0].charAt(0).toLowerCase() + c.roles[0].slice(1)}. Projets de loi, présence aux votes et biographie.`;
     if (desc.length > 165) desc = `${c.name} (${c.party}, ${riding}). Projets de loi parrainés, présence aux votes et biographie.`;
@@ -93,7 +93,7 @@ export function construirePagesChefs() {
       ? `<figure class="min-photo"><img src="${base}.webp" srcset="${base}.webp 1x, ${base}@2x.webp 2x" width="200" height="200" alt="${esc(c.name)}"><figcaption>${deux('Photo :', 'Photo:')} <a href="https://www.legnb.ca/" rel="noopener">${deux('Assemblée législative du Nouveau-Brunswick', 'Legislative Assembly of New Brunswick')}</a></figcaption></figure>` : '';
     const reseaux = c.reseaux ?? [];
 
-    const fiche = `<section class="view active" id="view-ministre" data-titre-en="${esc(`${c.name}, ${c.bandeau[1]} — DossierNBrunswick`.length <= 65 ? `${c.name}, ${c.bandeau[1]} — DossierNBrunswick` : `${c.name}, ${c.party} — DossierNBrunswick`)}">
+    const fiche = `<section class="view active" id="view-ministre" data-titre-en="${esc(`${c.name}, ${c.bandeau[1]} — DossierAlberta`.length <= 65 ? `${c.name}, ${c.bandeau[1]} — DossierAlberta` : `${c.name}, ${c.party} — DossierAlberta`)}">
     <nav class="fil-ariane" aria-label="Fil d'Ariane"><a href="/" data-i18n="fil.accueil">Accueil</a><span class="sep" aria-hidden="true">›</span><a href="/ministres" data-i18n="fil.ministres">Ministres et député·e·s</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">${esc(c.name)}</span></nav>
     <div class="view-hero min-hero">
       <div class="min-colphoto">${photo}${reseaux.length ? `<p class="min-reseaux">${reseaux.map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener" title="${nomReseau(u)}" aria-label="${nomReseau(u)}">${ICONES_RESEAUX[nomReseau(u)] || nomReseau(u)}</a>`).join('')}</p>` : ''}</div>
@@ -169,12 +169,12 @@ export function construirePagesChefs() {
     adresses.push(url);
     // N.-B. (8 nov. 2026) : la page anglaise (scripts/build-en.js). Le texte anglais est déjà dans la fiche.
     const urlEn = `${SITE}/en/${DOSSIER}/${slug}`;
-    const longEn = `${c.name}, ${c.bandeau[1]} — DossierNBrunswick`;
+    const longEn = `${c.name}, ${c.bandeau[1]} — DossierAlberta`;
     let descEn = `${c.name} (${c.party}, ${riding}): ${c.rolesEn[0]}. Bills sponsored, vote attendance and biography.`;
     if (descEn.length > 165) descEn = `${c.name} (${c.party}, ${riding}). Bills sponsored, vote attendance and biography.`;
     if (descEn.length < 120) descEn += ' Legislative Assembly of New Brunswick.';
     PAGES_EN.set(`${DOSSIER}/${slug}.html`, {
-      title: longEn.length <= 65 ? longEn : `${c.name}, ${c.party} — DossierNBrunswick`,
+      title: longEn.length <= 65 ? longEn : `${c.name}, ${c.party} — DossierAlberta`,
       desc: descEn,
       ld: JSON.stringify({ '@context': 'https://schema.org', '@graph': [
         { '@type': 'BreadcrumbList', itemListElement: [

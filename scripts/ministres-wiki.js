@@ -16,7 +16,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { slugMinistre } from './build-minister-pages.js';
 
-const UA = 'DossierNBrunswick/1.0 (https://dossiernbrunswick.ca; ministres-wiki.js)';
+const UA = 'DossierAlberta/1.0 (https://dossiernbrunswick.ca; ministres-wiki.js)';
 const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
 async function json(url) {
   for (let essai = 0; essai < 3; essai++) {
