@@ -1,7 +1,7 @@
 {
   "source": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
   "legislature": 31,
-  "scrapedAt": "2026-12-03T10:41:51.466Z",
+  "scrapedAt": "2026-12-03T11:15:11.618Z",
   "avis": "Seuls les documents publiés par l'Assemblée législative de l’Alberta font foi. L'Assemblée publie en anglais ; les titres français sont des traductions non officielles.",
   "count": 141,
   "bills": [
@@ -3991,10 +3991,10 @@
       "introSession": 2,
       "type": "Projet de loi du gouvernement",
       "typeEn": "Government Bill",
-      "title": "Public Safety and Emergency Services Statutes Amendment Act, 2025 (No. 2)",
+      "title": "Loi de 2025 modifiant diverses lois en matière de sécurité publique et de services d'urgence (no 2)",
       "titleEn": "Public Safety and Emergency Services Statutes Amendment Act, 2025 (No. 2)",
       "titleFrOfficiel": false,
-      "titleFrTraduit": false,
+      "titleFrTraduit": true,
       "status": "sanctionne",
       "step": 5,
       "note": "Sanctionné le 2025-11-26 (SA 2025 c18)",
@@ -4067,8 +4067,11 @@
           "issue": "SA 2025 c18"
         }
       ],
-      "summary": null,
-      "summaryEn": null
+      "summary": "- Retire les camps forestiers de la définition d'établissement correctionnel et simplifie les ententes avec d'autres gouvernements sur le transfert des détenus et les services\n- Permet au ministre de préparer des évaluations du risque de violence d'une personne et de les transmettre à la police, aux tribunaux, aux services correctionnels et à d'autres destinataires désignés\n- Permet au ministre d'exiger que des organismes gouvernementaux, la police ou d'autres entités désignées fournissent des renseignements ou un accès nécessaire à la préparation des évaluations de risque\n- Accorde une immunité juridique au ministre, à la police, aux destinataires des évaluations de risque et à ceux qui fournissent des renseignements en vertu de la loi\n- Crée un service de police d'agence indépendante comme employeur reconnu, avec une structure de négociation semblable à celle des services de police municipaux\n- Exige que les policiers d'un service de police d'agence indépendante soient citoyens canadiens ou résidents permanents, à compter du 1er janvier 2026\n- Ajoute le mérite et l'engagement communautaire comme priorités pour les plans de diversité et d'inclusion des commissions de police",
+      "summaryEn": "- Removes forestry camps from the definition of correctional institution and simplifies agreements with other governments on inmate transfers and services\n- Lets the Minister prepare threat assessments on an individual's risk of violence and share them with police, courts, corrections and other named recipients\n- Allows the Minister to require government bodies, police or other named entities to provide information or system access needed to prepare threat assessments\n- Extends legal immunity to the Minister, police, recipients of threat assessments and those who provide information under the Act\n- Creates an independent agency police service as a recognized employer and bargaining structure, similar to municipal police services, under labour and employment laws\n- Requires independent agency police officers to be Canadian citizens or permanent residents, effective January 1, 2026\n- Adds merit and community engagement as a focus for police commissions developing diversity and inclusion plans",
+      "summaryAiGenerated": true,
+      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
+      "summaryGeneratedAt": "2026-12-03T10:54:14.391Z"
     },
     {
       "id": 3102003,
@@ -4077,10 +4080,10 @@
       "introSession": 2,
       "type": "Projet de loi du gouvernement",
       "typeEn": "Government Bill",
-      "title": "Private Vocational Training Amendment Act, 2025",
+      "title": "Loi de 2025 modifiant la Loi sur la formation professionnelle privée",
       "titleEn": "Private Vocational Training Amendment Act, 2025",
       "titleFrOfficiel": false,
-      "titleFrTraduit": false,
+      "titleFrTraduit": true,
       "status": "sanctionne",
       "step": 5,
       "note": "Sanctionné le 2025-11-26 (SA 2025 c17)",
@@ -4147,8 +4150,11 @@
           "issue": "SA 2025 c17"
         }
       ],
-      "summary": null,
-      "summaryEn": null
+      "summary": "- Remplace les détenteurs de permis par un nouveau système d'« inscrits » devant s'inscrire avant d'offrir de la formation professionnelle, en plus d'un permis par programme\n- Crée un Fonds de protection des étudiants, alimenté par les inscrits, pour rembourser des frais aux étudiants selon certaines conditions\n- Oblige les inscrits à afficher leur certificat d'inscription et leur permis, et encadre les recruteurs externes qui font la promotion des formations\n- Élargit les pouvoirs des inspecteurs pour entrer dans les campus, saisir et conserver des documents, et interroger des personnes\n- Permet au directeur de suspendre ou d'annuler une inscription ou un permis en cas de non-conformité, avec un processus de réintégration\n- Permet au directeur de demander des injonctions provisoires contre des fournisseurs non inscrits ou non conformes, en faveur de l'application de la loi\n- Encadre la révision judiciaire des décisions du directeur, exigeant une demande dans les 90 jours",
+      "summaryEn": "- Replaces licensees with a new system of \"registrants\" who must register before offering vocational training, in addition to needing a licence for each program\n- Creates a Student Protection Fund that registrants must pay into, to refund student fees under certain conditions\n- Requires registrants to post registration certificates and licences, and sets rules for third-party recruiters marketing training programs\n- Expands inspectors' powers to enter campuses, seize and retain records, and question people to check compliance\n- Gives the Director power to suspend or cancel a registration or licence for non-compliance, with a process to reinstate them later\n- Allows the Director to seek interim court injunctions against unregistered or non-compliant providers, favouring enforcement of the Act\n- Sets out rules for judicial review of Director decisions, requiring applications within 90 days",
+      "summaryAiGenerated": true,
+      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
+      "summaryGeneratedAt": "2026-12-03T10:54:05.906Z"
     },
     {
       "id": 3102001,
@@ -4157,10 +4163,10 @@
       "introSession": 2,
       "type": "Projet de loi du gouvernement",
       "typeEn": "Government Bill",
-      "title": "International Agreements Act",
+      "title": "Loi sur les accords internationaux",
       "titleEn": "International Agreements Act",
       "titleFrOfficiel": false,
-      "titleFrTraduit": false,
+      "titleFrTraduit": true,
       "status": "sanctionne",
       "step": 5,
       "note": "Sanctionné le 2025-11-26 (SA 2025, cI-3.8)",
@@ -4228,8 +4234,11 @@
           "issue": "SA 2025, cI-3.8"
         }
       ],
-      "summary": null,
-      "summaryEn": null
+      "summary": "- Précise que les accords internationaux conclus par le Canada ne lient pas l'Alberta s'ils touchent des domaines non exclusivement fédéraux\n- Ces accords, ou certaines de leurs parties, ne s'appliquent en Alberta que si une loi de l'Assemblée législative les met en œuvre\n- S'applique aux accords internationaux conclus avant ou après l'entrée en vigueur de cette loi\n- Définit « accord international » comme incluant les ententes avec des pays étrangers, des États ou des organisations internationales\n- Abroge la Loi actuelle sur la mise en œuvre des accords de commerce et d'investissement internationaux",
+      "summaryEn": "- States that international agreements made by Canada are not binding on Alberta if they touch areas not exclusively federal\n- Such agreements, or parts of them, only become part of Alberta law if implemented by an Act of the Alberta Legislature\n- Applies to international agreements entered into either before or after this Act takes effect\n- Defines \"international agreement\" to include deals with foreign countries, states or international organizations\n- Repeals the existing International Trade and Investment Agreements Implementation Act",
+      "summaryAiGenerated": true,
+      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
+      "summaryGeneratedAt": "2026-12-03T10:53:49.182Z"
     },
     {
       "id": 3102203,
@@ -4391,10 +4400,10 @@
       "introSession": 2,
       "type": "Projet de loi du gouvernement",
       "typeEn": "Government Bill",
-      "title": "Back to School Act",
+      "title": "Loi sur le retour en classe",
       "titleEn": "Back to School Act",
       "titleFrOfficiel": false,
-      "titleFrTraduit": false,
+      "titleFrTraduit": true,
       "status": "sanctionne",
       "step": 5,
       "note": "Sanctionné le 2025-10-28 (SA 2025 cB-0.5)",
@@ -4467,8 +4476,11 @@
           "issue": "SA 2025 cB-0.5"
         }
       ],
-      "summary": null,
-      "summaryEn": null
+      "summary": "- Met fin à la grève des enseignants et au lock-out de la TEBA amorcés en octobre 2025 en imposant par la loi de nouvelles conventions collectives\n- Impose une convention collective entre chaque employeur scolaire et l'Alberta Teachers' Association, en vigueur du 1er septembre 2024 au 31 août 2028\n- Fixe les conditions de la convention selon le protocole d'entente TEBA-ATA du 23 septembre 2025, dont des hausses salariales de 3 % chaque année de 2024 à 2027 et une grille salariale unifiée dès 2026\n- Interdit toute grève des enseignants et tout lock-out des employeurs une fois la loi en vigueur, avec des amendes pouvant atteindre 500 $ pour un individu et 500 000 $ pour une organisation\n- Déroge à la Charte canadienne des droits et libertés, à la Déclaration des droits de l'Alberta et à la loi albertaine sur les droits de la personne pour les questions visées par la loi\n- Empêche les tribunaux, les arbitres et la commission des droits de la personne d'examiner la constitutionnalité de la loi ou des gestes du gouvernement qui s'y rattachent, et interdit les poursuites ou demandes d'indemnisation contre la Couronne à ce sujet\n- La loi sera abrogée le 31 août 2028, ou plus tôt par proclamation",
+      "summaryEn": "- Ends the teachers' strike and the TEBA lockout that began in October 2025 by imposing new collective agreements by law\n- Imposes a collective agreement between each school employer and the Alberta Teachers' Association, effective September 1, 2024 to August 31, 2028\n- Sets the agreement's terms using the September 23, 2025 TEBA-ATA memorandum, including 3% salary increases each year from 2024 to 2027 and a unified salary grid from 2026\n- Bans strikes by teachers and lockouts by employers once the Act is in force, with fines up to $500 for individuals and $500,000 for organizations for violations\n- Overrides the Canadian Charter of Rights and Freedoms, the Alberta Bill of Rights and the Alberta Human Rights Act for matters under this Act\n- Blocks courts, arbitrators and the Human Rights Tribunal from reviewing the constitutionality of the Act or any related government action, and bars lawsuits or compensation claims against the Crown over it\n- The Act expires on August 31, 2028, or earlier by proclamation",
+      "summaryAiGenerated": true,
+      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
+      "summaryGeneratedAt": "2026-12-03T10:53:58.556Z"
     },
     {
       "id": 3101906,

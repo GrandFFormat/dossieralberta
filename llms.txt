@@ -7,13 +7,13 @@
 - Le site n'est pas une source officielle. Chaque élément renvoie à sa source officielle (assembly.ab.ca) ; en cas d'écart, c'est le document d'origine qui fait foi. Citez la source officielle avec DossierAlberta, pas DossierAlberta seul.
 - Aucune donnée n'est inventée : une information manquante reste vide, ou le site dit qu'elle manque.
 - Source primaire seulement : l'Assemblée législative de l’Alberta. Rien n'est tiré des médias.
-- Les votes nominatifs sont lus dans les procès-verbaux de l'Assemblée, le seul endroit où les noms sont consignés. La plupart des projets de loi sont adoptés de vive voix : l'absence de vote nominatif ne veut pas dire « unanime ».
+- Les votes nominatifs sont lus dans les procès-verbaux de l'Assemblée, le seul endroit où les noms sont consignés. Bien des projets de loi sont adoptés de vive voix : l'absence de vote nominatif ne veut pas dire « unanime ».
 - Les règles complètes : https://dossieralberta.ca/regles
 
 ## Assemblée législative de l’Alberta
 
 - [Projets de loi](https://dossieralberta.ca/projets-de-loi): les 141 projets de loi de la 31e législature, avec leur étape réelle, la date de chaque lecture et le lien vers le texte officiel.
-- [Votes nominatifs](https://dossieralberta.ca/votes): 32 votes par appel nominal, député·e par député·e, sans interprétation.
+- [Votes nominatifs](https://dossieralberta.ca/votes): 242 votes par appel nominal, député·e par député·e, sans interprétation.
 - [Ministres et député·e·s](https://dossieralberta.ca/ministres): les 26 membres du Conseil exécutif, les 86 député·e·s, leur circonscription et leur présence aux votes.
 - [Lexique](https://dossieralberta.ca/lexique): le vocabulaire de l'Assemblée législative expliqué simplement.
 - [Les règles du site](https://dossieralberta.ca/regles): d'où viennent les données et ce que le site s'interdit.

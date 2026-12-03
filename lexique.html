@@ -8,7 +8,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise du N.-B. (G-6CZX26581K)
+<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise de l'ancien site
      est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
 <script src="/commun/consentement.js" defer></script>
 <meta charset="UTF-8">
@@ -144,7 +144,7 @@
         <span data-i18n="nav.villes">Villes</span>
       </summary>
       <ul>
-        <!-- Alberta : aucun volet de ville pour l'instant (le volet Fredericton du N.-B. est retiré). -->
+        <!-- Alberta : aucun volet de ville pour l'instant. -->
         <li class="villes-rtv"><a id="lienRtv" href="/represente-ta-ville">+ <span data-i18n="nav.rtv">Représentez votre ville</span></a></li>
       </ul>
     </details>
@@ -424,7 +424,7 @@ function goToFederal(evt){
       <div class="lexique-item">
         <dt data-i18n="lex.7.t">Vote par appel nominal</dt>
         <span class="lex-badge cat-votes" data-i18n="lexcat.votes">Votes</span>
-        <dd data-i18n="lex.7.d">Un vote où le nom de chaque député·e et son choix (pour ou contre) sont consignés dans les procès-verbaux de l'Assemblée — par opposition à un vote de vive voix, où seul le résultat est noté. En Alberta, la plupart des projets de loi passent de vive voix.</dd>
+        <dd data-i18n="lex.7.d">Un vote où le nom de chaque député·e et son choix (pour ou contre) sont consignés dans les procès-verbaux de l'Assemblée — par opposition à un vote de vive voix, où seul le résultat est noté. En Alberta, bien des projets de loi passent de vive voix, sans vote nominatif.</dd>
       </div>
       <div class="lexique-item">
         <dt data-i18n="lex.8.t">Procès-verbaux (Votes and Proceedings)</dt>
@@ -454,7 +454,7 @@ function goToFederal(evt){
       <div class="lexique-item">
         <dt data-i18n="lex.13.t">Présence (%)</dt>
         <span class="lex-badge cat-outils" data-i18n="lexcat.outils">Outils citoyens</span>
-        <dd data-i18n="lex.13.d">Le chiffre affiché sous chaque député·e : sur les votes par appel nominal consignés dans les procès-verbaux de la législature, la part de ceux où cette personne apparaît comme pour ou contre — donc était présente pour voter, peu importe le sens de son vote. Le compte débute au premier vote de la législature, ou au jour de l'élection partielle pour une personne élue en cours de route. L'Assemblée ne publie pas d'assiduité officielle ; c'est un indicateur de présence, pas une mesure officielle. Les votes par appel nominal sont rares en Alberta : le chiffre repose sur peu de votes.</dd>
+        <dd data-i18n="lex.13.d">Le chiffre affiché sous chaque député·e : sur les votes par appel nominal consignés dans les procès-verbaux de la législature, la part de ceux où cette personne apparaît comme pour ou contre — donc était présente pour voter, peu importe le sens de son vote. Le compte débute au premier vote de la législature, ou au jour de l'élection partielle pour une personne élue en cours de route. L'Assemblée ne publie pas d'assiduité officielle ; c'est un indicateur de présence, pas une mesure officielle. Un vote de vive voix ne laisse aucun nom : il n'entre pas dans le calcul.</dd>
       </div>
     </dl>
     </div>

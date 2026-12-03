@@ -6,7 +6,7 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise du N.-B. (G-6CZX26581K)
+<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise de l'ancien site
      est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
 <script src="/commun/consentement.js" defer=""></script>
 <meta charset="UTF-8">
@@ -143,7 +143,7 @@
         <span data-i18n="nav.villes">Cities</span>
       </summary>
       <ul>
-        <!-- Alberta : aucun volet de ville pour l'instant (le volet Fredericton du N.-B. est retiré). -->
+        <!-- Alberta : aucun volet de ville pour l'instant. -->
         <li class="villes-rtv"><a id="lienRtv" href="/en/represente-ta-ville">+ <span data-i18n="nav.rtv">Represent your city</span></a></li>
       </ul>
     </details>
@@ -423,7 +423,7 @@ function goToFederal(evt){
       <div class="lexique-item">
         <dt data-i18n="lex.7.t">Recorded vote</dt>
         <span class="lex-badge cat-votes" data-i18n="lexcat.votes">Votes</span>
-        <dd data-i18n="lex.7.d">A vote where each MLA's name and choice (for or against) are written in the Assembly's Votes and Proceedings — as opposed to a voice vote, where only the result is noted. In Alberta, most bills pass by voice vote.</dd>
+        <dd data-i18n="lex.7.d">A vote where each MLA's name and choice (for or against) are written in the Assembly's Votes and Proceedings — as opposed to a voice vote, where only the result is noted. In Alberta, many bills pass by voice vote, with no recorded division.</dd>
       </div>
       <div class="lexique-item">
         <dt data-i18n="lex.8.t">Votes and Proceedings</dt>
@@ -453,7 +453,7 @@ function goToFederal(evt){
       <div class="lexique-item">
         <dt data-i18n="lex.13.t">Attendance (%)</dt>
         <span class="lex-badge cat-outils" data-i18n="lexcat.outils">Citizen tools</span>
-        <dd data-i18n="lex.13.d">The figure shown under each MLA: out of the recorded divisions written in the legislature's Votes and Proceedings, the share in which this person appears as for or against — meaning they were present to vote, whichever way they voted. The count starts with the legislature's first recorded division, or on the day of a by-election for a member elected later. The Assembly publishes no official attendance; this is an indicator of presence, not an official measure. Recorded divisions are rare in Alberta: the figure rests on few votes.</dd>
+        <dd data-i18n="lex.13.d">The figure shown under each MLA: out of the recorded divisions written in the legislature's Votes and Proceedings, the share in which this person appears as for or against — meaning they were present to vote, whichever way they voted. The count starts with the legislature's first recorded division, or on the day of a by-election for a member elected later. The Assembly publishes no official attendance; this is an indicator of presence, not an official measure. A voice vote leaves no names: it is not part of the count.</dd>
       </div>
     </dl>
     </div>
