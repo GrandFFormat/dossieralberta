@@ -1,1 +1,148 @@
-{"avis":"Résumés écrits par un modèle de langage à partir du texte officiel anglais de l'Assemblée. Ils ne sont pas officiels.","resumes":{}}
+{
+ "luLe": "2026-12-03T10:54:14.392Z",
+ "modele": "claude-sonnet-5",
+ "versionConsigne": 1,
+ "avis": "Résumés écrits par un modèle de langage à partir du texte officiel anglais de l'Assemblée. Ils ne sont pas officiels.",
+ "resumes": {
+  "31-2-1-en": {
+   "numero": "31-2-1",
+   "langue": "en",
+   "puces": [
+    "States that international agreements made by Canada are not binding on Alberta if they touch areas not exclusively federal",
+    "Such agreements, or parts of them, only become part of Alberta law if implemented by an Act of the Alberta Legislature",
+    "Applies to international agreements entered into either before or after this Act takes effect",
+    "Defines \"international agreement\" to include deals with foreign countries, states or international organizations",
+    "Repeals the existing International Trade and Investment Agreements Implementation Act"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|89cd779b576f393b",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-03T10:53:49.182Z"
+  },
+  "31-2-1-fr": {
+   "numero": "31-2-1",
+   "langue": "fr",
+   "puces": [
+    "Précise que les accords internationaux conclus par le Canada ne lient pas l'Alberta s'ils touchent des domaines non exclusivement fédéraux",
+    "Ces accords, ou certaines de leurs parties, ne s'appliquent en Alberta que si une loi de l'Assemblée législative les met en œuvre",
+    "S'applique aux accords internationaux conclus avant ou après l'entrée en vigueur de cette loi",
+    "Définit « accord international » comme incluant les ententes avec des pays étrangers, des États ou des organisations internationales",
+    "Abroge la Loi actuelle sur la mise en œuvre des accords de commerce et d'investissement internationaux"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|89cd779b576f393b",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-03T10:53:49.183Z"
+  },
+  "31-2-2-en": {
+   "numero": "31-2-2",
+   "langue": "en",
+   "puces": [
+    "Ends the teachers' strike and the TEBA lockout that began in October 2025 by imposing new collective agreements by law",
+    "Imposes a collective agreement between each school employer and the Alberta Teachers' Association, effective September 1, 2024 to August 31, 2028",
+    "Sets the agreement's terms using the September 23, 2025 TEBA-ATA memorandum, including 3% salary increases each year from 2024 to 2027 and a unified salary grid from 2026",
+    "Bans strikes by teachers and lockouts by employers once the Act is in force, with fines up to $500 for individuals and $500,000 for organizations for violations",
+    "Overrides the Canadian Charter of Rights and Freedoms, the Alberta Bill of Rights and the Alberta Human Rights Act for matters under this Act",
+    "Blocks courts, arbitrators and the Human Rights Tribunal from reviewing the constitutionality of the Act or any related government action, and bars lawsuits or compensation claims against the Crown over it",
+    "The Act expires on August 31, 2028, or earlier by proclamation"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|48563c47b6eb053c",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-03T10:53:58.556Z"
+  },
+  "31-2-2-fr": {
+   "numero": "31-2-2",
+   "langue": "fr",
+   "puces": [
+    "Met fin à la grève des enseignants et au lock-out de la TEBA amorcés en octobre 2025 en imposant par la loi de nouvelles conventions collectives",
+    "Impose une convention collective entre chaque employeur scolaire et l'Alberta Teachers' Association, en vigueur du 1er septembre 2024 au 31 août 2028",
+    "Fixe les conditions de la convention selon le protocole d'entente TEBA-ATA du 23 septembre 2025, dont des hausses salariales de 3 % chaque année de 2024 à 2027 et une grille salariale unifiée dès 2026",
+    "Interdit toute grève des enseignants et tout lock-out des employeurs une fois la loi en vigueur, avec des amendes pouvant atteindre 500 $ pour un individu et 500 000 $ pour une organisation",
+    "Déroge à la Charte canadienne des droits et libertés, à la Déclaration des droits de l'Alberta et à la loi albertaine sur les droits de la personne pour les questions visées par la loi",
+    "Empêche les tribunaux, les arbitres et la commission des droits de la personne d'examiner la constitutionnalité de la loi ou des gestes du gouvernement qui s'y rattachent, et interdit les poursuites ou demandes d'indemnisation contre la Couronne à ce sujet",
+    "La loi sera abrogée le 31 août 2028, ou plus tôt par proclamation"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|48563c47b6eb053c",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-03T10:53:58.556Z"
+  },
+  "31-2-3-en": {
+   "numero": "31-2-3",
+   "langue": "en",
+   "puces": [
+    "Replaces licensees with a new system of \"registrants\" who must register before offering vocational training, in addition to needing a licence for each program",
+    "Creates a Student Protection Fund that registrants must pay into, to refund student fees under certain conditions",
+    "Requires registrants to post registration certificates and licences, and sets rules for third-party recruiters marketing training programs",
+    "Expands inspectors' powers to enter campuses, seize and retain records, and question people to check compliance",
+    "Gives the Director power to suspend or cancel a registration or licence for non-compliance, with a process to reinstate them later",
+    "Allows the Director to seek interim court injunctions against unregistered or non-compliant providers, favouring enforcement of the Act",
+    "Sets out rules for judicial review of Director decisions, requiring applications within 90 days"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|6d84e638263573ff",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-03T10:54:05.906Z"
+  },
+  "31-2-3-fr": {
+   "numero": "31-2-3",
+   "langue": "fr",
+   "puces": [
+    "Remplace les détenteurs de permis par un nouveau système d'« inscrits » devant s'inscrire avant d'offrir de la formation professionnelle, en plus d'un permis par programme",
+    "Crée un Fonds de protection des étudiants, alimenté par les inscrits, pour rembourser des frais aux étudiants selon certaines conditions",
+    "Oblige les inscrits à afficher leur certificat d'inscription et leur permis, et encadre les recruteurs externes qui font la promotion des formations",
+    "Élargit les pouvoirs des inspecteurs pour entrer dans les campus, saisir et conserver des documents, et interroger des personnes",
+    "Permet au directeur de suspendre ou d'annuler une inscription ou un permis en cas de non-conformité, avec un processus de réintégration",
+    "Permet au directeur de demander des injonctions provisoires contre des fournisseurs non inscrits ou non conformes, en faveur de l'application de la loi",
+    "Encadre la révision judiciaire des décisions du directeur, exigeant une demande dans les 90 jours"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|6d84e638263573ff",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-03T10:54:05.906Z"
+  },
+  "31-2-4-en": {
+   "numero": "31-2-4",
+   "langue": "en",
+   "puces": [
+    "Removes forestry camps from the definition of correctional institution and simplifies agreements with other governments on inmate transfers and services",
+    "Lets the Minister prepare threat assessments on an individual's risk of violence and share them with police, courts, corrections and other named recipients",
+    "Allows the Minister to require government bodies, police or other named entities to provide information or system access needed to prepare threat assessments",
+    "Extends legal immunity to the Minister, police, recipients of threat assessments and those who provide information under the Act",
+    "Creates an independent agency police service as a recognized employer and bargaining structure, similar to municipal police services, under labour and employment laws",
+    "Requires independent agency police officers to be Canadian citizens or permanent residents, effective January 1, 2026",
+    "Adds merit and community engagement as a focus for police commissions developing diversity and inclusion plans"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|a34113fe292ed2fd",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-03T10:54:14.391Z"
+  },
+  "31-2-4-fr": {
+   "numero": "31-2-4",
+   "langue": "fr",
+   "puces": [
+    "Retire les camps forestiers de la définition d'établissement correctionnel et simplifie les ententes avec d'autres gouvernements sur le transfert des détenus et les services",
+    "Permet au ministre de préparer des évaluations du risque de violence d'une personne et de les transmettre à la police, aux tribunaux, aux services correctionnels et à d'autres destinataires désignés",
+    "Permet au ministre d'exiger que des organismes gouvernementaux, la police ou d'autres entités désignées fournissent des renseignements ou un accès nécessaire à la préparation des évaluations de risque",
+    "Accorde une immunité juridique au ministre, à la police, aux destinataires des évaluations de risque et à ceux qui fournissent des renseignements en vertu de la loi",
+    "Crée un service de police d'agence indépendante comme employeur reconnu, avec une structure de négociation semblable à celle des services de police municipaux",
+    "Exige que les policiers d'un service de police d'agence indépendante soient citoyens canadiens ou résidents permanents, à compter du 1er janvier 2026",
+    "Ajoute le mérite et l'engagement communautaire comme priorités pour les plans de diversité et d'inclusion des commissions de police"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|a34113fe292ed2fd",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-03T10:54:14.391Z"
+  }
+ }
+}

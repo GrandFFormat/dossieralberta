@@ -1,0 +1,10 @@
+{
+ "avis": "Traductions françaises des titres, faites par un modèle de langage. L'Assemblée législative de l’Alberta ne publie qu'en anglais : aucun de ces titres n'est officiel.",
+ "modele": "claude-sonnet-5",
+ "titres": {
+  "31-2-1": "Loi sur les accords internationaux",
+  "31-2-2": "Loi sur le retour en classe",
+  "31-2-3": "Loi de 2025 modifiant la Loi sur la formation professionnelle privée",
+  "31-2-4": "Loi de 2025 modifiant diverses lois en matière de sécurité publique et de services d'urgence (no 2)"
+ }
+}
