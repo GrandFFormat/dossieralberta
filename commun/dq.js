@@ -797,14 +797,9 @@ function poserSessionAffiche(){
   if(!leg || !ses) return;
   const ordFr = (n) => n === 1 ? '1<sup>re</sup>' : n + '<sup>e</sup>';
   const ordEn = (n) => n + ({1:'st', 2:'nd', 3:'rd'}[(n % 100 >= 11 && n % 100 <= 13) ? 0 : n % 10] || 'th');
-  // Alberta (Martin, 3 déc. 2026) : au-dessus, un lien qui explique le drapeau de l'affiche
-  // (franco-albertain en français, albertain en anglais).
-  const drapeau = currentLang === 'en'
-    ? '<a class="hero-drapeau" href="https://en.wikipedia.org/wiki/Flag_of_Alberta" target="_blank" rel="noopener">About the Alberta flag ↗</a>'
-    : '<a class="hero-drapeau" href="https://fr.wikipedia.org/wiki/Drapeau_franco-albertain" target="_blank" rel="noopener">Le drapeau franco-albertain ↗</a>';
-  e.innerHTML = drapeau + (currentLang === 'en'
+  e.innerHTML = currentLang === 'en'
     ? ordEn(leg) + ' Legislature · ' + ordEn(ses) + ' Session'
-    : leg + '<sup>e</sup> législature · ' + ordFr(ses) + ' session');
+    : leg + '<sup>e</sup> législature · ' + ordFr(ses) + ' session';
   e.hidden = false;
   // N.-B. : l'encadré de l'accueil (et la bande défilante, qui le lit) dit la même chose.
   const cal = document.querySelector('.calendar-box .status');
