@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Consentement (Loi 25) : par défaut, Google Analytics n'a PAS le droit de déposer de témoins.
+     La bannière (commun/consentement.js) passe analytics_storage à « granted » après « Accepter ». -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6CZX26581K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6CZX26581K', { content_group: 'Assemblée' });
+</script>
+<script src="/commun/consentement.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+/* La langue, avant d'afficher quoi que ce soit — EXACTEMENT la décision de langueDeDepart
+   (commun/dq.js) : « ?lang=en » dans l'adresse, sinon le choix gardé dans dvq:langue (commun à
+   tout le site) ; en revenant par Précédent ou Suivant, le choix gardé passe avant l'adresse.
+   En anglais, la page reste cachée le temps que dq.js la traduise : 1,5 s au plus, même s'il
+   échoue. lang="en" n'est posé qu'au moment de traduire (dq.js) : si la traduction n'arrive pas,
+   la page française ne s'annonce pas en anglais.
+   Tout est dans une fonction : une variable globale ici entrerait en collision avec les
+   déclarations de dq.js et le ferait planter en entier. */
+(function(){
+  try{
+    var valide = function(l){ return l === 'en' || l === 'fr'; };
+    var gardee = null;
+    try{ gardee = localStorage.getItem('dvq:langue'); }catch(e){}
+    var q = new URLSearchParams(location.search).get('lang');
+    var nav = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+    var parHistorique = !!nav && nav.type === 'back_forward';
+    var choix = (parHistorique && valide(gardee)) ? gardee : (valide(q) ? q : gardee);
+    if(choix !== 'en') return;
+    var racine = document.documentElement;
+    racine.classList.add('dq-en');
+    setTimeout(function(){ racine.classList.add('dq-pret'); }, 1500);
+  }catch(e){}
+})();
+</script>
+<title>Projet de loi 32 (N.-B., 1re session) : Loi supplémentaire de 2023-2024 (1) portant affectation de… — DossierNBrunswick</title>
+<meta name="description" content="Projet de loi 32 : Autorise un prélèvement supplémentaire de 140 614 162,15 $ sur le Fonds consolidé pour 2023-2024. L'argent couvre des dépenses publiques…">
+<link rel="canonical" href="https://dossiernbrunswick.ca/projets-de-loi/32-61-1">
+<link rel="alternate" hreflang="fr-CA" href="https://dossiernbrunswick.ca/projets-de-loi/32-61-1">
+<link rel="alternate" hreflang="en-CA" href="https://dossiernbrunswick.ca/en/projets-de-loi/32-61-1">
+<link rel="alternate" hreflang="x-default" href="https://dossiernbrunswick.ca/projets-de-loi/32-61-1">
+<!-- Plus de <link rel="alternate"> vers /feed.xml : le flux RSS est réservé aux abonné·e·s depuis le
+     21 oct. 2026 (api/feed.js), chacun avec son adresse personnelle dans Mon dossier. -->
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0E4FC1">
+
+<!-- Open Graph (aperçu au partage : Facebook, LinkedIn, iMessage…) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DossierNBrunswick">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:title" content="Projet de loi 32 (N.-B., 1re session) : Loi supplémentaire de 2023-2024 (1) portant affectation de… — DossierNBrunswick">
+<meta property="og:description" content="Projet de loi 32 : Autorise un prélèvement supplémentaire de 140 614 162,15 $ sur le Fonds consolidé pour 2023-2024. L'argent couvre des dépenses publiques…">
+<meta property="og:url" content="https://dossiernbrunswick.ca/projets-de-loi/32-61-1">
+<meta property="og:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DossierNBrunswick — veille citoyenne de l'Assemblée législative du Nouveau-Brunswick">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Projet de loi 32 (N.-B., 1re session) : Loi supplémentaire de 2023-2024 (1) portant affectation de… — DossierNBrunswick">
+<meta name="twitter:description" content="Projet de loi 32 : Autorise un prélèvement supplémentaire de 140 614 162,15 $ sur le Fonds consolidé pour 2023-2024. L'argent couvre des dépenses publiques…">
+<meta name="twitter:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+
+<link rel="icon" type="image/svg+xml" href="/commun/nb.svg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/commun/nb-48.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/commun/nb-512.png">
+<link rel="apple-touch-icon" href="/commun/nb-512.png">
+
+<!-- Données structurées (aide Google à comprendre le site) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://dossiernbrunswick.ca/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Projets de loi",
+          "item": "https://dossiernbrunswick.ca/projets-de-loi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Projet de loi 32",
+          "item": "https://dossiernbrunswick.ca/projets-de-loi/32-61-1"
+        }
+      ]
+    },
+    {
+      "@type": "Legislation",
+      "name": "Loi supplémentaire de 2023-2024 (1) portant affectation de crédits",
+      "alternateName": "Projet de loi 32",
+      "legislationIdentifier": "61-1-32",
+      "legislationJurisdiction": "Nouveau-Brunswick",
+      "legislationType": "Projet de loi d’initiative ministérielle",
+      "inLanguage": "fr-CA",
+      "legislationDate": "2025-05-06",
+      "author": {
+        "@type": "Person",
+        "name": "René Legacy",
+        "url": "https://dossiernbrunswick.ca/ministres/rene-legacy"
+      },
+      "sameAs": "https://www.legnb.ca/fr/législation/projets-de-loi/61/1/32/loi-supplementaire-de-2023-2024-1-portant-aff",
+      "url": "https://dossiernbrunswick.ca/projets-de-loi/32-61-1"
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/commun/dq.css">
+<!-- Le design du Nouveau-Brunswick, posé par-dessus dq.css. Il apporte ses polices (Barlow,
+     servies par le site, commun/polices/) : plus rien n'est chargé chez Google Fonts. -->
+<link rel="stylesheet" href="/commun/nb.css">
+</head>
+<body data-page="projets" data-donnees="bills,deputesRaw,stats">
+
+<!-- Ticker brutaliste : bande noire défilante — contenu rempli avec les VRAIES
+     données par renderTicker() (appelé une fois les datasets chargés). -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="ticker-text" id="tickerA">● DossierNBrunswick — site citoyen indépendant · vraies données publiques&nbsp;&nbsp;&nbsp;</span>
+    <span class="ticker-text" id="tickerB">● DossierNBrunswick — site citoyen indépendant · vraies données publiques&nbsp;&nbsp;&nbsp;</span>
+  </div>
+</div>
+
+<div id="dq-topbar">
+<header class="top">
+  <div class="brand">
+    <div class="brand-text" role="button" tabindex="0" aria-label="Retour à l'aperçu" onclick="goToTab('apercu')">
+      <!-- Volontairement un div, et non un titre de niveau 1 : le nom du site se
+           répète sur chaque page, alors que le titre de niveau 1 doit annoncer
+           le sujet de LA page. C'est le titre de une de la vue active qui joue
+           ce rôle, et le générateur de pages de section s'en assure.
+           (Pas de balise écrite en toutes lettres dans ce commentaire : elle
+           fausserait les outils qui comptent les titres à l'expression
+           régulière.) -->
+      <div class="brand-title">Dossier<span class="brand-blue">NBrunswick</span></div>
+      <p>Qui siège, qui légifère, qui vote quoi</p>
+    </div>
+    <!-- Feuille d'érable : passerelle vers le site fédéral DossierCanada.
+         Flippe jaune ↔ rouge toutes les 20 s (voir le script plus bas). -->
+    <a class="maple-flip" id="mapleFlip" role="button" tabindex="0"
+       title="Aller au site fédéral — DossierCanada"
+       aria-label="Aller au site fédéral — DossierCanada"
+       onclick="goToFederal(event)">
+      <svg viewBox="-2015 -2000 4030 4030" aria-hidden="true"><path fill="currentColor" d="m-90 2030 45-863a95 95 0 0 0-111-98l-859 151 116-320a65 65 0 0 0-20-73l-941-762 212-99a65 65 0 0 0 34-79l-186-572 542 115a65 65 0 0 0 73-38l105-247 423 454a65 65 0 0 0 111-57l-204-1052 327 189a65 65 0 0 0 91-27l332-652 332 652a65 65 0 0 0 91 27l327-189-204 1052a65 65 0 0 0 111 57l423-454 105 247a65 65 0 0 0 73 38l542-115-186 572a65 65 0 0 0 34 79l212 99-941 762a65 65 0 0 0-20 73l116 320-859-151a95 95 0 0 0-111 98l45 863z"/></svg>
+    </a>
+    <!-- LES VILLES, EN PASTILLE (Martin, 9 novembre 2026). Elle était devenue un onglet le
+         7 novembre. Deux raisons de la ramener ici : ce menu ne mène pas à une section du site
+         mais à d'AUTRES sites, et dans la barre il vivait à l'intérieur d'un conteneur qui défile
+         (nav.tabs, overflow-x:auto). Or overflow-x:auto force overflow-y:auto : le panneau qui
+         descend sous la barre était découpé, donc invisible, et son débordement faisait
+         apparaître une barre de défilement grise en travers des onglets. Hors de la barre, le
+         conflit n'existe pas. -->
+    <details class="villes-menu" id="villesMenu">
+      <summary class="city-flip nav-villes" title="Les volets municipaux" aria-label="Les volets municipaux">
+        <span data-i18n="nav.villes">Villes</span>
+      </summary>
+      <ul>
+        <!-- Les volets de ville (N.-B.) : Fredericton depuis le 19 nov. 2026. Barre oblique finale obligatoire. -->
+        <li><a href="/fredericton/">Fredericton</a></li>
+        <li class="villes-rtv"><a id="lienRtv" href="/represente-ta-ville">+ <span data-i18n="nav.rtv">Représentez votre ville</span></a></li>
+      </ul>
+    </details>
+    <!-- Les volets municipaux (DossierVille) : un bouton « Villes » qui ouvre la liste.
+         Vrais liens <a href> : le clavier, le clic du milieu et « ouvrir dans un
+         nouvel onglet » fonctionnent sans une ligne de code. La barre oblique finale
+         est OBLIGATOIRE — sans elle, les chemins relatifs du volet (assets/, data/)
+         se résolvent depuis la racine du site. Plus de rel="nofollow" depuis le
+         21 sept. 2026 : les volets sont ouverts aux moteurs de recherche. Le chemin dit /quebec/ : c'est la
+         liste, sous « Villes », qui dit qu'il s'agit de la ville. -->
+  </div>
+  <!-- Nav DANS la ligne du header (maquette : logo | menu | contrôles sur
+       UNE seule rangée). Sur mobile, le nav devient le panneau plein écran
+       du hamburger (position:fixed), peu importe où il vit dans le DOM. -->
+  <nav class="tabs">
+    <div class="close-menu" id="closeMenuBtn"><span data-i18n="nav.close">Fermer</span> ✕</div>
+    <!-- De vrais liens, pas des <button> : un moteur de recherche ne suit pas un bouton, et
+         /ministres, /projets-de-loi, /votes et /lexique n'avaient aucun lien qu'il puisse suivre. -->
+    <a href="/" data-view="apercu"><span class="n">01</span><span data-i18n="nav.apercu">Aperçu</span></a>
+    <a href="/ministres" data-view="ministres"><span class="n">02</span><span data-i18n="nav.ministres">Ministres</span></a>
+    <a class="active" aria-current="page" href="/projets-de-loi" data-view="projets"><span class="n">03</span><span data-i18n="nav.projets">Projets de loi</span></a>
+    <!-- Votes a quitté la barre le 30 oct. 2026 : les votes vivent dans les cartes des projets de
+         loi, et /votes reste lié du pied de page et de la page des projets. -->
+    <!-- N.-B. : l'onglet Archives, comme chez DQ (Martin, 9 nov. 2026), même avant la première
+         législature terminée. Toujours pas de page Promesses : aucune promesse du N.-B. -->
+    <a href="/archives" data-view="archives"><span class="n">04</span><span data-i18n="nav.archives">Archives</span></a>
+    <a href="/lexique" data-view="lexique"><span class="n">05</span><span data-i18n="nav.lexique">Lexique</span></a>
+    <a href="/mon-dossier" data-view="mondossier" class="nav-mondossier"><span class="n">★</span><span data-i18n="nav.mondossier">Mon dossier</span></a>
+    <!-- Le menu des villes a quitté la barre d'onglets le 9 novembre 2026 : il est redevenu la
+         pastille à côté du nom du site, comme chez DossierQuébec. Voir .brand plus haut. -->
+  </nav>
+  <div class="header-ctrls">
+    <a class="lien-reddit" href="https://www.reddit.com/r/DossierCanada/" target="_blank" rel="noopener" aria-label="r/DossierCanada (Reddit)" title="r/DossierCanada"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#FF4500"/><g fill="#fff"><ellipse cx="12" cy="14" rx="7" ry="4.8"/><circle cx="5.4" cy="11.6" r="1.7"/><circle cx="18.6" cy="11.6" r="1.7"/><circle cx="17" cy="5.6" r="1.4"/></g><path d="M12 9.5l1-4.2 3.6.8" fill="none" stroke="#fff"/><circle cx="9.3" cy="13.3" r="1.2" fill="#FF4500"/><circle cx="14.7" cy="13.3" r="1.2" fill="#FF4500"/><path d="M9.2 16.2c1.6 1.1 4 1.1 5.6 0" fill="none" stroke="#FF4500" stroke-linecap="round"/></svg></a>
+    <a class="lien-benevoles" href="/benevoles" aria-label="Bénévoles / Volunteers" title="Bénévoles / Volunteers"><img class="paix-clair" src="/commun/paix-plein.svg" alt="" width="21" height="22"><img class="paix-sombre" src="/commun/paix-contour.svg" alt="" width="21" height="22"></a>
+    <div class="font-size-ctrl" id="fontSizeCtrl">
+      <button id="fontMinus" aria-label="Réduire le texte">A−</button>
+      <span id="fontPct">100%</span>
+      <button id="fontPlus" aria-label="Agrandir le texte">A+</button>
+    </div>
+    <!-- Aucun contenu textuel : l'icône est dessinée en CSS. Le nom accessible
+         vient donc entièrement de aria-label, que le JS tient à jour. -->
+    <button class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Passer au thème sombre" title="Passer au thème sombre"></button>
+    <button class="lang-toggle" id="langToggle">English</button>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+</div>
+
+<script>
+/* Bascule le bloc logo+menu en mode compact après un peu de défilement.
+   Hystérésis (80 vs 20) pour éviter le clignotement autour du seuil. */
+(function(){
+  var bar = document.getElementById('dq-topbar');
+  var compact = false;
+  function onScroll(){
+    var y = window.scrollY;
+    if(!compact && y > 80){ compact = true; bar.classList.add('compact'); }
+    else if(compact && y < 20){ compact = false; bar.classList.remove('compact'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+})();
+
+// Ouvre le site fédéral DossierCanada dans un nouvel onglet.
+function goToFederal(evt){
+  if(evt) evt.stopPropagation();
+  window.open('https://dossiercanada.ca/', '_blank', 'noopener');
+}
+// Feuille d'érable : flippe jaune ↔ rouge toutes les 20 secondes.
+(function(){
+  var leaf = document.getElementById('mapleFlip');
+  if(!leaf) return;
+  setInterval(function(){ leaf.classList.toggle('is-red'); }, 20000);
+})();
+
+// Menu « Villes » : compte les clics vers chaque volet municipal (événement
+// personnalisé Vercel Web Analytics — onglet « Events » du tableau de bord), et
+// referme le menu quand on clique ailleurs ou qu'on appuie sur Échap.
+(function(){
+  var menu = document.getElementById('villesMenu');
+  if(!menu) return;
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.va) window.va('event', { name: 'clic_icone_ville', data: { ville: a.getAttribute('href') } });
+    });
+  });
+  document.addEventListener('click', function(e){ if(menu.open && !menu.contains(e.target)) menu.open = false; });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && menu.open){ menu.open = false; menu.querySelector('summary').focus(); } });
+})();
+</script>
+
+<div class="app">
+
+  <!-- APERÇU -->
+  <section class="view active" id="view-projets">
+    <nav class="fil-ariane" aria-label="Fil d’Ariane"><a href="/" data-i18n="fil.accueil">Accueil</a><span class="sep" aria-hidden="true">›</span><a href="/projets-de-loi" data-i18n="fil.projets">Projets de loi</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Projet de loi 32</span></nav>
+    <!-- Hero de vue (refonte brutaliste) -->
+    <div class="view-hero">
+      <div class="hero-h1 hero-h1-md">
+        <h1 class="hero-sujet">Projet de loi 32 : Loi supplémentaire de 2023-2024 (1) portant affectation de crédits</h1>
+        <span data-i18n="projhero.l1">Projets de loi,</span>
+        <span class="hero-outline" data-i18n="projhero.l2">traduits en clair.</span>
+      </div>
+      <p class="view-hero-sub" data-i18n="projhero.sub">Chaque projet avec son étape réelle et la date de chaque lecture. <b>Le texte intégral reste toujours à un clic, sur legnb.ca.</b></p>
+
+      <!-- Recherche façon maquette + 4 filtres rapides (actif = noir/jaune) -->
+      <div class="projets-controls">
+        <div class="brutal-search">
+          <span class="bs-icon" aria-hidden="true">🔍</span>
+          <input type="text" id="searchBills" data-i18n-placeholder="ph.searchBills" placeholder="Numéro, titre ou mot-clé…">
+        </div>
+        <!-- Tri par activité. La logique existait déjà (toggleBillsSort) mais
+             AUCUN bouton ne la déclenchait : la liste était figée sur « activité
+             la plus récente » sans que personne puisse en sortir. -->
+        <button class="sort-toggle" id="sortToggle" onclick="toggleBillsSort()">↓ Activité récente</button>
+        <div class="quick-filters" id="billsQuickFilters"></div>
+      </div>
+    </div>
+
+    <!-- Bande légende : le chemin d'un projet (les 3 étapes RÉELLES du site) -->
+    <div class="legend-strip bleed">
+      <span class="legend-label" data-i18n="legend.label">Le chemin d'un projet de loi :</span>
+      <span class="legend-chips">
+        <span class="bstep">Première lecture</span><span class="legend-arrow">→</span>
+        <a class="bstep bstep-lien" href="/lexique#etape-etude">Deuxième lecture et comité</a><span class="legend-arrow">→</span>
+        <a class="bstep bstep-lien" href="/lexique#etape-adoption">Troisième lecture / Sanction</a>
+      </span>
+      <!-- #etapes : les étapes du Lexique, plutôt que le haut de la page (lobbyistes d'abord). -->
+      <a class="legend-link" href="/lexique#etapes" data-i18n="legend.link">C'est quoi ces étapes ? → Lexique</a>
+    </div>
+    <!-- Les votes nominaux sont dans chaque carte (« Qui a voté… ») ; la liste complète, motions
+         comprises, reste sur /votes (30 oct. 2026). -->
+    <p class="archives-note" id="lienTousVotes"><a href="/votes" data-i18n="projets.tousvotes">Tous les votes nominaux, motions comprises →</a></p>
+
+    <!-- Titre de résultats (change avec le filtre actif) -->
+    <div class="section-head min-group-head" id="billsResultHead">
+      <div><h2 id="billsResultTitle">Tous les projets</h2></div>
+      <span class="head-note" id="billsResultNote"></span>
+    </div>
+
+    <div id="billsList"><article class="bill-prerendu">
+<h2>Projet de loi 32 : Loi supplémentaire de 2023-2024 (1) portant affectation de crédits</h2>
+<p>Sanctionné le 6 juin 2025 · Parrain : <a href="/ministres/rene-legacy">René Legacy</a></p>
+<ul class="bill-summary-list"><li>Autorise un prélèvement supplémentaire de 140 614 162,15 $ sur le Fonds consolidé pour 2023-2024</li><li>L'argent couvre des dépenses publiques non prévues au budget initial, du 1er avril 2023 au 31 mars 2024</li><li>Le ministère de la Santé reçoit la plus grande part, 89 824 094,17 $ au compte ordinaire</li><li>Le gouvernement général reçoit 47 984 969,65 $</li><li>L'Environnement et les Gouvernements locaux reçoivent 1 712 512,48 $</li><li>Le Développement social reçoit 789 888,93 $ et le service de la dette publique 277 532,43 $</li></ul><details class="bill-votes"><summary>Qui a voté pour ou contre</summary><p class="bill-votes-note"><b>Il n’existe pas de liste de noms pour cette loi.</b> Elle a été adoptée de vive voix : les député·e·s répondent de leur place, et seule l’issue est consignée au Journal de l’Assemblée. Personne n’est compté.</p><p class="bill-votes-note">Une liste nom par nom existe seulement lors d’un <b>vote par appel nominal</b> : chaque député·e est alors compté·e pour ou contre, et son nom est inscrit au Journal. <a href="https://www.legnb.ca/fr/législation/projets-de-loi/61/1/32/loi-supplementaire-de-2023-2024-1-portant-aff" target="_blank" rel="noopener">Le projet sur le site de l’Assemblée</a>.</p></details>
+<p><a href="https://www.legnb.ca/fr/législation/projets-de-loi/61/1/32/loi-supplementaire-de-2023-2024-1-portant-aff" rel="noopener">Le projet de loi sur le site de l’Assemblée législative (legnb.ca)</a></p>
+</article></div>
+    <div class="prerendu" data-prerendu="bills">
+      <h2>Les autres projets de la 1re session</h2>
+      <ul aria-label="Projets de loi">
+        <li><a href="/projets-de-loi/36-61-1">Projet de loi 36</a> — Loi sur l’ostéopathie</li>
+        <li><a href="/projets-de-loi/35-61-1">Projet de loi 35</a> — Loi sur le statut de l’artiste</li>
+        <li><a href="/projets-de-loi/34-61-1">Projet de loi 34</a> — Loi sur la massothérapie</li>
+        <li><a href="/projets-de-loi/33-61-1">Projet de loi 33</a> — Loi modifiant la Loi sur le financement communautaire</li>
+        <li><a href="/projets-de-loi/31-61-1">Projet de loi 31</a> — Loi de 2025-2026 portant affectation de crédits</li>
+        <li><a href="/projets-de-loi/30-61-1">Projet de loi 30</a> — Loi sur les emprunts de 2025</li>
+        <li><a href="/projets-de-loi/29-61-1">Projet de loi 29</a> — Loi modifiant la Loi sur le Conseil exécutif</li>
+        <li><a href="/projets-de-loi/28-61-1">Projet de loi 28</a> — Loi modifiant la Loi sur les actes d’intrusion</li>
+        <li><a href="/projets-de-loi/27-61-1">Projet de loi 27</a> — Loi modifiant la Loi sur la Cour provinciale</li>
+        <li><a href="/projets-de-loi/26-61-1">Projet de loi 26</a> — Loi modifiant la Loi sur la Commission des courses attelées des provinces de l’Atlantique</li>
+        <li><a href="/projets-de-loi/25-61-1">Projet de loi 25</a> — Loi concernant les fonctionnaires de justice</li>
+        <li><a href="/projets-de-loi/24-61-1">Projet de loi 24</a> — Loi modifiant la Loi sur la santé mentale</li>
+        <li><a href="/projets-de-loi/23-61-1">Projet de loi 23</a> — Loi concernant la Loi sur la surveillance pharmaceutique</li>
+        <li><a href="/projets-de-loi/22-61-1">Projet de loi 22</a> — Loi concernant les mesures favorisant l’abordabilité à l’impôt foncier</li>
+        <li><a href="/projets-de-loi/21-61-1">Projet de loi 21</a> — Loi modifiant la Loi de l’impôt sur le revenu du Nouveau-Brunswick</li>
+        <li><a href="/projets-de-loi/20-61-1">Projet de loi 20</a> — Loi spéciale de 2025 portant affectation de crédits</li>
+        <li><a href="/projets-de-loi/18-61-1">Projet de loi 18</a> — Loi modifiant la Loi constituant l’Association des orthophonistes et audiologistes du Nouveau-Brunswick</li>
+        <li><a href="/projets-de-loi/17-61-1">Projet de loi 17</a> — Loi concernant les bandes de motards hors la loi</li>
+        <li><a href="/projets-de-loi/16-61-1">Projet de loi 16</a> — Loi modifiant la Loi sur l’organisation judiciaire</li>
+        <li><a href="/projets-de-loi/15-61-1">Projet de loi 15</a> — Loi concernant la Loi sur la voirie</li>
+        <li><a href="/projets-de-loi/14-61-1">Projet de loi 14</a> — Loi modifiant la Loi sur les pratiques d’inscription équitables dans les professions réglementées</li>
+        <li><a href="/projets-de-loi/13-61-1">Projet de loi 13</a> — Loi concernant la Loi sur l’indemnisation des pompiers et la Loi sur les accidents du travail</li>
+        <li><a href="/projets-de-loi/12-61-1">Projet de loi 12</a> — Loi abrogeant la Loi sur la pérennité et le transfert de régimes de pension</li>
+        <li><a href="/projets-de-loi/11-61-1">Projet de loi 11</a> — Loi modifiant la Loi sur les véhicules à moteur</li>
+        <li><a href="/projets-de-loi/10-61-1">Projet de loi 10</a> — Loi concernant la sécurité à motocyclette</li>
+        <li><a href="/projets-de-loi/9-61-1">Projet de loi 9</a> — Loi modifiant la Loi sur l’organisation judiciaire</li>
+        <li><a href="/projets-de-loi/8-61-1">Projet de loi 8</a> — Loi concernant la Loi sur l’attribution de grades universitaires</li>
+        <li><a href="/projets-de-loi/7-61-1">Projet de loi 7</a> — Loi concernant les soins infirmiers itinérants</li>
+        <li><a href="/projets-de-loi/6-61-1">Projet de loi 6</a> — Loi modifiant la Loi sur la réglementation des alcools</li>
+        <li><a href="/projets-de-loi/4-61-1">Projet de loi 4</a> — Loi concernant la fixation des prix des produits pétroliers</li>
+        <li><a href="/projets-de-loi/19-61-1">Projet de loi 19</a> — Loi concernant le droit à un environnement sain</li>
+        <li><a href="/projets-de-loi/5-61-1">Projet de loi 5</a> — Loi supplémentaire de 2024-2025 (1) portant affectation de crédits</li>
+        <li><a href="/projets-de-loi/3-61-1">Projet de loi 3</a> — Loi modifiant la Loi sur la location de locaux d’habitation</li>
+        <li><a href="/projets-de-loi/2-61-1">Projet de loi 2</a> — Loi modifiant la Loi sur le Conseil exécutif</li>
+        <li><a href="/projets-de-loi/1-61-1">Projet de loi 1</a> — Loi abrogeant la Loi sur les récipients à boisson</li>
+      </ul>
+      <p class="pr-note"><a href="/projets-de-loi">Tous les projets de loi →</a></p>
+    </div>
+
+
+    <!-- Reste des projets (3e et suivants) — la bande jaune ci-dessus
+         s'intercale ainsi entre le 2e et le 3e projet. -->
+    <div id="billsListRest"></div>
+  </section>
+
+  <!-- MINISTRES & DÉPUTÉS -->
+  
+
+  <!-- PROJETS DE LOI -->
+  
+
+  <!-- VOTES -->
+  
+
+  <!-- L'ABONNEMENT FACULTATIF (retiré le 27 sept. 2026, remis le 21 oct. 2026). Le texte du site et
+       le suivi restent gratuits ; l'abonnement vend des outils en plus, aucun municipal. Chaque outil
+       porte son état : « Disponible » seulement s'il est réellement livré. La zone #abEtat (s'abonner,
+       gérer, annuler) est remplie par renderAbonnement (commun/dq.js) depuis /api/abonnement. -->
+  <!-- N.-B. (Martin, 7 nov. 2026) : vue de l'abonnement retirée pour l'instant (à reprendre de DossierQuébec). -->
+
+  <!-- REPRÉSENTEZ VOTRE VILLE (Martin, 9 novembre 2026). Jusqu'ici la pastille « Villes »
+       envoyait vers le formulaire de DossierQuébec, avec une liste de villes québécoises :
+       quelqu'un de Bathurst n'y trouvait rien. DossierNBrunswick a maintenant la sienne, avec les
+       quinze villes de la province et l'état de chacune, relevé le 8 novembre 2026.
+       Les textes vivent en double (.fr-txt / .en-txt) : c'est une page à part, qui ne sert
+       qu'ici, et scripts/build-en.js en tire la version anglaise. Le formulaire poste sur
+       /api/represente, qui envoie le tout par courriel. -->
+  
+
+  <!-- ARCHIVES (N.-B., Martin, 9 nov. 2026) : copiée de DQ. Les législatures terminées, une carte
+       chacune (projets de loi, votes), dessinées par commun/dq.js (renderArchives) depuis
+       data/archives/index.json. La 61e y entrera seule à l'ouverture de la 62e ; d'ici là, la
+       page le dit. Pas de promesses ni d'anciens ministres, contrairement à DQ. -->
+  
+
+  <!-- LEXIQUE (fusion : personnes, lexique, apropos) -->
+  
+
+  <!-- PAGE CACHÉE — la BD « l'idée derrière le site ». Aucun onglet n'y mène :
+       accessible seulement par le « et moi » du bas de page (à côté de
+       « Construit avec Claude »). goToTab('bd') fonctionne sans bouton d'onglet. -->
+  <!-- /mon-dossier : l'espace de la personne connectée, côté ASSEMBLÉE seulement (Martin,
+       22 sept. 2026 : « mes dossiers provincial et les villes doivent être complètement séparés »).
+       Les villes y ont leur section (#villes) depuis le 30 sept. 2026 ; avant, /mes-dossiers. Tout le contenu
+       est rempli par commun/dq.js (renderMonDossier) : rien de personnel n'est dans le HTML. -->
+  <!-- LES RÈGLES (Martin, 5 oct. 2026 : « on pourrait quasiment faire une page de ça… à côté de
+       Facebook »). Les règles de sources du site, écrites une fois pour être montrées à quelqu'un :
+       tout ce que les encadrés de méthode disent page par page, réuni. Lien dans le pied de page. -->
+  
+
+  <!-- N.-B. (Martin, 23 nov. 2026) : la page des bénévoles, ouverte par l'icône V de l'en-tête. -->
+  
+
+  <!-- LA PAGE 404 (Martin, 6 oct. 2026 : « faut une page drôle 404 », puis : avec le jaune et tout
+       le kit du site, « morte dans l'œuf », et pas de blanc sur noir). Vercel sert 404.html, avec le
+       code 404, pour toute adresse qui n'existe pas ; avant, c'était le message brut de l'hébergeur,
+       en anglais. Fabriquée comme les autres pages (scripts/build-section-pages.js, vue
+       « introuvable »), donc avec l'en-tête, le menu et le pied du site.
+       « Morte dans l'œuf » est le libellé des projets de loi jamais rendus plus loin que la
+       présentation. Le faux vote est ÉTIQUETÉ comme une blague : ce site n'invente jamais de donnée. -->
+  
+
+  <!-- L'ABONNEMENT FACULTATIF (retiré le 27 sept. 2026, remis le 21 oct. 2026). Le texte du site et
+       le suivi restent gratuits ; l'abonnement vend des outils en plus, aucun municipal. Chaque outil
+       porte son état : « Disponible » seulement s'il est réellement livré. La zone #abEtat (s'abonner,
+       gérer, annuler) est remplie par renderAbonnement (commun/dq.js) depuis /api/abonnement. -->
+
+  
+
+  
+
+</div>
+
+<!-- Footer maquette : texte à gauche (avec « construit avec Claude » suivi du
+     lien caché « et moi » vers la BD), liens texte en majuscules à droite. -->
+<footer>
+  <nav class="footer-nav" aria-label="Plan du site">
+    <a href="/" data-i18n="nav.apercu">Aperçu</a>
+    <a href="/ministres" data-i18n="nav.ministres">Ministres</a>
+    <a href="/projets-de-loi" data-i18n="nav.projets">Projets de loi</a>
+    <a href="/votes" data-i18n="nav.votes">Votes</a>
+    <a href="/archives" data-i18n="nav.archives">Archives</a>
+    <a href="/lexique" data-i18n="nav.lexique">Lexique</a>
+    <a href="/sources" data-i18n="fil.bd">Mises à jour du site</a>
+    <a href="/mon-dossier" data-i18n="nav.mondossier">Mon dossier</a>
+    <span class="footer-nav-villes"><span data-i18n="footer.villes">Villes :</span>
+      <a class="lienRtv" href="/represente-ta-ville">+ <span data-i18n="nav.rtv">Représentez votre ville</span></a>
+    </span>
+  </nav>
+  <div class="footer-inner">
+  <span class="footer-left-line"><span id="footerLeft">Site non officiel — données publiques de l'Assemblée législative du Nouveau-Brunswick ·</span> <span id="footerRight">Une réalisation de</span> <a class="footer-etmoi" id="footerDafr" href="https://www.dafrsolution.com" target="_blank" rel="noopener">DAFR Solution</a></span>
+  <span class="footer-right-group">
+    <a class="footer-gh" href="/regles" data-i18n="footer.regles">Les règles</a>
+    <!-- N.-B. (Martin, 7 nov. 2026) : abonnement, café, flux RSS des abonné·e·s et crédit Flaticon retirés pour l'instant. -->
+    <a class="footer-gh" href="https://github.com/GrandFFormat/dossiernbrunswick" target="_blank" rel="noopener" data-i18n="footer.source">Code source</a>
+  </span>
+  </div>
+</footer>
+
+<button id="backToTop" class="dq-remonter" aria-label="Remonter en haut" title="Remonter en haut" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/commun/apercu.js"></script>
+<script src="/commun/dq.js"></script>
+<!-- Vercel Web Analytics — sans cookie, sans donnée personnelle (donc pas de
+     bannière de consentement requise). Le script est servi automatiquement par
+     Vercel quand Web Analytics est activé dans le tableau de bord du projet. -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Consentement (Loi 25) : par défaut, Google Analytics n'a PAS le droit de déposer de témoins.
+     La bannière (commun/consentement.js) passe analytics_storage à « granted » après « Accepter ». -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6CZX26581K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6CZX26581K', { content_group: 'Assemblée' });
+</script>
+<script src="/commun/consentement.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+/* La langue, avant d'afficher quoi que ce soit — EXACTEMENT la décision de langueDeDepart
+   (commun/dq.js) : « ?lang=en » dans l'adresse, sinon le choix gardé dans dvq:langue (commun à
+   tout le site) ; en revenant par Précédent ou Suivant, le choix gardé passe avant l'adresse.
+   En anglais, la page reste cachée le temps que dq.js la traduise : 1,5 s au plus, même s'il
+   échoue. lang="en" n'est posé qu'au moment de traduire (dq.js) : si la traduction n'arrive pas,
+   la page française ne s'annonce pas en anglais.
+   Tout est dans une fonction : une variable globale ici entrerait en collision avec les
+   déclarations de dq.js et le ferait planter en entier. */
+(function(){
+  try{
+    var valide = function(l){ return l === 'en' || l === 'fr'; };
+    var gardee = null;
+    try{ gardee = localStorage.getItem('dvq:langue'); }catch(e){}
+    var q = new URLSearchParams(location.search).get('lang');
+    var nav = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+    var parHistorique = !!nav && nav.type === 'back_forward';
+    var choix = (parHistorique && valide(gardee)) ? gardee : (valide(q) ? q : gardee);
+    if(choix !== 'en') return;
+    var racine = document.documentElement;
+    racine.classList.add('dq-en');
+    setTimeout(function(){ racine.classList.add('dq-pret'); }, 1500);
+  }catch(e){}
+})();
+</script>
+<title>L'Assemblée du Nouveau-Brunswick en clair — DossierNBrunswick</title>
+<meta name="description" content="Suivez l'Assemblée législative du Nouveau-Brunswick en langage clair : projets de loi et leurs étapes, votes nominatifs de chaque député·e, Conseil exécutif.">
+<link rel="canonical" href="https://dossiernbrunswick.ca/">
+<link rel="alternate" hreflang="fr-CA" href="https://dossiernbrunswick.ca/">
+<link rel="alternate" hreflang="en-CA" href="https://dossiernbrunswick.ca/en/">
+<link rel="alternate" hreflang="x-default" href="https://dossiernbrunswick.ca/">
+<!-- Plus de <link rel="alternate"> vers /feed.xml : le flux RSS est réservé aux abonné·e·s depuis le
+     21 oct. 2026 (api/feed.js), chacun avec son adresse personnelle dans Mon dossier. -->
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0E4FC1">
+
+<!-- Open Graph (aperçu au partage : Facebook, LinkedIn, iMessage…) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DossierNBrunswick">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:title" content="L'Assemblée du Nouveau-Brunswick en clair — DossierNBrunswick">
+<meta property="og:description" content="Suivez l'Assemblée législative du Nouveau-Brunswick en langage clair : projets de loi et leurs étapes, votes nominatifs de chaque député·e, Conseil exécutif.">
+<meta property="og:url" content="https://dossiernbrunswick.ca/">
+<meta property="og:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DossierNBrunswick — veille citoyenne de l'Assemblée législative du Nouveau-Brunswick">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="L'Assemblée du Nouveau-Brunswick en clair — DossierNBrunswick">
+<meta name="twitter:description" content="Suivez l'Assemblée législative du Nouveau-Brunswick en langage clair : projets de loi et leurs étapes, votes nominatifs de chaque député·e, Conseil exécutif.">
+<meta name="twitter:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+
+<link rel="icon" type="image/svg+xml" href="/commun/nb.svg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/commun/nb-48.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/commun/nb-512.png">
+<link rel="apple-touch-icon" href="/commun/nb-512.png">
+
+<!-- Données structurées (aide Google à comprendre le site) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://dossiernbrunswick.ca/#site",
+      "name": "DossierNBrunswick",
+      "url": "https://dossiernbrunswick.ca/",
+      "description": "Suivez l'Assemblée législative du Nouveau-Brunswick en langage clair : projets de loi et leurs étapes, votes nominatifs de chaque député·e, Conseil exécutif.",
+      "inLanguage": "fr-CA",
+      "publisher": {
+        "@id": "https://dossiernbrunswick.ca/#organisation"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://dossiernbrunswick.ca/#organisation",
+      "name": "DossierNBrunswick",
+      "url": "https://dossiernbrunswick.ca/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://dossiernbrunswick.ca/commun/nb-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": [
+        "https://github.com/GrandFFormat/dossiernbrunswick"
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/commun/dq.css">
+<!-- Le design du Nouveau-Brunswick, posé par-dessus dq.css. Il apporte ses polices (Barlow,
+     servies par le site, commun/polices/) : plus rien n'est chargé chez Google Fonts. -->
+<link rel="stylesheet" href="/commun/nb.css">
+</head>
+<body data-page="apercu" data-donnees="newsItems,petitions,apercuBills,deputesRaw,stats">
+
+<!-- Ticker brutaliste : bande noire défilante — contenu rempli avec les VRAIES
+     données par renderTicker() (appelé une fois les datasets chargés). -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="ticker-text" id="tickerA">● DossierNBrunswick — site citoyen indépendant · vraies données publiques&nbsp;&nbsp;&nbsp;</span>
+    <span class="ticker-text" id="tickerB">● DossierNBrunswick — site citoyen indépendant · vraies données publiques&nbsp;&nbsp;&nbsp;</span>
+  </div>
+</div>
+
+<div id="dq-topbar">
+<header class="top">
+  <div class="brand">
+    <div class="brand-text" role="button" tabindex="0" aria-label="Retour à l'aperçu" onclick="goToTab('apercu')">
+      <!-- Volontairement un div, et non un titre de niveau 1 : le nom du site se
+           répète sur chaque page, alors que le titre de niveau 1 doit annoncer
+           le sujet de LA page. C'est le titre de une de la vue active qui joue
+           ce rôle, et le générateur de pages de section s'en assure.
+           (Pas de balise écrite en toutes lettres dans ce commentaire : elle
+           fausserait les outils qui comptent les titres à l'expression
+           régulière.) -->
+      <div class="brand-title">Dossier<span class="brand-blue">NBrunswick</span></div>
+      <p>Qui siège, qui légifère, qui vote quoi</p>
+    </div>
+    <!-- Feuille d'érable : passerelle vers le site fédéral DossierCanada.
+         Flippe jaune ↔ rouge toutes les 20 s (voir le script plus bas). -->
+    <a class="maple-flip" id="mapleFlip" role="button" tabindex="0"
+       title="Aller au site fédéral — DossierCanada"
+       aria-label="Aller au site fédéral — DossierCanada"
+       onclick="goToFederal(event)">
+      <svg viewBox="-2015 -2000 4030 4030" aria-hidden="true"><path fill="currentColor" d="m-90 2030 45-863a95 95 0 0 0-111-98l-859 151 116-320a65 65 0 0 0-20-73l-941-762 212-99a65 65 0 0 0 34-79l-186-572 542 115a65 65 0 0 0 73-38l105-247 423 454a65 65 0 0 0 111-57l-204-1052 327 189a65 65 0 0 0 91-27l332-652 332 652a65 65 0 0 0 91 27l327-189-204 1052a65 65 0 0 0 111 57l423-454 105 247a65 65 0 0 0 73 38l542-115-186 572a65 65 0 0 0 34 79l212 99-941 762a65 65 0 0 0-20 73l116 320-859-151a95 95 0 0 0-111 98l45 863z"/></svg>
+    </a>
+    <!-- LES VILLES, EN PASTILLE (Martin, 9 novembre 2026). Elle était devenue un onglet le
+         7 novembre. Deux raisons de la ramener ici : ce menu ne mène pas à une section du site
+         mais à d'AUTRES sites, et dans la barre il vivait à l'intérieur d'un conteneur qui défile
+         (nav.tabs, overflow-x:auto). Or overflow-x:auto force overflow-y:auto : le panneau qui
+         descend sous la barre était découpé, donc invisible, et son débordement faisait
+         apparaître une barre de défilement grise en travers des onglets. Hors de la barre, le
+         conflit n'existe pas. -->
+    <details class="villes-menu" id="villesMenu">
+      <summary class="city-flip nav-villes" title="Les volets municipaux" aria-label="Les volets municipaux">
+        <span data-i18n="nav.villes">Villes</span>
+      </summary>
+      <ul>
+        <!-- Les volets de ville (N.-B.) : Fredericton depuis le 19 nov. 2026. Barre oblique finale obligatoire. -->
+        <li><a href="/fredericton/">Fredericton</a></li>
+        <li class="villes-rtv"><a id="lienRtv" href="/represente-ta-ville">+ <span data-i18n="nav.rtv">Représentez votre ville</span></a></li>
+      </ul>
+    </details>
+    <!-- Les volets municipaux (DossierVille) : un bouton « Villes » qui ouvre la liste.
+         Vrais liens <a href> : le clavier, le clic du milieu et « ouvrir dans un
+         nouvel onglet » fonctionnent sans une ligne de code. La barre oblique finale
+         est OBLIGATOIRE — sans elle, les chemins relatifs du volet (assets/, data/)
+         se résolvent depuis la racine du site. Plus de rel="nofollow" depuis le
+         21 sept. 2026 : les volets sont ouverts aux moteurs de recherche. Le chemin dit /quebec/ : c'est la
+         liste, sous « Villes », qui dit qu'il s'agit de la ville. -->
+  </div>
+  <!-- Nav DANS la ligne du header (maquette : logo | menu | contrôles sur
+       UNE seule rangée). Sur mobile, le nav devient le panneau plein écran
+       du hamburger (position:fixed), peu importe où il vit dans le DOM. -->
+  <nav class="tabs">
+    <div class="close-menu" id="closeMenuBtn"><span data-i18n="nav.close">Fermer</span> ✕</div>
+    <!-- De vrais liens, pas des <button> : un moteur de recherche ne suit pas un bouton, et
+         /ministres, /projets-de-loi, /votes et /lexique n'avaient aucun lien qu'il puisse suivre. -->
+    <a class="active" aria-current="page" href="/" data-view="apercu"><span class="n">01</span><span data-i18n="nav.apercu">Aperçu</span></a>
+    <a href="/ministres" data-view="ministres"><span class="n">02</span><span data-i18n="nav.ministres">Ministres</span></a>
+    <a href="/projets-de-loi" data-view="projets"><span class="n">03</span><span data-i18n="nav.projets">Projets de loi</span></a>
+    <!-- Votes a quitté la barre le 30 oct. 2026 : les votes vivent dans les cartes des projets de
+         loi, et /votes reste lié du pied de page et de la page des projets. -->
+    <!-- N.-B. : l'onglet Archives, comme chez DQ (Martin, 9 nov. 2026), même avant la première
+         législature terminée. Toujours pas de page Promesses : aucune promesse du N.-B. -->
+    <a href="/archives" data-view="archives"><span class="n">04</span><span data-i18n="nav.archives">Archives</span></a>
+    <a href="/lexique" data-view="lexique"><span class="n">05</span><span data-i18n="nav.lexique">Lexique</span></a>
+    <a href="/mon-dossier" data-view="mondossier" class="nav-mondossier"><span class="n">★</span><span data-i18n="nav.mondossier">Mon dossier</span></a>
+    <!-- Le menu des villes a quitté la barre d'onglets le 9 novembre 2026 : il est redevenu la
+         pastille à côté du nom du site, comme chez DossierQuébec. Voir .brand plus haut. -->
+  </nav>
+  <div class="header-ctrls">
+    <a class="lien-reddit" href="https://www.reddit.com/r/DossierCanada/" target="_blank" rel="noopener" aria-label="r/DossierCanada (Reddit)" title="r/DossierCanada"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#FF4500"/><g fill="#fff"><ellipse cx="12" cy="14" rx="7" ry="4.8"/><circle cx="5.4" cy="11.6" r="1.7"/><circle cx="18.6" cy="11.6" r="1.7"/><circle cx="17" cy="5.6" r="1.4"/></g><path d="M12 9.5l1-4.2 3.6.8" fill="none" stroke="#fff"/><circle cx="9.3" cy="13.3" r="1.2" fill="#FF4500"/><circle cx="14.7" cy="13.3" r="1.2" fill="#FF4500"/><path d="M9.2 16.2c1.6 1.1 4 1.1 5.6 0" fill="none" stroke="#FF4500" stroke-linecap="round"/></svg></a>
+    <a class="lien-benevoles" href="/benevoles" aria-label="Bénévoles / Volunteers" title="Bénévoles / Volunteers"><img class="paix-clair" src="/commun/paix-plein.svg" alt="" width="21" height="22"><img class="paix-sombre" src="/commun/paix-contour.svg" alt="" width="21" height="22"></a>
+    <div class="font-size-ctrl" id="fontSizeCtrl">
+      <button id="fontMinus" aria-label="Réduire le texte">A−</button>
+      <span id="fontPct">100%</span>
+      <button id="fontPlus" aria-label="Agrandir le texte">A+</button>
+    </div>
+    <!-- Aucun contenu textuel : l'icône est dessinée en CSS. Le nom accessible
+         vient donc entièrement de aria-label, que le JS tient à jour. -->
+    <button class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Passer au thème sombre" title="Passer au thème sombre"></button>
+    <button class="lang-toggle" id="langToggle">English</button>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+</div>
+
+<script>
+/* Bascule le bloc logo+menu en mode compact après un peu de défilement.
+   Hystérésis (80 vs 20) pour éviter le clignotement autour du seuil. */
+(function(){
+  var bar = document.getElementById('dq-topbar');
+  var compact = false;
+  function onScroll(){
+    var y = window.scrollY;
+    if(!compact && y > 80){ compact = true; bar.classList.add('compact'); }
+    else if(compact && y < 20){ compact = false; bar.classList.remove('compact'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+})();
+
+// Ouvre le site fédéral DossierCanada dans un nouvel onglet.
+function goToFederal(evt){
+  if(evt) evt.stopPropagation();
+  window.open('https://dossiercanada.ca/', '_blank', 'noopener');
+}
+// Feuille d'érable : flippe jaune ↔ rouge toutes les 20 secondes.
+(function(){
+  var leaf = document.getElementById('mapleFlip');
+  if(!leaf) return;
+  setInterval(function(){ leaf.classList.toggle('is-red'); }, 20000);
+})();
+
+// Menu « Villes » : compte les clics vers chaque volet municipal (événement
+// personnalisé Vercel Web Analytics — onglet « Events » du tableau de bord), et
+// referme le menu quand on clique ailleurs ou qu'on appuie sur Échap.
+(function(){
+  var menu = document.getElementById('villesMenu');
+  if(!menu) return;
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.va) window.va('event', { name: 'clic_icone_ville', data: { ville: a.getAttribute('href') } });
+    });
+  });
+  document.addEventListener('click', function(e){ if(menu.open && !menu.contains(e.target)) menu.open = false; });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && menu.open){ menu.open = false; menu.querySelector('summary').focus(); } });
+})();
+</script>
+
+<div class="app">
+
+  <!-- APERÇU -->
+  <section class="view active" id="view-apercu">
+
+    <!-- Hero poster brutaliste : la devise du site devient l'affiche.
+         (La ligne du header .brand-text p est masquée en échange.) -->
+    <div class="hero-poster">
+      <!-- N.-B. : la législature et la session en cours, posées par poserSessionAffiche(). -->
+      <p class="hero-session" id="heroSession" hidden></p>
+      <h1 class="hero-h1">
+        <span class="hero-sujet" data-i18n="sujet.apercu">L'Assemblée législative du Nouveau-Brunswick en clair</span>
+        <span data-i18n="hero.l1">Qui siège,</span>
+        <span class="hero-outline" data-i18n="hero.l2">qui légifère,</span>
+        <span class="hero-blue" data-i18n="hero.l3">qui vote quoi.</span>
+      </h1>
+      <div class="hero-row">
+        <div class="hero-manifesto">
+          <p data-i18n="hero.manifesto">L'Assemblée législative du Nouveau-Brunswick, réorganisée <b>par personne</b> et traduite <b>en langage clair</b> — <b>sans jugement ni verdict</b>. Site citoyen indépendant, vraies données publiques.</p>
+        </div>
+        <a class="hero-cta" href="/projets-de-loi" data-i18n="hero.cta">Explorer →</a>
+        <a class="hero-cta hero-cta-ligne" href="/ministres" data-i18n="hero.cta2">Les député·e·s</a>
+      </div>
+    </div>
+
+    <!-- Bande de stats (vraies données — mêmes ids qu'avant, peuplés par le JS) -->
+    <div class="stat-band bleed">
+      <div class="stat-cell"><b id="statMinistres">19</b><span data-i18n="stat.ministres">Ministres au Conseil</span></div>
+      <div class="stat-cell"><b id="statProjets">103</b><span data-i18n="stat.projets">Projets de loi suivis</span></div>
+      <div class="stat-cell"><b id="statVotes">32</b><span data-i18n="stat.votes">Votes nominatifs</span></div>
+    </div>
+
+    <!-- N.-B. (maquette, Martin, 7 nov. 2026) : l'état de l'Assemblée, sous l'affiche. renderTicker()
+         lit .calendar-box .status : la classe reste. -->
+    <div class="calendar-box nb-etat">
+      <div class="status" data-i18n="cal.status">● Assemblée législative du Nouveau-Brunswick</div>
+    </div>
+
+    <!-- Les projets signalés (le palmarès « challengés » de DQ, renderChallenged), avec ce qu'il faut
+         savoir au N.-B. : pas de pétition en ligne, et les chemins qui ont une valeur officielle. -->
+    <div class="nb-signales" id="band-challenged" hidden>
+    <div class="section-head" id="sec-challenged">
+      <div>
+        <h2 id="challengedTitle">Les projets les plus consultés</h2>
+        <div class="sub" id="challengedSub"></div>
+      </div>
+      <a class="ch-more" id="chMoreBtn" role="button" tabindex="0" onclick="showMoreChallenged()" data-i18n="ch.more" style="display:none;">Voir plus →</a>
+    </div>
+    <p class="nb-avis-petition nb-avis-vues" id="avisVues"><span data-i18n="signales.vues">Les pages de projets de loi les plus visitées des 30 derniers jours. Les visites sont comptées sans témoin et rien n'est gardé sur vous. Ce n'est pas une mesure officielle. Tant qu'il y a peu de visites, les projets les plus récemment actifs complètent la liste, marqués « Récent ».</span></p>
+    <div id="challengedList"></div>
+    <p class="nb-agir"><span data-i18n="signales.agir">Pour agir officiellement :</span> <a href="/ministres" data-i18n="signales.depute">écrire à votre député·e</a></p>
+    </div>
+
+
+    <!-- N.-B. (Martin, 7 nov. 2026, d'après la maquette) : les projets récents sur la moitié gauche,
+         sans la colonne de droite de leur carte, et deux boîtes à droite : le compte gratuit (la bande
+         « Compte gratuit » de DQ, mêmes identifiants, remplie par renderPromoCompte) et la commandite
+         d'une ville. -->
+    <div class="nb-recents">
+    <div class="nb-recents-projets">
+    <div class="section-head" id="sec-projets-recents">
+      <div>
+        <h2 data-i18n="h.billsrecent">Projets de loi récemment actifs</h2>
+      </div>
+      <a class="nb-voir-tout" href="/projets-de-loi" data-i18n="apercu.voirtout">Voir tout →</a>
+    </div>
+    <div class="nb-recents-sub" data-i18n="apercu.recent.sub">Cliquez un projet pour lire son résumé en langage clair, son étape et les votes.</div>
+    <div id="body-projets-recents">
+    <div id="apercuBills"></div>
+    <div class="prerendu" data-prerendu="apercuBills">
+      <ul aria-label="Projets de loi récemment actifs">
+        <li><b><a href="/projets-de-loi/16-61-3">Projet de loi n° 16</a></b> — Loi sur la responsabilisation en matière d’accessibilité financière <span class="pr-meta">· Déposé le 2026-12-01</span></li>
+        <li><b><a href="/projets-de-loi/15-61-3">Projet de loi n° 15</a></b> — Loi modifiant la Loi sur l’électricité <span class="pr-meta">· Adopté en deuxième lecture le 2026-12-01</span></li>
+        <li><b><a href="/projets-de-loi/14-61-3">Projet de loi n° 14</a></b> — Loi concernant les mesures de réforme de l’impôt foncier <span class="pr-meta">· Adopté en troisième lecture le 2026-11-20, en attente de la sanction royale</span></li>
+        <li><b><a href="/projets-de-loi/10-61-3">Projet de loi n° 10</a></b> — Loi modifiant la Loi sur l’éducation <span class="pr-meta">· Adopté en troisième lecture le 2026-11-20, en attente de la sanction royale</span></li>
+      </ul>
+      <p class="pr-note">Source officielle : <a href="https://www.legnb.ca/" rel="noopener">legnb.ca</a>.</p>
+    </div>
+    </div>
+    <p class="nb-recents-source" data-i18n="apercu.source">Source officielle : <a href="https://www.legnb.ca/" target="_blank" rel="noopener">legnb.ca</a></p>
+    </div>
+
+    <aside class="nb-recents-cote">
+    <div class="nb-boite promo-alertes promo-accueil" id="band-alertes-accueil" role="region" aria-labelledby="promoAccueilTitre">
+      <p class="promo-sur" data-i18n="promo.sur">Compte gratuit</p>
+      <h2 id="promoAccueilTitre" data-i18n="promo.h">Suivez les projets de loi qui vous touchent</h2>
+      <p class="promo-texte" data-i18n="promo.p">Sans mot de passe : un lien arrive par courriel. Jusqu'à 3 projets suivis dans Mon dossier.</p>
+      <div class="promo-compte">
+        <div id="promoCompte">
+          <div class="promo-compte-ligne">
+            <input type="email" id="promoEmail" placeholder="Votre courriel" aria-label="Votre courriel" disabled>
+            <button class="account-btn" id="promoLienBtn" onclick="handlePromoLink()" disabled>Recevoir le lien</button>
+          </div>
+          
+        </div>
+        <a class="promo-mes-dossiers" href="/mon-dossier" data-i18n="promo.mesdossiers">Mon dossier →</a>
+      </div>
+    </div>
+
+    <div class="nb-boite nb-commandite" role="region" aria-labelledby="commanditeTitre">
+      <p class="promo-sur" data-i18n="commandite.sur">Commandite</p>
+      <h2 id="commanditeTitre" data-i18n="commandite.h">Commanditez votre ville</h2>
+      <p class="promo-texte" data-i18n="commandite.p">Ouvrez le suivi du conseil municipal de votre ville : ordres du jour, votes et résolutions en langage clair. Une commandite locale finance la couverture d'une ville.</p>
+      <a class="hero-cta lienRtv" href="/represente-ta-ville" data-i18n="commandite.cta">Commanditer →</a>
+      <p class="nb-commandite-villes" data-i18n="commandite.villes">Edmundston, Miramichi, Campbellton… encore sans couverture</p>
+    </div>
+    </aside>
+    </div>
+
+    <!-- Bande blanche : Quoi de neuf + Pétitions côte à côte (maquette) -->
+    <div class="band band-white bleed" id="band-actu">
+    <div class="actu-grid">
+    <div>
+    <!-- Le flux RSS (api/feed-data.xml) reprend exactement ces événements ; il est réservé aux
+         abonné·e·s depuis le 21 oct. 2026 (adresse personnelle dans Mon dossier). -->
+    <div class="section-head" id="sec-quoideneuf"><div><h2 data-i18n="h.quoideneuf">Quoi de neuf</h2><div class="sub" data-i18n="h.quoideneuf.sub">Les dernières motions à l'Assemblée</div><p class="nb-fil" data-i18n="quoideneuf.fil">Les 2 dernières semaines, du plus récent au plus ancien. Cliquez sur une motion pour voir sa source officielle.</p></div></div>
+
+    <div id="body-quoideneuf">
+    <div id="newsList"></div>
+    <div class="prerendu" data-prerendu="newsItems">
+      <ul aria-label="Quoi de neuf à l’Assemblée législative">
+        <li><span class="pr-meta">2 décembre 2026 —</span> Motion 13 (gouvernement), adoptée</li>
+        <li><span class="pr-meta">1 décembre 2026 —</span> Motion 9 (gouvernement), adoptée : la Chambre approuve en général la politique budgétaire du gouvernement pour le compte de capital</li>
+        <li><span class="pr-meta">19 novembre 2026 —</span> Motion 7 (opposition), adoptée avec amendement : augmenter le nombre d’heures de soins directs financées qui sont fournies aux pensionnaires des foyers de soins du Nouveau-Brunswick et de le porter à au moins 4,1 heures par pensionnaire par jour, que l’Assemblée législative exhorte le gouvernement à établir une norme provinciale transparente sur les heures de soins directs dans les foyers de soins spéciaux, en fonction du niveau de soins requis par les pensionnaires et en tenant compte des normes comparables adoptées dans les autres provinces de l’Atlantique et que l’Assemblée législative exhorte le gouvernement à réaliser à l’échelle provinciale une évaluation comparative des heures de soins directs dispensées et financées dans les foyers de soins et les foyers de soins spéciaux, notamment pour déterminer l’incidence des postes vacants, de l’absentéisme et du roulement du personnel</li>
+        <li><span class="pr-meta">19 novembre 2026 —</span> Motion 10 (opposition), à débattre : envisager et à présenter une mesure législative visant à éliminer l’impôt sur le revenu provincial sur la première tranche de 60 000 $ de revenu imposable gagné par les personnes du Nouveau-Brunswick de moins de 25 ans à titre de mesure pour attirer et maintenir en poste de jeunes travailleurs, renforcer la main-d’oeuvre du Nouveau-Brunswick et inciter les jeunes gens du Nouveau-Brunswick à bâtir leur avenir dans la province</li>
+        <li><span class="pr-meta">19 novembre 2026 —</span> Motion 11 (opposition), à débattre : adopter les recommandations sur les subventions de financement formulées par l’Association des foires et expositions du Nouveau-Brunswick, lesquelles feraient passer le montant total de la subvention pour la sensibilisation à l’agriculture de 80 000 $ par année à 410 000 $ par année (30 000 $ par foire et 20 000 $ pour l’Association des foires et expositions du Nouveau-Brunswick), • changer la structure de la subvention pour que des fonds puissent être consacrés aux besoins liés aux infrastructures, • établir, au titre de l’entente, un mécanisme d’examen et de renégociation décennal du montant de la subvention, de ses modalités et de ses conditions</li>
+        <li><span class="pr-meta">19 novembre 2026 —</span> Motion 12 (opposition), à débattre : augmenter davantage les seuils de revenus relatifs à l’octroi d’une subvention pour soins à domicile afin de refléter le coût actuel de la vie, d’appuyer les personnes âgées et de réduire les pressions qui s’exercent sur les hôpitaux par l’élimination de barrières financières liées à l’obtention de soins à domicile</li>
+      </ul>
+      <p class="pr-note">Source officielle : <a href="https://www.legnb.ca/" rel="noopener">legnb.ca</a>.</p>
+    </div>
+    </div>
+    </div>
+
+    <!-- N.-B. (Martin, 7 nov. 2026) : pas de bloc Pétitions ; il n'y a pas de pétition en ligne au N.-B. -->
+    </div><!-- /actu-grid -->
+    </div><!-- /band-actu -->
+
+    <!-- Mission : bande BLEUE pleine largeur en pied de page (maquette) -->
+    <div class="band band-blue bleed" id="band-mission">
+    <div id="introBlock">
+      <div class="mission-box" id="sec-mission">
+        <div class="mission-eyebrow" data-i18n="mission.eyebrow">Notre mission</div>
+        <p class="mission-statement"><span data-i18n="mission.st1">Le site officiel est la source la plus fiable. Celui-ci la rend juste </span><span class="hl" data-i18n="mission.st2">plus facile à suivre.</span></p>
+        <div class="compare">
+          <div class="compare-col">
+            <span class="tag" data-i18n="mission.assnat.tag">legnb.ca fait</span>
+            <ul>
+              <li data-i18n="mission.assnat.1">Organise tout par document officiel</li>
+              <li data-i18n="mission.assnat.2">La source légale et complète de tout</li>
+              <li data-i18n="mission.assnat.3">Neutre — ne compare et ne résume jamais</li>
+            </ul>
+          </div>
+          <div class="compare-col">
+            <span class="tag" data-i18n="mission.site.tag">Ce site essaie de faire</span>
+            <ul>
+              <li data-i18n="mission.site.1">Organise tout par personne : une fiche, tous ses dossiers</li>
+              <li data-i18n="mission.site.2">Traduit le jargon en langage clair (voir le Lexique)</li>
+              <li data-i18n="mission.site.3">Vous laisse suivre ce qui vous touche, sans jugement ni verdict</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    </div><!-- /band-mission -->
+
+  </section>
+
+  <!-- MINISTRES & DÉPUTÉS -->
+  
+
+  <!-- PROJETS DE LOI -->
+  
+
+  <!-- VOTES -->
+  
+
+  <!-- L'ABONNEMENT FACULTATIF (retiré le 27 sept. 2026, remis le 21 oct. 2026). Le texte du site et
+       le suivi restent gratuits ; l'abonnement vend des outils en plus, aucun municipal. Chaque outil
+       porte son état : « Disponible » seulement s'il est réellement livré. La zone #abEtat (s'abonner,
+       gérer, annuler) est remplie par renderAbonnement (commun/dq.js) depuis /api/abonnement. -->
+  <!-- N.-B. (Martin, 7 nov. 2026) : vue de l'abonnement retirée pour l'instant (à reprendre de DossierQuébec). -->
+
+  <!-- REPRÉSENTEZ VOTRE VILLE (Martin, 9 novembre 2026). Jusqu'ici la pastille « Villes »
+       envoyait vers le formulaire de DossierQuébec, avec une liste de villes québécoises :
+       quelqu'un de Bathurst n'y trouvait rien. DossierNBrunswick a maintenant la sienne, avec les
+       quinze villes de la province et l'état de chacune, relevé le 8 novembre 2026.
+       Les textes vivent en double (.fr-txt / .en-txt) : c'est une page à part, qui ne sert
+       qu'ici, et scripts/build-en.js en tire la version anglaise. Le formulaire poste sur
+       /api/represente, qui envoie le tout par courriel. -->
+  
+
+  <!-- ARCHIVES (N.-B., Martin, 9 nov. 2026) : copiée de DQ. Les législatures terminées, une carte
+       chacune (projets de loi, votes), dessinées par commun/dq.js (renderArchives) depuis
+       data/archives/index.json. La 61e y entrera seule à l'ouverture de la 62e ; d'ici là, la
+       page le dit. Pas de promesses ni d'anciens ministres, contrairement à DQ. -->
+  
+
+  <!-- LEXIQUE (fusion : personnes, lexique, apropos) -->
+  
+
+  <!-- PAGE CACHÉE — la BD « l'idée derrière le site ». Aucun onglet n'y mène :
+       accessible seulement par le « et moi » du bas de page (à côté de
+       « Construit avec Claude »). goToTab('bd') fonctionne sans bouton d'onglet. -->
+  <!-- /mon-dossier : l'espace de la personne connectée, côté ASSEMBLÉE seulement (Martin,
+       22 sept. 2026 : « mes dossiers provincial et les villes doivent être complètement séparés »).
+       Les villes y ont leur section (#villes) depuis le 30 sept. 2026 ; avant, /mes-dossiers. Tout le contenu
+       est rempli par commun/dq.js (renderMonDossier) : rien de personnel n'est dans le HTML. -->
+  <!-- LES RÈGLES (Martin, 5 oct. 2026 : « on pourrait quasiment faire une page de ça… à côté de
+       Facebook »). Les règles de sources du site, écrites une fois pour être montrées à quelqu'un :
+       tout ce que les encadrés de méthode disent page par page, réuni. Lien dans le pied de page. -->
+  
+
+  <!-- N.-B. (Martin, 23 nov. 2026) : la page des bénévoles, ouverte par l'icône V de l'en-tête. -->
+  
+
+  <!-- LA PAGE 404 (Martin, 6 oct. 2026 : « faut une page drôle 404 », puis : avec le jaune et tout
+       le kit du site, « morte dans l'œuf », et pas de blanc sur noir). Vercel sert 404.html, avec le
+       code 404, pour toute adresse qui n'existe pas ; avant, c'était le message brut de l'hébergeur,
+       en anglais. Fabriquée comme les autres pages (scripts/build-section-pages.js, vue
+       « introuvable »), donc avec l'en-tête, le menu et le pied du site.
+       « Morte dans l'œuf » est le libellé des projets de loi jamais rendus plus loin que la
+       présentation. Le faux vote est ÉTIQUETÉ comme une blague : ce site n'invente jamais de donnée. -->
+  
+
+  <!-- L'ABONNEMENT FACULTATIF (retiré le 27 sept. 2026, remis le 21 oct. 2026). Le texte du site et
+       le suivi restent gratuits ; l'abonnement vend des outils en plus, aucun municipal. Chaque outil
+       porte son état : « Disponible » seulement s'il est réellement livré. La zone #abEtat (s'abonner,
+       gérer, annuler) est remplie par renderAbonnement (commun/dq.js) depuis /api/abonnement. -->
+
+  
+
+  
+
+</div>
+
+<!-- Footer maquette : texte à gauche (avec « construit avec Claude » suivi du
+     lien caché « et moi » vers la BD), liens texte en majuscules à droite. -->
+<footer>
+  <nav class="footer-nav" aria-label="Plan du site">
+    <a href="/" data-i18n="nav.apercu">Aperçu</a>
+    <a href="/ministres" data-i18n="nav.ministres">Ministres</a>
+    <a href="/projets-de-loi" data-i18n="nav.projets">Projets de loi</a>
+    <a href="/votes" data-i18n="nav.votes">Votes</a>
+    <a href="/archives" data-i18n="nav.archives">Archives</a>
+    <a href="/lexique" data-i18n="nav.lexique">Lexique</a>
+    <a href="/sources" data-i18n="fil.bd">Mises à jour du site</a>
+    <a href="/mon-dossier" data-i18n="nav.mondossier">Mon dossier</a>
+    <span class="footer-nav-villes"><span data-i18n="footer.villes">Villes :</span>
+      <a class="lienRtv" href="/represente-ta-ville">+ <span data-i18n="nav.rtv">Représentez votre ville</span></a>
+    </span>
+  </nav>
+  <div class="footer-inner">
+  <span class="footer-left-line"><span id="footerLeft">Site non officiel — données publiques de l'Assemblée législative du Nouveau-Brunswick ·</span> <span id="footerRight">Une réalisation de</span> <a class="footer-etmoi" id="footerDafr" href="https://www.dafrsolution.com" target="_blank" rel="noopener">DAFR Solution</a></span>
+  <span class="footer-right-group">
+    <a class="footer-gh" href="/regles" data-i18n="footer.regles">Les règles</a>
+    <!-- N.-B. (Martin, 7 nov. 2026) : abonnement, café, flux RSS des abonné·e·s et crédit Flaticon retirés pour l'instant. -->
+    <a class="footer-gh" href="https://github.com/GrandFFormat/dossiernbrunswick" target="_blank" rel="noopener" data-i18n="footer.source">Code source</a>
+  </span>
+  </div>
+</footer>
+
+<button id="backToTop" class="dq-remonter" aria-label="Remonter en haut" title="Remonter en haut" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/commun/apercu.js"></script>
+<script src="/commun/dq.js"></script>
+<!-- Vercel Web Analytics — sans cookie, sans donnée personnelle (donc pas de
+     bannière de consentement requise). Le script est servi automatiquement par
+     Vercel quand Web Analytics est activé dans le tableau de bord du projet. -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>

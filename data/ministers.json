@@ -1,0 +1,141 @@
+{
+  "source": "https://www.legnb.ca/en/members/executive-council",
+  "sourceFr": "https://www.legnb.ca/fr/parlementaires/conseil-executif",
+  "scrapedAt": "2026-12-02T09:42:59.199Z",
+  "count": 19,
+  "ministers": [
+    {
+      "name": "Susan Holt",
+      "role": "Première ministre · Présidente du Conseil exécutif · Ministre responsable des Langues officielles",
+      "roleEn": "Premier · President of the Executive Council · Minister responsible for Official Languages",
+      "party": "LIB",
+      "assnatId": 182
+    },
+    {
+      "name": "Lyne Chantal Boudreau",
+      "role": "Ministre des Aînés · Ministre responsable de l’équité des femmes et des genres",
+      "roleEn": "Minister of Seniors · Minister responsible for Women and Gender Equity",
+      "party": "LIB",
+      "assnatId": 208
+    },
+    {
+      "name": "Chuck Chiasson",
+      "role": "Ministre des Transports et de l'Infrastructure",
+      "roleEn": "Minister of Transportation and Infrastructure",
+      "party": "LIB",
+      "assnatId": 11
+    },
+    {
+      "name": "Keith Chiasson",
+      "role": "Ministre des Affaires autochtones",
+      "roleEn": "Minister of Indigenous Affairs",
+      "party": "LIB",
+      "assnatId": 49
+    },
+    {
+      "name": "Jean-Claude D'Amours",
+      "role": "Ministre de l'Éducation postsecondaire, de la Formation et du Travail · Ministre des Affaires intergouvernementales · Ministre responsable de l'Immigration · Ministre responsable des Affaires militaires · Ministre responsable du Conseil de la recherche et de la productivité",
+      "roleEn": "Minister of Post-Secondary Education, Training and Labour · Minister of Intergovernmental Affairs · Minister responsible for Immigration · Minister responsible for Military Affairs · Minister responsible for the Research and Productivity Council",
+      "party": "LIB",
+      "assnatId": 9
+    },
+    {
+      "name": "John Dornan",
+      "role": "Ministre de la Santé",
+      "roleEn": "Minister of Health",
+      "party": "LIB",
+      "assnatId": 202
+    },
+    {
+      "name": "Pat Finnigan",
+      "role": "Ministre de l'Agriculture, de l’Aquaculture et des Pêches",
+      "roleEn": "Minister of Agriculture, Aquaculture and Fisheries",
+      "party": "LIB",
+      "assnatId": 192
+    },
+    {
+      "name": "Robert Gauvin",
+      "role": "Ministre de la Sécurité publique · Ministre responsable de la Francophonie",
+      "roleEn": "Minister of Public Safety · Minister responsible for La Francophonie",
+      "party": "LIB",
+      "assnatId": 46
+    },
+    {
+      "name": "John Herron",
+      "role": "Ministre des Ressources naturelles",
+      "roleEn": "Minister of Natural Resources",
+      "party": "LIB",
+      "assnatId": 199
+    },
+    {
+      "name": "David Hickey",
+      "role": "Ministre responsable de la Société d’habitation du Nouveau-Brunswick",
+      "roleEn": "Minister responsible for the New Brunswick Housing Corporation",
+      "party": "LIB",
+      "assnatId": 203
+    },
+    {
+      "name": "Claire Johnson",
+      "role": "Ministre de l’Éducation et du Développement de la petite enfance",
+      "roleEn": "Minister of Education and Early Childhood Development",
+      "party": "LIB",
+      "assnatId": 194
+    },
+    {
+      "name": "Aaron Kennedy",
+      "role": "Ministre des Gouvernements locaux · Ministre responsable de Services Nouveau-Brunswick",
+      "roleEn": "Minister of Local Government · Minister responsible for Service New Brunswick",
+      "party": "LIB",
+      "assnatId": 200
+    },
+    {
+      "name": "René Legacy",
+      "role": "Vice-premier ministre · Ministre des Finances et du Conseil du Trésor · Ministre de l’Énergie · Ministre responsable de la Loi sur le droit à l’information et la protection de la vie privée",
+      "roleEn": "Deputy Premier · Minister of Finance and Treasury Board · Minister of Energy · Minister responsible for the Right to Information and Protection of Privacy Act",
+      "party": "LIB",
+      "assnatId": 157
+    },
+    {
+      "name": "Gilles LePage",
+      "role": "Ministre de l'Environnement et du Changement climatique · Ministre responsable de la Société de développement régional",
+      "roleEn": "Minister of Environment and Climate Change · Minister responsible for the Regional Development Corporation",
+      "party": "LIB",
+      "assnatId": 37
+    },
+    {
+      "name": "Robert McKee",
+      "role": "Ministre de la Justice · Procureur général · Ministre responsable des Services de santé mentale et de traitement des dépendances",
+      "roleEn": "Minister of Justice · Attorney General · Minister responsible for Addictions and Mental Health Services",
+      "party": "LIB",
+      "assnatId": 30
+    },
+    {
+      "name": "Cindy Miles",
+      "role": "Ministre du Développement social · Ministre responsable de la Société de l’inclusion économique et sociale",
+      "roleEn": "Minister of Social Development · Minister responsible for the Economic and Social Inclusion Corporation",
+      "party": "LIB",
+      "assnatId": 207
+    },
+    {
+      "name": "Luke Randall",
+      "role": "Ministre responsable d’Opportunités NB · Ministre responsable du Développement économique et des Petites Entreprises · Ministre responsable d’Alcool NB et de Cannabis NB · Ministre responsable de la Loi sur la responsabilisation et la présentation de rapports en matière de réglementation",
+      "roleEn": "Minister responsible for Opportunities NB · Minister responsible for Economic Development and Small Business · Minister responsible for NB Liquor and Cannabis NB · Minister responsible for the Regulatory Accountability and Reporting Act",
+      "party": "LIB",
+      "assnatId": 206
+    },
+    {
+      "name": "Isabelle Thériault",
+      "role": "Ministre du Tourisme, du Patrimoine et de la Culture",
+      "roleEn": "Minister of Tourism, Heritage and Culture",
+      "party": "LIB",
+      "assnatId": 5
+    },
+    {
+      "name": "Alyson Townsend",
+      "role": "Ministre responsable du Travail",
+      "roleEn": "Minister responsible for Labour",
+      "party": "LIB",
+      "assnatId": 201
+    }
+  ]
+}

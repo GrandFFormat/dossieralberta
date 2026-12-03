@@ -1,0 +1,504 @@
+<!DOCTYPE html><html lang="en"><head>
+<!-- Consentement (Loi 25) : par défaut, Google Analytics n'a PAS le droit de déposer de témoins.
+     La bannière (commun/consentement.js) passe analytics_storage à « granted » après « Accepter ». -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+</script>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-6CZX26581K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6CZX26581K', { content_group: 'Assemblée' });
+</script>
+<script src="/commun/consentement.js" defer=""></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+/* La langue, avant d'afficher quoi que ce soit — EXACTEMENT la décision de langueDeDepart
+   (commun/dq.js) : « ?lang=en » dans l'adresse, sinon le choix gardé dans dvq:langue (commun à
+   tout le site) ; en revenant par Précédent ou Suivant, le choix gardé passe avant l'adresse.
+   En anglais, la page reste cachée le temps que dq.js la traduise : 1,5 s au plus, même s'il
+   échoue. lang="en" n'est posé qu'au moment de traduire (dq.js) : si la traduction n'arrive pas,
+   la page française ne s'annonce pas en anglais.
+   Tout est dans une fonction : une variable globale ici entrerait en collision avec les
+   déclarations de dq.js et le ferait planter en entier. */
+(function(){
+  try{
+    var valide = function(l){ return l === 'en' || l === 'fr'; };
+    var gardee = null;
+    try{ gardee = localStorage.getItem('dvq:langue'); }catch(e){}
+    var q = new URLSearchParams(location.search).get('lang');
+    var nav = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+    var parHistorique = !!nav && nav.type === 'back_forward';
+    var choix = (parHistorique && valide(gardee)) ? gardee : (valide(q) ? q : gardee);
+    if(choix !== 'en') return;
+    var racine = document.documentElement;
+    racine.classList.add('dq-en');
+    setTimeout(function(){ racine.classList.add('dq-pret'); }, 1500);
+  }catch(e){}
+})();
+</script>
+<title>New Brunswick’s Executive Council and MLAs — DossierNBrunswick</title>
+<meta name="description" content="Who sits on New Brunswick’s Executive Council: each minister and their portfolios, then the 49 MLAs of the Legislative Assembly, party by party.">
+<link rel="canonical" href="https://dossiernbrunswick.ca/en/ministres">
+<link rel="alternate" hreflang="fr-CA" href="https://dossiernbrunswick.ca/ministres">
+<link rel="alternate" hreflang="en-CA" href="https://dossiernbrunswick.ca/en/ministres">
+<link rel="alternate" hreflang="x-default" href="https://dossiernbrunswick.ca/ministres">
+
+
+
+<!-- Plus de <link rel="alternate"> vers /feed.xml : le flux RSS est réservé aux abonné·e·s depuis le
+     21 oct. 2026 (api/feed.js), chacun avec son adresse personnelle dans Mon dossier. -->
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0E4FC1">
+
+<!-- Open Graph (aperçu au partage : Facebook, LinkedIn, iMessage…) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DossierNBrunswick">
+<meta property="og:locale" content="en_CA">
+<meta property="og:locale:alternate" content="fr_CA">
+<meta property="og:title" content="New Brunswick’s Executive Council and MLAs — DossierNBrunswick">
+<meta property="og:description" content="Who sits on New Brunswick’s Executive Council: each minister and their portfolios, then the 49 MLAs of the Legislative Assembly, party by party.">
+<meta property="og:url" content="https://dossiernbrunswick.ca/en/ministres">
+<meta property="og:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DossierNBrunswick — veille citoyenne de l'Assemblée législative du Nouveau-Brunswick">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="New Brunswick’s Executive Council and MLAs — DossierNBrunswick">
+<meta name="twitter:description" content="Who sits on New Brunswick’s Executive Council: each minister and their portfolios, then the 49 MLAs of the Legislative Assembly, party by party.">
+<meta name="twitter:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+
+<link rel="icon" type="image/svg+xml" href="/commun/nb.svg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/commun/nb-48.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/commun/nb-512.png">
+<link rel="apple-touch-icon" href="/commun/nb-512.png">
+
+<!-- Données structurées (aide Google à comprendre le site) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://dossiernbrunswick.ca/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Ministers and MLAs",
+      "item": "https://dossiernbrunswick.ca/en/ministres"
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/commun/dq.css">
+<!-- Le design du Nouveau-Brunswick, posé par-dessus dq.css. Il apporte ses polices (Barlow,
+     servies par le site, commun/polices/) : plus rien n'est chargé chez Google Fonts. -->
+<link rel="stylesheet" href="/commun/nb.css">
+</head>
+<body data-page="ministres" data-donnees="ministers,deputesRaw,deputeEmails,presences,historiqueLeg,billsParrains,stats" class="lang-en">
+
+<!-- Ticker brutaliste : bande noire défilante — contenu rempli avec les VRAIES
+     données par renderTicker() (appelé une fois les datasets chargés). -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="ticker-text" id="tickerA">● DossierNBrunswick — site citoyen indépendant · vraies données publiques&nbsp;&nbsp;&nbsp;</span>
+    <span class="ticker-text" id="tickerB">● DossierNBrunswick — site citoyen indépendant · vraies données publiques&nbsp;&nbsp;&nbsp;</span>
+  </div>
+</div>
+
+<div id="dq-topbar">
+<header class="top">
+  <div class="brand">
+    <div class="brand-text" role="button" tabindex="0" aria-label="Retour à l'aperçu" onclick="goToTab('apercu')">
+      <!-- Volontairement un div, et non un titre de niveau 1 : le nom du site se
+           répète sur chaque page, alors que le titre de niveau 1 doit annoncer
+           le sujet de LA page. C'est le titre de une de la vue active qui joue
+           ce rôle, et le générateur de pages de section s'en assure.
+           (Pas de balise écrite en toutes lettres dans ce commentaire : elle
+           fausserait les outils qui comptent les titres à l'expression
+           régulière.) -->
+      <div class="brand-title">Dossier<span class="brand-blue">NBrunswick</span></div>
+      <p>Qui siège, qui légifère, qui vote quoi</p>
+    </div>
+    <!-- Feuille d'érable : passerelle vers le site fédéral DossierCanada.
+         Flippe jaune ↔ rouge toutes les 20 s (voir le script plus bas). -->
+    <a class="maple-flip" id="mapleFlip" role="button" tabindex="0" title="Aller au site fédéral — DossierCanada" aria-label="Aller au site fédéral — DossierCanada" onclick="goToFederal(event)">
+      <svg viewBox="-2015 -2000 4030 4030" aria-hidden="true"><path fill="currentColor" d="m-90 2030 45-863a95 95 0 0 0-111-98l-859 151 116-320a65 65 0 0 0-20-73l-941-762 212-99a65 65 0 0 0 34-79l-186-572 542 115a65 65 0 0 0 73-38l105-247 423 454a65 65 0 0 0 111-57l-204-1052 327 189a65 65 0 0 0 91-27l332-652 332 652a65 65 0 0 0 91 27l327-189-204 1052a65 65 0 0 0 111 57l423-454 105 247a65 65 0 0 0 73 38l542-115-186 572a65 65 0 0 0 34 79l212 99-941 762a65 65 0 0 0-20 73l116 320-859-151a95 95 0 0 0-111 98l45 863z"></path></svg>
+    </a>
+    <!-- LES VILLES, EN PASTILLE (Martin, 9 novembre 2026). Elle était devenue un onglet le
+         7 novembre. Deux raisons de la ramener ici : ce menu ne mène pas à une section du site
+         mais à d'AUTRES sites, et dans la barre il vivait à l'intérieur d'un conteneur qui défile
+         (nav.tabs, overflow-x:auto). Or overflow-x:auto force overflow-y:auto : le panneau qui
+         descend sous la barre était découpé, donc invisible, et son débordement faisait
+         apparaître une barre de défilement grise en travers des onglets. Hors de la barre, le
+         conflit n'existe pas. -->
+    <details class="villes-menu" id="villesMenu">
+      <summary class="city-flip nav-villes" title="Les volets municipaux" aria-label="Les volets municipaux">
+        <span data-i18n="nav.villes">Cities</span>
+      </summary>
+      <ul>
+        <!-- Les volets de ville (N.-B.) : Fredericton depuis le 19 nov. 2026. Barre oblique finale obligatoire. -->
+        <li><a href="/fredericton/?lang=en">Fredericton</a></li>
+        <li class="villes-rtv"><a id="lienRtv" href="/en/represente-ta-ville">+ <span data-i18n="nav.rtv">Represent your city</span></a></li>
+      </ul>
+    </details>
+    <!-- Les volets municipaux (DossierVille) : un bouton « Villes » qui ouvre la liste.
+         Vrais liens <a href> : le clavier, le clic du milieu et « ouvrir dans un
+         nouvel onglet » fonctionnent sans une ligne de code. La barre oblique finale
+         est OBLIGATOIRE — sans elle, les chemins relatifs du volet (assets/, data/)
+         se résolvent depuis la racine du site. Plus de rel="nofollow" depuis le
+         21 sept. 2026 : les volets sont ouverts aux moteurs de recherche. Le chemin dit /quebec/ : c'est la
+         liste, sous « Villes », qui dit qu'il s'agit de la ville. -->
+  </div>
+  <!-- Nav DANS la ligne du header (maquette : logo | menu | contrôles sur
+       UNE seule rangée). Sur mobile, le nav devient le panneau plein écran
+       du hamburger (position:fixed), peu importe où il vit dans le DOM. -->
+  <nav class="tabs">
+    <div class="close-menu" id="closeMenuBtn"><span data-i18n="nav.close">Close</span> ✕</div>
+    <!-- De vrais liens, pas des <button> : un moteur de recherche ne suit pas un bouton, et
+         /ministres, /projets-de-loi, /votes et /lexique n'avaient aucun lien qu'il puisse suivre. -->
+    <a href="/en/" data-view="apercu"><span class="n">01</span><span data-i18n="nav.apercu">Overview</span></a>
+    <a class="active" aria-current="page" href="/en/ministres" data-view="ministres"><span class="n">02</span><span data-i18n="nav.ministres">Ministers</span></a>
+    <a href="/en/projets-de-loi" data-view="projets"><span class="n">03</span><span data-i18n="nav.projets">Bills</span></a>
+    <!-- Votes a quitté la barre le 30 oct. 2026 : les votes vivent dans les cartes des projets de
+         loi, et /votes reste lié du pied de page et de la page des projets. -->
+    <!-- N.-B. : l'onglet Archives, comme chez DQ (Martin, 9 nov. 2026), même avant la première
+         législature terminée. Toujours pas de page Promesses : aucune promesse du N.-B. -->
+    <a href="/en/archives" data-view="archives"><span class="n">04</span><span data-i18n="nav.archives">Archives</span></a>
+    <a href="/en/lexique" data-view="lexique"><span class="n">05</span><span data-i18n="nav.lexique">Glossary</span></a>
+    <a href="/mon-dossier?lang=en" data-view="mondossier" class="nav-mondossier"><span class="n">★</span><span data-i18n="nav.mondossier">My file</span></a>
+    <!-- Le menu des villes a quitté la barre d'onglets le 9 novembre 2026 : il est redevenu la
+         pastille à côté du nom du site, comme chez DossierQuébec. Voir .brand plus haut. -->
+  </nav>
+  <div class="header-ctrls">
+    <a class="lien-reddit" href="https://www.reddit.com/r/DossierCanada/" target="_blank" rel="noopener" aria-label="r/DossierCanada (Reddit)" title="r/DossierCanada"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#FF4500"></circle><g fill="#fff"><ellipse cx="12" cy="14" rx="7" ry="4.8"></ellipse><circle cx="5.4" cy="11.6" r="1.7"></circle><circle cx="18.6" cy="11.6" r="1.7"></circle><circle cx="17" cy="5.6" r="1.4"></circle></g><path d="M12 9.5l1-4.2 3.6.8" fill="none" stroke="#fff"></path><circle cx="9.3" cy="13.3" r="1.2" fill="#FF4500"></circle><circle cx="14.7" cy="13.3" r="1.2" fill="#FF4500"></circle><path d="M9.2 16.2c1.6 1.1 4 1.1 5.6 0" fill="none" stroke="#FF4500" stroke-linecap="round"></path></svg></a>
+    <a class="lien-benevoles" href="/en/benevoles" aria-label="Bénévoles / Volunteers" title="Bénévoles / Volunteers"><img class="paix-clair" src="/commun/paix-plein.svg" alt="" width="21" height="22"><img class="paix-sombre" src="/commun/paix-contour.svg" alt="" width="21" height="22"></a>
+    <div class="font-size-ctrl" id="fontSizeCtrl">
+      <button id="fontMinus" aria-label="Réduire le texte">A−</button>
+      <span id="fontPct">100%</span>
+      <button id="fontPlus" aria-label="Agrandir le texte">A+</button>
+    </div>
+    <!-- Aucun contenu textuel : l'icône est dessinée en CSS. Le nom accessible
+         vient donc entièrement de aria-label, que le JS tient à jour. -->
+    <button class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Passer au thème sombre" title="Passer au thème sombre"></button>
+    <button class="lang-toggle" id="langToggle">Français</button>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+</div>
+
+<script>
+/* Bascule le bloc logo+menu en mode compact après un peu de défilement.
+   Hystérésis (80 vs 20) pour éviter le clignotement autour du seuil. */
+(function(){
+  var bar = document.getElementById('dq-topbar');
+  var compact = false;
+  function onScroll(){
+    var y = window.scrollY;
+    if(!compact && y > 80){ compact = true; bar.classList.add('compact'); }
+    else if(compact && y < 20){ compact = false; bar.classList.remove('compact'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+})();
+
+// Ouvre le site fédéral DossierCanada dans un nouvel onglet.
+function goToFederal(evt){
+  if(evt) evt.stopPropagation();
+  window.open('https://dossiercanada.ca/', '_blank', 'noopener');
+}
+// Feuille d'érable : flippe jaune ↔ rouge toutes les 20 secondes.
+(function(){
+  var leaf = document.getElementById('mapleFlip');
+  if(!leaf) return;
+  setInterval(function(){ leaf.classList.toggle('is-red'); }, 20000);
+})();
+
+// Menu « Villes » : compte les clics vers chaque volet municipal (événement
+// personnalisé Vercel Web Analytics — onglet « Events » du tableau de bord), et
+// referme le menu quand on clique ailleurs ou qu'on appuie sur Échap.
+(function(){
+  var menu = document.getElementById('villesMenu');
+  if(!menu) return;
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.va) window.va('event', { name: 'clic_icone_ville', data: { ville: a.getAttribute('href') } });
+    });
+  });
+  document.addEventListener('click', function(e){ if(menu.open && !menu.contains(e.target)) menu.open = false; });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && menu.open){ menu.open = false; menu.querySelector('summary').focus(); } });
+})();
+</script>
+
+<div class="app">
+
+  <!-- APERÇU -->
+  <section class="view active" id="view-ministres">
+    <nav class="fil-ariane" aria-label="Breadcrumb"><a href="/en/" data-i18n="fil.accueil">Home</a><span class="sep" aria-hidden="true">›</span><span aria-current="page" data-i18n="fil.ministres">Ministers and MLAs</span></nav>
+    <!-- Hero de vue (refonte brutaliste) -->
+    <div class="view-hero">
+      <h1 class="hero-h1 hero-h1-md">
+        <span class="hero-sujet" data-i18n="sujet.ministres">New Brunswick ministers and MLAs</span>
+        <span data-i18n="minhero.l1">Executive Council</span>
+        <span class="hero-outline" data-i18n="minhero.l2">&amp; the whole Assembly.</span>
+      </h1>
+      <p class="view-hero-sub" data-i18n="minhero.sub">The members of the Executive Council, then the MLAs from every party (<b>the MLAs are further down</b>) — <b>one search for both.</b></p>
+
+      <!-- Grande recherche façon maquette : loupe sur cellule jaune. Même rangée
+           que sur Projets de loi (.projets-controls = flex + retour à la ligne). -->
+      <div class="projets-controls">
+        <div class="brutal-search">
+          <span class="bs-icon" aria-hidden="true">🔍</span>
+          <input type="text" id="searchMinistres" data-i18n-placeholder="ph.searchMinistres" placeholder="Name, riding, party…">
+        </div>
+        <!-- Ce que la recherche a trouvé, juste sous la boîte (retourRecherche, commun/dq.js) : les
+             résultats s'affichent plus bas, hors de l'écran, et rien ne bougeait près de la boîte. -->
+        <div class="search-retour" id="searchRetour" aria-live="polite" hidden=""></div>
+        <!-- Tri par assiduité aux votes. La logique (toggleMinistresSort) existait
+             depuis le début, mais AUCUN bouton ne la déclenchait. -->
+        <button class="sort-toggle" id="ministresSortToggle" onclick="toggleMinistresSort()">Trier : ordre par défaut</button>
+      </div>
+    </div>
+
+    <!-- Composition : bande BLANCHE (maquette) — barre empilée bordée,
+         mêmes données réelles `seats`, rendu par renderHemicycle(). -->
+    <div class="band band-white bleed" id="band-composition">
+    <div class="section-head" id="sec-composition">
+      <div>
+        <h2 data-i18n="h.composition">Composition of the Assembly</h2>
+      </div>
+      <span class="head-note" data-i18n="apercu.composition.sub">Seats by party</span>
+    </div>
+    <div class="compo-wrap">
+      <div class="compo-bar" id="compoBar"></div>
+      <div class="compo-legend" id="hemicycleLegend"></div>
+    </div>
+    </div>
+
+    <!-- Légende de la présence aux votes (Martin, 22 sept. 2026 : « faudrait une légende de
+         pourcentage de présence au vote »). Elle vaut pour les cartes des ministres et pour la liste
+         du reste de l'Assemblée, en dessous. L'échelle et les chiffres (étendue, médiane) sont
+         calculés par dq.js (renderLegendePresence) à partir de `presences`. Aucune couleur de
+         jugement : le site ne donne pas de verdict. -->
+    <div class="legende-presence" id="legendePresence">
+      <div class="lp-tete">
+        <b class="lp-titre" data-i18n="lp.titre">How to read vote attendance</b>
+        <a class="lp-lien" href="/en/lexique" data-i18n="lp.lien">Full definition → Glossary</a>
+      </div>
+      <p class="lp-formule" data-i18n="lp.formule"><b>88%</b>: out of 100 recorded divisions held since their first vote of the legislature, the person voted in 88 — yea or nay, whichever way.</p>
+      <div class="lp-echelle" id="lpEchelle"></div>
+      <ul class="lp-notes">
+        <li data-i18n="lp.debut">The count starts at each person's first vote: someone elected mid-term is not counted absent from votes held before they arrived.</li>
+        <li data-i18n="lp.pres"><b>—</b>: the Speaker of the Assembly*. To stay neutral, the Speaker only votes to break a tie: a low rate would not mean an absence.</li>
+        <li data-i18n="lp.nd"><b>n/a</b>: no recorded vote for this person.</li>
+        <li data-i18n="lp.officiel">This is not an official measure: the Assembly does not publish attendance, and a missed vote does not tell why.</li>
+      </ul>
+      <p class="lp-asterisque" data-i18n="lp.aster">* The Assembly's President is not the same as the Premier: the President runs the debates and stays neutral, while the Premier heads the government and votes like the other members. <a href="/en/lexique#role-presidence">See the Assembly's presidency in the Glossary →</a></p>
+      <p class="lp-asterisque lp-asterisque-suite" data-i18n="lp.aster2">** Updated every week: the site rereads the recorded divisions written in the Assembly's Journals and recalculates each person's rate, then the median, the colours and the numbers above. A vote shows up here once its Journal is published.</p>
+    </div>
+
+    <div class="role-group-title" id="combinedTitle" style="display:none;"></div>
+
+    <div class="section-head min-group-head" id="ministresTitle">
+      <!-- La capsule « Votes ↑ ↓ » (Martin, 6 oct. 2026) : classe TOUT le monde, ministres et
+           député·e·s, par présence aux votes. ↑ : les plus présents d'abord ; ↓ : les moins présents
+           d'abord ; un second clic sur la flèche active revient à l'ordre habituel. Remplie par
+           updateMinistresSortLabel (commun/dq.js). -->
+      <div class="tri-vote-rang"><h2 data-i18n="h.ministres2">The ministers</h2><span class="tri-vote" id="triVoteMinistres"></span></div>
+      <span class="head-note"><span id="ministresCount"></span><span data-i18n="min.sub2b"> members of the Executive Council in office (legnb.ca)</span><br><span data-i18n="min.legende43">Attendance and bills sponsored: the current legislature only. “n/a” and 0 for anyone who has not yet voted or sponsored a bill in it.</span></span>
+    </div>
+    <div class="grid" id="ministresGrid"></div>
+    <div class="prerendu" data-prerendu="ministers">
+      <ul aria-label="Executive Council">
+        <li><b><a href="/en/ministres/susan-holt">Susan Holt</a></b> — Premier · President of the Executive Council · Minister responsible for Official Languages <span class="pr-meta">(LIB)</span></li>
+        <li><b><a href="/en/ministres/lyne-chantal-boudreau">Lyne Chantal Boudreau</a></b> — Minister of Seniors · Minister responsible for Women and Gender Equity <span class="pr-meta">(LIB)</span></li>
+        <li><b><a href="/en/ministres/chuck-chiasson">Chuck Chiasson</a></b> — Minister of Transportation and Infrastructure <span class="pr-meta">(LIB)</span></li>
+        <li><b><a href="/en/ministres/keith-chiasson">Keith Chiasson</a></b> — Minister of Indigenous Affairs <span class="pr-meta">(LIB)</span></li>
+        <li><b><a href="/en/ministres/jean-claude-d-amours">Jean-Claude D'Amours</a></b> — Minister of Post-Secondary Education, Training and Labour · Minister of Intergovernmental Affairs · Minister responsible for Immigration · Minister responsible for Military Affairs · Minister responsible for the Research and Productivity Council <span class="pr-meta">(LIB)</span></li>
+        <li><b><a href="/en/ministres/john-dornan">John Dornan</a></b> — Minister of Health <span class="pr-meta">(LIB)</span></li>
+        <li><b><a href="/en/ministres/pat-finnigan">Pat Finnigan</a></b> — Minister of Agriculture, Aquaculture and Fisheries <span class="pr-meta">(LIB)</span></li>
+        <li><b><a href="/en/ministres/robert-gauvin">Robert Gauvin</a></b> — Minister of Public Safety · Minister responsible for La Francophonie <span class="pr-meta">(LIB)</span></li>
+        <li><b><a href="/en/ministres/john-herron">John Herron</a></b> — Minister of Natural Resources <span class="pr-meta">(LIB)</span></li>
+        <li><b><a href="/en/ministres/david-hickey">David Hickey</a></b> — Minister responsible for the New Brunswick Housing Corporation <span class="pr-meta">(LIB)</span></li>
+        <li><b><a href="/en/ministres/claire-johnson">Claire Johnson</a></b> — Minister of Education and Early Childhood Development <span class="pr-meta">(LIB)</span></li>
+        <li><b><a href="/en/ministres/aaron-kennedy">Aaron Kennedy</a></b> — Minister of Local Government · Minister responsible for Service New Brunswick <span class="pr-meta">(LIB)</span></li>
+        <li><b><a href="/en/ministres/rene-legacy">René Legacy</a></b> — Deputy Premier · Minister of Finance and Treasury Board · Minister of Energy · Minister responsible for the Right to Information and Protection of Privacy Act <span class="pr-meta">(LIB)</span></li>
+        <li><b><a href="/en/ministres/gilles-lepage">Gilles LePage</a></b> — Minister of Environment and Climate Change · Minister responsible for the Regional Development Corporation <span class="pr-meta">(LIB)</span></li>
+        <li><b><a href="/en/ministres/robert-mckee">Robert McKee</a></b> — Minister of Justice · Attorney General · Minister responsible for Addictions and Mental Health Services <span class="pr-meta">(LIB)</span></li>
+        <li><b><a href="/en/ministres/cindy-miles">Cindy Miles</a></b> — Minister of Social Development · Minister responsible for the Economic and Social Inclusion Corporation <span class="pr-meta">(LIB)</span></li>
+        <li><b><a href="/en/ministres/luke-randall">Luke Randall</a></b> — Minister responsible for Opportunities NB · Minister responsible for Economic Development and Small Business · Minister responsible for NB Liquor and Cannabis NB · Minister responsible for the Regulatory Accountability and Reporting Act <span class="pr-meta">(LIB)</span></li>
+        <li><b><a href="/en/ministres/isabelle-theriault">Isabelle Thériault</a></b> — Minister of Tourism, Heritage and Culture <span class="pr-meta">(LIB)</span></li>
+        <li><b><a href="/en/ministres/alyson-townsend">Alyson Townsend</a></b> — Minister responsible for Labour <span class="pr-meta">(LIB)</span></li>
+      </ul>
+      <p class="pr-note">New Brunswick’s Executive Council has 19 members, including Susan Holt, Premier (as of December 3, 2026). Official source: <a href="https://www.legnb.ca/fr/parlementaires/conseil-executif" rel="noopener">legnb.ca</a>.</p>
+    </div>
+
+    <!-- N.-B. (Martin, 7 nov. 2026) : pas de bande « Finances publiques » : ses données sont celles de
+         l'Assemblée nationale du Québec. Les boutons « $ » des fiches sont retirés avec elle (finBouton). -->
+
+    <div class="section-head min-group-head" id="deputesTitle">
+      <div><h2 data-i18n="min.restTitle">The rest of the Assembly</h2></div>
+      <span class="head-note" data-i18n="min.restNote">Every party</span>
+    </div>
+    <div class="grid" id="deputesList"></div>
+    <div class="prerendu" data-prerendu="deputesRaw">
+      <ul aria-label="The rest of the Assembly">
+        <li>Richard Ames — Carleton-York <span class="pr-meta">(PC)</span></li>
+        <li>Guy Arseneault — Restigouche-Est <span class="pr-meta">(LIB)</span></li>
+        <li>Kris Austin — Fredericton-Grand Lake <span class="pr-meta">(PC)</span></li>
+        <li>Kathy Bockus — Sainte-Croix <span class="pr-meta">(PC)</span></li>
+        <li>Benoît Bourque — Beausoleil-Grand-Bouctouche-Kent <span class="pr-meta">(LIB)</span></li>
+        <li>Michelle Conroy — Miramichi-Est <span class="pr-meta">(PC)</span></li>
+        <li>David Coon — Fredericton-Lincoln <span class="pr-meta">(VERT)</span></li>
+        <li>Ryan Cullins — Fredericton-York <span class="pr-meta">(PC)</span></li>
+        <li>Alexandre Cédric Doucet — Moncton-Est <span class="pr-meta">(LIB)</span></li>
+        <li>Bill Hogan — Woodstock-Hartland <span class="pr-meta">(PC)</span></li>
+        <li>Margaret Johnson — Carleton-Victoria <span class="pr-meta">(PC)</span></li>
+        <li>Sam Johnston — Baie-de-Miramichi-Neguac <span class="pr-meta">(LIB)</span></li>
+        <li>Francine Landry — Madawaska-Les-Lacs-Edmundston <span class="pr-meta">(LIB)</span></li>
+        <li>Jacques LeBlanc — Shediac-Cap-Acadie <span class="pr-meta">(LIB)</span></li>
+        <li>Marco LeBlanc — Belle-Baie-Belledune <span class="pr-meta">(LIB)</span></li>
+        <li>Ian Lee — Fundy-The Isles-Saint John Lorneville <span class="pr-meta">(PC)</span></li>
+        <li>Eric Mallet — Shippagan-Les-Îles <span class="pr-meta">(LIB)</span></li>
+        <li>Megan Mitton — Tantramar <span class="pr-meta">(VERT)</span></li>
+        <li>Don Monahan — Arcadia-Butternut Valley-Maple Hills <span class="pr-meta">(PC)</span></li>
+        <li>Bill Oliver — Kings-Centre <span class="pr-meta">(PC)</span></li>
+        <li>Luc Robichaud — Hautes-Terres-Nepisiguit <span class="pr-meta">(LIB)</span></li>
+        <li>Kevin Russell — Miramichi-Ouest <span class="pr-meta">(PC)</span></li>
+        <li>Glen Savoie — Saint John-Est <span class="pr-meta">(PC)</span></li>
+        <li>Tammy Scott-Wallace — Sussex-Three Rivers <span class="pr-meta">(PC)</span></li>
+        <li>Tania Sodhi — Moncton-Nord-Ouest <span class="pr-meta">(LIB)</span></li>
+        <li>Natacha Vautour — Dieppe-Memramcook <span class="pr-meta">(LIB)</span></li>
+        <li>Rob Weir — Riverview <span class="pr-meta">(PC)</span></li>
+        <li>Kate Wilcott — Saint John-Ouest-Lancaster <span class="pr-meta">(LIB)</span></li>
+        <li>Mary Wilson — Oromocto-Sunbury <span class="pr-meta">(PC)</span></li>
+        <li>Sherry Wilson — Albert-Riverview <span class="pr-meta">(PC)</span></li>
+      </ul>
+      <p class="pr-note">The other 30 MLAs. Official source: <a href="https://www.legnb.ca/" rel="noopener">legnb.ca</a>.</p>
+    </div>
+    <div class="info-box" id="deputesInfoBox" data-i18n="trouve.info">These entries come directly from the official list of sitting MLAs at New Brunswick's Legislative Assembly. Some seats may change between updates (resignation, by-election) — this list is a snapshot taken at the last update, not an automatically updated feed.</div>
+  </section>
+
+  <!-- MINISTRES & DÉPUTÉS -->
+  
+
+  <!-- PROJETS DE LOI -->
+  
+
+  <!-- VOTES -->
+  
+
+  <!-- L'ABONNEMENT FACULTATIF (retiré le 27 sept. 2026, remis le 21 oct. 2026). Le texte du site et
+       le suivi restent gratuits ; l'abonnement vend des outils en plus, aucun municipal. Chaque outil
+       porte son état : « Disponible » seulement s'il est réellement livré. La zone #abEtat (s'abonner,
+       gérer, annuler) est remplie par renderAbonnement (commun/dq.js) depuis /api/abonnement. -->
+  <!-- N.-B. (Martin, 7 nov. 2026) : vue de l'abonnement retirée pour l'instant (à reprendre de DossierQuébec). -->
+
+  <!-- REPRÉSENTEZ VOTRE VILLE (Martin, 9 novembre 2026). Jusqu'ici la pastille « Villes »
+       envoyait vers le formulaire de DossierQuébec, avec une liste de villes québécoises :
+       quelqu'un de Bathurst n'y trouvait rien. DossierNBrunswick a maintenant la sienne, avec les
+       quinze villes de la province et l'état de chacune, relevé le 8 novembre 2026.
+       Les textes vivent en double (.fr-txt / .en-txt) : c'est une page à part, qui ne sert
+       qu'ici, et scripts/build-en.js en tire la version anglaise. Le formulaire poste sur
+       /api/represente, qui envoie le tout par courriel. -->
+  
+
+  <!-- ARCHIVES (N.-B., Martin, 9 nov. 2026) : copiée de DQ. Les législatures terminées, une carte
+       chacune (projets de loi, votes), dessinées par commun/dq.js (renderArchives) depuis
+       data/archives/index.json. La 61e y entrera seule à l'ouverture de la 62e ; d'ici là, la
+       page le dit. Pas de promesses ni d'anciens ministres, contrairement à DQ. -->
+  
+
+  <!-- LEXIQUE (fusion : personnes, lexique, apropos) -->
+  
+
+  <!-- PAGE CACHÉE — la BD « l'idée derrière le site ». Aucun onglet n'y mène :
+       accessible seulement par le « et moi » du bas de page (à côté de
+       « Construit avec Claude »). goToTab('bd') fonctionne sans bouton d'onglet. -->
+  <!-- /mon-dossier : l'espace de la personne connectée, côté ASSEMBLÉE seulement (Martin,
+       22 sept. 2026 : « mes dossiers provincial et les villes doivent être complètement séparés »).
+       Les villes y ont leur section (#villes) depuis le 30 sept. 2026 ; avant, /mes-dossiers. Tout le contenu
+       est rempli par commun/dq.js (renderMonDossier) : rien de personnel n'est dans le HTML. -->
+  <!-- LES RÈGLES (Martin, 5 oct. 2026 : « on pourrait quasiment faire une page de ça… à côté de
+       Facebook »). Les règles de sources du site, écrites une fois pour être montrées à quelqu'un :
+       tout ce que les encadrés de méthode disent page par page, réuni. Lien dans le pied de page. -->
+  
+
+  <!-- N.-B. (Martin, 23 nov. 2026) : la page des bénévoles, ouverte par l'icône V de l'en-tête. -->
+  
+
+  <!-- LA PAGE 404 (Martin, 6 oct. 2026 : « faut une page drôle 404 », puis : avec le jaune et tout
+       le kit du site, « morte dans l'œuf », et pas de blanc sur noir). Vercel sert 404.html, avec le
+       code 404, pour toute adresse qui n'existe pas ; avant, c'était le message brut de l'hébergeur,
+       en anglais. Fabriquée comme les autres pages (scripts/build-section-pages.js, vue
+       « introuvable »), donc avec l'en-tête, le menu et le pied du site.
+       « Morte dans l'œuf » est le libellé des projets de loi jamais rendus plus loin que la
+       présentation. Le faux vote est ÉTIQUETÉ comme une blague : ce site n'invente jamais de donnée. -->
+  
+
+  <!-- L'ABONNEMENT FACULTATIF (retiré le 27 sept. 2026, remis le 21 oct. 2026). Le texte du site et
+       le suivi restent gratuits ; l'abonnement vend des outils en plus, aucun municipal. Chaque outil
+       porte son état : « Disponible » seulement s'il est réellement livré. La zone #abEtat (s'abonner,
+       gérer, annuler) est remplie par renderAbonnement (commun/dq.js) depuis /api/abonnement. -->
+
+  
+
+  
+
+</div>
+
+<!-- Footer maquette : texte à gauche (avec « construit avec Claude » suivi du
+     lien caché « et moi » vers la BD), liens texte en majuscules à droite. -->
+<footer>
+  <nav class="footer-nav" aria-label="Plan du site">
+    <a href="/en/" data-i18n="nav.apercu">Overview</a>
+    <a href="/en/ministres" data-i18n="nav.ministres">Ministers</a>
+    <a href="/en/projets-de-loi" data-i18n="nav.projets">Bills</a>
+    <a href="/en/votes" data-i18n="nav.votes">Votes</a>
+    <a href="/en/archives" data-i18n="nav.archives">Archives</a>
+    <a href="/en/lexique" data-i18n="nav.lexique">Glossary</a>
+    <a href="/en/sources" data-i18n="fil.bd">Site updates</a>
+    <a href="/mon-dossier?lang=en" data-i18n="nav.mondossier">My file</a>
+    <span class="footer-nav-villes"><span data-i18n="footer.villes">Cities:</span>
+      <a class="lienRtv" href="/en/represente-ta-ville">+ <span data-i18n="nav.rtv">Represent your city</span></a>
+    </span>
+  </nav>
+  <div class="footer-inner">
+  <span class="footer-left-line"><span id="footerLeft">Unofficial site — public data from New Brunswick's Legislative Assembly ·</span> <span id="footerRight">A project by</span> <a class="footer-etmoi" id="footerDafr" href="https://www.dafrsolution.com/en" target="_blank" rel="noopener">DAFR Solution</a></span>
+  <span class="footer-right-group">
+    <a class="footer-gh" href="/en/regles" data-i18n="footer.regles">The rules</a>
+    <!-- N.-B. (Martin, 7 nov. 2026) : abonnement, café, flux RSS des abonné·e·s et crédit Flaticon retirés pour l'instant. -->
+    <a class="footer-gh" href="https://github.com/GrandFFormat/dossiernbrunswick" target="_blank" rel="noopener" data-i18n="footer.source">Source code</a>
+  </span>
+  </div>
+</footer>
+
+<button id="backToTop" class="dq-remonter" aria-label="Remonter en haut" title="Remonter en haut" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M12 19V5"></path><path d="M5 12l7-7 7 7"></path></svg>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/commun/apercu.js"></script>
+<script src="/commun/dq.js"></script>
+<!-- Vercel Web Analytics — sans cookie, sans donnée personnelle (donc pas de
+     bannière de consentement requise). Le script est servi automatiquement par
+     Vercel quand Web Analytics est activé dans le tableau de bord du projet. -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer="" src="/_vercel/insights/script.js"></script>
+
+
+</body></html>

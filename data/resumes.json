@@ -1,0 +1,3415 @@
+{
+ "luLe": "2026-12-03T08:22:21.732Z",
+ "modele": "claude-sonnet-5",
+ "versionConsigne": 1,
+ "legislature": 61,
+ "session": 3,
+ "avis": "Résumés écrits par un modèle de langage à partir du texte officiel de l'Assemblée. Ils ne sont pas officiels.",
+ "resumes": {
+  "14-fr": {
+   "numero": 14,
+   "langue": "fr",
+   "puces": [
+    "Le directeur de l'évaluation foncière obtient un accès élargi aux propriétés et aux renseignements financiers pour évaluer les biens",
+    "Les propriétaires qui refusent de fournir les renseignements demandés perdent le droit de contester leur évaluation",
+    "Les gouvernements locaux pourront imposer une nouvelle taxe sur les biens vacants, selon des règles à venir",
+    "Les revenus de cette taxe devront servir au développement du logement, économique ou à l'administration de la taxe",
+    "Les municipalités et districts ruraux pourront conclure des accords d'avantages communautaires avec des promoteurs",
+    "Un nouveau crédit d'impôt foncier pour résidence principale est créé à compter de 2027, remplaçant l'ancien à terme",
+    "Le crédit d'impôt actuel cesse de s'appliquer pour les années après 2026"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|1fa325e2e767b5c7",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:56:03.611Z"
+  },
+  "14-en": {
+   "numero": 14,
+   "langue": "en",
+   "puces": [
+    "Lets the Assessment Director access properties and demand owner records to set property values",
+    "Owners must submit requested assessment information within 45 days or lose review rights",
+    "Allows local governments to impose a new levy on vacant properties, with rules set by regulation",
+    "Lets local governments and rural districts enter community benefit agreements with project developers",
+    "Creates a new residential property tax credit (section 2.11) starting in 2027 for principal residences",
+    "Extends tax credit eligibility to 'eligible individuals' like children, parents or disabled adults living on the property",
+    "Removes Treasury Board approval requirement for certain Service New Brunswick fee matters"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|2419ca1b351334c2",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:56:06.841Z"
+  },
+  "13-fr": {
+   "numero": 13,
+   "langue": "fr",
+   "puces": [
+    "Précise les programmes d'études que chaque campus de l'Université de Moncton peut offrir",
+    "Le campus de Moncton peut offrir des programmes de baccalauréat, maîtrise et doctorat",
+    "Le campus d'Edmundston peut offrir des baccalauréats et des maîtrises en foresterie",
+    "Le campus de Shippagan peut offrir des baccalauréats, dont en gestion des zones côtières",
+    "Tous ces programmes doivent être approuvés par le Sénat académique et le Conseil des gouverneurs",
+    "Modifie une règle sur la composition d'un comité prévu par la loi"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|e8c6b0e23d679500",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:56:09.308Z"
+  },
+  "13-en": {
+   "numero": 13,
+   "langue": "en",
+   "puces": [
+    "Updates which degree programs each Université de Moncton campus may offer",
+    "Moncton campus can offer undergraduate and graduate programs up to doctoral degree",
+    "Edmundston campus can offer undergraduate programs and graduate programs in forestry",
+    "Shippagan campus can offer undergraduate programs including coastal zone and information management",
+    "All campus programs require approval of the Academic Senate and Board of Governors",
+    "Removes requirement that certain members be chosen 'from their members' under section 6(7.1)"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|778d9a79bd7ecf36",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:56:11.578Z"
+  },
+  "12-fr": {
+   "numero": 12,
+   "langue": "fr",
+   "puces": [
+    "Crée une nouvelle loi pour protéger les consommateurs de moins de 16 ans sur les plateformes numériques comme Instagram, TikTok, Snapchat et Roblox",
+    "Interdit aux fournisseurs les pratiques déloyales envers les jeunes : tromperie, pression indue, fausses urgences, conception qui empêche de se désabonner",
+    "Permet au jeune consommateur d'annuler une convention et de se faire rembourser dans les 15 jours si une pratique déloyale est en cause",
+    "Crée un directeur des marchés numériques et des agents de conformité pouvant inspecter les livres et documents des fournisseurs",
+    "Prévoit des pénalités administratives pouvant atteindre 10 000 $ pour un particulier et 25 000 $ pour une entreprise",
+    "Le Tribunal peut imposer des pénalités administratives allant jusqu'à 1 000 000 $ si l'intérêt public l'exige",
+    "Les infractions les plus graves peuvent entraîner une amende maximale de 5 000 000 $ ou jusqu'à 5 ans moins un jour de prison"
+   ],
+   "sansContenu": false,
+   "tronque": true,
+   "signature": "claude-sonnet-5|v1|e32bd0a8f12df30c",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:56:30.881Z"
+  },
+  "12-en": {
+   "numero": 12,
+   "langue": "en",
+   "puces": [
+    "Creates rules to protect consumers under 16 in their dealings with digital platforms, apps, games and online services",
+    "Bans unfair practices like misleading ads, pressure tactics, fake urgency, addictive design features aimed at young consumers",
+    "Lets young consumers cancel agreements and get refunds within 15 days if a provider used an unfair practice",
+    "Creates a Director of Digital Markets for Young Consumers with powers to investigate, inspect and order compliance reviews",
+    "Allows administrative penalties up to $10,000 for individuals and $25,000 for companies, or up to $1,000,000 via Tribunal order",
+    "Sets offences with fines up to $5,000,000 or five years imprisonment for false statements or breaking orders",
+    "Lets courts order compensation, cancellation of agreements, and public advertising of judgments against providers"
+   ],
+   "sansContenu": false,
+   "tronque": true,
+   "signature": "claude-sonnet-5|v1|93c943fa9b48f82a",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:56:34.704Z"
+  },
+  "11-en": {
+   "numero": 11,
+   "langue": "en",
+   "puces": [
+    "Requires anyone providing bed-based addiction treatment services to hold a licence issued by the Minister of Health",
+    "Applicants must pass background checks including criminal record and vulnerable sector checks",
+    "Licences last up to four years, list authorized services and locations, and must be posted publicly",
+    "Minister can refuse, amend, suspend or revoke a licence for non-compliance or safety concerns",
+    "Inspectors can enter facilities, inspect records and interview staff or clients to check compliance",
+    "Licence holders must notify the Minister of situations endangering client health or safety",
+    "Violations can lead to fines under offence categories set out in the schedule"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|000aa3cabfbf6e23",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:56:41.676Z"
+  },
+  "10-fr": {
+   "numero": 10,
+   "langue": "fr",
+   "puces": [
+    "Ajoute une définition du « parcours d'immersion en français » dans la Loi sur l'éducation",
+    "Ce parcours offre un enseignement principalement en français comme langue seconde dans les écoles anglophones",
+    "Le directeur général peut mettre en place ce parcours selon les politiques provinciales établies par le ministre",
+    "Les élèves peuvent normalement commencer ce parcours en 1re année ou en 6e année",
+    "Un parent peut demander au directeur général de permettre à son enfant de commencer à un autre niveau scolaire"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|91a779f38b866fa5",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:56:44.043Z"
+  },
+  "10-en": {
+   "numero": 10,
+   "langue": "en",
+   "puces": [
+    "Adds a definition for \"French immersion pathway\" to the Education Act",
+    "Defines it as a program in English-language schools taught mainly in French for second language learning",
+    "Allows superintendents to implement a French immersion pathway in a school, following Minister's policies",
+    "Pupils may normally start the French immersion pathway in grade 1 or grade 6",
+    "Superintendent may allow a pupil to start at a different grade if a parent requests it"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|7c79b094aee5bb09",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:56:46.021Z"
+  },
+  "9-fr": {
+   "numero": 9,
+   "langue": "fr",
+   "puces": [
+    "Crée un compte spécial pour suivre les coûts liés à un possible nouveau projet nucléaire à la centrale de Point Lepreau",
+    "Ce compte couvrira des coûts comme l'étude du site, les exigences environnementales, la consultation des Premières Nations et des collectivités",
+    "Énergie NB devra tenir des registres détaillés et séparés pour ces coûts de pré-développement",
+    "À partir du 1er avril 2030, ces coûts pourront être inclus dans les tarifs d'électricité facturés aux clients",
+    "Le gouvernement pourra fixer par règlement un montant maximal de coûts inscriptibles au compte chaque année",
+    "La loi entre en vigueur le 1er avril 2027"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|823d6254704bccf6",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:56:49.129Z"
+  },
+  "9-en": {
+   "numero": 9,
+   "langue": "en",
+   "puces": [
+    "Lets NB Power create a special account to track early planning costs for a new nuclear program at Point Lepreau",
+    "Covers site evaluation, regulatory assessments, First Nations and community engagement, and technical planning costs",
+    "These pre-development costs cannot be recovered through customer rates until April 1, 2030",
+    "Starting April 1, 2030, the account balance becomes part of NB Power's revenue requirements and can be charged in rates",
+    "Costs must be reported separately from other revenue requirements when requesting rate changes",
+    "Government can set regulations on accounting methods, cost calculations, oversight, and yearly maximum amounts for the account",
+    "The Act takes effect April 1, 2027"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|eb3b5c317e41d992",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:56:51.917Z"
+  },
+  "8-fr": {
+   "numero": 8,
+   "langue": "fr",
+   "puces": [
+    "Permet à la Société des jeux de conclure une entente pour désigner un organisme chargé d'exploiter des loteries de casino en ligne",
+    "Crée de nouvelles catégories : loterie de casino en direct et loterie de casino en ligne",
+    "Permet que des loteries de la Société soient exploitées par un autre organisme du gouvernement provincial",
+    "Supprime l'obligation de payer un droit de demande de licence si cette licence est déjà assujettie à un autre droit",
+    "Donne au gouvernement le pouvoir de fixer par règlement la méthode de calcul, le montant maximal et les modalités de paiement des droits de licence",
+    "Plusieurs modifications sont de nature linguistique, pour uniformiser le texte français de la loi"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|16622a2c5154ab94",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:56:55.600Z"
+  },
+  "8-en": {
+   "numero": 8,
+   "langue": "en",
+   "puces": [
+    "Allows the Corporation to designate a body corporate to operate online casino lottery schemes in the province",
+    "Defines new terms for online casino lottery schemes and live casino lottery schemes with live hosts",
+    "Updates licensing rules so lottery schemes can be operated, not just conducted and managed, by agencies",
+    "Allows regulations to set licence fees, including how fees are calculated and maximum amounts",
+    "States an application fee is not required if a licence fee applies instead",
+    "Makes minor French-language wording corrections throughout the Act"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|fa63afaa8bd19f64",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:56:58.056Z"
+  },
+  "7-fr": {
+   "numero": 7,
+   "langue": "fr",
+   "puces": [
+    "Crée de nouvelles licences de catégorie A et B exigées pour vendre ou livrer du fil de cuivre à un brocanteur",
+    "Interdit aux brocanteurs d'acheter du fil de cuivre sans isolant d'origine ou endommagé, sauf approbation du ministre",
+    "Oblige le brocanteur à garder le paiement et le cuivre acheté pendant 48 heures avant de le revendre ou le transformer",
+    "Exige une pièce d'identité avec photo et une fiche détaillée pour chaque achat ou vente d'objets de récupération",
+    "Impose l'installation d'un système de vidéosurveillance continu dans les dépôts, avec conservation des images pendant 30 jours",
+    "Oblige le brocanteur à signaler immédiatement à la police tout objet soupçonné d'être volé",
+    "Permet au ministre de suspendre une licence sans audience si une opération est liée à une atteinte à des infrastructures essentielles"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|922c6de5c744039f",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:57:02.000Z"
+  },
+  "7-en": {
+   "numero": 7,
+   "langue": "en",
+   "puces": [
+    "Requires salvage dealers to photocopy ID and keep detailed records of every purchase, sale or delivery",
+    "Creates new Class A and Class B licences controlling who can sell or deliver stranded copper wire",
+    "Bans buying copper wire that is not in original state or has damaged insulation, unless Minister approves",
+    "Requires salvage dealers to hold payment and not resell purchased copper for 48 hours after a transaction",
+    "Requires salvage yards to post signs warning suspicious transactions will be reported to police",
+    "Requires salvage yards to install video recording systems and keep recordings for at least 30 days",
+    "Allows the Minister to suspend or revoke salvage dealer or copper wire licences on public interest grounds"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|2732b0c319e1dcd3",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:57:05.250Z"
+  },
+  "6-fr": {
+   "numero": 6,
+   "langue": "fr",
+   "puces": [
+    "Les employeurs qui embauchent des travailleurs étrangers ou utilisent un recruteur devront s'inscrire auprès du Directeur, avec des exigences d'admissibilité possibles.",
+    "À partir du 1er avril 2028, toute personne qui recrute des travailleurs étrangers devra détenir une licence de recruteur, valide trois ans au maximum.",
+    "Un registre public listera les employeurs inscrits et les recruteurs licenciés, avec mention des suspensions ou révocations.",
+    "Il devient interdit d'exiger qu'un travailleur étranger paie un consultant en immigration ou un recruteur, ou de lui facturer des frais de recrutement.",
+    "Il est interdit de mentir sur l'emploi offert, de confisquer les documents du travailleur (passeport, permis de travail) ou de le menacer de déportation sans motif.",
+    "Les employeurs et recruteurs doivent conserver les documents liés au recrutement pendant au moins trois ans et les remettre au Directeur sur demande.",
+    "Le montant maximal des amendes administratives n'est plus plafonné à 900$ mais sera fixé par règlement."
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|ef3c2c443597afca",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:57:10.076Z"
+  },
+  "6-en": {
+   "numero": 6,
+   "langue": "en",
+   "puces": [
+    "Requires employers recruiting foreign workers or using recruiters to register with the Director under new eligibility rules",
+    "Starting April 1, 2028, foreign worker recruiters must hold a licence to operate in New Brunswick",
+    "Creates a public register listing registered employers and licensed recruiters, including suspensions or revocations",
+    "Bans employers and recruiters from charging foreign workers recruitment fees or recovering unauthorized recruitment costs",
+    "Prohibits recruiters and employers from misrepresenting jobs, withholding documents like passports, or threatening deportation",
+    "Requires employers and licence holders to keep recruitment-related records for at least three years",
+    "Allows unpaid administrative penalty orders to be filed and enforced as court judgments"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|b73d7315d0c314fd",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:57:13.072Z"
+  },
+  "5-fr": {
+   "numero": 5,
+   "langue": "fr",
+   "puces": [
+    "Encadre les ententes de confidentialité (clauses de non-divulgation) liées à des conduites transgressives comme la violence sexuelle, le harcèlement ou la discrimination",
+    "Oblige la rédaction en langage clair, une durée précisée et l'annexion d'une copie de la loi à l'accord",
+    "Accorde un délai de réflexion de 30 jours (prolongeable de 15 jours) avant de signer, sauf si la personne obtient des conseils juridiques indépendants",
+    "Interdit les pénalités, remboursements forcés ou frais imposés en cas de bris de la clause de non-divulgation",
+    "Permet à la personne ayant subi la conduite de divulguer des renseignements à un avocat, un thérapeute, un proche ou un employeur dans certaines conditions",
+    "Interdit à la personne légalement responsable de conclure une telle entente si une enquête a confirmé que l'allégation était fondée",
+    "S'applique à la Couronne provinciale et ne touche pas les accords conclus avant l'entrée en vigueur de la loi, sauf exceptions précisées"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|5075796c3e7636f9",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:57:17.723Z"
+  },
+  "5-en": {
+   "numero": 5,
+   "langue": "en",
+   "puces": [
+    "Makes confidentiality clauses void unless they meet strict rules set out in this Act",
+    "Limits non-disclosure clauses to wrongful conduct that occurred before the agreement was signed",
+    "Requires agreements to be in plain language and state when the clause ends",
+    "Gives people 30 days, sometimes 15 more, to review and get legal advice before signing",
+    "Bans penalty payments, forced repayments or automatic injunctions for breaching a non-disclosure clause",
+    "Allows disclosure in specific cases like getting legal, medical or counselling help",
+    "Bars new non-disclosure deals once an investigation has already confirmed the wrongful conduct"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|802548d4beb99b3b",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:57:21.038Z"
+  },
+  "4-fr": {
+   "numero": 4,
+   "langue": "fr",
+   "puces": [
+    "Le pouvoir de nommer certains juges à la Cour provinciale passe du lieutenant-gouverneur en conseil au juge en chef",
+    "Une disposition de la Loi sur la Cour provinciale concernant un autre mécanisme de nomination est abrogée",
+    "Les juges déjà nommés sous l'ancienne règle restent valablement nommés, même pour leurs dossiers en cours"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|530eb590f93233a7",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:57:23.177Z"
+  },
+  "4-en": {
+   "numero": 4,
+   "langue": "en",
+   "puces": [
+    "Gives the chief judge, not the Lieutenant-Governor in Council, power to appoint certain judges under section 4.5(1)",
+    "Removes the requirement for Lieutenant-Governor in Council approval based on circumstances, leaving it to the chief judge's discretion",
+    "Repeals subsection 7.1(3) of the Provincial Court Act",
+    "Judges previously appointed by the Lieutenant-Governor in Council are deemed appointed by the chief judge for ongoing cases"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|8bd27e07d9dbacbb",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:57:25.234Z"
+  },
+  "3-fr": {
+   "numero": 3,
+   "langue": "fr",
+   "puces": [
+    "Le Bureau du défenseur des enfants, des jeunes et des aînés devient le Bureau du défenseur des enfants, des jeunes, des aînés et de la santé mentale",
+    "Le mandat du défenseur s'étend désormais aux personnes vivant avec des difficultés de santé mentale, peu importe leur âge",
+    "Une nouvelle catégorie de « jeune adulte » (19 à moins de 26 ans) est créée pour soutenir la transition vers la vie autonome",
+    "Le défenseur ne peut pas intervenir dans certaines procédures judiciaires ou devant certains tribunaux concernant la santé mentale",
+    "Des règles de consentement sont ajoutées avant que le nom d'une personne apparaisse dans un rapport du défenseur",
+    "Plusieurs lois et règlements (santé mentale, bien-être des enfants, coroners, mesures d'urgence, ombud, accès à l'information) sont mis à jour pour refléter le nouveau nom",
+    "La loi entre en vigueur le 1er janvier 2027"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|e43ece8615afb2d6",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:57:29.084Z"
+  },
+  "3-en": {
+   "numero": 3,
+   "langue": "en",
+   "puces": [
+    "Renames the Child, Youth and Senior Advocate as the Child, Youth, Senior and Mental Health Advocate",
+    "Extends the Advocate's role to cover persons living with mental health challenges",
+    "Creates a new 'young adult' category, aged 19 to under 26, eligible for transition support services",
+    "Lets the Advocate receive complaints, mediate, investigate and make recommendations for these groups",
+    "Bars the Advocate from acting in certain ongoing mental health tribunal, court or estate proceedings",
+    "Requires consent before the Advocate can disclose names or identifying details in reports",
+    "Updates related laws and French terminology, with the Act taking effect January 1, 2027"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|34f50241caa624e6",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:57:31.951Z"
+  },
+  "2-fr": {
+   "numero": 2,
+   "langue": "fr",
+   "puces": [
+    "Permet désormais à la Couronne du chef du Canada, en plus de la province, de poursuivre les fabricants, grossistes ou conseillers pour récupérer les coûts de soins de santé liés aux opioïdes",
+    "La Couronne fédérale pourra intenter son propre recours, en son nom propre, sans passer par subrogation",
+    "Le recouvrement pourra viser des assurés en particulier ou une population entière ayant subi un préjudice lié aux opioïdes",
+    "Pour un recouvrement global, il ne sera pas nécessaire d'identifier chaque assuré ni de prouver le coût exact des soins reçus par chacun",
+    "Les dossiers médicaux individuels restent protégés, sauf ordonnance du tribunal exigeant un échantillon statistique anonymisé",
+    "Les actions intentées par la Couronne fédérale ne seront pas prescrites si elles sont introduites avant l'entrée en vigueur ou dans les quinze ans suivants",
+    "Ajuste plusieurs définitions et renvois techniques de la loi pour inclure les actions fédérales en plus des actions provinciales"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|2f3c5e0ce94576b2",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:57:36.434Z"
+  },
+  "2-en": {
+   "numero": 2,
+   "langue": "en",
+   "puces": [
+    "Gives the Crown in right of Canada a new direct legal action to recover opioid-related health care costs",
+    "Allows Canada to sue manufacturers, wholesalers or consultants without relying on a subrogated claim",
+    "Lets Canada recover costs for individual patients or for a whole population on an aggregate basis",
+    "Protects individual patient records from disclosure, except limited statistical samples ordered by a court",
+    "Extends limitation periods so Canada's claims are not barred for 15 years after the section takes effect",
+    "Updates definitions of 'health care benefits' and 'cost of health care benefits' to cover federal expenditures",
+    "Makes related wording changes throughout the Act to include actions brought by Canada"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|426896ced180b925",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:57:39.485Z"
+  },
+  "1-fr": {
+   "numero": 1,
+   "langue": "fr",
+   "puces": [],
+   "sansContenu": true,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|e22a7e3a7a4afadc",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:57:40.460Z"
+  },
+  "1-en": {
+   "numero": 1,
+   "langue": "en",
+   "puces": [],
+   "sansContenu": true,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|08f12a8859cd2d25",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:57:41.577Z"
+  },
+  "11-fr": {
+   "numero": 11,
+   "langue": "fr",
+   "puces": [
+    "Crée un régime de permis obligatoire pour quiconque offre des services de traitement des dépendances avec hébergement au Nouveau-Brunswick",
+    "Exige des vérifications d'antécédents judiciaires pour les demandeurs de permis et le personnel ayant des contacts avec les clients",
+    "Le ministre de la Santé peut refuser, suspendre, modifier ou annuler un permis en cas de non-conformité ou de risque pour la santé et la sécurité des clients",
+    "Les permis doivent être affichés publiquement et le ministre peut publier des renseignements sur les titulaires, incluant inspections et infractions",
+    "Des inspecteurs peuvent entrer dans les établissements, exiger des documents et enquêter sur le respect de la loi",
+    "Exige un plan de transition des clients avant toute fermeture volontaire d'un établissement ou remise d'un permis",
+    "Prévoit des amendes pour les infractions à la loi, notamment fournir des services sans permis ou fournir de faux renseignements"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|5be9e4f48b9439ed",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-07T12:58:53.151Z"
+  },
+  "61-3-1-fr": {
+   "numero": "61-3-1",
+   "langue": "fr",
+   "puces": [],
+   "sansContenu": true,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|e22a7e3a7a4afadc",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:44:06.929Z"
+  },
+  "61-3-1-en": {
+   "numero": "61-3-1",
+   "langue": "en",
+   "puces": [],
+   "sansContenu": true,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|08f12a8859cd2d25",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:44:07.688Z"
+  },
+  "61-2-51-fr": {
+   "numero": "61-2-51",
+   "langue": "fr",
+   "puces": [
+    "Proroge L'Association des agents immobiliers du Nouveau-Brunswick comme personne morale chargée de réglementer la profession",
+    "Seuls les membres en règle, titulaires d'un permis, peuvent effectuer des opérations immobilières",
+    "Crée un Conseil d'au moins sept membres, incluant au moins trois représentants du public, pour gérer l'Association",
+    "Met en place des comités de plaintes, de discipline, d'examen et de vérification pour traiter les fautes professionnelles",
+    "Le Comité de discipline peut imposer des sanctions: radiation, suspension jusqu'à 24 mois, amendes jusqu'à 25 000 $ par faute et 100 000 $ au total",
+    "Prévoit un processus d'enquête, de plainte, d'audience et d'appel à la Cour du Banc du Roi en cas de faute professionnelle",
+    "Permet la création de chambres immobilières locales avec leurs propres pouvoirs et règlements"
+   ],
+   "sansContenu": false,
+   "tronque": true,
+   "signature": "claude-sonnet-5|v1|5c052087dbed4aa5",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:44:11.399Z"
+  },
+  "61-2-51-en": {
+   "numero": "61-2-51",
+   "langue": "en",
+   "puces": [
+    "Continues the New Brunswick Real Estate Association as a body corporate regulating real estate trading in the province",
+    "Creates a Council with at least seven members, including at least three public representatives, to govern the Association",
+    "Sets up committees for professional standards, examinations, finance, complaints and discipline, each handling specific functions",
+    "Allows the Discipline Committee to fine registrants up to $25,000 per finding and $100,000 in total, or suspend or revoke registration",
+    "Lets the Complaints Committee impose minor sanctions up to $1,000 for minor infractions",
+    "Permits registrants to appeal Discipline Committee orders to the Court of King's Bench within 30 days",
+    "Establishes real estate boards as local bodies that can set their own by-laws and arbitrate commission disputes"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|720410aac69263ae",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:44:14.512Z"
+  },
+  "61-2-50-fr": {
+   "numero": "61-2-50",
+   "langue": "fr",
+   "puces": [
+    "Permet aux textes législatifs des Premières Nations d'être traités comme des lois provinciales pour les poursuites d'infractions",
+    "Autorise les agents nommés par une Première Nation à faire respecter ses propres textes législatifs",
+    "Les amendes perçues pour une infraction à un texte législatif d'une Première Nation sont versées à celle-ci",
+    "Le montant supplémentaire prévu par la Loi sur les services aux victimes ne s'applique pas aux amendes des textes législatifs des Premières Nations",
+    "Une Première Nation peut désigner la personne responsable de certaines décisions liées aux poursuites",
+    "Les formulaires et règlements provinciaux sont mis à jour pour inclure les textes législatifs des Premières Nations",
+    "La loi entre en vigueur à une date fixée plus tard par proclamation"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|4539a8fab005a7ef",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:44:17.873Z"
+  },
+  "61-2-50-en": {
+   "numero": "61-2-50",
+   "langue": "en",
+   "puces": [
+    "Allows First Nation laws to be enforced and prosecuted using New Brunswick's provincial offences process",
+    "Defines First Nation enforcement officers as peace officers able to lay charges under First Nation laws",
+    "Fines collected for breaking a First Nation law go to the First Nation that made the law",
+    "Fixed penalties and forfeited deposits for First Nation law offences are kept by that First Nation",
+    "Court surcharges under the Victims Services Act do not apply to fines for First Nation law offences",
+    "Updates several Acts, including Corrections and Young Persons laws, to recognize First Nation law offences",
+    "Changes take effect on a date or dates set later by proclamation"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|e30fa9800b1b21d4",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:44:20.901Z"
+  },
+  "61-2-49-fr": {
+   "numero": "61-2-49",
+   "langue": "fr",
+   "puces": [
+    "Les avis d'évaluation foncière pourront désormais être envoyés en version électronique.",
+    "Le délai pour contester une évaluation foncière passe de 21 à 30 jours.",
+    "Une nouvelle subvention mensuelle sera versée aux gouvernements locaux où se trouvent de grandes installations industrielles.",
+    "Un « stabilisateur des taux » encadrera désormais la croissance des recettes et des taux d'imposition foncière des municipalités, avec justification obligatoire en cas de dépassement.",
+    "À partir de 2027, le taux d'imposition foncier provincial sera ajusté automatiquement selon la croissance de l'assiette fiscale et l'inflation.",
+    "Pour 2027, les écarts entre certains taux d'imposition (ex. résidentiel vs autres catégories) seront encadrés par un plafond maximal du double.",
+    "Le programme de dégrèvement d'impôt pour résidences fixe de nouveaux montants d'allocation (jusqu'à 400 $) selon le revenu, indexés annuellement à l'inflation à partir de 2028."
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|631b804e6be7b4d1",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:44:25.378Z"
+  },
+  "61-2-49-en": {
+   "numero": "61-2-49",
+   "langue": "en",
+   "puces": [
+    "Allows real property assessment notices to be sent electronically instead of only by mail",
+    "Extends appeal deadlines from 21 to 30 days and ties appeal timing to a 90-day review period",
+    "Creates monthly grants from the Minister to local governments hosting heavy industrial properties",
+    "Introduces a local government rate stabilizer formula limiting tax rate and revenue growth increases",
+    "Sets a provincial property tax rate formula starting 2027 based on tax base growth and inflation",
+    "Caps certain non-owner-occupied property tax rates at no more than 2.0 times the owner-occupied rate",
+    "Updates residential property tax relief allowance amounts and income thresholds for 2027, adjusted yearly by inflation"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|97992c5c517c10a4",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:44:28.126Z"
+  },
+  "61-2-47-fr": {
+   "numero": "61-2-47",
+   "langue": "fr",
+   "puces": [
+    "Crée un « défenseur des consommateurs du secteur énergétique » qui remplace l'ancien poste d'intervenant public",
+    "Donne à la Commission de l'énergie et des services publics le pouvoir d'ordonner des remboursements aux consommateurs",
+    "Permet à la Commission de surveiller les politiques d'Énergie NB envers ses clients et d'exiger des changements",
+    "Oblige Énergie NB à faire approuver par la Commission toute nouvelle politique client après le 1er avril 2027",
+    "Précise que le défenseur est automatiquement partie aux dossiers de la Commission touchant les consommateurs",
+    "Permet à la Commission d'ordonner des remboursements en cas de prix trop élevés pour les produits pétroliers"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|ba8ddfa4b968ac40",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:44:31.171Z"
+  },
+  "61-2-47-en": {
+   "numero": "61-2-47",
+   "langue": "en",
+   "puces": [
+    "Replaces the Public Intervener role with a new Energy Sector Consumer Advocate across energy laws",
+    "Makes the Consumer Advocate automatically a party in Energy and Utilities Board proceedings on relevant matters",
+    "Gives the Board power to order anyone to pay another person an amount it determines",
+    "Lets the Board supervise NB Power's consumer-related policies and handle customer complaints",
+    "Deems NB Power consumer policies filed before April 1, 2027 to be approved by the Board",
+    "Requires Board approval for new or changed NB Power consumer policies after April 1, 2027",
+    "Allows the Board to order refunds to consumers overcharged for petroleum products"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|01e0e5f4b3cde02a",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:44:34.461Z"
+  },
+  "61-2-46-fr": {
+   "numero": "61-2-46",
+   "langue": "fr",
+   "puces": [
+    "Crée un Bureau du défenseur des consommateurs du secteur énergétique pour défendre les consommateurs d'électricité, de gaz et de produits pétroliers",
+    "Le défenseur, un avocat nommé par le gouvernement, peut représenter les consommateurs devant la Commission de l'énergie et des services publics",
+    "Le défenseur peut recevoir des plaintes, tenter de les régler et les renvoyer à la Commission si non résolues",
+    "Le mandat du défenseur dure jusqu'à cinq ans, renouvelable, pour un maximum de dix ans au total",
+    "Le siège du Bureau est établi à Saint John",
+    "Les coûts du Bureau sont financés par des cotisations imposées aux entreprises réglementées via la Commission",
+    "Remplace et abroge la Loi sur l'intervenant public dans le secteur énergétique de 2013"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|257d2b4af4facaf2",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:44:46.953Z"
+  },
+  "61-2-46-en": {
+   "numero": "61-2-46",
+   "langue": "en",
+   "puces": [
+    "Creates an Office of the Energy Sector Consumer Advocate to replace the Public Intervener for the Energy Sector",
+    "Advocate represents residential and small business consumers in Energy and Utilities Board proceedings on electricity, gas and petroleum prices",
+    "Advocate appointed by Lieutenant-Governor in Council for up to five-year terms, maximum ten years total, through a nominating committee process",
+    "Advocate receives and reviews consumer complaints, tries to resolve them, and can refer unresolved ones to the Board",
+    "Advocate must intervene in Board proceedings under the Electricity Act, Gas Distribution Act, Petroleum Products Pricing Act and Pipeline Act",
+    "Office's operating and direct expenses are budgeted yearly and collected through Board assessments or petroleum pricing levies",
+    "Repeals the 2013 Public Intervener for the Energy Sector Act and transfers ongoing proceedings to the new Advocate"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|bced9e34a5432ea9",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:44:50.616Z"
+  },
+  "61-2-45-fr": {
+   "numero": "61-2-45",
+   "langue": "fr",
+   "puces": [
+    "Remplace l'ancienne Loi sur les mines et encadre la prospection, l'exploration et l'exploitation des minéraux au Nouveau-Brunswick.",
+    "Confirme que certains minéraux (sel, potasse, minéraux radioactifs, etc.) appartiennent à la Couronne et non aux propriétaires du sol.",
+    "Exige un permis de prospection (valide 5 ans, demandeur d'au moins 19 ans) pour prospecter, explorer ou exploiter des minéraux.",
+    "Crée un registre électronique des claims géré par un archiviste, avec droits d'accès, de cession, de renouvellement et d'annulation des claims.",
+    "Impose un bail minier obligatoire avant toute production, avec loyer, programme de remise en état de l'environnement et possibilité de renouvellement ou refus.",
+    "Donne au ministre le pouvoir de soustraire des terres à la prospection, d'annuler des baux ou claims, et d'ordonner leur cession pour protéger la chaîne d'approvisionnement en minéraux stratégiques.",
+    "Prévoit des inspections, des sanctions et des règles sur la conservation des carottes de forage et la réparation des dommages causés aux terrains."
+   ],
+   "sansContenu": false,
+   "tronque": true,
+   "signature": "claude-sonnet-5|v1|af727228ca5a66cb",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:44:55.368Z"
+  },
+  "61-2-45-en": {
+   "numero": "61-2-45",
+   "langue": "en",
+   "puces": [
+    "Creates a new Mineral Resources Act replacing the former Mining Act for exploring, developing and producing minerals in New Brunswick.",
+    "Requires anyone prospecting, exploring or mining to hold a prospecting licence, valid for five years.",
+    "Continues an electronic mineral claims registry to register claims, track changes, and set priority by registration date.",
+    "Sets mineral claim units of 1 to 256 units, with claims expiring annually unless renewed and required work completed.",
+    "Requires mining leases, lasting up to 20 years, for actual mineral production, with rent, reclamation and reporting obligations.",
+    "Lets the Minister cancel or require transfer of claims or leases to protect the strategic mineral supply chain.",
+    "Requires royalty payments to the Crown on minerals produced under mining leases, with rates set by regulation."
+   ],
+   "sansContenu": false,
+   "tronque": true,
+   "signature": "claude-sonnet-5|v1|5bf88b49b94f3891",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:44:58.944Z"
+  },
+  "61-2-44-fr": {
+   "numero": "61-2-44",
+   "langue": "fr",
+   "puces": [
+    "Remplace les déclarations séparées par type de lobbyiste par un système unique de déclaration mensuelle au commissaire",
+    "Oblige les lobbyistes-conseils et salariés à s'inscrire avant de faire du lobbyisme auprès d'un titulaire de charge publique",
+    "Crée un pouvoir d'enquête pour le commissaire, avec possibilité de plainte ou d'initiative propre",
+    "Permet au commissaire d'imposer des pénalités administratives, de publier les noms des contrevenants ou d'interdire le lobbyisme jusqu'à deux ans",
+    "Introduit un code de conduite obligatoire pour les lobbyistes, élaboré par le commissaire",
+    "Impose un délai de six mois avant qu'un ancien lobbyiste-conseil puisse travailler dans certains services publics",
+    "Prévoit un rapport annuel du commissaire à l'Assemblée législative sur l'application de la loi"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|a13989ebca7fcce4",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:02.351Z"
+  },
+  "61-2-44-en": {
+   "numero": "61-2-44",
+   "langue": "en",
+   "puces": [
+    "Replaces separate registration rules for consultant and in-house lobbyists with a single registration system",
+    "Requires lobbyists to file a first return and then monthly returns on their lobbying activities",
+    "Requires the Commissioner to develop a code of conduct for lobbyists, with consultation and publication in The Royal Gazette",
+    "Creates formal investigation powers for the Commissioner, including powers under the Inquiries Act",
+    "Allows the Commissioner to publish findings, ban lobbying for up to two years, or impose administrative penalties for non-compliance",
+    "Lets individuals request reconsideration or judicial review of Commissioner decisions",
+    "Bars former consultant lobbyists from certain public service jobs for six months after ending lobbying work"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|02d411ce43bef99d",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:05.587Z"
+  },
+  "61-2-43-fr": {
+   "numero": "61-2-43",
+   "langue": "fr",
+   "puces": [
+    "Crée un permis obligatoire pour installer un panneau privé (publicité) dans une bande de 150 m le long des routes provinciales",
+    "Donne au ministre le pouvoir d'enlever sans préavis un panneau jugé dangereux ou distrayant pour la sécurité routière",
+    "Permet d'ordonner la modification, le déplacement ou l'enlèvement d'un panneau, même installé légalement, aux frais du ministère",
+    "Prévoit des amendes doublées, calculées par jour, pour quiconque ne se conforme pas à un avis d'enlèvement d'un panneau illégal",
+    "Autorise le ministre à recourir à la Cour du Banc du Roi pour faire respecter ses avis concernant les panneaux",
+    "Encadre la fabrication et l'entretien de panneaux touristiques officiels (panneaux TD) pour guider vers des entreprises touristiques",
+    "Abroge l'ancien Règlement sur la publicité routière et prévoit la transition des permis déjà délivrés"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|872bcea7ec3a2621",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:09.829Z"
+  },
+  "61-2-43-en": {
+   "numero": "61-2-43",
+   "langue": "en",
+   "puces": [
+    "Creates rules for privately owned signs displayed within 150 m of provincial highways",
+    "Requires a permit from the Minister to display most private signs in this regulated area",
+    "Lets the Minister remove hazardous or distracting signs immediately, with no compensation owed",
+    "Allows the Minister to order sign owners to change, relocate or remove signs within 30 days",
+    "Minister must pay actual costs when ordering changes to lawfully displayed signs, but not unlawful ones",
+    "Creates fines, including doubled minimum fines and daily penalties for continuing violations",
+    "Introduces Minister-made TOD signs directing tourists to eligible tourism businesses"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|67ee3ac2a2956df9",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:12.508Z"
+  },
+  "61-2-42-fr": {
+   "numero": "61-2-42",
+   "langue": "fr",
+   "puces": [
+    "Permet de communiquer des renseignements confidentiels aux ordres professionnels sans consentement",
+    "S'applique quand un organisme enquête sur les services fournis par un de ses membres",
+    "Touche la Loi sur le bien-être des enfants et des jeunes",
+    "Touche aussi la Loi sur les services à la famille",
+    "Vise les organismes de réglementation professionnelle créés par une loi privée"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|7dc0b07381086a49",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:14.395Z"
+  },
+  "61-2-42-en": {
+   "numero": "61-2-42",
+   "langue": "en",
+   "puces": [
+    "Allows disclosure of certain confidential information to professional regulatory bodies investigating their members",
+    "Applies to regulatory bodies authorized under a private Act of the Legislature",
+    "Amends the Child and Youth Well-Being Act to permit this new disclosure",
+    "Amends the Family Services Act to permit this new disclosure",
+    "Covers investigations into professional services provided by a regulated member"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|a8a8f2af40cbb783",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:16.175Z"
+  },
+  "61-2-41-fr": {
+   "numero": "61-2-41",
+   "langue": "fr",
+   "puces": [
+    "Les municipalités pourront construire, posséder ou exploiter des installations de production d'énergie propre au Nouveau-Brunswick",
+    "L'électricité produite pourra être utilisée pour leurs besoins, vendue ou ses attributs environnementaux vendus, mais pas distribuée directement aux résidents",
+    "Les gouvernements locaux pourront créer des sociétés, seules ou avec d'autres municipalités, conseils de bande ou la Couronne, pour exploiter ces installations",
+    "Ces sociétés pourront réaliser des profits, qui devront être versés au fonds général municipal et utilisés à des fins municipales seulement",
+    "Les municipalités pourront emprunter temporairement pour couvrir les dépenses courantes de ces installations, jusqu'à la moitié des revenus prévus",
+    "Les pouvoirs liés à ces installations pourront être délégués à une commission de services régionaux",
+    "Les décisions des conseils municipaux à ce sujet devront être prises par voie de résolution ou d'arrêté"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|19d031241b12ce2b",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:20.359Z"
+  },
+  "61-2-41-en": {
+   "numero": "61-2-41",
+   "langue": "en",
+   "puces": [
+    "Replaces the term 'generation facility' with 'clean energy generation facility', tied to clean sources defined in the Electricity Act",
+    "Allows local governments to build, own or operate clean energy facilities and sell electricity or its environmental attributes",
+    "Local governments cannot distribute clean energy or provide it as a service directly to residents",
+    "Allows councils to acquire land, share costs or partner with other governments, First Nation band councils or the Crown for these facilities",
+    "Permits local governments to create or invest in a corporation to build or run clean energy facilities, which may operate for profit",
+    "Profits from such corporations must go into the general operating fund and be used only for municipal purposes",
+    "Allows local governments to delegate clean energy facility powers to a regional service commission by by-law"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|feddb8f74d3b9e9d",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:23.622Z"
+  },
+  "61-2-40-fr": {
+   "numero": "61-2-40",
+   "langue": "fr",
+   "puces": [
+    "Crée un comité consultatif provincial sur la qualité des soins et la sécurité des patients au Nouveau-Brunswick",
+    "Oblige les organismes de santé à aviser rapidement un patient lorsqu'un incident lui cause un préjudice ou un risque continu",
+    "Exige un examen de la qualité obligatoire pour les incidents graves touchant plusieurs patients ou créant un risque continu",
+    "Oblige les organismes de santé à produire chaque année un plan et un rapport d'amélioration de la qualité",
+    "Protège la confidentialité des renseignements liés à la qualité des soins, sauf exceptions précises prévues",
+    "Permet à une personne de présenter des excuses sans que cela soit considéré comme un aveu de faute",
+    "Oblige à aviser le ministre si un incident menace la sécurité publique ou la confiance envers le système de santé"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|e6499ed3fcdd4b95",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:26.890Z"
+  },
+  "61-2-40-en": {
+   "numero": "61-2-40",
+   "langue": "en",
+   "puces": [
+    "Requires health care organizations to report and investigate patient safety incidents, including serious \"critical events\" and multi-patient events",
+    "Creates a new New Brunswick Quality of Care and Patient Safety Advisory Committee to advise the Minister and oversee data sharing",
+    "Requires organizations to notify patients harmed by an incident and disclose relevant facts and recommendations",
+    "Requires organizations to submit yearly quality improvement plans and reports to the Minister and Advisory Committee",
+    "Lets the Minister withhold funding from organizations that don't comply with quality and safety rules",
+    "Protects apologies made after incidents from being used as proof of fault in legal proceedings",
+    "Sets confidentiality rules for quality assurance and surveillance information, limiting who can access it"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|9809d79ef581c625",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:29.748Z"
+  },
+  "61-2-39-fr": {
+   "numero": "61-2-39",
+   "langue": "fr",
+   "puces": [
+    "Crée une nouvelle catégorie de débentures convertibles admissibles au crédit d'impôt, en plus des actions",
+    "Augmente le plafond annuel du crédit d'impôt pour particuliers à 1 000 000 $ d'investissement dans un secteur stratégique",
+    "Augmente le plafond annuel du crédit d'impôt pour corporations et fiducies à 1 000 000 $ dans un secteur stratégique",
+    "Fait passer de 40 000 000 $ à 50 000 000 $ le plafond d'actifs permis pour une corporation admissible",
+    "Instaure des pénalités administratives pouvant atteindre 10 200 $ pour non-respect de certaines obligations",
+    "Met en place un nouveau processus d'opposition et d'appel des décisions auprès du commissaire, du ministre et des tribunaux",
+    "Permet au ministre de prolonger certains délais d'enregistrement de 60 jours sur demande écrite"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|79adc07bd6e74574",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:33.651Z"
+  },
+  "61-2-39-en": {
+   "numero": "61-2-39",
+   "langue": "en",
+   "puces": [
+    "Allows convertible debentures, not just shares, to qualify for small business investor tax credits",
+    "Creates higher tax credit limits for investments in businesses operating in designated 'strategic sectors'",
+    "Raises individual tax credit limit from $250,000 to up to $1,000,000 for strategic sector investments",
+    "Increases a corporate eligibility threshold from $40,000,000 to $50,000,000",
+    "Introduces administrative penalties ranging from $140 to $10,200 for businesses that violate certain rules",
+    "Sets up a formal appeal process through the Commissioner, Minister, and courts for affected investors or businesses",
+    "Extends registration and filing deadlines, such as allowing 120 days after registration instead of a Minister-set period"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|7aa4e07dd9d1294e",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:36.710Z"
+  },
+  "61-2-38-fr": {
+   "numero": "61-2-38",
+   "langue": "fr",
+   "puces": [
+    "Autorise le gouvernement à dépenser jusqu'à 14 544 369 000 $ pour l'exercice du 1er avril 2026 au 31 mars 2027",
+    "La Santé reçoit le plus gros montant, soit environ 4,8 milliards de dollars",
+    "L'Éducation et le Développement de la petite enfance reçoivent environ 2,2 milliards de dollars",
+    "Le Développement social reçoit environ 2 milliards de dollars",
+    "Le compte de capital, surtout les Transports et l'Infrastructure, totalise environ 1,35 milliard de dollars",
+    "Des prêts et avances totalisant 152 324 000 $ sont aussi prévus pour divers ministères et organismes"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|4e4ef47afddcb84f",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:39.603Z"
+  },
+  "61-2-38-en": {
+   "numero": "61-2-38",
+   "langue": "en",
+   "puces": [
+    "Authorizes total spending of $14,544,369,000 from the Consolidated Fund for the 2026-2027 fiscal year",
+    "Covers public service expenses from April 1, 2026, to March 31, 2027",
+    "Allocates $4,801,268,000 to the Department of Health, the largest single share",
+    "Allocates $2,230,558,000 to Education and Early Childhood Development and $2,012,195,000 to Social Development",
+    "Sets $1,350,931,000 for capital spending, including $1,101,173,000 for Transportation and Infrastructure",
+    "Provides $152,324,000 in loans and advances, including $90,500,000 for Post-Secondary Education, Training and Labour",
+    "Spending must follow the votes set out in the Main Estimates and Capital Estimates for the year"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|f0b11856d5970c8d",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:42.246Z"
+  },
+  "61-2-37-fr": {
+   "numero": "61-2-37",
+   "langue": "fr",
+   "puces": [
+    "Autorise un prélèvement de 121 503 446,55 $ sur le Fonds consolidé pour des dépenses publiques non prévues ailleurs",
+    "Couvre la période du 1er avril 2024 au 31 mars 2025",
+    "Le Gouvernement général reçoit 61 097 114,24 $",
+    "Le ministère de la Santé reçoit 57 618 528,13 $",
+    "La Société de développement régional reçoit 2 061 582,07 $",
+    "Le ministère du Tourisme, du Patrimoine et de la Culture reçoit 30 900,79 $",
+    "Le ministère de l'Éducation et du Développement de la petite enfance reçoit 695 321,32 $ au compte de capital"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|717de207ad45fe49",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:44.682Z"
+  },
+  "61-2-37-en": {
+   "numero": "61-2-37",
+   "langue": "en",
+   "puces": [
+    "Authorizes up to $121,503,446.55 in extra spending from the Consolidated Fund for fiscal year 2024-2025",
+    "General Government receives an additional $61,097,114.24",
+    "Department of Health receives an additional $57,618,528.13",
+    "Regional Development Corporation receives an additional $2,061,582.07",
+    "Department of Tourism, Heritage and Culture receives an additional $30,900.79",
+    "Department of Education and Early Childhood Development receives $695,321.32 for capital spending",
+    "Covers public service expenses not otherwise provided for between April 1, 2024 and March 31, 2025"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|a2343122159f7cfb",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:47.249Z"
+  },
+  "61-2-36-fr": {
+   "numero": "61-2-36",
+   "langue": "fr",
+   "puces": [
+    "Les agents de police et les agents de la GRC deviennent automatiquement commissaires à la prestation des serments.",
+    "Ce statut s'applique pour certaines démarches prévues par la Loi sur les véhicules à moteur.",
+    "Ces agents peuvent ainsi faire prêter serment sans nomination distincte auprès de la Cour du Banc du Roi."
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|cb1f95252e7852a5",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:49.234Z"
+  },
+  "61-2-36-en": {
+   "numero": "61-2-36",
+   "langue": "en",
+   "puces": [
+    "Makes certain police officers automatic commissioners for taking affidavits in court",
+    "Covers peace officers, police officers appointed under the Police Act, and RCMP members",
+    "Lets these officers swear affidavits used under specific Motor Vehicle Act sections",
+    "Affidavits can be read in the Court of King's Bench of New Brunswick"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|41f8756674f387ee",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:51.076Z"
+  },
+  "61-2-35-fr": {
+   "numero": "61-2-35",
+   "langue": "fr",
+   "puces": [
+    "Corrige des termes juridiques en français dans la Loi sur la Cour des successions",
+    "Précise l'impôt à payer lors de l'octroi de lettres d'homologation ou d'administration",
+    "Fixe l'impôt à 200 $ si la succession vaut 20 000 $ ou moins",
+    "Ajoute 5 $ par tranche de 1 000 $ au-delà de 20 000 $, jusqu'à 100 000 $",
+    "Ajoute 15 $ par tranche de 1 000 $ au-delà de 100 000 $"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|6e9468b0600bf3ce",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:53.425Z"
+  },
+  "61-2-35-en": {
+   "numero": "61-2-35",
+   "langue": "en",
+   "puces": [
+    "Makes wording corrections to the French version of the Probate Court Act",
+    "Sets new probate tax amounts based on the value of an estate",
+    "Estates valued up to $20,000 pay a flat tax of $200",
+    "Estates between $20,000 and $100,000 pay $200 plus $5 per $1,000 over $20,000",
+    "Estates over $100,000 pay $600 plus $15 per $1,000 over $100,000"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|cb4e33e8085638b3",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:55.204Z"
+  },
+  "61-2-34-fr": {
+   "numero": "61-2-34",
+   "langue": "fr",
+   "puces": [
+    "Précise comment un véhicule est identifié comme celui lié à une infraction routière, par numéro d'identification et numéro de plaque",
+    "Ajuste les renseignements que les brocanteurs doivent inscrire sur un véhicule, incluant le numéro d'identification et le numéro de plaque"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|3c55a2c63cb3a86f",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:57.007Z"
+  },
+  "61-2-34-en": {
+   "numero": "61-2-34",
+   "langue": "en",
+   "puces": [
+    "Changes how certificates prove a vehicle's identity in Highway Act offence cases",
+    "Proof now requires matching vehicle identification number and registration plate number",
+    "Salvage dealers must record a vehicle's identification number and registration plate number",
+    "Replaces the former requirement to record only a 'registration number'"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|d335e3de7888cb9d",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:45:58.838Z"
+  },
+  "61-2-33-fr": {
+   "numero": "61-2-33",
+   "langue": "fr",
+   "puces": [
+    "Les titres de compétence équivalents obtenus dans une autre province ou un territoire canadien peuvent être reconnus comme certificat ou diplôme d'apprentissage au Nouveau-Brunswick",
+    "La Commission peut fixer des normes et exigences différentes selon les catégories de personnes visées",
+    "Un agent peut délivrer des ordres d'observation aux personnes qui ne respectent pas la loi ou ses règlements, avec délai pour corriger la situation",
+    "Si l'ordre n'est pas respecté dans le délai, une amende administrative peut être imposée",
+    "La personne visée par un ordre peut demander au directeur de le réviser; la décision du directeur est définitive",
+    "L'inscription comme apprenti devient gratuite pour les personnes déjà inscrites ailleurs au Canada, et l'évaluation de leur formation est aussi gratuite",
+    "La loi entre en vigueur le 1er septembre 2026"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|8295eef9fb3c73d3",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:02.497Z"
+  },
+  "61-2-33-en": {
+   "numero": "61-2-33",
+   "langue": "en",
+   "puces": [
+    "Recognizes credentials equivalent to New Brunswick certificates when issued by another Canadian province or territory, under set standards",
+    "Waives the $25 apprentice registration fee for people already registered as apprentices in another province or territory",
+    "Removes fees for assessing training or work experience of apprentices registered elsewhere in Canada seeking credit",
+    "Allows education and compliance officers to issue compliance orders requiring people to fix rule violations within a set time",
+    "Lets people affected by a compliance order ask the Director to review, confirm, vary or cancel it",
+    "Adds penalties if someone fails to follow a compliance order by its deadline",
+    "Act takes effect September 1, 2026"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|96a00c0eca198591",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:05.245Z"
+  },
+  "61-2-32-fr": {
+   "numero": "61-2-32",
+   "langue": "fr",
+   "puces": [
+    "Fixe à 75 ans l'âge obligatoire de retraite des adjudicateurs",
+    "Modifie la Loi sur l'organisation judiciaire du Nouveau-Brunswick"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|70c56098aafa8311",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:06.540Z"
+  },
+  "61-2-32-en": {
+   "numero": "61-2-32",
+   "langue": "en",
+   "puces": [
+    "Sets mandatory retirement age for adjudicators at 75 years old",
+    "Amends the Judicature Act by adding a new retirement provision"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|2aeef93e44aa8569",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:08.138Z"
+  },
+  "61-2-31-fr": {
+   "numero": "61-2-31",
+   "langue": "fr",
+   "puces": [
+    "Crée un nouveau processus pour traiter les plaintes contre les juges de la Cour provinciale et les adjudicateurs",
+    "Met en place un comité des plaintes formé de juges, d'adjudicateurs, d'avocats et de membres du public",
+    "Permet à toute personne de déposer une plainte écrite auprès du registraire",
+    "Prévoit un examen initial, puis au besoin un comité d'examen et un comité d'enquête avec audience publique",
+    "Un juge ou un adjudicateur peut être réaffecté, suspendu ou voir sa nomination révoquée selon la gravité",
+    "Remplace l'ancien Conseil de la magistrature et abroge les dispositions équivalentes dans d'autres lois",
+    "Exige un rapport annuel du registraire au ministre sur les plaintes reçues et leur traitement"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|6aa80acde0b67425",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:11.485Z"
+  },
+  "61-2-31-en": {
+   "numero": "61-2-31",
+   "langue": "en",
+   "puces": [
+    "Creates a complaints committee with judges, adjudicators, lawyers and public members to handle misconduct complaints against provincial court judges and adjudicators",
+    "Anyone can file a written complaint about a judge or adjudicator, which the Registrar reviews within 20 business days",
+    "Allows dismissal of frivolous, unsupported complaints, or escalation through judge review, review panels and inquiry panels",
+    "Chief judge or senior adjudicator can restrict, transfer or suspend a judge or adjudicator while a complaint is pending",
+    "Inquiry panels can hold public hearings and impose reprimands, suspensions up to 90 days without pay, or recommend removal from office",
+    "Requires the Registrar to file an annual report to the Minister on complaints received and their outcomes",
+    "Repeals the old Judicial Council process under the Provincial Court Act and complaints process under the Small Claims Act"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|21064621105b627d",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:15.016Z"
+  },
+  "61-2-30-fr": {
+   "numero": "61-2-30",
+   "langue": "fr",
+   "puces": [
+    "Le seuil pour l'homologation simplifiée d'une succession passe de 3 000 $ à 25 000 $",
+    "La Cour des successions pourra se voir déléguer certaines questions ou pouvoirs discrétionnaires par règlement",
+    "Le curateur public pourra accepter une copie certifiée du testament si les biens détenus valent 25 000 $ ou moins",
+    "La loi entrera en vigueur à une date fixée plus tard par proclamation"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|f2df83da881fc900",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:17.205Z"
+  },
+  "61-2-30-en": {
+   "numero": "61-2-30",
+   "langue": "en",
+   "puces": [
+    "Raises the probate value threshold for small estates from $3,000 to $25,000",
+    "Allows regulations under the Probate Court Act to delegate matters or grant discretion to the Court",
+    "Lets the Public Trustee accept an authentic copy of a will instead of the original when the estate is $25,000 or less",
+    "Makes minor wording corrections to the French versions of both Acts",
+    "Bill takes effect on a date or dates set later by proclamation"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|a8730a6206757112",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:19.253Z"
+  },
+  "61-2-29-fr": {
+   "numero": "61-2-29",
+   "langue": "fr",
+   "puces": [
+    "Établit des règles précises pour déterminer quand un tribunal du Nouveau-Brunswick peut entendre une cause (compétence territoriale)",
+    "Précise les cas où un tribunal provincial n'a pas le pouvoir de juger des questions touchant des biens immeubles situés hors de la province",
+    "Permet à un tribunal du Nouveau-Brunswick de refuser une cause s'il juge qu'un autre tribunal ailleurs est nettement mieux placé pour l'entendre",
+    "Crée un processus permettant à la Cour du Banc du Roi de transférer une instance vers un tribunal d'une autre province ou d'accepter une instance transférée vers elle",
+    "Encadre les effets juridiques du transfert d'une cause, incluant les délais de prescription, les appels et le retour possible de l'instance",
+    "Entre en vigueur à une date fixée plus tard par proclamation"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|46d70256aceeac72",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:23.016Z"
+  },
+  "61-2-29-en": {
+   "numero": "61-2-29",
+   "langue": "en",
+   "puces": [
+    "Sets rules for when New Brunswick courts can hear cases involving out-of-province parties or facts",
+    "Lists connections, like contracts, property, or residency, that give New Brunswick courts jurisdiction",
+    "Lets courts decline a case if another jurisdiction is clearly more appropriate to hear it",
+    "Allows courts to enforce exclusive jurisdiction agreements between parties, with some exceptions for consumers and employees",
+    "Limits New Brunswick court authority over disputes about title to land located outside the province",
+    "Creates a process for the Court of King's Bench to transfer cases to or from out-of-province courts",
+    "Protects claims from being blocked by New Brunswick time limits when transferred from another court's jurisdiction"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|f5010e1a8313e96d",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:26.210Z"
+  },
+  "61-2-28-fr": {
+   "numero": "61-2-28",
+   "langue": "fr",
+   "puces": [
+    "Permet d'enregistrer et d'exécuter au Nouveau-Brunswick des jugements civils rendus dans d'autres provinces ou territoires du Canada",
+    "Inclut les jugements imposant un paiement d'argent, certaines ordonnances de tribunaux administratifs et les ordonnances de protection civile canadiennes",
+    "Exclut les jugements sur la pension alimentaire, les amendes pénales, la garde d'enfants ou les successions",
+    "Un jugement canadien enregistré peut être exécuté comme s'il s'agissait d'un jugement rendu par la Cour du Banc du Roi",
+    "Les ordonnances de protection civile canadiennes peuvent être appliquées directement par les organismes d'application de la loi au Nouveau-Brunswick",
+    "La nouvelle loi remplace et abroge la Loi sur les jugements canadiens et son règlement",
+    "Les organismes d'application de la loi et leurs employés sont protégés contre les poursuites pour les actes accomplis de bonne foi"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|5522d2ad91c88c8a",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:29.921Z"
+  },
+  "61-2-28-en": {
+   "numero": "61-2-28",
+   "langue": "en",
+   "puces": [
+    "Creates a process to register and enforce judgments from other Canadian provinces or territories in New Brunswick courts",
+    "Allows registration of Canadian civil protection orders, letting them be enforced like Court of King's Bench orders",
+    "Lets New Brunswick police enforce out-of-province civil protection orders the same way as local court orders",
+    "Excludes support/maintenance orders, child welfare orders and foreign judgments from this registration system",
+    "Sets rules for interest, time limits, and costs on registered Canadian judgments",
+    "Protects law enforcement agencies from liability for good-faith enforcement of protection orders",
+    "Repeals the old Canadian Judgments Act and replaces it with this new Act"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|63601a612cdae2be",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:32.781Z"
+  },
+  "61-2-27-fr": {
+   "numero": "61-2-27",
+   "langue": "fr",
+   "puces": [
+    "Aucun délai de prescription ne s'applique aux poursuites pour dommages liés à des agressions à caractère sexuel",
+    "Aucun délai de prescription ne s'applique non plus si la victime était en relation intime ou dépendait du défendeur",
+    "Cette règle vaut pour les actes survenus avant ou après l'entrée en vigueur de la loi",
+    "Une personne dont la poursuite avait été rejetée uniquement à cause d'un délai expiré peut présenter une nouvelle réclamation",
+    "La loi ne s'applique pas aux réclamations déjà réglées par entente juridiquement contraignante",
+    "La loi ne s'applique pas aux réclamations déjà rejetées par un tribunal sans appel possible"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|130c631e7fc01f25",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:35.726Z"
+  },
+  "61-2-27-en": {
+   "numero": "61-2-27",
+   "langue": "en",
+   "puces": [
+    "Removes the time limit for filing lawsuits over sexual assault, trespass to the person, or battery",
+    "Also removes the time limit for such claims between intimate partners or financially, emotionally or physically dependent people",
+    "Applies to incidents that happened before or after this change takes effect",
+    "Allows claims previously dismissed only due to an expired time limit to be refiled",
+    "Does not apply to claims already settled under a legally binding settlement, including class actions",
+    "Does not apply to claims already dismissed by a court with no further appeal possible"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|3ade48825761d9a8",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:38.132Z"
+  },
+  "61-2-26-fr": {
+   "numero": "61-2-26",
+   "langue": "fr",
+   "puces": [
+    "Les salariés travaillant depuis plus de 90 jours peuvent demander un congé sans solde pour maladie ou blessure de longue durée.",
+    "Ce congé peut durer jusqu'à 27 semaines sur une période de 52 semaines.",
+    "Le salarié doit informer rapidement l'employeur de la date et de la durée prévue du congé.",
+    "Le congé peut être pris en plusieurs tranches d'au moins une semaine chacune.",
+    "L'employeur peut exiger un certificat médical attestant l'incapacité de travailler.",
+    "À son retour, le salarié doit retrouver son poste ou un poste équivalent, sans perte de salaire ni d'avantages.",
+    "Ces nouvelles règles s'ajoutent à celles déjà prévues par la Loi sur les accidents du travail."
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|16872ed91e4c3760",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:41.025Z"
+  },
+  "61-2-26-en": {
+   "numero": "61-2-26",
+   "langue": "en",
+   "puces": [
+    "Creates new unpaid leave for long-term illness and injury under the Employment Standards Act",
+    "Employees who worked over 90 continuous days can take up to 27 weeks leave in any 52-week period",
+    "Employees must promptly tell employer when leave starts and how long it will last",
+    "Leave must be taken in blocks of at least one week at a time",
+    "Employers can require a certificate from a doctor, nurse practitioner or midwife confirming incapacity",
+    "Employers must let employees return to same or equivalent job with same pay and benefits",
+    "This leave is in addition to existing duties under the Workers' Compensation Act"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|4573e4f493b01f6b",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:43.662Z"
+  },
+  "61-2-25-fr": {
+   "numero": "61-2-25",
+   "langue": "fr",
+   "puces": [
+    "Crée un nouveau volet « étudiantes sages-femmes » au tableau de l'Ordre, avec ses propres règles d'inscription",
+    "Permet au Conseil de compter jusqu'à dix membres plutôt que sept, dont une à quatre personnes profanes",
+    "Interdit à quiconque n'est pas inscrit comme étudiante sage-femme d'utiliser ce titre ou de s'en réclamer",
+    "Précise les soins que peut fournir une sage-femme en exercice probatoire, aux listes d'aptitude ou étudiante",
+    "Impose aux employeurs de vérifier chaque année le permis d'exercice de leurs sages-femmes et étudiantes",
+    "Harmonise le vocabulaire de la loi (remplace « sage-femme » par « membre » dans plusieurs articles)",
+    "Encadre le retour à l'exercice d'un membre ayant fait l'objet de mesures disciplinaires hors province"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|3334e816fc1fae45",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:47.586Z"
+  },
+  "61-2-25-en": {
+   "numero": "61-2-25",
+   "langue": "en",
+   "puces": [
+    "Creates a new student register for midwifery students, alongside active practice and temporary registers",
+    "Defines \"student midwife\" and sets rules for their supervised practice as part of their study program",
+    "Bans unauthorized people from using the title \"student midwife\" or similar designations",
+    "Increases the Council size from 7 members to up to 10, with up to 4 lay persons",
+    "Requires employers to verify a midwife's or student midwife's registration at engagement and yearly after",
+    "Requires employers to report terminations due to dishonesty, incompetence or incapacity to the Council",
+    "Updates French-language terminology throughout the Act to use gender-neutral \"membre\" instead of \"sage-femme\""
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|216fea2f168c0771",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:50.939Z"
+  },
+  "61-2-24-fr": {
+   "numero": "61-2-24",
+   "langue": "fr",
+   "puces": [
+    "Les employeurs doivent indiquer le salaire ou la fourchette salariale dans les offres d'emploi publiées",
+    "Il est interdit de demander l'historique de rémunération d'un candidat ou d'en tenir compte",
+    "Les employeurs d'au moins 50 salariés doivent produire un rapport annuel sur la transparence salariale",
+    "Ce rapport doit être déposé auprès du Bureau d'équité salariale selon un échéancier allant de 2028 à 2030 selon la taille",
+    "Le Bureau publie chaque année des données regroupées sur les écarts salariaux entre groupes en quête d'équité",
+    "Il est interdit de congédier, punir ou menacer un salarié parce qu'il discute de sa rémunération",
+    "Des inspecteurs peuvent faire des inspections et des pénalités administratives ou des amendes peuvent être imposées en cas de non-conformité"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|c41975a58b72b5ce",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:54.735Z"
+  },
+  "61-2-24-en": {
+   "numero": "61-2-24",
+   "langue": "en",
+   "puces": [
+    "Requires job postings to show expected wage or salary range for the position",
+    "Bans employers from asking applicants for their compensation history",
+    "Requires larger employers to file annual pay transparency reports showing pay differences",
+    "Reports must be published on employer websites or made accessible to staff and public",
+    "Protects employees from reprisal for discussing pay or exercising rights under the Act",
+    "Bans non-disclosure agreements that restrict employees from discussing compensation",
+    "Creates inspectors, administrative penalties and offences for non-compliance with the Act"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|838f2724e7b61052",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:46:57.295Z"
+  },
+  "61-2-23-fr": {
+   "numero": "61-2-23",
+   "langue": "fr",
+   "puces": [
+    "Reconnaît à tous les résidents du Nouveau-Brunswick, y compris les enfants, le droit à un environnement sain et écologiquement équilibré",
+    "Oblige le gouvernement à consulter le public avant de prendre des décisions touchant l'environnement et crée un registre public d'information environnementale",
+    "Crée un poste de commissaire aux droits environnementaux, nommé pour sept ans, avec pouvoirs d'enquête et de recommandation",
+    "Permet à deux résidents de demander un examen de lois ou règlements, ou une enquête sur une infraction environnementale",
+    "Donne à tout résident le droit de contester en cour une décision gouvernementale ou de poursuivre une personne qui nuit à l'environnement",
+    "Protège les employés contre les représailles d'un employeur lorsqu'ils dénoncent une atteinte à l'environnement",
+    "Prévoit la révision de la loi et des règlements tous les sept ans par le commissaire"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|0eae61873dc7e663",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:47:01.012Z"
+  },
+  "61-2-23-en": {
+   "numero": "61-2-23",
+   "langue": "en",
+   "puces": [
+    "Recognizes every New Brunswick resident's right to a healthy and ecologically balanced environment",
+    "Creates an independent Environmental Rights Commissioner appointed for a seven-year term by the Legislature",
+    "Establishes a public environmental registry and requires a Statement of Environmental Values within 12 months",
+    "Lets any two residents, including children, apply for a review of laws or an investigation of alleged violations",
+    "Allows residents to bring civil court actions against polluters causing environmental harm, with damages paid to government",
+    "Protects employees from employer reprisals for reporting environmental concerns or participating in reviews",
+    "Requires government consultation with the public before adopting policies or rules affecting environmental rights"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|d04cfa090848328c",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:47:03.995Z"
+  },
+  "61-2-22-fr": {
+   "numero": "61-2-22",
+   "langue": "fr",
+   "puces": [
+    "Autorise une dépense supplémentaire de 465 000 000 $ puisée dans le Fonds consolidé",
+    "Ces fonds couvrent des dépenses publiques du 1er avril 2025 au 31 mars 2026",
+    "Le ministère de la Santé reçoit la plus grande part, soit 323 000 000 $",
+    "Le ministère du Développement social reçoit 92 000 000 $",
+    "D'autres montants vont aux Ressources naturelles (14 M$), à la Justice et Sécurité publique (9 M$) et à l'Éducation postsecondaire (7 M$)",
+    "La Société d'habitation du Nouveau-Brunswick reçoit 6 000 000 $ et le Tourisme, Patrimoine et Culture 3 000 000 $",
+    "Le gouvernement général reçoit 11 000 000 $ pour des dépenses non prévues ailleurs"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|c00af26bcb112ae3",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:47:07.548Z"
+  },
+  "61-2-22-en": {
+   "numero": "61-2-22",
+   "langue": "en",
+   "puces": [
+    "Authorizes up to $465,000,000 in extra spending from the Consolidated Fund for 2025-2026",
+    "Department of Health receives the largest share, $323,000,000",
+    "Department of Social Development gets an additional $92,000,000",
+    "Department of Natural Resources allocated $14,000,000 more",
+    "General Government funding increased by $11,000,000",
+    "Smaller top-ups go to Justice and Public Safety, Housing Corporation, Post-Secondary Education and Tourism",
+    "Funds must be spent only according to the Supplementary Estimates, Volume 1"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|c0c6e104a925d7a7",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:47:09.826Z"
+  },
+  "61-2-21-fr": {
+   "numero": "61-2-21",
+   "langue": "fr",
+   "puces": [
+    "Permet au ministre du Développement social de conclure un accord avec un parent (garde ou tutelle) pour protéger un enfant, sans lui remettre l'enfant",
+    "Confirme rétroactivement les accords de ce type conclus entre le 26 janvier 2024 et aujourd'hui",
+    "Valide les gestes posés par le ministre durant cette période dans le cadre de ces accords",
+    "Protège les accords déjà en cours en confirmant qu'ils demeurent valides",
+    "Accorde une immunité de poursuite à la Couronne et au ministre s'ils ont agi de bonne foi",
+    "La modification est considérée en vigueur depuis le 26 janvier 2024"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|8222378b1edbbeea",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:47:12.697Z"
+  },
+  "61-2-21-en": {
+   "numero": "61-2-21",
+   "langue": "en",
+   "puces": [
+    "Allows the Minister of Social Development to enter agreements with a parent to protect a child without returning them to the parent's care",
+    "These agreements can include custody or guardianship arrangements",
+    "Validates such agreements made by the Minister between January 26, 2024 and this Act's commencement",
+    "Confirms and ratifies any actions taken by the Minister under this new power during that period",
+    "Agreements made during that period that had not expired remain valid and effective",
+    "Blocks legal action against the Province or the Minister over these actions if done in good faith",
+    "The change is treated as having taken effect on January 26, 2024"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|4795cf709d8539de",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:47:15.599Z"
+  },
+  "61-2-20-fr": {
+   "numero": "61-2-20",
+   "langue": "fr",
+   "puces": [],
+   "sansContenu": true,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|a5d160e6fb591e46",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:47:17.434Z"
+  },
+  "61-2-20-en": {
+   "numero": "61-2-20",
+   "langue": "en",
+   "puces": [
+    "Removes a subsection from the Act governing certain parks and streets in Fredericton",
+    "Updates a cross-reference, replacing paragraph (vii) with paragraph (v) in section 4",
+    "Redefines the boundaries of a 22.20 hectare parcel of land on the northern side of Prospect Street",
+    "Replaces the legal description of this parcel with new survey coordinates and measurements",
+    "Repeals paragraph (vii) of Schedule A, removing that land description from the Act"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|7572b530d7af9788",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:47:19.685Z"
+  },
+  "61-2-19-fr": {
+   "numero": "61-2-19",
+   "langue": "fr",
+   "puces": [
+    "Proroge l'Association des ergothérapeutes du Nouveau-Brunswick comme personne morale chargée de réglementer la profession",
+    "Confie au Conseil le pouvoir de régir l'exercice de l'ergothérapie, incluant au moins une personne du public parmi ses membres",
+    "Encadre l'immatriculation, la délivrance et le renouvellement des permis d'exercice, incluant les exigences d'assurance responsabilité",
+    "Crée des comités (admissions, plaintes, déontologie) pour traiter les plaintes et sanctions contre les personnes inscrites",
+    "Précise les fautes professionnelles possibles et les sanctions applicables, dont suspension ou révocation du permis",
+    "Réserve le titre d'ergothérapeute et l'exercice de la profession aux personnes dûment inscrites à l'Association",
+    "Permet l'inscription de sociétés professionnelles d'ergothérapie sous certaines conditions"
+   ],
+   "sansContenu": false,
+   "tronque": true,
+   "signature": "claude-sonnet-5|v1|1f3e765dd99905a3",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:47:23.783Z"
+  },
+  "61-2-19-en": {
+   "numero": "61-2-19",
+   "langue": "en",
+   "puces": [
+    "Continues the New Brunswick Association of Occupational Therapists as a body corporate to regulate the profession",
+    "Creates a Council to govern the Association, including at least one public representative member",
+    "Sets rules for registering, licensing, and renewing licences for occupational therapists and professional corporations",
+    "Restricts use of the title 'occupational therapist' and the practice of occupational therapy to registered persons",
+    "Establishes Admissions, Complaints, Professional Conduct and Executive Committees to handle applications and discipline",
+    "Defines professional misconduct, incompetence, incapacity and conflict of interest for registrants",
+    "Requires registrants to report colleagues' misconduct, incapacity or danger to public safety"
+   ],
+   "sansContenu": false,
+   "tronque": true,
+   "signature": "claude-sonnet-5|v1|36ebc02bb3966ca9",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:47:26.708Z"
+  },
+  "61-2-18-fr": {
+   "numero": "61-2-18",
+   "langue": "fr",
+   "puces": [
+    "Encadre le projet de réfection de la centrale hydroélectrique de Mactaquac par des règles spéciales",
+    "Exempte les contrats de ce projet de l'obligation habituelle de fournir deux cautionnements, sous réserve de sûretés de rechange approuvées par le conseil d'administration d'Énergie NB",
+    "Réduit à 5 % le pourcentage de retenue de garantie normalement exigé pour ce type de contrat",
+    "Exempte l'approvisionnement lié au projet de l'application de la Loi sur la passation des marchés publics",
+    "Exempte Énergie NB de payer certains droits annuels liés aux sommes empruntées ou garanties pour ce projet, sous certaines conditions",
+    "Désigne le projet comme « projet majeur » selon la Loi sur les relations industrielles, dans une zone géographique précise",
+    "Permet au gouvernement d'annuler cette désignation par décret et prévoit le retour aux droits et obligations antérieurs"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|81cfb68d3ccfe580",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:47:30.528Z"
+  },
+  "61-2-18-en": {
+   "numero": "61-2-18",
+   "langue": "en",
+   "puces": [
+    "Exempts contracts for the Mactaquac Generating Station rehabilitation from standard payment and performance bond requirements",
+    "Allows NB Power's Board to approve alternate security instead of bonds for contractors",
+    "Sets the holdback percentage at 5% for these contracts, overriding usual rules",
+    "Exempts procurement for this project from the Procurement Act and its regulations",
+    "Exempts NB Power from paying certain annual fees on loans or guarantees tied to this project, subject to Finance Minister approval",
+    "Designates the Mactaquac project as a 'major project' under the Industrial Relations Act, with a defined geographic area",
+    "Allows the government to revoke the major project designation by order, affecting labour rights and obligations"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|9836d11de345fd83",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:47:33.602Z"
+  },
+  "61-2-17-fr": {
+   "numero": "61-2-17",
+   "langue": "fr",
+   "puces": [
+    "Le certificat d'immatriculation pourra être remis en format papier ou en format imprimable à la maison",
+    "La vignette autocollante sur la plaque d'immatriculation est supprimée",
+    "Une preuve de renouvellement de l'immatriculation remplace l'ancienne vignette sur demande d'un agent de la paix",
+    "Les plaques doivent rester lisibles à 30 mètres de distance le jour",
+    "Plusieurs formulaires et documents utiliseront désormais le numéro d'identification du véhicule en plus du numéro de plaque",
+    "Les copies de documents pourront être de simples copies plutôt que des photocopies",
+    "La loi entre en vigueur à une date fixée plus tard par le gouvernement"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|d7dfbf2c1848e543",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:47:36.958Z"
+  },
+  "61-2-17-en": {
+   "numero": "61-2-17",
+   "langue": "en",
+   "puces": [
+    "Registration certificates can now be delivered on paper or in a printable electronic format",
+    "Owners who get a printable registration certificate must print it themselves",
+    "Registration plates no longer require a renewal sticker; readable letters/numbers from 30 m are required instead",
+    "Drivers must show proof of registration renewal to a peace officer on demand",
+    "References to 'registration number' are replaced across the Act with vehicle identification number and plate number",
+    "Rules requiring a 'photostatic copy' are updated to simply require 'a copy'",
+    "Renewing a vehicle registration no longer requires the same formalities as a new registration"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|76e63c33063fa369",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:47:39.953Z"
+  },
+  "61-2-16-fr": {
+   "numero": "61-2-16",
+   "langue": "fr",
+   "puces": [
+    "Permet à la Société des alcools de nommer des petits brasseurs (jusqu'à 500 000 litres par année) et distillateurs (jusqu'à 75 000 litres par année) comme ses représentants pour vendre leurs produits dans des marchés des fermiers approuvés",
+    "Élimine la licence de brasserie-maison et les dispositions qui l'encadraient",
+    "Supprime l'obligation que le prix des boissons alcooliques vendues sous permis soit approuvé par le Ministre selon une formule de remboursement des coûts",
+    "Élimine l'exigence d'un rapport mensuel distinct et une taxe prévue à la partie III.1 de la loi",
+    "Exige qu'une personne ait 19 ans révolus pour obtenir une licence de brasseur, de fabricant de vin ou de distillateur",
+    "Exige une attestation de conformité en matière de prévention des incendies avant la délivrance d'une licence de distillateur",
+    "Retire les spectacles de personnes de la liste des licences pouvant être délivrées pour ce type d'activité dans certains établissements"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|d941102b4960cfb9",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:47:44.284Z"
+  },
+  "61-2-16-en": {
+   "numero": "61-2-16",
+   "langue": "en",
+   "puces": [
+    "Lets small brewers making 500,000 litres or less yearly sell beer directly at approved farmer's markets",
+    "Lets small distillers making 75,000 litres or less yearly sell liquor directly at approved farmer's markets",
+    "Removes the separate in-house brewery licence category and related rules from the Act",
+    "Requires brewer's, winery and distiller's licence holders to be at least 19 years old",
+    "Requires distiller's licence applicants to provide a fire marshal's statement of compliance",
+    "Removes outdated liquor tax provisions and references from the Act",
+    "Updates legal wording like replacing 'mutatis mutandis' with 'with the necessary modifications'"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|df6c12b583f2c750",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:47:47.109Z"
+  },
+  "61-2-15-fr": {
+   "numero": "61-2-15",
+   "langue": "fr",
+   "puces": [
+    "Permet le versement d'une somme forfaitaire aux anciens participants dont la pension ou sa valeur est faible, selon des seuils liés au maximum des gains ouvrant droit à pension",
+    "Oblige les administrateurs à remettre au directeur des biens non réclamés les valeurs de rachat non réclamées, conformément à la Loi sur les biens non réclamés",
+    "Permet aux participants non-résidents du Canada de retirer la valeur de rachat de leur pension différée en remettant une déclaration de non-résidence",
+    "Exempte certains régimes interemployeurs établis par convention collective ou de fiducie, et certains régimes à prestations déterminées, de l'obligation habituelle de cotisation",
+    "Autorise le gouvernement à encadrer par règlement le retrait partiel ou total des sommes d'un arrangement d'épargne-retraite",
+    "Permet de déléguer certains pouvoirs réglementaires au surintendant, à un administrateur ou à une institution financière",
+    "Apporte des modifications similaires à la Loi sur les régimes de pension agréés collectifs et retire une disposition de la Loi sur le régime de pension des enseignants"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|ea36a026769994ed",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:47:51.374Z"
+  },
+  "61-2-15-en": {
+   "numero": "61-2-15",
+   "langue": "en",
+   "puces": [
+    "Exempts certain multi-employer and collective agreement pension plans from some funding rules",
+    "Allows small pension benefits to be paid out as a lump sum instead of ongoing payments",
+    "Lets former members transfer small commuted pension values into registered retirement savings plans",
+    "Requires administrators to deliver unclaimed pension funds to the Director under the Unclaimed Property Act",
+    "Allows non-resident members to withdraw the commuted value of a deferred pension after leaving employment",
+    "Updates rules for regulations on withdrawals from retirement savings arrangements and pooled pension plans",
+    "Removes a specific provision from the Teachers' Pension Plan Act"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|d19319f081053bb4",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:47:54.130Z"
+  },
+  "61-2-14-fr": {
+   "numero": "61-2-14",
+   "langue": "fr",
+   "puces": [
+    "Les biens vendus légalement ailleurs au Canada sont reconnus comme conformes aux règles du Nouveau-Brunswick",
+    "Les services fournis selon les règles d'une autre province sont reconnus comme satisfaisant aux exigences néo-brunswickoises",
+    "Un professionnel certifié ailleurs au Canada peut obtenir la reconnaissance professionnelle équivalente au Nouveau-Brunswick",
+    "Certaines professions réglementées et exceptions prévues à l'Accord de libre-échange canadien ne sont pas visées par cette loi",
+    "Un organisme de réglementation peut maintenir temporairement des exigences néo-brunswickoises si une mesure d'une autre province n'est pas jugée comparable",
+    "La Couronne, le ministre et les organismes de réglementation sont protégés contre les poursuites pour leurs décisions de bonne foi",
+    "Le gouvernement peut adopter des règlements précisant quels biens, services ou vendeurs restent soumis aux règles provinciales"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|d2a129a1f28d785f",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:47:58.119Z"
+  },
+  "61-2-13-fr": {
+   "numero": "61-2-13",
+   "langue": "fr",
+   "puces": [
+    "Permet de faire un testament valide dès l'âge de 16 ans, si la personne en a la capacité mentale",
+    "Le fait d'être témoin ou bénéficiaire d'un testament ne rend plus automatiquement nulle une disposition en sa faveur, sauf exceptions précises",
+    "Le divorce ou la séparation annule automatiquement les legs et nominations prévus en faveur de l'ex-conjoint ou ex-conjoint de fait, sauf indication contraire",
+    "Les tribunaux peuvent désormais tenir compte de preuves extérieures pour déterminer l'intention véritable du testateur",
+    "Un testament n'est plus révoqué automatiquement par un mariage survenu après sa rédaction",
+    "Précise les règles de remboursement des dettes garanties par une sûreté quand un bien hypothéqué est légué",
+    "Abolit certaines présomptions juridiques traditionnelles concernant les dons, dettes et legs faits de son vivant"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|a322cbc87cd0cd83",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:48:06.195Z"
+  },
+  "61-2-13-en": {
+   "numero": "61-2-13",
+   "langue": "en",
+   "puces": [
+    "Allows a person to make, alter or revoke a will at age 16 or older with mental capacity, instead of 19",
+    "Says divorce, annulment or separation after a will is made revokes gifts and appointments made to a former spouse",
+    "Extends revocation rules to common-law partners whose relationship breaks down after a will is made",
+    "Lets witnesses who are beneficiaries, executors or creditors still testify about a will's validity",
+    "Allows courts to admit evidence of a testator's intent and circumstances when interpreting a will",
+    "Sets new rules for who inherits property when a named beneficiary dies before the testator",
+    "Clarifies that property encumbered by a purchase debt is primarily liable for paying that debt"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|c080cce5fd23a814",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:48:09.767Z"
+  },
+  "61-2-12-fr": {
+   "numero": "61-2-12",
+   "langue": "fr",
+   "puces": [
+    "Change les conditions pour devenir commissaire à la prestation des serments au Nouveau-Brunswick",
+    "Permet désormais aux titulaires d'un permis de travail valide de devenir commissaires",
+    "La condition reste aussi ouverte aux citoyens canadiens et résidents permanents"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|aed7d953a023f388",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:48:11.454Z"
+  },
+  "61-2-12-en": {
+   "numero": "61-2-12",
+   "langue": "en",
+   "puces": [
+    "Changes who can qualify as a commissioner for taking affidavits in New Brunswick",
+    "Allows Canadian citizens, permanent residents, or valid work permit holders to qualify",
+    "Work permit must authorize the person to work in the Province",
+    "Replaces the previous citizenship or residency requirement in the Act"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|327c145d296aebe1",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:48:13.257Z"
+  },
+  "61-2-11-fr": {
+   "numero": "61-2-11",
+   "langue": "fr",
+   "puces": [
+    "Le ministre, plutôt que le lieutenant-gouverneur en conseil, désignera désormais le directeur de l'Agence de la statistique du Nouveau-Brunswick",
+    "Le directeur actuellement en poste reste en fonction sous cette nouvelle règle de désignation",
+    "Correction d'une terminologie dans la version française de la loi"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|9f76d1890a591357",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:48:14.974Z"
+  },
+  "61-2-11-en": {
+   "numero": "61-2-11",
+   "langue": "en",
+   "puces": [
+    "Corrects French wording in the Statistics Act's definition of \"directeur\"",
+    "Shifts power to designate the Director of the NB Statistics Agency from Cabinet to the Minister",
+    "Current Director remains in office, now deemed designated by the Minister instead"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|b60f8b811c10e17d",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:48:16.684Z"
+  },
+  "61-2-10-fr": {
+   "numero": "61-2-10",
+   "langue": "fr",
+   "puces": [
+    "Précise les règles de délivrance et de renouvellement des licences de jeux pour les organismes religieux ou de bienfaisance",
+    "Exige que la demande de licence soit présentée sur une formule fournie par le registraire",
+    "Permet au registraire d'autoriser certains titulaires de licence à conserver leurs registres hors de la province, sous conditions",
+    "Oblige les organismes titulaires d'une licence de loterie à utiliser les recettes nettes à des fins religieuses ou de bienfaisance dans la province",
+    "Définit ce que sont les « recettes nettes » d'une loterie, après déduction des frais administratifs et du coût des prix",
+    "La loi entrera en vigueur à une date fixée par proclamation"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|f04ac298a2ae7956",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:48:19.615Z"
+  },
+  "61-2-10-en": {
+   "numero": "61-2-10",
+   "langue": "en",
+   "puces": [
+    "Lets charitable or religious groups apply for gaming licences under added Criminal Code provisions",
+    "Requires licence applications to be made on a form provided by the Registrar",
+    "Allows the Registrar to let certain licensees keep records outside New Brunswick, with conditions",
+    "Requires net proceeds from lottery ticket sales in the province to be used for charitable or religious purposes within the province",
+    "Defines net proceeds as gross proceeds minus approved administrative expenses and prize costs",
+    "Bill takes effect on a date or dates set later by proclamation"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|9b4220ffb2657900",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:48:22.076Z"
+  },
+  "61-2-9-fr": {
+   "numero": "61-2-9",
+   "langue": "fr",
+   "puces": [
+    "Précise la définition du service d'urgence 911 et distingue les centres principaux et secondaires de prise d'appels",
+    "Permet au ministre de créer des comités consultatifs sur le fonctionnement du service 911",
+    "Autorise le ministre à établir normes, politiques, protocoles et exigences techniques pour le service 911 sans passer par un règlement",
+    "Oblige les fournisseurs de services d'urgence à partager certains renseignements, y compris personnels, nécessaires au service 911",
+    "Interdit l'utilisation ou la communication non autorisée des renseignements obtenus dans le cadre du service, sous peine d'infraction",
+    "Exige un rapport annuel public sur le rendement du service d'urgence 911",
+    "Ajoute des règles sur la sécurité, la continuité et le signalement des incidents touchant le service 911"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|c9f863edcb581875",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:48:25.400Z"
+  },
+  "61-2-9-en": {
+   "numero": "61-2-9",
+   "langue": "en",
+   "puces": [
+    "Defines primary and secondary public safety answering points as new categories within the NB 911 service.",
+    "Allows the Minister to set standards, policies and procedures for 911 service without using the formal regulation process.",
+    "Lets the Minister create advisory committees to guide development of the NB 911 service.",
+    "Requires emergency service providers to share personal information with each other when necessary for 911 operations.",
+    "Prohibits unauthorized use or disclosure of information obtained while performing 911-related duties, with penalties for violations.",
+    "Requires the Minister to make an annual public report on the performance of the NB 911 service.",
+    "Designates specific centres, including the Medical Communications Management Centre and Provincial Mobile Communications Centre, as secondary answering points."
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|db8cbfe6b47ab161",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:48:28.716Z"
+  },
+  "61-2-8-fr": {
+   "numero": "61-2-8",
+   "langue": "fr",
+   "puces": [
+    "Le nombre de membres nommés au conseil de l'Ordre du Nouveau-Brunswick passe de cinq à dix particuliers.",
+    "Les membres nommés par décret restent en fonction jusqu'à démission, remplacement ou renouvellement de leur mandat.",
+    "Le Conseil exécutif peut révoquer pour motif valable un membre nommé en vertu de cette disposition, sur recommandation du conseil."
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|f0406885aa965a6a",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:48:30.823Z"
+  },
+  "61-2-8-en": {
+   "numero": "61-2-8",
+   "langue": "en",
+   "puces": [
+    "Increases the maximum number of individuals who can receive the Order of New Brunswick from five to ten",
+    "Removes the Executive Council's role in determining certain terms under section 15",
+    "Allows appointed council members to stay in office until they resign, are reappointed, or replaced",
+    "Lets the Executive Council remove an appointed council member for cause, on the council's recommendation"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|2cb31590074103ec",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:48:32.884Z"
+  },
+  "61-2-7-en": {
+   "numero": "61-2-7",
+   "langue": "en",
+   "puces": [
+    "Replaces the term \"childcare\" with \"child care\" throughout the Act and related regulations in New Brunswick",
+    "Creates a \"portal\" to replace the former \"on-line registry\" for early childhood services information",
+    "Allows the Minister to approve pilot projects for services provided by operators",
+    "Raises from ten to 13 the number of children referenced in early learning and child care provisions",
+    "Extends facility licence validity from one year to no more than three years",
+    "Replaces \"market fee threshold\" terminology with \"maximum daily rate\" for child care services",
+    "Updates related laws, including the Child and Youth Well-Being Act and Public Health Act, with matching wording changes"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|48c168792e2f7eb3",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:48:39.208Z"
+  },
+  "61-2-6-fr": {
+   "numero": "61-2-6",
+   "langue": "fr",
+   "puces": [
+    "Crée un nouveau poste de provost et vice-recteur à l'enseignement à l'Université du Nouveau-Brunswick",
+    "Institue un conseil des bibliothèques et un poste de doyen des bibliothèques pour superviser les bibliothécaires",
+    "Ajoute des sièges au Sénat et au Conseil pour les bibliothécaires et les chargés de cours contractuels",
+    "Modernise les titres de postes et met à jour les catégories de membres du corps professoral (chargés d'enseignement, chercheurs associés)",
+    "Précise les règles d'élection, de vote et de mise en candidature pour les membres du corps professoral et les bibliothécaires",
+    "Remplace des termes genrés par un langage neutre dans la version anglaise de la loi",
+    "Réorganise les responsabilités entre le recteur, le provost et les vice-recteurs à l'administration, au développement et à la recherche"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|6d541876e988a766",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:48:42.984Z"
+  },
+  "61-2-6-en": {
+   "numero": "61-2-6",
+   "langue": "en",
+   "puces": [
+    "Updates University of New Brunswick governance titles, renaming positions like Vice President Academic to Provost and Vice President Academic",
+    "Creates a new Libraries Council to represent librarians alongside existing Faculty Councils",
+    "Establishes a Dean of Libraries as chief executive of university libraries, excluding the Law Library",
+    "Adds new staff categories like contract academic instructors and contract academic librarians to university bodies",
+    "Changes membership rules for the Board of Governors, Senates, and Faculty Councils to include librarians",
+    "Replaces gendered pronouns throughout the Act with neutral terms like 'the President' or 'their'",
+    "Revises faculty member definitions, replacing titles like instructor with assistant teaching professor and research associate"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|1535a28743d31968",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:48:46.418Z"
+  },
+  "61-2-4-fr": {
+   "numero": "61-2-4",
+   "langue": "fr",
+   "puces": [
+    "Les décisions de l'apiculteur provincial ou d'un inspecteur pourront désormais être portées en appel devant la Commission d'appel du secteur agricole",
+    "Les appels liés aux permis, inscriptions, quarantaines, saisies d'abeilles et pénalités administratives relèvent maintenant de cette Commission",
+    "Lorsqu'un comité entend un appel lié aux abeilles, au moins la moitié de ses membres doivent être des producteurs agricoles actuels ou anciens",
+    "L'apiculteur provincial devient partie à l'appel lorsqu'il est concerné par la décision contestée",
+    "Interjeter appel d'une décision sur les abeilles ne suspend pas son application, qui demeure en vigueur",
+    "Les appels n'étaient auparavant possibles qu'auprès du ministre; ce mécanisme est remplacé par la Commission"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|253f103a3b5759da",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:48:50.060Z"
+  },
+  "61-2-4-en": {
+   "numero": "61-2-4",
+   "langue": "en",
+   "puces": [
+    "Allows appeals of Provincial Apiarist and inspector decisions under the Bee Act to the Agriculture Appeal Board",
+    "Lists appealable decisions: permits, orders, bee quarantine or seizure, administrative penalties, inspection costs",
+    "Requires the Provincial Apiarist to be included as a party in certain Board appeal panels",
+    "Requires at least half of panel members hearing Bee Act appeals to be current or former agricultural producers",
+    "Starting an appeal under the Bee Act does not pause or stay the decision being appealed",
+    "Updates appeal regulations to direct Bee Act appeals to the Board instead of the Minister",
+    "Replaces gendered pronoun wording with gender-neutral language in the Agriculture Appeal Board Act"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|f48a0874174cc6f8",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:48:53.233Z"
+  },
+  "61-2-3-fr": {
+   "numero": "61-2-3",
+   "langue": "fr",
+   "puces": [
+    "Remplace le rôle de la Commission des valeurs mobilières par le directeur général pour la plupart des décisions et ordonnances.",
+    "Crée un nouveau service de résolution des différends pour régler les plaintes entre membres et investisseurs, avec pouvoir d'ordonner des indemnités jusqu'à 350 000 $ pour pertes financières.",
+    "Crée un régime de pénalités administratives par avis, pouvant atteindre 10 000 $ pour un particulier et 25 000 $ pour les autres.",
+    "Augmente les amendes maximales prévues pour certaines infractions, les faisant passer de 1 000 000 $ à 5 000 000 $.",
+    "Augmente le plafond des pénalités administratives imposées par le Tribunal, de 750 000 $ à 1 000 000 $.",
+    "Interdit les activités promotionnelles trompeuses et encadre les assertions faites pour inciter à acheter des valeurs mobilières ou dérivés.",
+    "Ajoute une protection de confidentialité et interdit les représailles contre les personnes qui dénoncent des actes répréhensibles liés aux valeurs mobilières."
+   ],
+   "sansContenu": false,
+   "tronque": true,
+   "signature": "claude-sonnet-5|v1|6434c4ef03846477",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:48:57.992Z"
+  },
+  "61-2-3-en": {
+   "numero": "61-2-3",
+   "langue": "en",
+   "puces": [
+    "Shifts many decision-making powers in securities regulation from the Commission to the Executive Director",
+    "Creates a new dispute resolution service to handle complaints between investors and members, with compensation up to $350,000 for financial losses",
+    "Establishes administrative penalty officers who can fine individuals up to $10,000 and others up to $25,000 by notice",
+    "Raises maximum penalties for certain securities violations from $1,000,000 to $5,000,000, and Tribunal penalty cap from $750,000 to $1,000,000",
+    "Adds new rules restricting promotional activities and misleading statements about securities or derivatives",
+    "Introduces whistleblower protections, keeping disclosures of wrongdoing confidential and banning reprisals against those who report it",
+    "Replaces the term 'mutual fund manager' with 'management company' and adds new categories like 'information processor'"
+   ],
+   "sansContenu": false,
+   "tronque": true,
+   "signature": "claude-sonnet-5|v1|cbb0fdeb022d6b2f",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:01.145Z"
+  },
+  "61-2-2-fr": {
+   "numero": "61-2-2",
+   "langue": "fr",
+   "puces": [
+    "Crée un poste de médecin-hygiéniste en chef adjoint pour la province",
+    "Fixe le mandat du médecin-hygiéniste en chef à un maximum de sept ans, renouvelable jusqu'à dix ans au total",
+    "Permet au lieutenant-gouverneur en conseil de révoquer le médecin-hygiéniste en chef pour motif valable",
+    "Exige que les directives données au médecin-hygiéniste en chef soient faites par écrit",
+    "Permet au médecin-hygiéniste en chef de conclure des accords avec des organismes publics pour la santé publique",
+    "Oblige la production d'un rapport annuel sur la santé publique à partir de l'exercice 2026-2027, déposé à l'Assemblée législative",
+    "Prévoit des règles transitoires pour maintenir en poste les titulaires actuels"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|c0c1f6a6ba6b9ff3",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:04.209Z"
+  },
+  "61-2-2-en": {
+   "numero": "61-2-2",
+   "langue": "en",
+   "puces": [
+    "Creates a deputy chief medical officer of health position for the Province",
+    "Lieutenant-Governor in Council appoints chief medical officer for up to seven years, renewable",
+    "Chief medical officer can be reappointed for three-year terms but no more than ten years total",
+    "Directions given to the chief medical officer by ministers or senior officials must be in writing",
+    "Chief medical officer may let these written directions be published in The Royal Gazette",
+    "Starting in 2026-2027, chief medical officer must prepare an annual report on diseases, outbreaks, inspections and vaccinations",
+    "Minister must table this annual report in the Legislative Assembly within ten sitting days"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|cf567ca35e9bdce3",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:06.871Z"
+  },
+  "61-1-36-fr": {
+   "numero": "61-1-36",
+   "langue": "fr",
+   "puces": [
+    "Transforme l'Association des ostéopathes du Nouveau-Brunswick en un ordre professionnel officiel appelé « Ordre des ostéopathes du Nouveau-Brunswick »",
+    "Crée un Conseil de 5 à 10 membres, dont des représentants du public, pour diriger et surveiller la profession",
+    "Oblige les ostéopathes à être inscrits dans un registre officiel et à détenir une licence pour exercer légalement",
+    "Exige une assurance de responsabilité professionnelle pour pratiquer en secteur privé",
+    "Interdit à quiconque n'est pas immatriculé de se présenter comme ostéopathe ou d'exercer la profession, sous peine d'amendes pouvant atteindre 10 200 $",
+    "Met en place des comités des plaintes et d'audience pour traiter les cas d'inconduite, d'incompétence ou d'incapacité des ostéopathes",
+    "Permet des sanctions comme la suspension, la révocation ou des conditions imposées à l'immatriculation ou à la licence d'un ostéopathe fautif"
+   ],
+   "sansContenu": false,
+   "tronque": true,
+   "signature": "claude-sonnet-5|v1|5046ddf95f641a69",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:11.029Z"
+  },
+  "61-1-36-en": {
+   "numero": "61-1-36",
+   "langue": "en",
+   "puces": [
+    "Continues the Association of Osteopaths of New Brunswick as a body corporate renamed 'College of Osteopaths of New Brunswick'",
+    "Creates a Council to govern osteopathy practice, with at least one public representative appointed by the Minister",
+    "Requires osteopaths to be registered and hold current professional liability insurance before private practice",
+    "Restricts use of titles like 'osteopath' and the practice of osteopathy to registered persons, with limited exceptions",
+    "Sets offence penalties from $240 to $10,200 fines and up to 30 days imprisonment for violations",
+    "Establishes Complaints and Hearing Committees to investigate misconduct, incompetence or incapacity, with powers to suspend, fine up to $20,000, or revoke registration",
+    "Allows professional corporations to practise osteopathy if majority-owned by registered osteopaths"
+   ],
+   "sansContenu": false,
+   "tronque": true,
+   "signature": "claude-sonnet-5|v1|6a6082e625f31a06",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:14.649Z"
+  },
+  "61-1-35-fr": {
+   "numero": "61-1-35",
+   "langue": "fr",
+   "puces": [
+    "Reconnaît le travail artistique comme une profession au Nouveau-Brunswick",
+    "Permet aux artistes de demander un statut d'« artiste professionnel » auprès d'associations d'artistes reconnues",
+    "Oblige les organismes publics et culturels à conclure un contrat écrit avant de retenir les services d'un artiste professionnel",
+    "Les contrats doivent inclure les accords-cadres fédéraux applicables lorsque jugés pertinents par le ministre",
+    "Les organismes culturels financés par l'État ne seront soumis à ces règles qu'à partir du 1er avril 2027",
+    "Le ministre peut créer des comités consultatifs pour étudier les enjeux touchant les artistes professionnels",
+    "Prévoit un examen de la loi au plus tard cinq ans après son entrée en vigueur"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|c904420d4330f580",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:17.888Z"
+  },
+  "61-1-35-en": {
+   "numero": "61-1-35",
+   "langue": "en",
+   "puces": [
+    "Recognizes art as a profession and declares artists' contributions to New Brunswick society and economy",
+    "Lets artists apply to a New Brunswick Lead Artist's Association for accreditation as a professional artist",
+    "Requires associations to keep a register of accredited professional artists accessible to engagers",
+    "Requires engagers to have written contracts before retaining professional artists for creation, performance or related work",
+    "Contracts must incorporate applicable federal scale agreements, with some exemptions until April 1, 2027",
+    "Allows the Minister to set up advisory committees on matters concerning professional artists",
+    "Requires a review of the Act within five years of it coming into force"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|3f589fb74da74764",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:20.540Z"
+  },
+  "61-1-34-fr": {
+   "numero": "61-1-34",
+   "langue": "fr",
+   "puces": [
+    "Proroge le Collège des massothérapeutes du Nouveau-Brunswick comme organisme chargé d'encadrer la profession et de protéger le public.",
+    "Crée un conseil d'administration qui établit des règlements et règles sur l'immatriculation, la discipline et les normes d'exercice.",
+    "Oblige les massothérapeutes à être inscrits à un registre et à détenir une assurance de responsabilité professionnelle pour exercer.",
+    "Interdit à quiconque n'est pas inscrit d'exercer la massothérapie ou d'utiliser des titres comme « massothérapeute accrédité ».",
+    "Encadre les corporations professionnelles offrant des services de massothérapie, avec des exigences sur la propriété des actions.",
+    "Met en place un processus de plaintes et d'audiences disciplinaires, incluant suspensions, amendes et révocations possibles.",
+    "Prévoit des amendes de 240 $ à 10 200 $, voire une peine d'emprisonnement en cas de récidive grave, pour infractions à la loi."
+   ],
+   "sansContenu": false,
+   "tronque": true,
+   "signature": "claude-sonnet-5|v1|156ec21db5165a66",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:24.946Z"
+  },
+  "61-1-34-en": {
+   "numero": "61-1-34",
+   "langue": "en",
+   "puces": [
+    "Continues the College of Massage Therapists of New Brunswick as the regulatory body for the profession",
+    "Creates a Board of 5 to 12 directors, including layperson members, to govern massage therapy practice",
+    "Requires massage therapists to hold valid professional liability insurance and be entered in a register to practise",
+    "Bans unregistered people from using titles like 'registered massage therapist' or practising massage therapy",
+    "Sets fines for offences from $240 up to $10,200, plus possible jail time for repeat offences",
+    "Establishes Complaints and Hearing Committees to investigate misconduct and discipline members",
+    "Allows the Hearing Committee to suspend, revoke registration, fine up to $20,000, or order other penalties"
+   ],
+   "sansContenu": false,
+   "tronque": true,
+   "signature": "claude-sonnet-5|v1|67eeb289562b8e51",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:28.008Z"
+  },
+  "61-1-33-fr": {
+   "numero": "61-1-33",
+   "langue": "fr",
+   "puces": [
+    "Remplace les anciennes subventions de péréquation et transitoires par un nouveau système basé sur une moyenne calculée sur quatre ans",
+    "Crée un nouveau fonds pour aider les communautés à renouveler leurs infrastructures (routes, bâtiments, etc.)",
+    "Le gouvernement fixera chaque année par décret le montant global accordé aux communautés admissibles",
+    "Introduit un indice des coûts des gouvernements locaux pour ajuster les montants selon population, inflation, construction et salaires",
+    "Verse les subventions de renouvellement des immobilisations en deux paiements annuels, au plus tard le 31 janvier et le 31 juillet",
+    "Donne au gouvernement le pouvoir de fixer par règlement de nombreux détails sur les calculs, groupes de communautés et conditions d'admissibilité",
+    "Prévoit des mesures transitoires pour que les communautés reçoivent en 2025 les montants déjà prévus par l'ancienne loi"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|daf8caae36fafecf",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:32.265Z"
+  },
+  "61-1-33-en": {
+   "numero": "61-1-33",
+   "langue": "en",
+   "puces": [
+    "Replaces the old community grant system with equalization grants, capital renewal grants, and fiscal capacity funding",
+    "Creates a local government cost index based on population, prices, construction costs, and wages to adjust funding yearly",
+    "Lets the Minister set municipal, rural community, or rural district tax bases when communities amalgamate, split, or dissolve",
+    "Requires Cabinet to fix total equalization and capital renewal funding amounts each year by order",
+    "Introduces capital renewal grants to help communities replace or renew infrastructure, paid in January and July instalments",
+    "Raises the regional service commission grant cap to 50% of total yearly activity costs, up from a single activity cost limit",
+    "Keeps 2025 equalization and transitional grants and regional service fund payments under the old rules during the transition"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|70dde1943b7eb05e",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:35.808Z"
+  },
+  "61-1-32-fr": {
+   "numero": "61-1-32",
+   "langue": "fr",
+   "puces": [
+    "Autorise un prélèvement supplémentaire de 140 614 162,15 $ sur le Fonds consolidé pour 2023-2024",
+    "L'argent couvre des dépenses publiques non prévues au budget initial, du 1er avril 2023 au 31 mars 2024",
+    "Le ministère de la Santé reçoit la plus grande part, 89 824 094,17 $ au compte ordinaire",
+    "Le gouvernement général reçoit 47 984 969,65 $",
+    "L'Environnement et les Gouvernements locaux reçoivent 1 712 512,48 $",
+    "Le Développement social reçoit 789 888,93 $ et le service de la dette publique 277 532,43 $"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|c78903533ba8e731",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:38.263Z"
+  },
+  "61-1-32-en": {
+   "numero": "61-1-32",
+   "langue": "en",
+   "puces": [
+    "Authorizes payment of up to $140,614,162.15 from the Consolidated Fund for 2023-2024 public service expenses",
+    "Covers spending not otherwise provided for, from April 1, 2023 to March 31, 2024",
+    "Allocates $89,824,094.17 to the Department of Health under the Ordinary Account",
+    "Allocates $47,984,969.65 to General Government expenses",
+    "Allocates $1,712,512.48 to the Department of Environment and Local Government",
+    "Allocates $789,888.93 to the Department of Social Development and $277,532.43 to public debt service",
+    "Sets aside $24,093.29 for Department of Health capital spending"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|c1ed596a9bc78a46",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:40.547Z"
+  },
+  "61-1-31-fr": {
+   "numero": "61-1-31",
+   "langue": "fr",
+   "puces": [
+    "Autorise un prélèvement maximal de 13 308 622 000 $ sur le Fonds consolidé pour l'année 2025-2026",
+    "Finance les dépenses des ministères et organismes publics du 1er avril 2025 au 31 mars 2026",
+    "Le ministère de la Santé reçoit 4 091 026 000 $ et celui du Développement social 1 742 395 000 $",
+    "Le ministère de l'Éducation et du Développement de la petite enfance reçoit 2 111 238 000 $",
+    "Le compte de capital, notamment pour les Transports et l'Infrastructure, totalise 1 207 428 000 $",
+    "Des prêts et avances totalisant 152 324 000 $ sont prévus, dont 90 500 000 $ pour l'Éducation postsecondaire"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|8f6a6b2d4676dc9f",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:43.821Z"
+  },
+  "61-1-31-en": {
+   "numero": "61-1-31",
+   "langue": "en",
+   "puces": [
+    "Authorizes total spending of $13,308,622,000 from the Consolidated Fund for the 2025-2026 fiscal year",
+    "Covers public service expenses from April 1, 2025 to March 31, 2026",
+    "Allocates $4,091,026,000 to the Department of Health, the largest ordinary account share",
+    "Allocates $2,111,238,000 to the Department of Education and Early Childhood Development",
+    "Sets $1,207,428,000 for capital spending, with $1,024,747,000 for Transportation and Infrastructure",
+    "Provides $152,324,000 in loans and advances, including $90,500,000 for Post-Secondary Education, Training and Labour",
+    "Allocates $1,742,395,000 to the Department of Social Development"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|4f3c108ede7babd9",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:46.686Z"
+  },
+  "61-1-30-fr": {
+   "numero": "61-1-30",
+   "langue": "fr",
+   "puces": [
+    "Le gouvernement peut emprunter jusqu'à 1 500 000 000 $ pour l'année 2025.",
+    "Cet argent peut servir aux services publics du Nouveau-Brunswick.",
+    "Il peut aussi servir à payer des dettes ou engagements de la province.",
+    "Les sommes empruntées peuvent financer des travaux publics autorisés par la Législature."
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|e2d708ab83714913",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:48.504Z"
+  },
+  "61-1-30-en": {
+   "numero": "61-1-30",
+   "langue": "en",
+   "puces": [
+    "Authorizes the government to raise up to $1,500,000,000 in loans",
+    "Funds can be used for public service expenses",
+    "Money may be used to pay off New Brunswick's debts or obligations",
+    "Allows reimbursing the Consolidated Fund for debt payments already made",
+    "Funds can finance public works approved by the Legislature",
+    "Borrowing must follow section 4 of the Provincial Loans Act"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|254a8906f92f5f31",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:50.629Z"
+  },
+  "61-1-29-fr": {
+   "numero": "61-1-29",
+   "langue": "fr",
+   "puces": [
+    "Sépare le ministère des Ressources naturelles et du Développement de l'énergie en deux ministères distincts : Énergie et Ressources naturelles",
+    "Met à jour la liste officielle des ministres pouvant être nommés au Conseil exécutif pour inclure le nouveau ministre de l'Énergie",
+    "Confirme et valide rétroactivement, depuis le 1er avril 2025, les actes posés par le ministre de l'Énergie et son administrateur général",
+    "Protège contre les poursuites les personnes ayant agi de bonne foi dans le cadre de cette réorganisation ministérielle",
+    "Modifie des dizaines de lois et règlements pour remplacer les références à l'ancien ministère par les deux nouveaux ministères",
+    "La loi entre en vigueur rétroactivement le 1er avril 2025"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|259c4138768191f4",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:53.762Z"
+  },
+  "61-1-29-en": {
+   "numero": "61-1-29",
+   "langue": "en",
+   "puces": [
+    "Splits the Department of Natural Resources and Energy Development into two separate departments: Energy, and Natural Resources",
+    "Creates a standalone Minister of Energy position within the Executive Council",
+    "Confirms and validates actions taken by the Minister of Energy and department deputy head since April 1, 2025",
+    "Protects the Minister, deputy head and other officials from legal challenges over the validity of their appointments or actions",
+    "Updates dozens of other laws and regulations to replace references to the old combined department with the two new departments",
+    "Allows the deputy head appointment for the new Department of Energy to apply retroactively to April 1, 2025",
+    "Changes take effect retroactively as of April 1, 2025"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|f313ab23ea63a5b0",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:56.493Z"
+  },
+  "61-1-28-fr": {
+   "numero": "61-1-28",
+   "langue": "fr",
+   "puces": [
+    "Modifie la définition de « terre forestière » dans la Loi sur les actes d'intrusion",
+    "Précise que ces terres incluent arbres, semis, arbustes et chemins, sauf routes publiques",
+    "Exclut certaines terres déjà visées par d'autres dispositions de la loi",
+    "Supprime un alinéa de l'article 6 de la loi actuelle"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|6b6f2f03847c373c",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:49:58.537Z"
+  },
+  "61-1-28-en": {
+   "numero": "61-1-28",
+   "langue": "en",
+   "puces": [
+    "Changes the legal definition of \"forest land\" in the Trespass Act",
+    "New definition excludes land cultivated for agricultural purposes",
+    "Clarifies forest land includes seedlings, saplings, plants and grass, plus non-public roads",
+    "Excludes certain lands already covered under other sections of the Act",
+    "Repeals one paragraph, 6(1)(g), from the Act"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|60613f664876f4db",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:50:00.474Z"
+  },
+  "61-1-27-fr": {
+   "numero": "61-1-27",
+   "langue": "fr",
+   "puces": [
+    "Relève de 75 à 80 ans l'âge limite pour qu'un juge retraité figure au tableau des juges disponibles",
+    "Un juge retraité ou démissionnaire doit aviser le juge en chef dans les 90 jours s'il veut reprendre des fonctions judiciaires",
+    "Les juges retraités de 75 ans ou plus doivent fournir chaque année un certificat médical attestant leur capacité physique et mentale",
+    "Le juge en chef peut exiger un certificat médical d'un juge ou d'une personne inscrite au tableau en tout temps",
+    "Les personnes inscrites au tableau ne sont pas tenues de consacrer tout leur temps à leurs fonctions judiciaires",
+    "Valide rétroactivement les actes posés par certains juges retraités ayant exercé des fonctions entre 2003 et aujourd'hui",
+    "Accorde une immunité de poursuite à la Couronne et aux juges concernés pour les actes posés de bonne foi durant cette période"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|25a8504be93fcf11",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:50:04.155Z"
+  },
+  "61-1-27-en": {
+   "numero": "61-1-27",
+   "langue": "en",
+   "puces": [
+    "Raises the age limit for retired judges on the duty panel from 75 to 80 years",
+    "Retired or resigned judges must notify the chief judge within 90 days if they want to perform judicial duties",
+    "Judges over 75 on the panel must file a yearly medical fitness certificate",
+    "Chief judge can require medical certificates on physical or mental fitness from judges or panel members",
+    "Panel members are not required to work full-time as judges",
+    "Confirms as valid all judicial duties performed by certain retired judges between April 11, 2003 and this bill's enactment",
+    "Grants legal immunity to those judges and the Crown for actions taken during that period"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|568aac649d332337",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:50:06.750Z"
+  },
+  "61-1-26-fr": {
+   "numero": "61-1-26",
+   "langue": "fr",
+   "puces": [
+    "Renomme la « Commission des courses attelées des provinces de l'Atlantique » en « Commission des courses attelées des provinces maritimes »",
+    "Précise que « provinces maritimes » désigne le Nouveau-Brunswick, la Nouvelle-Écosse et l'Île-du-Prince-Édouard",
+    "Remplace la référence au « Conseil » par le Conseil des premiers ministres des Maritimes",
+    "Réduit le nombre de membres de la Commission de huit à six",
+    "Réduit de cinq à quatre le nombre de membres provenant des provinces maritimes",
+    "Maintient en poste les membres actuels jusqu'à leur démission, renomination ou remplacement",
+    "Met à jour les renvois dans les lois, règlements et documents existants vers le nouveau nom"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|47b950ff4ae6889f",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:50:09.823Z"
+  },
+  "61-1-26-en": {
+   "numero": "61-1-26",
+   "langue": "en",
+   "puces": [
+    "Renames the Atlantic Provinces Harness Racing Commission Act as the Maritime Provinces Harness Racing Commission Act",
+    "Renames the Commission itself as the Maritime Provinces Harness Racing Commission",
+    "Reduces the number of Commission members from eight to six",
+    "Changes the number of members from the Maritime provinces from five to four",
+    "Updates references from Council of Maritime Premiers wording and related definitions",
+    "Allows current Commission members to stay until replaced or reappointed",
+    "Updates related regulation wording to match the new Commission name"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|692d8130bf68057e",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:50:12.109Z"
+  },
+  "61-1-25-fr": {
+   "numero": "61-1-25",
+   "langue": "fr",
+   "puces": [
+    "Le titre « agent d'audience » est remplacé partout par « adjudicateur » dans plusieurs lois et règlements du Nouveau-Brunswick",
+    "Le titre « agent d'audience en chef » devient « adjudicateur principal »",
+    "Le titre « juge de paix en chef » devient « juge de paix principal »",
+    "Ces changements touchent la Loi sur l'intervention en matière de violence entre partenaires intimes, la Loi sur l'organisation judiciaire, la Loi sur les petites créances et d'autres textes connexes",
+    "Les personnes occupant déjà ces postes sont réputées avoir été nommées sous le nouveau titre, sans nouvelle nomination",
+    "Ce projet de loi modifie uniquement des appellations officielles, sans changer les pouvoirs ou fonctions de ces postes"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|b3ab86bdb3654316",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:50:15.379Z"
+  },
+  "61-1-25-en": {
+   "numero": "61-1-25",
+   "langue": "en",
+   "puces": [
+    "Renames all 'Hearing Officers' as 'adjudicators' across several New Brunswick laws and regulations",
+    "Renames the 'Chief Hearing Officer' position to 'senior adjudicator' in the Judicature Act",
+    "Renames the 'chief justice of the peace' title to 'senior justice of the peace' in the Justices of the Peace Act",
+    "Updates court rules, forms and certificates to replace 'Hearing Officer' wording with 'adjudicator'",
+    "Amends the Intimate Partner Violence Intervention Act, Small Claims Act and Support Enforcement Act with the new terminology",
+    "Current Hearing Officers, Chief Hearing Officer and chief justice of the peace are deemed to continue in their roles under new titles",
+    "Changes are name updates only, not changes to powers or duties of these officials"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|156b10b2566966e6",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:50:18.712Z"
+  },
+  "61-1-24-fr": {
+   "numero": "61-1-24",
+   "langue": "fr",
+   "puces": [
+    "Remplace partout la notion de « capacité mentale » par celle d'« aptitude » ou d'« inaptitude » à donner ou refuser un consentement aux soins",
+    "Précise les pouvoirs des agents de la paix pour appréhender, détenir, transférer la garde ou libérer une personne (après trois heures) en matière de santé mentale",
+    "Crée un nouveau régime pour les plans de soins communautaires supervisés, incluant demandes, modifications, renouvellement et annulation devant la commission de recours",
+    "Instaure un service de défenseurs des malades mentaux offrant conseils, soutien et accès aux audiences pour les personnes visées par un plan de soins",
+    "Fixe des délais précis pour la tenue des audiences de la commission de recours (dix jours ouvrables, prolongation possible, etc.)",
+    "Remplace le « certificat d'incapacité » par le « certificat d'inaptitude » pour la gestion des biens d'un malade",
+    "Prévoit un examen périodique de la loi, le premier devant être complété au plus tard le 1er novembre 2032, puis tous les dix ans"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|8b43f53b30b4fc44",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:50:23.169Z"
+  },
+  "61-1-24-en": {
+   "numero": "61-1-24",
+   "langue": "en",
+   "puces": [
+    "Replaces 'mental competence' terminology throughout the Act with 'capacity' language",
+    "Lets peace officers transfer custody of a detained person to other officers, sheriffs or security agents",
+    "Confirms officers can use necessary force and enter dwellings to take someone into custody",
+    "Allows release of a detained person three hours after arrival at a medical or psychiatric facility",
+    "Overhauls supervised community care plans, including new review board hearing timelines and procedures",
+    "Creates psychiatric patient advocate services to assist people subject to community care plans",
+    "Requires periodic review of the Act, with first review completed by November 1, 2032"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|ea93c8006226a056",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:50:25.823Z"
+  },
+  "61-1-23-fr": {
+   "numero": "61-1-23",
+   "langue": "fr",
+   "puces": [
+    "Élargit le réseau de surveillance des médicaments contrôlés à d'autres professionnels (infirmières, sages-femmes, optométristes, podiatres) en plus des pharmaciens et médecins",
+    "Oblige les prescripteurs à consulter le profil pharmaceutique d'un patient avant de prescrire un médicament contrôlé",
+    "Exige que les ordonnances de médicaments contrôlés soient transmises électroniquement, sauf exceptions prévues par règlement",
+    "Élimine les ententes de surveillance du patient et crée de nouvelles obligations de transmission de données pour les pharmacies, fabricants et grossistes",
+    "Crée un régime de pénalités administratives en plus des infractions déjà prévues pour non-respect de la loi",
+    "Permet la nomination d'inspecteurs chargés de faire appliquer la loi",
+    "Prévoit un examen périodique de la loi, le premier devant être complété d'ici le 31 décembre 2030"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|22545748d58580f8",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:50:29.775Z"
+  },
+  "61-1-23-en": {
+   "numero": "61-1-23",
+   "langue": "en",
+   "puces": [
+    "Expands who can be a dispenser, adding nurses, midwives, optometrists and podiatrists as licensing authorities",
+    "Requires prescribers to review a patient's medication profile before prescribing a monitored drug",
+    "Requires monitored drugs to be prescribed electronically, with written prescriptions only in specific regulated cases",
+    "Creates new reporting duties for dispensers, pharmacies, manufacturers and wholesale distributors on the drug monitoring network",
+    "Allows paramedics access to the information network in emergency situations",
+    "Introduces administrative penalties the Minister can impose for violations, separate from criminal offences",
+    "Sets a review of the Act by December 31, 2030, and every five years after"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|a8e05cb5c823c0de",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:50:32.659Z"
+  },
+  "61-1-22-fr": {
+   "numero": "61-1-22",
+   "langue": "fr",
+   "puces": [
+    "Limite la hausse annuelle de l'évaluation foncière des résidences admissibles à un crédit d'impôt foncier dès 2025",
+    "Pour 2026, l'évaluation de ces biens reste généralement la même que celle de 2025, sauf exceptions (nouvelle construction, vente, correction d'erreur)",
+    "Fixe un plancher minimal de 100 $ pour l'évaluation de ces biens réels",
+    "Précise qu'un bien transféré sera réévalué à sa pleine valeur l'année suivant le transfert, sauf exceptions prévues par règlement",
+    "Retire une exigence liée à la Couronne pour certains biens réels visés par la Loi sur l'impôt foncier, remplacée par de nouvelles exigences fixées par règlement",
+    "Prévoit que le bien réel ne doit pas appartenir au gouvernement fédéral ni à un gouvernement local pour certaines fins",
+    "Ces changements s'appliquent principalement à compter du 1er janvier 2025, et certains dès le 1er janvier 2026"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|895512ddffc82849",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:50:37.186Z"
+  },
+  "61-1-22-en": {
+   "numero": "61-1-22",
+   "langue": "en",
+   "puces": [
+    "Changes how eligible residential properties are assessed for property tax for the years 2025 to 2026",
+    "Caps annual assessment increases using a formula based on prior year values, new construction, and improvements",
+    "Sets a minimum property assessment value of $100",
+    "Freezes 2026 assessments at the same level as 2025, with exceptions for new construction, sales, or corrections",
+    "Requires that property transferred during the year be reassessed at full value the following year, with some exceptions set by regulation",
+    "Removes a requirement that certain property be classified in a specific way to qualify for tax treatment, replacing it with new regulatory requirements",
+    "New regulation excludes property owned by the federal Crown or local governments from qualifying under the updated rules"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|e161ac588c9cac1d",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:50:40.412Z"
+  },
+  "61-1-21-en": {
+   "numero": "61-1-21",
+   "langue": "en",
+   "puces": [
+    "Applies a federal income tax rule on child care expenses to New Brunswick for the 2020 and 2021 tax years",
+    "Updates references to federal child benefit provisions to reflect current wording of the Federal Act",
+    "Adds rules on how child benefit payments are handled when a qualified dependant dies after 2024",
+    "Backdates some changes to apply from January 1, 2020 or December 12, 2013",
+    "Sets the death-related benefit rule to take effect January 1, 2025"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|8eee3cd429631c6e",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:50:45.036Z"
+  },
+  "61-1-20-fr": {
+   "numero": "61-1-20",
+   "langue": "fr",
+   "puces": [
+    "Autorise des dépenses gouvernementales supplémentaires de 217 900 000 $ pour l'exercice se terminant le 31 mars 2025",
+    "Le ministère de la Santé reçoit 25 000 000 $ de plus",
+    "Le ministère du Développement social reçoit 57 000 000 $ de plus",
+    "Le ministère des Ressources naturelles et du Développement de l'énergie reçoit 23 000 000 $ de plus",
+    "Le ministère de la Justice et de la Sécurité publique reçoit 5 000 000 $ de plus",
+    "Le ministère des Transports et de l'Infrastructure reçoit 6 000 000 $ de plus",
+    "Le gouvernement général reçoit 101 900 000 $ de plus"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|0122818a1d31a0ab",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:50:47.587Z"
+  },
+  "61-1-20-en": {
+   "numero": "61-1-20",
+   "langue": "en",
+   "puces": [
+    "Approves extra government spending of $217,900,000 for the fiscal year ending March 31, 2025",
+    "Allocates $101,900,000 to General Government",
+    "Allocates $25,000,000 to the Department of Health",
+    "Allocates $5,000,000 to the Department of Justice and Public Safety",
+    "Allocates $23,000,000 to the Department of Natural Resources and Energy Development",
+    "Allocates $57,000,000 to the Department of Social Development",
+    "Allocates $6,000,000 to the Department of Transportation and Infrastructure"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|4d60edaca7b360fb",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:50:49.587Z"
+  },
+  "61-1-18-fr": {
+   "numero": "61-1-18",
+   "langue": "fr",
+   "puces": [
+    "Renomme l'organisme « Association des orthophonistes et audiologistes » en « Ordre des audiologistes et des orthophonistes du Nouveau-Brunswick »",
+    "Remplace le terme « membre » par « personne immatriculée » et élargit les catégories d'inscription (registre, registre provisoire, tableaux)",
+    "Exige des audiologistes et orthophonistes du secteur privé une preuve d'assurance de responsabilité professionnelle valide, renouvelée chaque année",
+    "Précise le processus de traitement des plaintes par le registraire, le Comité des plaintes et le Comité de discipline",
+    "Permet au Comité de discipline d'imposer des sanctions, dont une amende pouvant atteindre 10 000 $",
+    "Remplace les appels devant le Conseil par des appels directement à la Cour du Banc du Roi",
+    "Oblige toute personne immatriculée à signaler la mauvaise conduite professionnelle ou l'incompétence d'un collègue"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|3eb816602b1c32b8",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:50:53.241Z"
+  },
+  "61-1-18-en": {
+   "numero": "61-1-18",
+   "langue": "en",
+   "puces": [
+    "Renames the New Brunswick Association of Speech-Language Pathologists and Audiologists as the Regulatory College of Audiologists and Speech-Language Pathologists of New Brunswick",
+    "Replaces 'member' with 'registrant' and 'Executive Council' with 'Council' throughout, changing governance structure",
+    "Creates an Executive Committee of Council that can act between Council meetings on delegated duties",
+    "Requires audiologists and speech-language pathologists in private practice to carry proof of professional liability insurance",
+    "Expands the complaints and discipline process, including new rules for public access to hearings and confidentiality orders",
+    "Allows the Discipline Committee to fine a registrant up to $10,000 payable to the College",
+    "Replaces appeals to the Executive Council with appeals directly to the Court of King's Bench"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|01ce03c751bf5f14",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:50:56.496Z"
+  },
+  "61-1-17-fr": {
+   "numero": "61-1-17",
+   "langue": "fr",
+   "puces": [
+    "Donne aux policiers le pouvoir d'expulser d'un bar toute personne jugée membre ou associée à une bande de motards",
+    "Refuser de quitter l'établissement sur ordre d'un agent devient une infraction",
+    "Les policiers peuvent exiger une pièce d'identité avec photo dans un établissement titulaire de licence",
+    "L'amende minimale pour cette infraction est doublée par rapport au montant habituel",
+    "Précise les critères utilisés pour déterminer si une personne appartient à une bande (symboles, aveux, fréquentations, avantages reçus)",
+    "Interdit aux établissements titulaires de licence de permettre des activités illégales, dangereuses ou nuisibles à leur bon fonctionnement",
+    "Interdit de tenir ou gérer une loterie sans licence appropriée dans un établissement titulaire de licence"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|d72679294c602fd9",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:50:59.855Z"
+  },
+  "61-1-17-en": {
+   "numero": "61-1-17",
+   "langue": "en",
+   "puces": [
+    "Lets police order suspected gang members or associates to leave licensed premises",
+    "Failure to leave when ordered by police becomes an offence",
+    "Defines 'gang', 'associate of a gang' and 'unlawful behaviour' including drugs, exploitation, firearms, violence",
+    "Lists factors police must consider to decide if someone is a gang member or associate",
+    "Allows police to demand photo identification from anyone in licensed premises",
+    "Doubles the minimum fine for this new offence compared to other similar offences",
+    "Updates liquor regulations on disorderly conduct, unlawful activity and unlicensed lottery schemes in licensed premises"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|29833751af079f69",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:51:02.486Z"
+  },
+  "61-1-15-fr": {
+   "numero": "61-1-15",
+   "langue": "fr",
+   "puces": [
+    "Relève le seuil : les contrats de voirie de moins de 2 000 000 $ n'ont plus besoin de l'approbation du Cabinet",
+    "Permet de vendre sans approbation du Cabinet un terrain routier de moins de 150 000 $ évalué par un expert agréé",
+    "Crée une nouvelle catégorie de « chemin public non entretenu » pour laquelle le Ministère n'est pas responsable de l'entretien ni des dommages",
+    "Remplace le régime des « dépotoirs provinciaux » (articles abrogés) et les règles sur les routes à accès limité par un nouveau cadre réglementaire",
+    "Permet au Ministre d'afficher certains arrêtés sur le site Web du ministère plutôt que seulement par affichage physique",
+    "Remplace l'enregistrement par comté par un « bureau d'enregistrement des biens-fonds approprié » pour les avis et plans de routes",
+    "Précise que le Ministre peut mettre fin à un bail dans une zone d'exploitation avec un préavis écrit de 30 jours"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|d6c954f6052e4c4c",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:51:07.145Z"
+  },
+  "61-1-15-en": {
+   "numero": "61-1-15",
+   "langue": "en",
+   "puces": [
+    "Lets the Minister approve highway agreements or contracts under $2,000,000 without Cabinet approval",
+    "Allows sale of surplus land worth less than $150,000 without Cabinet approval, based on a certified appraisal",
+    "Creates a new category of 'public non-maintained roads' for which the Minister is not responsible for upkeep",
+    "Says people use public non-maintained roads at their own risk and cannot sue the Crown over their condition",
+    "Replaces old 'controlled access highway' rules with four new levels (I to IV) set by regulation",
+    "Removes outdated provincial dump provisions from the Highway Act",
+    "Sets penalty formulas for vehicles exceeding weight restrictions on highways or bridges"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|f6809b851966c932",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:51:10.247Z"
+  },
+  "61-1-14-fr": {
+   "numero": "61-1-14",
+   "langue": "fr",
+   "puces": [
+    "Crée un processus pour que les personnes déjà inscrites dans une autre province puissent exercer leur profession réglementée au Nouveau-Brunswick",
+    "Un candidat inscrit ailleurs au Canada peut remettre son document d'inscription et être réputé inscrit au Nouveau-Brunswick en attendant la décision",
+    "L'organisme de réglementation doit examiner la demande et confirmer ou refuser l'inscription dans un délai fixé par règlement",
+    "Un organisme ne peut refuser de renouveler l'inscription d'une personne seulement parce qu'elle a un champ d'activité limité",
+    "Fournir sciemment de faux renseignements lors d'une demande de mobilité constitue une infraction provinciale",
+    "Le gouvernement pourra préciser par règlement les exigences, délais et documents requis pour ce processus de mobilité de la main-d'œuvre",
+    "Certaines personnes exemptées de la mobilité pour un objectif légitime ne peuvent pas utiliser ce nouveau processus"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|623156742b6489c3",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:51:14.452Z"
+  },
+  "61-1-14-en": {
+   "numero": "61-1-14",
+   "langue": "en",
+   "puces": [
+    "Lets workers registered in another province apply for registration in a similar profession in New Brunswick",
+    "Workers are temporarily deemed registered while their application is reviewed, with full or limited scope matching their out-of-province credentials",
+    "Applicants must submit required documents and an application within a time period set by regulation",
+    "Regulatory bodies must confirm or refuse registration within a time period set by regulation",
+    "Regulatory bodies cannot refuse to renew registration just because it only allows a limited scope of practice",
+    "Giving false or misleading information to a regulatory body becomes a category F offence",
+    "Professions excepted from labour mobility under the Canadian Free Trade Agreement are not eligible for this process"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|d8e1142b0138b21d",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:51:17.433Z"
+  },
+  "61-1-13-fr": {
+   "numero": "61-1-13",
+   "langue": "fr",
+   "puces": [
+    "Dès le 1er juillet 2025, les conjoints survivants de pompiers ou travailleurs décédés reçoivent 90 % du salaire moyen net, au lieu de pourcentages moindres auparavant.",
+    "Augmente la part réservée pour la pension future du conjoint survivant, qui passe de 5 % à 10 % des prestations versées.",
+    "Remplace le barème réglementaire d'évaluation des invalidités par le guide médical américain « Guides to the Evaluation of Permanent Impairment ».",
+    "Précise les montants versés aux enfants à charge selon leur âge (7, 13, 17, 21 ans), incluant les enfants incapables de travailler en raison d'un handicap.",
+    "Modernise le langage des lois pour utiliser des termes neutres (parent, enfant, conjoint) plutôt que des termes genrés ou désuets.",
+    "Permet à la Commission de verser les fonds d'une personne incapable de gérer ses finances à la personne la mieux qualifiée pour le faire.",
+    "Ajoute un délai de prescription de deux ans pour que la Commission réclame un trop-payé versé à une personne."
+   ],
+   "sansContenu": false,
+   "tronque": true,
+   "signature": "claude-sonnet-5|v1|635922b0d08eaa87",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:51:22.635Z"
+  },
+  "61-1-13-en": {
+   "numero": "61-1-13",
+   "langue": "en",
+   "puces": [
+    "Updates gendered language throughout both Acts to gender-neutral terms for firefighters and workers",
+    "Creates new survivor benefit rules for firefighter and worker deaths occurring on or after July 1, 2025",
+    "Raises spousal survivor benefits from 80% to 85%, and from 85% to 90% of average net earnings for deaths after July 1, 2025",
+    "Increases lump-sum model benefit share from 60% to 65% of average net earnings after July 1, 2025",
+    "Sets child survivor benefits based on age: 10% to 15% of New Brunswick Industrial Aggregate Earnings depending on age group",
+    "Replaces rating schedule for permanent impairment with the American Medical Association's Guides to the Evaluation of Permanent Impairment",
+    "Gives the Workers' Compensation Commission explicit power to recover overpayments as a debt, with a two-year enforcement limit"
+   ],
+   "sansContenu": false,
+   "tronque": true,
+   "signature": "claude-sonnet-5|v1|806c3e9f5eacd4b3",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:51:26.141Z"
+  },
+  "61-1-12-fr": {
+   "numero": "61-1-12",
+   "langue": "fr",
+   "puces": [
+    "Abroge la Loi sur la pérennité et le transfert de régimes de pension de 2023",
+    "Abroge le règlement d'application de cette loi, le Règlement 2024-3",
+    "Annule la désignation de l'autorité en matière de pérennité des régimes de pension",
+    "Confirme la validité de certaines ordonnances et décisions déjà rendues, dont une datée du 30 janvier 2023",
+    "Accorde une immunité de poursuite à la Couronne, au ministre, à l'autorité et à d'autres personnes visées",
+    "Cette immunité couvre les actes accomplis de bonne foi entre le 13 décembre 2023 et l'entrée en vigueur de la loi"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|f0421aa39e641cc9",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:51:28.845Z"
+  },
+  "61-1-12-en": {
+   "numero": "61-1-12",
+   "langue": "en",
+   "puces": [
+    "Repeals the Pension Plan Sustainability and Transfer Act from 2023",
+    "Repeals New Brunswick Regulation 2024-3 made under that Act",
+    "Cancels the appointment of the Sustainable Pension Plan Authority",
+    "Keeps valid a 2023 Superintendent order on the Nursing Homes pension plan and related rulings",
+    "Protects government, the Minister and plan administrators from lawsuits over past actions under the old Act",
+    "Shields these same parties from legal action caused by the repeal itself"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|f952127542432b09",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:51:31.124Z"
+  },
+  "61-1-11-fr": {
+   "numero": "61-1-11",
+   "langue": "fr",
+   "puces": [
+    "Crée une nouvelle autorisation spéciale pour conduire des véhicules sur les chemins de forêt",
+    "Le ministre des Ressources naturelles délivre ou renouvelle cette autorisation, sur demande",
+    "L'autorisation permet des véhicules dépassant les limites normales de taille ou de poids",
+    "Le ministre peut imposer des conditions comme escortes, drapeaux ou feux clignotants",
+    "L'autorisation doit être gardée dans le véhicule et montrée aux agents forestiers sur demande",
+    "Le ministre peut retirer l'autorisation en cas de non-respect des conditions",
+    "L'autorisation expire 12 mois après sa délivrance ou son renouvellement, et des droits peuvent être exigés"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|d70d010f75a1808f",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:51:33.907Z"
+  },
+  "61-1-11-en": {
+   "numero": "61-1-11",
+   "langue": "en",
+   "puces": [
+    "Defines 'forest road' using the meaning given in the Crown Lands and Forests Act",
+    "Exempts vehicles operating on forest roads under a special Natural Resources Minister permit from certain rules",
+    "Gives the Minister of Natural Resources power to issue or renew special permits for oversize or overweight vehicles on forest roads",
+    "Permits can set conditions like escort vehicles, flags, flashing lights or signs for excess size or load",
+    "Special permits must be carried in the vehicle and shown to conservation or forest service officers on request",
+    "Minister can revoke a permit for violating its terms or the law",
+    "Permits expire after twelve months and holders must pay fees set by regulation"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|f6c23c888a2e0be2",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:51:36.878Z"
+  },
+  "61-1-10-fr": {
+   "numero": "61-1-10",
+   "langue": "fr",
+   "puces": [
+    "Les policiers peuvent ordonner au conducteur et au passager d'une motocyclette de retirer casque et couvre-visage pour inspection",
+    "Refuser de retirer son casque ou couvre-visage à la demande d'un agent devient une infraction",
+    "Le conducteur doit garder les deux mains sur le guidon, les deux pieds sur les pédales et rester assis sur la selle",
+    "Le passager doit voyager assis sur la selle prévue pour lui ou dans une nacelle latérale",
+    "Les motocyclettes doivent avoir un accessoire réduisant les éclaboussures d'eau, de boue ou de neige fondue à l'arrière",
+    "Les motocyclettes doivent être munies de deux rétroviseurs, un de chaque côté, solidement fixés",
+    "Les plaques d'immatriculation doivent être fixées en position horizontale à au moins 30 cm du sol"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|707b6e4c78d06ce6",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:51:39.924Z"
+  },
+  "61-1-10-en": {
+   "numero": "61-1-10",
+   "langue": "en",
+   "puces": [
+    "Lets police make drivers and passengers remove motorcycle helmets and face coverings for inspection",
+    "Sets rules for how motorcycle operators must ride, including hands on handlebars and feet on footrests",
+    "Requires passengers to sit on a proper seat or in a sidecar, not elsewhere on the motorcycle",
+    "Requires motorcycles to have a fender or mud flap to reduce spray, mud or slush to the rear",
+    "Requires motorcycle helmets to meet prescribed standards and be securely strapped on",
+    "Makes it an offence to refuse removing a helmet or face covering when asked by a peace officer",
+    "Requires motorcycles to have two securely attached mirrors meeting federal safety standards"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|bf988ead79176876",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:51:43.081Z"
+  },
+  "61-1-9-fr": {
+   "numero": "61-1-9",
+   "langue": "fr",
+   "puces": [
+    "Fixe la composition de la Cour du Banc du Roi à un juge en chef et au plus vingt-cinq autres juges",
+    "Permet au lieutenant-gouverneur en conseil d'augmenter par proclamation le nombre maximal de juges",
+    "Permet aussi de diminuer ce nombre maximal, sous certaines conditions liées aux postes vacants",
+    "Augmente à au moins onze le nombre minimal de juges de la Division de la famille",
+    "La loi entrera en vigueur à une date fixée par proclamation"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|e2713e5bf2568743",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:51:45.359Z"
+  },
+  "61-1-9-en": {
+   "numero": "61-1-9",
+   "langue": "en",
+   "puces": [
+    "Sets the Court of King's Bench at up to 25 judges plus the Chief Justice",
+    "Allows Cabinet to increase the maximum number of judges by proclamation",
+    "Allows Cabinet to decrease the maximum number only if a judge position is vacant",
+    "Requires at least 11 Court of King's Bench judges to serve in the Family Division",
+    "Updates references to supernumerary and former Chief Justice judges on the court",
+    "Act takes effect on a date set later by proclamation"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|30ed36cc1f340dab",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:51:47.814Z"
+  },
+  "61-1-8-fr": {
+   "numero": "61-1-8",
+   "langue": "fr",
+   "puces": [
+    "Précise les règles permettant à un établissement d'enseignement d'attribuer des grades universitaires au Nouveau-Brunswick",
+    "Un établissement doit faire une demande au ministre et satisfaire aux exigences réglementaires avant d'attribuer des grades",
+    "Permet à un établissement déjà désigné de demander l'ajout de nouveaux programmes menant à un grade",
+    "Le ministre peut suspendre ou retirer l'autorisation d'un programme si l'établissement ne respecte plus les exigences",
+    "Le ministre peut permettre d'annoncer un nouveau programme avant même que l'autorisation officielle soit accordée",
+    "Met à jour la terminologie du règlement, remplaçant « institution » par « établissement » et « critères » par « exigences »",
+    "sansContenu"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|b1620af45cdc3857",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:51:51.112Z"
+  },
+  "61-1-8-en": {
+   "numero": "61-1-8",
+   "langue": "en",
+   "puces": [
+    "Requires educational institutions to apply to the Minister before granting, providing, advertising or selling degree-related programs or documents",
+    "Lets the Lieutenant-Governor in Council designate institutions as degree-granting, specifying which programs they may offer",
+    "Allows designated institutions to apply for approval to add new degree programs, with terms set by the Minister",
+    "Gives the Minister power to suspend or revoke approval if an institution fails to meet requirements or conditions",
+    "Permits the Minister to allow advertising of new programs before formal approval is granted",
+    "Makes corresponding wording changes to the French version of the Degree Granting Act regulation"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|9baaee313c219d10",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:51:53.915Z"
+  },
+  "61-1-7-fr": {
+   "numero": "61-1-7",
+   "langue": "fr",
+   "puces": [
+    "Annule l'accord conclu le 2 décembre 2022 entre Vitalité Health Network et Canadian Health Labs sur les soins infirmiers itinérants",
+    "Déclare cet accord nul et non avenu malgré sa propre clause de résiliation",
+    "Protège la Couronne, le ministre, les régies régionales de la santé et leurs employés contre toute poursuite liée à cette annulation",
+    "Empêche tout recours pour congédiement découlant de la violation de l'accord par cette loi"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|92b9dfa258c7c41f",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:51:56.490Z"
+  },
+  "61-1-7-en": {
+   "numero": "61-1-7",
+   "langue": "en",
+   "puces": [
+    "Cancels the agreement between Vitalité Health Network and Canadian Health Labs for travel nurses, signed December 2, 2022",
+    "Declares this agreement null and void despite its own termination clause",
+    "Blocks any legal action against the Province, Minister or health authority over this cancellation",
+    "Prevents lawsuits claiming dismissal or breach of contract caused by this law"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|04f3653365ab6041",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:51:58.384Z"
+  },
+  "61-1-6-fr": {
+   "numero": "61-1-6",
+   "langue": "fr",
+   "puces": [
+    "Permet aux personnes de 19 ans et plus d'importer des boissons alcooliques d'autres provinces ou territoires canadiens pour les consommer chez elles",
+    "Les provinces et territoires visés par cette possibilité d'importation seront précisés par règlement",
+    "Supprime la règle qui interdisait la consommation d'alcool à domicile ou dans un train",
+    "Maintient l'interdiction d'acheter ou de posséder des boissons alcooliques achetées d'une personne autre que la Société des alcools, sauf exceptions prévues",
+    "Ajuste les références aux infractions correspondantes dans la loi et le règlement connexe"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|780a1721030d8ba9",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:52:01.281Z"
+  },
+  "61-1-6-en": {
+   "numero": "61-1-6",
+   "langue": "en",
+   "puces": [
+    "Removes the rule restricting where liquor can be consumed, such as in a residence or on a train",
+    "Replaces old rules on buying or keeping liquor not purchased from the Corporation",
+    "Allows consumers aged 19 or over to import liquor from another province or territory for home use",
+    "Requires the other province or territory to be set out in regulations before this import is allowed",
+    "Adds a new power to make regulations naming which provinces or territories qualify",
+    "Updates penalty schedule references to match the renumbered rules",
+    "Updates a related regulation to reflect the renumbered sections"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|3a54cfe742fa4163",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:52:03.984Z"
+  },
+  "61-1-4-fr": {
+   "numero": "61-1-4",
+   "langue": "fr",
+   "puces": [
+    "Retire la notion de « majoration liée au coût du carbone » de la loi sur les prix des produits pétroliers",
+    "Supprime les dispositions permettant d'inclure cette majoration dans le calcul des prix",
+    "Modifie le règlement pour éliminer la section sur la majoration liée au coût du carbone",
+    "Ajuste des références techniques dans la loi pour retirer les mentions du carbone"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|d4a1b5a01a35ca8e",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:52:06.123Z"
+  },
+  "61-1-4-en": {
+   "numero": "61-1-4",
+   "langue": "en",
+   "puces": [
+    "Removes the 'cost of carbon adjustor' from the Petroleum Products Pricing Act's definitions",
+    "Repeals provisions that factored a carbon cost adjustor into petroleum price setting",
+    "Renames the heading before section 13.2 from 'Adjustors' to 'Market adjustor'",
+    "Removes references to the cost of carbon adjustor in related sections on price calculations",
+    "Repeals the 'Cost of carbon adjustor' section and heading in the related regulation"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|4faba98433da8c9f",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:52:08.335Z"
+  },
+  "61-1-19-fr": {
+   "numero": "61-1-19",
+   "langue": "fr",
+   "puces": [
+    "Reconnaît à toute personne vivant au Nouveau-Brunswick, y compris les enfants, un droit à un environnement sain et écologiquement équilibré",
+    "Oblige le gouvernement à protéger ce droit et à agir comme gardien de l'environnement pour les générations futures",
+    "Crée un poste de commissaire aux droits environnementaux pour surveiller l'application de la loi, enquêter et conseiller les ministères",
+    "Met en place un registre public et une déclaration sur les valeurs environnementales pour informer et consulter la population",
+    "Permet à des résidents de demander un examen de lois ou de règlements, ou une enquête sur des infractions environnementales",
+    "Autorise des recours judiciaires contre le gouvernement ou des personnes en cas d'atteinte à l'environnement, et protège les employés contre les représailles",
+    "Interdit d'exposer sciemment un enfant à un risque environnemental, avec sanctions possibles"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|890beaa7e82a7303",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:52:12.041Z"
+  },
+  "61-1-19-en": {
+   "numero": "61-1-19",
+   "langue": "en",
+   "puces": [
+    "Creates a legal right for everyone in New Brunswick, including children, to a healthy and ecologically balanced environment",
+    "Requires government to run a public environmental registry and a Statement of Environmental Values within set deadlines",
+    "Establishes an independent Environmental Rights Commissioner who can investigate, report, and order Minister reviews of contaminants",
+    "Lets any two residents apply for a review of laws or an investigation into suspected environmental offences",
+    "Gives residents standing to sue government or polluters in court for environmental harm or inaction",
+    "Protects employees from employer reprisals for reporting environmental concerns, with Labour Board remedies",
+    "Bans knowingly exposing children to environmental hazards, punishable as a Category J offence"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|b45d0c76b0085cab",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:52:15.258Z"
+  },
+  "61-1-5-fr": {
+   "numero": "61-1-5",
+   "langue": "fr",
+   "puces": [
+    "Autorise une dépense supplémentaire de 327 500 000,00 $ pour l'exercice 2024-2025",
+    "193 000 000,00 $ additionnels vont au ministère de la Santé",
+    "50 000 000,00 $ additionnels vont au ministère du Développement social (compte ordinaire)",
+    "25 000 000,00 $ additionnels vont au ministère de l'Agriculture, de l'Aquaculture et des Pêches",
+    "29 500 000,00 $ additionnels vont à la Société d'habitation du Nouveau-Brunswick",
+    "8 500 000,00 $ additionnels vont au ministère de l'Éducation et du Développement de la petite enfance",
+    "D'autres sommes sont prévues pour la Justice, les Ressources naturelles, le Tourisme et le Développement social (capital)"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|23b434a48c83a032",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:52:18.215Z"
+  },
+  "61-1-5-en": {
+   "numero": "61-1-5",
+   "langue": "en",
+   "puces": [
+    "Authorizes $327,500,000.00 in additional government spending for 2024-2025",
+    "Department of Health receives $193,000,000.00 in extra funding",
+    "Department of Social Development gets $50,000,000.00 more plus $12,500,000.00 for capital",
+    "Department of Agriculture, Aquaculture and Fisheries receives $25,000,000.00 extra",
+    "New Brunswick Housing Corporation gets $29,500,000.00 in capital funding",
+    "Department of Education and Early Childhood Development receives $8,500,000.00 more",
+    "Smaller additional amounts go to Justice, Natural Resources, and Tourism departments"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|2710299fbbd855ad",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:52:20.679Z"
+  },
+  "61-1-3-en": {
+   "numero": "61-1-3",
+   "langue": "en",
+   "puces": [
+    "Caps most rent increases at 3% for any increase taking effect on or after February 1, 2025",
+    "Landlords can apply to a residential tenancies officer to exceed the 3% cap, up to a 9% upper limit",
+    "Exceeding the cap is only allowed if the landlord proves capital expenditures for renovations were incurred",
+    "Landlords cannot raise rent during the first 12 months of a tenancy agreement",
+    "Rent can only be increased once per 12-month period unless landlord and tenant agree otherwise in writing",
+    "New Brunswick Housing Corporation must review the maximum rent increase yearly, considering inflation, market surveys, and vacancy rates",
+    "Review results must be published on the Housing Corporation's website by June 1 each year"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|75f0b5f31ead5e82",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:52:28.074Z"
+  },
+  "61-1-2-fr": {
+   "numero": "61-1-2",
+   "langue": "fr",
+   "puces": [
+    "Crée le ministère des Affaires intergouvernementales et met à jour la liste officielle des ministres de la province",
+    "Remplace les anciennes mentions du « ministre des Ressources naturelles et du Développement de l'énergie » par « ministre des Ressources naturelles » dans des dizaines de lois et règlements",
+    "Confirme qu'un ministre distinct peut être désigné responsable de l'Énergie, séparément des Ressources naturelles",
+    "Valide rétroactivement, depuis le 4 novembre 2024, les actes posés par les ministres et l'administrateur général nouvellement nommés",
+    "Accorde une immunité de poursuite aux personnes ayant agi de bonne foi dans ces nominations et leurs décisions",
+    "Met à jour les lois touchant le cannabis, l'alcool, l'environnement, les mines, les parcs et Services Nouveau-Brunswick pour refléter les nouveaux titres ministériels",
+    "Prend effet rétroactivement au 4 novembre 2024"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|706fd9267c616f7e",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:52:32.425Z"
+  },
+  "61-1-2-en": {
+   "numero": "61-1-2",
+   "langue": "en",
+   "puces": [
+    "Lists the cabinet ministers the Lieutenant-Governor may appoint, including a new Minister of Intergovernmental Affairs",
+    "Splits the former Natural Resources and Energy Development role into separate Natural Resources and Energy ministers",
+    "Confirms and validates actions taken by the Minister of Intergovernmental Affairs and Minister of Natural Resources since November 4, 2024",
+    "Allows retroactive appointment of a deputy head for the new Department of Intergovernmental Affairs back to November 4, 2024",
+    "Protects ministers, deputy heads and officials from legal action over their appointments or actions during this transition, if done in good faith",
+    "Updates over 50 other laws and regulations to replace outdated minister titles like Natural Resources and Energy Development or Service New Brunswick",
+    "Makes these changes retroactive, effective November 4, 2024"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|c74183e9da150b7f",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:52:35.871Z"
+  },
+  "61-2-14-en": {
+   "numero": "61-2-14",
+   "langue": "en",
+   "puces": [
+    "Removes trade barriers between New Brunswick and other Canadian provinces and territories",
+    "Goods sold legally elsewhere in Canada are treated as meeting New Brunswick's requirements",
+    "Services sold legally in other Canadian jurisdictions are treated as meeting New Brunswick's requirements",
+    "Workers certified in another Canadian jurisdiction can get New Brunswick certification if in good standing",
+    "Regulatory bodies decide if out-of-province rules or certifications are comparable to New Brunswick's",
+    "Regulatory bodies can issue interim orders keeping New Brunswick rules if standards are not comparable",
+    "Protects government and regulators from lawsuits over good-faith decisions under this Act"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|d820220fd2939567",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:52:53.340Z"
+  },
+  "61-2-7-fr": {
+   "numero": "61-2-7",
+   "langue": "fr",
+   "puces": [
+    "Ce projet de loi modifie surtout la terminologie et des définitions techniques de la Loi sur les services à la petite enfance et de règlements connexes, sans changer les services offerts",
+    "Remplace le « registre en ligne » par un « portail » dans la loi et plusieurs règlements",
+    "Permet au ministre d'approuver des projets pilotes relatifs aux services fournis par les exploitants de garderies",
+    "Fait passer la durée maximale d'un permis d'un an à trois ans pour certains établissements",
+    "Modifie une limite d'âge de dix à treize ans à l'alinéa 2.4b) de la Loi",
+    "Remplace le « seuil des frais du marché représentant le coût » par un « taux » quotidien maximal pour les garderies",
+    "La loi entre en vigueur le 30 juin 2026"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|7533546647f490b5",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:52:56.669Z"
+  },
+  "61-1-21-fr": {
+   "numero": "61-1-21",
+   "langue": "fr",
+   "puces": [
+    "Modifie la Loi de l'impôt sur le revenu du Nouveau-Brunswick pour l'harmoniser avec des dispositions fédérales",
+    "Applique une règle fédérale sur les frais de garde d'enfants pour les années d'imposition 2020 et 2021",
+    "Ajuste les renvois concernant les prestations pour enfants dans la loi provinciale",
+    "Précise les règles applicables lors du décès d'une personne à charge admissible, après 2024",
+    "Certaines modifications sont rétroactives, avec des dates d'entrée en vigueur remontant jusqu'à 2013"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|81bb8e6be36a13ef",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:52:59.585Z"
+  },
+  "61-1-3-fr": {
+   "numero": "61-1-3",
+   "langue": "fr",
+   "puces": [
+    "Plafonne à 3 % l'augmentation de loyer prenant effet à partir du 1er février 2025",
+    "Permet au propriétaire de demander une hausse plus élevée au médiateur des loyers, jusqu'à un maximum fixé à 9 % par règlement",
+    "La hausse supérieure ne peut être approuvée que si le propriétaire prouve des dépenses engagées pour rénover le logement",
+    "Interdit toute augmentation de loyer durant la première année de location, puis limite à une seule hausse par période de 12 mois",
+    "La Société d'habitation du Nouveau-Brunswick doit examiner chaque année le plafond de 3 % et publier les résultats avant le 1er juin",
+    "Les avis d'augmentation de loyer dépassant 3 % sont automatiquement réduits à 3 %",
+    "Les accords de médiation conclus avant l'entrée en vigueur de la loi restent valides même s'ils dépassent 3 %"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|ab607d8920463553",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-11-09T03:53:03.095Z"
+  },
+  "61-3-16-fr": {
+   "numero": "61-3-16",
+   "langue": "fr",
+   "puces": [
+    "Oblige le ministre des Finances à déposer et publier un état d'incidence au plus tard le jour où une hausse de taxe, d'impôt ou de droit est présentée",
+    "Cet état doit montrer le coût additionnel annuel pour les ménages selon leur revenu, pour les retraités à revenu fixe et pour les petites entreprises",
+    "Une mesure fiscale prévue par règlement n'a aucun effet tant que l'état d'incidence n'a pas été déposé",
+    "Une hausse d'un droit de plus que l'inflation sur 12 mois, ou tout nouveau droit, doit d'abord être approuvée par une résolution de l'Assemblée législative",
+    "Exige un rapport annuel comparant les principales taxes et les principaux droits du Nouveau-Brunswick avec ceux de la Nouvelle-Écosse, de l'Île-du-Prince-Édouard et de Terre-Neuve-et-Labrador",
+    "Le ministre doit tenir un registre public en ligne de tous les droits, de leur montant et de leurs changements",
+    "Le ministre doit entreprendre une révision de la loi dans les cinq ans suivant son entrée en vigueur"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|41bc63ccdc71ea3a",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-03T08:22:11.996Z",
+   "relu": "2026-12-03 (Hugo, contre le texte officiel)"
+  },
+  "61-3-16-en": {
+   "numero": "61-3-16",
+   "langue": "en",
+   "puces": [
+    "Requires government to prepare an affordability impact statement before any new tax or tax increase bill or regulation",
+    "Statement must show extra yearly cost for households in each income group, pensioners, and small businesses",
+    "Fee increases above the inflation rate or new fees need approval by Legislative Assembly resolution first",
+    "Tax measures in regulations have no effect until the impact statement is tabled",
+    "Minister must publish an annual report comparing New Brunswick taxes and fees with three other Atlantic provinces",
+    "Minister must keep a public online register of every fee, its amount and each change",
+    "Minister must begin a review of the Act within five years of it coming into force"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|c7a84d1c407ef0c7",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-03T08:22:15.166Z",
+   "relu": "2026-12-03 (Hugo, contre le texte officiel)"
+  },
+  "61-3-15-fr": {
+   "numero": "61-3-15",
+   "langue": "fr",
+   "puces": [
+    "Les entreprises de distribution d'électricité doivent obtenir une approbation écrite avant de négocier ou conclure un contrat d'alimentation avec un centre de données ou une autre entreprise",
+    "L'approbation d'un tel contrat exige un avantage monétaire minimal fixé par règlement pour l'entreprise de distribution et aucune hausse de coûts pour les consommateurs existants",
+    "Les contrats approuvés sont considérés comme prudents, incluant leurs coûts, dépenses et recettes",
+    "Les clients visés par ces contrats ne font partie d'aucune catégorie tarifaire",
+    "Les centres de données et autres entreprises déjà alimentés peuvent continuer selon leurs ententes actuelles, mais tout agrandissement devra être approuvé",
+    "Les coûts directs liés à l'alimentation d'un centre de données ou d'une autre entreprise seront à la charge de celui-ci, selon les règlements",
+    "Le gouvernement pourra désigner par règlement les personnes responsables d'approuver ces contrats et en fixer les conditions"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|fac2f4927c971ae9",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-03T08:22:18.898Z",
+   "relu": "2026-12-03 (Hugo, contre le texte officiel)"
+  },
+  "61-3-15-en": {
+   "numero": "61-3-15",
+   "langue": "en",
+   "puces": [
+    "Electric utilities need prior written approval before negotiating or signing a contract to supply power to data centres or other businesses defined by regulation",
+    "Approval can only be given if the utility is expected to gain a minimum monetary benefit set by regulation",
+    "Contracts must not increase costs for the utility's existing consumers",
+    "Approved contracts and their costs are deemed prudent, and these customers are not placed in any rate class",
+    "Data centres and other businesses must bear the direct costs prescribed by regulation for their electricity supply",
+    "Data centres and businesses already receiving power can continue under their existing arrangements, but any expansion needs the new approval",
+    "The government will designate by regulation who approves these contracts and set the conditions"
+   ],
+   "sansContenu": false,
+   "tronque": false,
+   "signature": "claude-sonnet-5|v1|5153bfce1b543835",
+   "modele": "claude-sonnet-5",
+   "faitLe": "2026-12-03T08:22:21.731Z",
+   "relu": "2026-12-03 (Hugo, contre le texte officiel)"
+  }
+ }
+}

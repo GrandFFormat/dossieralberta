@@ -1,0 +1,35 @@
+.env
+api.env
+node_modules/
+.claude/settings.local.json
+
+# Écritures en deux temps (fichier voisin, puis renommage) : un .tmp resté là après un run
+# interrompu ne doit pas être ramassé par le « git add » des workflows.
+*/data/*.tmp
+
+# Volet Montréal : cache de texte des PDF (régénérable)
+montreal/data/textes/
+levis/data/textes/
+longueuil/data/textes/
+laval/data/textes/
+quebec/infolettres/
+montreal/infolettres/
+
+# Détail de l'argent : payant, donc jamais dans le dépôt public. Cache local ; la copie servie
+# vit dans Supabase (quebec/scripts/publier-details.js).
+quebec/data/details.json
+montreal/data/details.json
+levis/data/details.json
+longueuil/data/details.json
+laval/data/details.json
+
+# N.-B. : textes officiels des projets de loi, cache de scrapers/nb-resumes.js (relus sur legnb.ca au besoin).
+data/textes/
+
+# Fichiers de travail privés (retirés du site le 19 nov. 2026)
+/CHARTE-DOSSIER.md
+
+# Volet Fredericton : les PDF de la Ville, téléchargés à la main, restent en local (pas de licence ouverte).
+fredericton/pv-a-la-main/
+fredericton/budget-pdf/
+fredericton/odj-a-la-main/

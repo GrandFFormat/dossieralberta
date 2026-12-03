@@ -1,0 +1,8623 @@
+{
+ "legislature": 61,
+ "source": "https://www.legnb.ca/en/house-business/journals",
+ "scrapedAt": "2026-12-02T09:45:20.104Z",
+ "note": "Votes nominatifs lus dans les Journaux de l'Assemblée législative du Nouveau-Brunswick. La plupart des projets de loi y sont adoptés de vive voix : l'absence de vote nominatif ne veut pas dire « unanime ».",
+ "journauxLus": 102,
+ "journauxIllisibles": [
+  "11261105e.pdf",
+  "13261117e.pdf"
+ ],
+ "votesNonPublies": [
+  "07241128e.pdf : « Mr. Dawson » ne se rattache à personne (ou à plusieurs)",
+  "11241212e.pdf : « Mr. Dawson » ne se rattache à personne (ou à plusieurs)",
+  "15251120e.pdf : « Mr. Russel » ne se rattache à personne (ou à plusieurs)",
+  "15251120e.pdf : « Mr. Russel » ne se rattache à personne (ou à plusieurs)"
+ ],
+ "count": 32,
+ "votes": [
+  {
+   "legislature": 61,
+   "session": 1,
+   "num": 1,
+   "url": "https://www.legnb.ca/content/house_business/61/1/journals/06241127e.pdf",
+   "date": "2024-11-27",
+   "title": "Amendement – amendment and a debate ensued. At 3.04 p.m. the House recessed. At 3.09 p.m. the House resumed. And after some time, Madam Speaker resumed the chair. And the debate being ended, and the question being put on the amendment, it was resolved in the negative on the following recorded division: 2 3-4 Charles III, 2024-2025",
+   "stage": "Amendement",
+   "subject": "amendment and a debate ensued. At 3.04 p.m. the House recessed. At 3.09 p.m. the House resumed. And after some time, Madam Speaker resumed the chair. And the debate being ended, and the question being put on the amendment, it was resolved in the negative on the following recorded division: 2 3-4 Charles III, 2024-2025",
+   "subjectEn": "amendment and a debate ensued. At 3.04 p.m. the House recessed. At 3.09 p.m. the House resumed. And after some time, Madam Speaker resumed the chair. And the debate being ended, and the question being put on the amendment, it was resolved in the negative on the following recorded division: 2 3-4 Charles III, 2024-2025",
+   "extrait": "amendment and a debate ensued. At 3.04 p.m. the House recessed. At 3.09 p.m. the House resumed. And after some time, Madam Speaker resumed the chair. And the debate being ended, and the question being put on the amendment, it was resolved in the negative on the following recorded division: 2 3-4 Charles III, 2024-2025",
+   "billNum": null,
+   "totals": {
+    "pour": 15,
+    "contre": 27,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 182,
+     "lastName": "Holt",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 1,
+   "num": 2,
+   "url": "https://www.legnb.ca/content/house_business/61/1/journals/19250327e.pdf",
+   "date": "2025-03-27",
+   "title": "Motion – opment of a mineral strategy. Accordingly, I find the amendment to be out of order. Debated resumed. And after some time, Mr. Bourque, the Deputy Speaker, took the chair as Acting Speaker. And the debate being ended, and the question being put, Motion 16 was resolved in the negative on the following recorded division:",
+   "stage": "Motion",
+   "subject": "opment of a mineral strategy. Accordingly, I find the amendment to be out of order. Debated resumed. And after some time, Mr. Bourque, the Deputy Speaker, took the chair as Acting Speaker. And the debate being ended, and the question being put, Motion 16 was resolved in the negative on the following recorded division:",
+   "subjectEn": "opment of a mineral strategy. Accordingly, I find the amendment to be out of order. Debated resumed. And after some time, Mr. Bourque, the Deputy Speaker, took the chair as Acting Speaker. And the debate being ended, and the question being put, Motion 16 was resolved in the negative on the following recorded division:",
+   "extrait": "opment of a mineral strategy. Accordingly, I find the amendment to be out of order. Debated resumed. And after some time, Mr. Bourque, the Deputy Speaker, took the chair as Acting Speaker. And the debate being ended, and the question being put, Motion 16 was resolved in the negative on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 14,
+    "contre": 25,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 1,
+   "num": 3,
+   "url": "https://www.legnb.ca/content/house_business/61/1/journals/23250508e.pdf",
+   "date": "2025-05-08",
+   "title": "Motion – sponsible distribution, safety, and health regulations. And the question being put, a debate ensued. And after some time, Mr. Bourque, the Deputy Speaker, took the chair as Acting Speaker. And the debate being ended, and the question being put, Motion 21 was resolved in the negative on the following recorded division:",
+   "stage": "Motion",
+   "subject": "sponsible distribution, safety, and health regulations. And the question being put, a debate ensued. And after some time, Mr. Bourque, the Deputy Speaker, took the chair as Acting Speaker. And the debate being ended, and the question being put, Motion 21 was resolved in the negative on the following recorded division:",
+   "subjectEn": "sponsible distribution, safety, and health regulations. And the question being put, a debate ensued. And after some time, Mr. Bourque, the Deputy Speaker, took the chair as Acting Speaker. And the debate being ended, and the question being put, Motion 21 was resolved in the negative on the following recorded division:",
+   "extrait": "sponsible distribution, safety, and health regulations. And the question being put, a debate ensued. And after some time, Mr. Bourque, the Deputy Speaker, took the chair as Acting Speaker. And the debate being ended, and the question being put, Motion 21 was resolved in the negative on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 12,
+    "contre": 25,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 1,
+   "num": 4,
+   "url": "https://www.legnb.ca/content/house_business/61/1/journals/27250515e.pdf",
+   "date": "2025-05-15",
+   "title": "Amendement – rns on Friday, May 16, 2025, it stand adjourned until Tuesday, May 27, 2025. Debate resumed on the amendment to Motion 7, moved by Hon. Mr. Kennedy, seconded by Hon. Mr. Finnigan, on December 12, 2024. And the debate being ended, and the question being put, the amendment was adopted on the following recorded division:",
+   "stage": "Amendement",
+   "subject": "rns on Friday, May 16, 2025, it stand adjourned until Tuesday, May 27, 2025. Debate resumed on the amendment to Motion 7, moved by Hon. Mr. Kennedy, seconded by Hon. Mr. Finnigan, on December 12, 2024. And the debate being ended, and the question being put, the amendment was adopted on the following recorded division:",
+   "subjectEn": "rns on Friday, May 16, 2025, it stand adjourned until Tuesday, May 27, 2025. Debate resumed on the amendment to Motion 7, moved by Hon. Mr. Kennedy, seconded by Hon. Mr. Finnigan, on December 12, 2024. And the debate being ended, and the question being put, the amendment was adopted on the following recorded division:",
+   "extrait": "rns on Friday, May 16, 2025, it stand adjourned until Tuesday, May 27, 2025. Debate resumed on the amendment to Motion 7, moved by Hon. Mr. Kennedy, seconded by Hon. Mr. Finnigan, on December 12, 2024. And the debate being ended, and the question being put, the amendment was adopted on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 36,
+    "contre": 0,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    }
+   ],
+   "contre": [],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 1,
+   "num": 5,
+   "url": "https://www.legnb.ca/content/house_business/61/1/journals/30250528e.pdf",
+   "date": "2025-05-28",
+   "title": "Troisième lecture – Projet de loi 12, Loi abrogeant la Loi sur la pérennité et le transfert de régimes de pension",
+   "stage": "Troisième lecture",
+   "subject": "Projet de loi 12, Loi abrogeant la Loi sur la pérennité et le transfert de régimes de pension",
+   "subjectEn": "Bill 12, An Act to Repeal the Pension Plan Sustainability and Transfer Act",
+   "extrait": "proposed amendment and a debate ensued. 4 3-4 Charles III, 2024-2025 May 28 And the debate being ended on the amendment, and the question being put, it was resolved in the negative. And the question being put that Bill 12 be now read a third time, it was resolved in the affirmative on the following recorded division:",
+   "billNum": 12,
+   "totals": {
+    "pour": 27,
+    "contre": 15,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 182,
+     "lastName": "Holt",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 1,
+   "num": 6,
+   "url": "https://www.legnb.ca/content/house_business/61/1/journals/31250529e.pdf",
+   "date": "2025-05-29",
+   "title": "Amendement – r of the Bill referred to the Standing Committee on Law Amendments.” Madam Speaker put the question on the proposed amendment and a debate ensued. May 29 Journal of Assembly 3 And the debate being ended, and the question being put on the amendment, it was resolved in the affirmative on the following recorded division:",
+   "stage": "Amendement",
+   "subject": "r of the Bill referred to the Standing Committee on Law Amendments.” Madam Speaker put the question on the proposed amendment and a debate ensued. May 29 Journal of Assembly 3 And the debate being ended, and the question being put on the amendment, it was resolved in the affirmative on the following recorded division:",
+   "subjectEn": "r of the Bill referred to the Standing Committee on Law Amendments.” Madam Speaker put the question on the proposed amendment and a debate ensued. May 29 Journal of Assembly 3 And the debate being ended, and the question being put on the amendment, it was resolved in the affirmative on the following recorded division:",
+   "extrait": "r of the Bill referred to the Standing Committee on Law Amendments.” Madam Speaker put the question on the proposed amendment and a debate ensued. May 29 Journal of Assembly 3 And the debate being ended, and the question being put on the amendment, it was resolved in the affirmative on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 42,
+    "contre": 0,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    }
+   ],
+   "contre": [],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 1,
+   "num": 7,
+   "url": "https://www.legnb.ca/content/house_business/61/1/journals/34250604e.pdf",
+   "date": "2025-06-04",
+   "title": "Amendement – umed on the amendment to Motion 38, moved by Mr. Coon, seconded by Ms. Mitton, on May 29, 2025. And the debate being ended, and the question being put on the amendment, it was defeated on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells:",
+   "stage": "Amendement",
+   "subject": "umed on the amendment to Motion 38, moved by Mr. Coon, seconded by Ms. Mitton, on May 29, 2025. And the debate being ended, and the question being put on the amendment, it was defeated on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells:",
+   "subjectEn": "umed on the amendment to Motion 38, moved by Mr. Coon, seconded by Ms. Mitton, on May 29, 2025. And the debate being ended, and the question being put on the amendment, it was defeated on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells:",
+   "extrait": "umed on the amendment to Motion 38, moved by Mr. Coon, seconded by Ms. Mitton, on May 29, 2025. And the debate being ended, and the question being put on the amendment, it was defeated on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells:",
+   "billNum": null,
+   "totals": {
+    "pour": 16,
+    "contre": 24,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 182,
+     "lastName": "Holt",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 1,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/07251030e.pdf",
+   "date": "2025-10-30",
+   "title": "Amendement – .m. the House resumed. Mr. Deputy Speaker ruled the sub-amendment to be in order. And the debate being ended, and the question being put, the sub-amendment was defeated. Mr. Deputy Speaker put the question on the amendment and it was adopted on the following recorded division: 4 4- 5 Charles III, 2025- 2026 October 30",
+   "stage": "Amendement",
+   "subject": ".m. the House resumed. Mr. Deputy Speaker ruled the sub-amendment to be in order. And the debate being ended, and the question being put, the sub-amendment was defeated. Mr. Deputy Speaker put the question on the amendment and it was adopted on the following recorded division: 4 4- 5 Charles III, 2025- 2026 October 30",
+   "subjectEn": ".m. the House resumed. Mr. Deputy Speaker ruled the sub-amendment to be in order. And the debate being ended, and the question being put, the sub-amendment was defeated. Mr. Deputy Speaker put the question on the amendment and it was adopted on the following recorded division: 4 4- 5 Charles III, 2025- 2026 October 30",
+   "extrait": ".m. the House resumed. Mr. Deputy Speaker ruled the sub-amendment to be in order. And the debate being ended, and the question being put, the sub-amendment was defeated. Mr. Deputy Speaker put the question on the amendment and it was adopted on the following recorded division: 4 4- 5 Charles III, 2025- 2026 October 30",
+   "billNum": null,
+   "totals": {
+    "pour": 27,
+    "contre": 17,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 182,
+     "lastName": "Holt",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 2,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/11251106e.pdf",
+   "date": "2025-11-06",
+   "title": "Motion – House, that the report be concurred in, and it was resolved in the affirmative. Debate resumed on Motion 11, moved by Ms. S. Wilson, seconded by Mr. Austin, on Thursday, October 30, 2025. And the debate being ended, and the question being put, Motion 11 was resolved in the negative on the following recorded division:",
+   "stage": "Motion",
+   "subject": "House, that the report be concurred in, and it was resolved in the affirmative. Debate resumed on Motion 11, moved by Ms. S. Wilson, seconded by Mr. Austin, on Thursday, October 30, 2025. And the debate being ended, and the question being put, Motion 11 was resolved in the negative on the following recorded division:",
+   "subjectEn": "House, that the report be concurred in, and it was resolved in the affirmative. Debate resumed on Motion 11, moved by Ms. S. Wilson, seconded by Mr. Austin, on Thursday, October 30, 2025. And the debate being ended, and the question being put, Motion 11 was resolved in the negative on the following recorded division:",
+   "extrait": "House, that the report be concurred in, and it was resolved in the affirmative. Debate resumed on Motion 11, moved by Ms. S. Wilson, seconded by Mr. Austin, on Thursday, October 30, 2025. And the debate being ended, and the question being put, Motion 11 was resolved in the negative on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 16,
+    "contre": 28,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 3,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/13251118e.pdf",
+   "date": "2025-11-18",
+   "title": "Troisième lecture – Projet de loi 2, Loi modifiant la Loi sur la santé publique",
+   "stage": "Troisième lecture",
+   "subject": "Projet de loi 2, Loi modifiant la Loi sur la santé publique",
+   "subjectEn": "Bill 2, An Act to Amend the Public Health Act",
+   "extrait": ". 2 4-5 Charles III, 2025-2026 November 18 The Order being read for third reading of Bill 2, An Act to Amend the Public Health Act, a debate arose thereon. And the debate being ended, and the question being put that Bill 2 be now read a third time, it was resolved in the affirmative on the following recorded division:",
+   "billNum": 2,
+   "totals": {
+    "pour": 25,
+    "contre": 18,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 182,
+     "lastName": "Holt",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 4,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/13251118e.pdf",
+   "date": "2025-11-18",
+   "title": "Deuxième lecture – Projet de loi 15, Loi concernant les prestations de pension",
+   "stage": "Deuxième lecture",
+   "subject": "Projet de loi 15, Loi concernant les prestations de pension",
+   "subjectEn": "Bill 15, An Act Respecting Pension Benefits",
+   "extrait": "read a second time, moved by Mr. Monahan, seconded by Mr. Hogan, on November 5, 2025, the question was put and resolved in the negative. Debate resumed. And the debate being ended, and the question being put that Bill 15 be now read a second time, it was resolved in the affirmative on the following recorded division:",
+   "billNum": 15,
+   "totals": {
+    "pour": 27,
+    "contre": 16,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 182,
+     "lastName": "Holt",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 5,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/15251120e.pdf",
+   "date": "2025-11-20",
+   "title": "Motion – SOLVED that the Legislative Assembly urge the government to continue to provide access to training for police, EMS, ER staff, and social workers in mental health crisis response and trauma-informed care. And the question being put, Motion 3 as amended was resolved in the affirmative on the following recorded division:",
+   "stage": "Motion",
+   "subject": "SOLVED that the Legislative Assembly urge the government to continue to provide access to training for police, EMS, ER staff, and social workers in mental health crisis response and trauma-informed care. And the question being put, Motion 3 as amended was resolved in the affirmative on the following recorded division:",
+   "subjectEn": "SOLVED that the Legislative Assembly urge the government to continue to provide access to training for police, EMS, ER staff, and social workers in mental health crisis response and trauma-informed care. And the question being put, Motion 3 as amended was resolved in the affirmative on the following recorded division:",
+   "extrait": "SOLVED that the Legislative Assembly urge the government to continue to provide access to training for police, EMS, ER staff, and social workers in mental health crisis response and trauma-informed care. And the question being put, Motion 3 as amended was resolved in the affirmative on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 23,
+    "contre": 17,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 182,
+     "lastName": "Holt",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 6,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/19251204e.pdf",
+   "date": "2025-12-04",
+   "title": "Amendement – ter “addiction can”. Mr. Deputy Speaker put the question on the proposed amendment and a debate ensued. At 2.49 p.m. the House recessed. At 2.53 p.m. the House resumed. December 4 Journal of Assembly 3 And the debate being ended, and the question being put, the amendment was adopted on the following recorded division:",
+   "stage": "Amendement",
+   "subject": "ter “addiction can”. Mr. Deputy Speaker put the question on the proposed amendment and a debate ensued. At 2.49 p.m. the House recessed. At 2.53 p.m. the House resumed. December 4 Journal of Assembly 3 And the debate being ended, and the question being put, the amendment was adopted on the following recorded division:",
+   "subjectEn": "ter “addiction can”. Mr. Deputy Speaker put the question on the proposed amendment and a debate ensued. At 2.49 p.m. the House recessed. At 2.53 p.m. the House resumed. December 4 Journal of Assembly 3 And the debate being ended, and the question being put, the amendment was adopted on the following recorded division:",
+   "extrait": "ter “addiction can”. Mr. Deputy Speaker put the question on the proposed amendment and a debate ensued. At 2.49 p.m. the House recessed. At 2.53 p.m. the House resumed. December 4 Journal of Assembly 3 And the debate being ended, and the question being put, the amendment was adopted on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 41,
+    "contre": 0,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "contre": [],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 7,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/19251204e.pdf",
+   "date": "2025-12-04",
+   "title": "Motion – them to work toward a healthy future, free from substance-use disorder during and after their sentence. And the question being put, Motion 1 as amended was resolved in the affirmative on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells:",
+   "stage": "Motion",
+   "subject": "them to work toward a healthy future, free from substance-use disorder during and after their sentence. And the question being put, Motion 1 as amended was resolved in the affirmative on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells:",
+   "subjectEn": "them to work toward a healthy future, free from substance-use disorder during and after their sentence. And the question being put, Motion 1 as amended was resolved in the affirmative on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells:",
+   "extrait": "them to work toward a healthy future, free from substance-use disorder during and after their sentence. And the question being put, Motion 1 as amended was resolved in the affirmative on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells:",
+   "billNum": null,
+   "totals": {
+    "pour": 41,
+    "contre": 0,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "contre": [],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 8,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/23251211e.pdf",
+   "date": "2025-12-11",
+   "title": "Amendement – ion. And after some time, Mr. Savoie rose on a point of order and submitted that Mr. Bourque questioned the ability of the Official Opposition to communicate in French. Mr. Bourque withdrew the remark. And the debate being ended, and the question being put, the amendment was adopted on the following recorded division:",
+   "stage": "Amendement",
+   "subject": "ion. And after some time, Mr. Savoie rose on a point of order and submitted that Mr. Bourque questioned the ability of the Official Opposition to communicate in French. Mr. Bourque withdrew the remark. And the debate being ended, and the question being put, the amendment was adopted on the following recorded division:",
+   "subjectEn": "ion. And after some time, Mr. Savoie rose on a point of order and submitted that Mr. Bourque questioned the ability of the Official Opposition to communicate in French. Mr. Bourque withdrew the remark. And the debate being ended, and the question being put, the amendment was adopted on the following recorded division:",
+   "extrait": "ion. And after some time, Mr. Savoie rose on a point of order and submitted that Mr. Bourque questioned the ability of the Official Opposition to communicate in French. Mr. Bourque withdrew the remark. And the debate being ended, and the question being put, the amendment was adopted on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 29,
+    "contre": 15,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 182,
+     "lastName": "Holt",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 9,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/23251211e.pdf",
+   "date": "2025-12-11",
+   "title": "Motion – he Government of New Brunswick to establish a framework for complex care housing with wraparound services including mental health support, addiction treatment, employment assistance, and case management. And the question being put, Motion 9 as amended was resolved in the affirmative on the following recorded division:",
+   "stage": "Motion",
+   "subject": "he Government of New Brunswick to establish a framework for complex care housing with wraparound services including mental health support, addiction treatment, employment assistance, and case management. And the question being put, Motion 9 as amended was resolved in the affirmative on the following recorded division:",
+   "subjectEn": "he Government of New Brunswick to establish a framework for complex care housing with wraparound services including mental health support, addiction treatment, employment assistance, and case management. And the question being put, Motion 9 as amended was resolved in the affirmative on the following recorded division:",
+   "extrait": "he Government of New Brunswick to establish a framework for complex care housing with wraparound services including mental health support, addiction treatment, employment assistance, and case management. And the question being put, Motion 9 as amended was resolved in the affirmative on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 29,
+    "contre": 15,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 182,
+     "lastName": "Holt",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 10,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/31260326e.pdf",
+   "date": "2026-03-26",
+   "title": "Motion – ew Brunswick midwifery students to return to the province upon completion of their training. Debate resumed on Motion 10, moved by Mr. Austin, seconded by Mr. Savoie, on December 11, 2025. And the debate being ended, and the question being put, Motion 10 was resolved in the negative on the following recorded division:",
+   "stage": "Motion",
+   "subject": "ew Brunswick midwifery students to return to the province upon completion of their training. Debate resumed on Motion 10, moved by Mr. Austin, seconded by Mr. Savoie, on December 11, 2025. And the debate being ended, and the question being put, Motion 10 was resolved in the negative on the following recorded division:",
+   "subjectEn": "ew Brunswick midwifery students to return to the province upon completion of their training. Debate resumed on Motion 10, moved by Mr. Austin, seconded by Mr. Savoie, on December 11, 2025. And the debate being ended, and the question being put, Motion 10 was resolved in the negative on the following recorded division:",
+   "extrait": "ew Brunswick midwifery students to return to the province upon completion of their training. Debate resumed on Motion 10, moved by Mr. Austin, seconded by Mr. Savoie, on December 11, 2025. And the debate being ended, and the question being put, Motion 10 was resolved in the negative on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 16,
+    "contre": 31,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 11,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/31260326e.pdf",
+   "date": "2026-03-26",
+   "title": "Deuxième lecture – Projet de loi 23, Loi concernant le droit à un environnement sain",
+   "stage": "Deuxième lecture",
+   "subject": "Projet de loi 23, Loi concernant le droit à un environnement sain",
+   "subjectEn": "Bill 23, An Act Respecting the Right to a Healthy Environment",
+   "extrait": "e Right to a Healthy Environment, a debate arose thereon. And the debate being ended, and the question being put that Bill 23 be now read a second time, it was resolved in the negative on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells:",
+   "billNum": 23,
+   "totals": {
+    "pour": 2,
+    "contre": 46,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 182,
+     "lastName": "Holt",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 12,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/32260327e.pdf",
+   "date": "2026-03-27",
+   "title": "Motion – eral the budgetary policy of the government, having been read, The debate was resumed. And the debate being ended, and the question being put, Motion 24 was resolved in the affirmative on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells:",
+   "stage": "Motion",
+   "subject": "eral the budgetary policy of the government, having been read, The debate was resumed. And the debate being ended, and the question being put, Motion 24 was resolved in the affirmative on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells:",
+   "subjectEn": "eral the budgetary policy of the government, having been read, The debate was resumed. And the debate being ended, and the question being put, Motion 24 was resolved in the affirmative on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells:",
+   "extrait": "eral the budgetary policy of the government, having been read, The debate was resumed. And the debate being ended, and the question being put, Motion 24 was resolved in the affirmative on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells:",
+   "billNum": null,
+   "totals": {
+    "pour": 30,
+    "contre": 17,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 182,
+     "lastName": "Holt",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 13,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/39260514e.pdf",
+   "date": "2026-05-14",
+   "title": "Motion – ay 15, 2026, Bill 45 would be called for second reading. Debate resumed on Motion 13, moved by Ms. M. Wilson, seconded by Ms. S. Wilson, on May 7, 2026. And the debate being ended, and the question being put, Motion 13 was resolved in the negative on the following recorded division: 2 4-5 Charles III, 2025-2026 May 14",
+   "stage": "Motion",
+   "subject": "ay 15, 2026, Bill 45 would be called for second reading. Debate resumed on Motion 13, moved by Ms. M. Wilson, seconded by Ms. S. Wilson, on May 7, 2026. And the debate being ended, and the question being put, Motion 13 was resolved in the negative on the following recorded division: 2 4-5 Charles III, 2025-2026 May 14",
+   "subjectEn": "ay 15, 2026, Bill 45 would be called for second reading. Debate resumed on Motion 13, moved by Ms. M. Wilson, seconded by Ms. S. Wilson, on May 7, 2026. And the debate being ended, and the question being put, Motion 13 was resolved in the negative on the following recorded division: 2 4-5 Charles III, 2025-2026 May 14",
+   "extrait": "ay 15, 2026, Bill 45 would be called for second reading. Debate resumed on Motion 13, moved by Ms. M. Wilson, seconded by Ms. S. Wilson, on May 7, 2026. And the debate being ended, and the question being put, Motion 13 was resolved in the negative on the following recorded division: 2 4-5 Charles III, 2025-2026 May 14",
+   "billNum": null,
+   "totals": {
+    "pour": 13,
+    "contre": 25,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 14,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/39260514e.pdf",
+   "date": "2026-05-14",
+   "title": "Motion – ually acceptable cost-recovery model for veterinary and veterinary laboratory fees and secure these critical public services for the long term. And the question being put, a debate ensued. And the debate being ended, and the question being put, Motion 35 was resolved in the negative on the following recorded division:",
+   "stage": "Motion",
+   "subject": "ually acceptable cost-recovery model for veterinary and veterinary laboratory fees and secure these critical public services for the long term. And the question being put, a debate ensued. And the debate being ended, and the question being put, Motion 35 was resolved in the negative on the following recorded division:",
+   "subjectEn": "ually acceptable cost-recovery model for veterinary and veterinary laboratory fees and secure these critical public services for the long term. And the question being put, a debate ensued. And the debate being ended, and the question being put, Motion 35 was resolved in the negative on the following recorded division:",
+   "extrait": "ually acceptable cost-recovery model for veterinary and veterinary laboratory fees and secure these critical public services for the long term. And the question being put, a debate ensued. And the debate being ended, and the question being put, Motion 35 was resolved in the negative on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 16,
+    "contre": 24,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 15,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/40260515e.pdf",
+   "date": "2026-05-15",
+   "title": "Troisième lecture – Projet de loi 39, Loi concernant la Loi de l’impôt sur le revenu du Nouveau-Brunswick et la Loi sur le crédit d’impôt pour les investisseurs dans les petites entreprises",
+   "stage": "Troisième lecture",
+   "subject": "Projet de loi 39, Loi concernant la Loi de l’impôt sur le revenu du Nouveau-Brunswick et la Loi sur le crédit d’impôt pour les investisseurs dans les petites entreprises",
+   "subjectEn": "Bill 39, An Act Respecting the New Brunswick Income Tax Act and the Small Business Investor Tax Credit Act",
+   "extrait": "ct to Amend the Probate Court Act. Ordered that the said Bill does pass. The Order being read for third reading of Bill 39, An Act Respecting the New Brunswick Income Tax Act and the Small Business Investor Tax Credit Act, the motion for third reading was resolved in the affirmative on the following recorded division:",
+   "billNum": 39,
+   "totals": {
+    "pour": 27,
+    "contre": 10,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 182,
+     "lastName": "Holt",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 16,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/41260526e.pdf",
+   "date": "2026-05-26",
+   "title": "Amendement – tted that Ms. Conroy was reading from an electronic device during her speech. Mr. Deputy Speaker ruled the point well taken. And after some time, Madam Speaker resumed the chair. And the debate being ended, and the question being put on the amendment, it was resolved in the negative on the following recorded division:",
+   "stage": "Amendement",
+   "subject": "tted that Ms. Conroy was reading from an electronic device during her speech. Mr. Deputy Speaker ruled the point well taken. And after some time, Madam Speaker resumed the chair. And the debate being ended, and the question being put on the amendment, it was resolved in the negative on the following recorded division:",
+   "subjectEn": "tted that Ms. Conroy was reading from an electronic device during her speech. Mr. Deputy Speaker ruled the point well taken. And after some time, Madam Speaker resumed the chair. And the debate being ended, and the question being put on the amendment, it was resolved in the negative on the following recorded division:",
+   "extrait": "tted that Ms. Conroy was reading from an electronic device during her speech. Mr. Deputy Speaker ruled the point well taken. And after some time, Madam Speaker resumed the chair. And the debate being ended, and the question being put on the amendment, it was resolved in the negative on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 13,
+    "contre": 26,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 17,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/43260528e.pdf",
+   "date": "2026-05-28",
+   "title": "Sous-amendement – ndependent members”. Madam Speaker put the question on the proposed sub-amendment and a debate ensued. May 28 Journal of Assembly 3 At 3.46 p.m. the House recessed. At 3.56 p.m. the House resumed. And the debate being ended, and the question being put, the sub- amendment was adopted on the following recorded division:",
+   "stage": "Sous-amendement",
+   "subject": "ndependent members”. Madam Speaker put the question on the proposed sub-amendment and a debate ensued. May 28 Journal of Assembly 3 At 3.46 p.m. the House recessed. At 3.56 p.m. the House resumed. And the debate being ended, and the question being put, the sub- amendment was adopted on the following recorded division:",
+   "subjectEn": "ndependent members”. Madam Speaker put the question on the proposed sub-amendment and a debate ensued. May 28 Journal of Assembly 3 At 3.46 p.m. the House recessed. At 3.56 p.m. the House resumed. And the debate being ended, and the question being put, the sub- amendment was adopted on the following recorded division:",
+   "extrait": "ndependent members”. Madam Speaker put the question on the proposed sub-amendment and a debate ensued. May 28 Journal of Assembly 3 At 3.46 p.m. the House recessed. At 3.56 p.m. the House resumed. And the debate being ended, and the question being put, the sub- amendment was adopted on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 43,
+    "contre": 0,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "contre": [],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 18,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/47260604e.pdf",
+   "date": "2026-06-04",
+   "title": "Motion – f electricity, harm communities, or harm the environment. 2 4- 5 Charles III, 2025- 2026 June 4 Debate resumed on Motion 37, moved by Ms. M. Wilson, seconded by Mr. Hogan, on May 14, 2026. And the debate being ended, and the question being put, Motion 37 was resolved in the negative on the following recorded division:",
+   "stage": "Motion",
+   "subject": "f electricity, harm communities, or harm the environment. 2 4- 5 Charles III, 2025- 2026 June 4 Debate resumed on Motion 37, moved by Ms. M. Wilson, seconded by Mr. Hogan, on May 14, 2026. And the debate being ended, and the question being put, Motion 37 was resolved in the negative on the following recorded division:",
+   "subjectEn": "f electricity, harm communities, or harm the environment. 2 4- 5 Charles III, 2025- 2026 June 4 Debate resumed on Motion 37, moved by Ms. M. Wilson, seconded by Mr. Hogan, on May 14, 2026. And the debate being ended, and the question being put, Motion 37 was resolved in the negative on the following recorded division:",
+   "extrait": "f electricity, harm communities, or harm the environment. 2 4- 5 Charles III, 2025- 2026 June 4 Debate resumed on Motion 37, moved by Ms. M. Wilson, seconded by Mr. Hogan, on May 14, 2026. And the debate being ended, and the question being put, Motion 37 was resolved in the negative on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 17,
+    "contre": 25,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 19,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/47260604e.pdf",
+   "date": "2026-06-04",
+   "title": "Motion – t out of order as the subject matter proposed exceeded the scope of the original motion. Debated resumed. And after some time, Madam Speaker resumed the chair. June 4 Journal of Assembly 5 And the debate being ended, and the question being put, Motion 43 was resolved in the negative on the following recorded division:",
+   "stage": "Motion",
+   "subject": "t out of order as the subject matter proposed exceeded the scope of the original motion. Debated resumed. And after some time, Madam Speaker resumed the chair. June 4 Journal of Assembly 5 And the debate being ended, and the question being put, Motion 43 was resolved in the negative on the following recorded division:",
+   "subjectEn": "t out of order as the subject matter proposed exceeded the scope of the original motion. Debated resumed. And after some time, Madam Speaker resumed the chair. June 4 Journal of Assembly 5 And the debate being ended, and the question being put, Motion 43 was resolved in the negative on the following recorded division:",
+   "extrait": "t out of order as the subject matter proposed exceeded the scope of the original motion. Debated resumed. And after some time, Madam Speaker resumed the chair. June 4 Journal of Assembly 5 And the debate being ended, and the question being put, Motion 43 was resolved in the negative on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 14,
+    "contre": 23,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 20,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/48260605e.pdf",
+   "date": "2026-06-05",
+   "title": "Amendement – he Bill referred to the Standing Committee on Law Amendments.” 2 4- 5 Charles III, 2025- 2026 June 5 Madam Speaker put the question on the proposed amendment and a debate ensued. And the debate being ended, and the question being put on the amendment, it was resolved in the negative on the following recorded division:",
+   "stage": "Amendement",
+   "subject": "he Bill referred to the Standing Committee on Law Amendments.” 2 4- 5 Charles III, 2025- 2026 June 5 Madam Speaker put the question on the proposed amendment and a debate ensued. And the debate being ended, and the question being put on the amendment, it was resolved in the negative on the following recorded division:",
+   "subjectEn": "he Bill referred to the Standing Committee on Law Amendments.” 2 4- 5 Charles III, 2025- 2026 June 5 Madam Speaker put the question on the proposed amendment and a debate ensued. And the debate being ended, and the question being put on the amendment, it was resolved in the negative on the following recorded division:",
+   "extrait": "he Bill referred to the Standing Committee on Law Amendments.” 2 4- 5 Charles III, 2025- 2026 June 5 Madam Speaker put the question on the proposed amendment and a debate ensued. And the debate being ended, and the question being put on the amendment, it was resolved in the negative on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 13,
+    "contre": 21,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 182,
+     "lastName": "Holt",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 21,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/50260610e.pdf",
+   "date": "2026-06-10",
+   "title": "Motion – amentary language when he used the phrase “cannot spell Liberal without L-I-E”. Madam Speaker ruled the point well taken and requested that Mr. Austin withdraw the remark, which he did. And the debate being ended, and the question being put, Motion 45 was resolved in the affirmative on the following recorded division:",
+   "stage": "Motion",
+   "subject": "amentary language when he used the phrase “cannot spell Liberal without L-I-E”. Madam Speaker ruled the point well taken and requested that Mr. Austin withdraw the remark, which he did. And the debate being ended, and the question being put, Motion 45 was resolved in the affirmative on the following recorded division:",
+   "subjectEn": "amentary language when he used the phrase “cannot spell Liberal without L-I-E”. Madam Speaker ruled the point well taken and requested that Mr. Austin withdraw the remark, which he did. And the debate being ended, and the question being put, Motion 45 was resolved in the affirmative on the following recorded division:",
+   "extrait": "amentary language when he used the phrase “cannot spell Liberal without L-I-E”. Madam Speaker ruled the point well taken and requested that Mr. Austin withdraw the remark, which he did. And the debate being ended, and the question being put, Motion 45 was resolved in the affirmative on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 26,
+    "contre": 17,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 192,
+     "lastName": "Finnigan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 2,
+   "num": 22,
+   "url": "https://www.legnb.ca/content/house_business/61/2/journals/51260611e.pdf",
+   "date": "2026-06-11",
+   "title": "Motion – erits of adding the shingles vaccine to the publicly funded immunization program, taking into consideration other immunizations, healthcare priorities, and cost pressures. June 11 Journal of Assembly 19 And the question being put, Motion 39 as amended was resolved in the affirmative on the following recorded division:",
+   "stage": "Motion",
+   "subject": "erits of adding the shingles vaccine to the publicly funded immunization program, taking into consideration other immunizations, healthcare priorities, and cost pressures. June 11 Journal of Assembly 19 And the question being put, Motion 39 as amended was resolved in the affirmative on the following recorded division:",
+   "subjectEn": "erits of adding the shingles vaccine to the publicly funded immunization program, taking into consideration other immunizations, healthcare priorities, and cost pressures. June 11 Journal of Assembly 19 And the question being put, Motion 39 as amended was resolved in the affirmative on the following recorded division:",
+   "extrait": "erits of adding the shingles vaccine to the publicly funded immunization program, taking into consideration other immunizations, healthcare priorities, and cost pressures. June 11 Journal of Assembly 19 And the question being put, Motion 39 as amended was resolved in the affirmative on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 23,
+    "contre": 15,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 11,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 208,
+     "lastName": "Boudreau",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 4,
+     "lastName": "Arseneault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 49,
+     "lastName": "Chiasson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 191,
+     "lastName": "Johnston",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 14,
+     "lastName": "Coon",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 197,
+     "lastName": "Weir",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 3,
+   "num": 1,
+   "url": "https://www.legnb.ca/content/house_business/61/3/journal/07261029e.pdf",
+   "date": "2026-10-29",
+   "title": "Sous-amendement – sub-amendment was out of order. Mr. Savoie spoke on the point of order. At 4.04 p.m. the House recessed. At 4.18 p.m. the House resumed. Mr. Deputy Speaker ruled the sub-amendment to be in order. And the debate being ended, and the question being put, the sub-amendment was defeated on the following recorded division:",
+   "stage": "Sous-amendement",
+   "subject": "sub-amendment was out of order. Mr. Savoie spoke on the point of order. At 4.04 p.m. the House recessed. At 4.18 p.m. the House resumed. Mr. Deputy Speaker ruled the sub-amendment to be in order. And the debate being ended, and the question being put, the sub-amendment was defeated on the following recorded division:",
+   "subjectEn": "sub-amendment was out of order. Mr. Savoie spoke on the point of order. At 4.04 p.m. the House recessed. At 4.18 p.m. the House resumed. Mr. Deputy Speaker ruled the sub-amendment to be in order. And the debate being ended, and the question being put, the sub-amendment was defeated on the following recorded division:",
+   "extrait": "sub-amendment was out of order. Mr. Savoie spoke on the point of order. At 4.04 p.m. the House recessed. At 4.18 p.m. the House resumed. Mr. Deputy Speaker ruled the sub-amendment to be in order. And the debate being ended, and the question being put, the sub-amendment was defeated on the following recorded division:",
+   "billNum": null,
+   "totals": {
+    "pour": 16,
+    "contre": 23,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 3,
+   "num": 2,
+   "url": "https://www.legnb.ca/content/house_business/61/3/journal/07261029e.pdf",
+   "date": "2026-10-29",
+   "title": "Amendement – . Johnson Hon. Mr. Kennedy Ms. Sodhi Hon. Mr. LePage Hon. Mr. Hickey Mr. Robichaud Hon. Mr. D’Amours Ms. Wilcott Mr. Deputy Speaker put the question on the amendment and it was adopted on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells:",
+   "stage": "Amendement",
+   "subject": ". Johnson Hon. Mr. Kennedy Ms. Sodhi Hon. Mr. LePage Hon. Mr. Hickey Mr. Robichaud Hon. Mr. D’Amours Ms. Wilcott Mr. Deputy Speaker put the question on the amendment and it was adopted on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells:",
+   "subjectEn": ". Johnson Hon. Mr. Kennedy Ms. Sodhi Hon. Mr. LePage Hon. Mr. Hickey Mr. Robichaud Hon. Mr. D’Amours Ms. Wilcott Mr. Deputy Speaker put the question on the amendment and it was adopted on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells:",
+   "extrait": ". Johnson Hon. Mr. Kennedy Ms. Sodhi Hon. Mr. LePage Hon. Mr. Hickey Mr. Robichaud Hon. Mr. D’Amours Ms. Wilcott Mr. Deputy Speaker put the question on the amendment and it was adopted on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells:",
+   "billNum": null,
+   "totals": {
+    "pour": 23,
+    "contre": 16,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "abstentions": []
+  },
+  {
+   "legislature": 61,
+   "session": 3,
+   "num": 3,
+   "url": "https://www.legnb.ca/content/house_business/61/3/journal/07261029e.pdf",
+   "date": "2026-10-29",
+   "title": "Motion – on of such a program in collaboration with Atlantic governments. And the question being put, Motion 4 as amended was resolved in the affirmative on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells: 6 5-6 Charles III, 2026-2027 October 29",
+   "stage": "Motion",
+   "subject": "on of such a program in collaboration with Atlantic governments. And the question being put, Motion 4 as amended was resolved in the affirmative on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells: 6 5-6 Charles III, 2026-2027 October 29",
+   "subjectEn": "on of such a program in collaboration with Atlantic governments. And the question being put, Motion 4 as amended was resolved in the affirmative on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells: 6 5-6 Charles III, 2026-2027 October 29",
+   "extrait": "on of such a program in collaboration with Atlantic governments. And the question being put, Motion 4 as amended was resolved in the affirmative on the following recorded division after leave was granted to dispense with the ten-minute time allotted for the ringing of the bells: 6 5-6 Charles III, 2026-2027 October 29",
+   "billNum": null,
+   "totals": {
+    "pour": 23,
+    "contre": 16,
+    "abstentions": null
+   },
+   "pour": [
+    {
+     "assnatId": 46,
+     "lastName": "Gauvin",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 30,
+     "lastName": "McKee",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 158,
+     "lastName": "Mallet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 180,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 5,
+     "lastName": "Thériault",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 23,
+     "lastName": "Bourque",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 157,
+     "lastName": "Legacy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 199,
+     "lastName": "Herron",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 45,
+     "lastName": "LeBlanc",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 207,
+     "lastName": "Miles",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 201,
+     "lastName": "Townsend",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 196,
+     "lastName": "Doucet",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 202,
+     "lastName": "Dornan",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 206,
+     "lastName": "Randall",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 193,
+     "lastName": "Vautour",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 194,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 200,
+     "lastName": "Kennedy",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 195,
+     "lastName": "Sodhi",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 37,
+     "lastName": "LePage",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 203,
+     "lastName": "Hickey",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 190,
+     "lastName": "Robichaud",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 9,
+     "lastName": "D'Amours",
+     "riding": null,
+     "party": "LIB"
+    },
+    {
+     "assnatId": 204,
+     "lastName": "Wilcott",
+     "riding": null,
+     "party": "LIB"
+    }
+   ],
+   "contre": [
+    {
+     "assnatId": 166,
+     "lastName": "Hogan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 165,
+     "lastName": "Ames",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 164,
+     "lastName": "Cullins",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 21,
+     "lastName": "Savoie",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 35,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 162,
+     "lastName": "Bockus",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 167,
+     "lastName": "Johnson",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 29,
+     "lastName": "Conroy",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 205,
+     "lastName": "Lee",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 161,
+     "lastName": "Scott-Wallace",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 24,
+     "lastName": "Oliver",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 27,
+     "lastName": "Mitton",
+     "riding": null,
+     "party": "VERT"
+    },
+    {
+     "assnatId": 198,
+     "lastName": "Monahan",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 209,
+     "lastName": "Russell",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 16,
+     "lastName": "Austin",
+     "riding": null,
+     "party": "PC"
+    },
+    {
+     "assnatId": 33,
+     "lastName": "Wilson",
+     "riding": null,
+     "party": "PC"
+    }
+   ],
+   "abstentions": []
+  }
+ ]
+}

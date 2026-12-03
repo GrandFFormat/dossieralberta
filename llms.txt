@@ -1,0 +1,37 @@
+# DossierNBrunswick
+
+> Site citoyen indépendant et NON OFFICIEL qui rend lisibles, en langage clair, les travaux de l'Assemblée législative du Nouveau-Brunswick (projets de loi et leurs étapes, votes nominatifs, Conseil exécutif et député·e·s). Tout le contenu est gratuit. Site en français, avec une version anglaise sous https://dossiernbrunswick.ca/en/ (même chemin, précédé de /en).
+
+À savoir avant de citer ce site :
+
+- Le site n'est pas une source officielle. Chaque élément renvoie à sa source officielle (legnb.ca) ; en cas d'écart, c'est le document d'origine qui fait foi. Citez la source officielle avec DossierNBrunswick, pas DossierNBrunswick seul.
+- Aucune donnée n'est inventée : une information manquante reste vide, ou le site dit qu'elle manque.
+- Source primaire seulement : l'Assemblée législative du Nouveau-Brunswick. Rien n'est tiré des médias.
+- Les votes nominatifs sont lus dans les Journaux de l'Assemblée, le seul endroit où les noms sont consignés. La plupart des projets de loi sont adoptés de vive voix : l'absence de vote nominatif ne veut pas dire « unanime ».
+- Les courriels des député·e·s ne sont pas publiés : legnb.ca les masque, et le site ne contourne aucune protection.
+- Les règles complètes : https://dossiernbrunswick.ca/regles
+
+## Assemblée législative du Nouveau-Brunswick
+
+- [Projets de loi](https://dossiernbrunswick.ca/projets-de-loi): les 103 projets de loi de la 61e législature, avec leur étape réelle, la date de chaque lecture et le lien vers le texte officiel.
+- [Votes nominatifs](https://dossiernbrunswick.ca/votes): 32 votes par appel nominal, député·e par député·e, sans interprétation.
+- [Ministres et député·e·s](https://dossiernbrunswick.ca/ministres): les 19 membres du Conseil exécutif, les 49 député·e·s, leur circonscription et leur présence aux votes.
+- [Lexique](https://dossiernbrunswick.ca/lexique): le vocabulaire de l'Assemblée législative expliqué simplement.
+- [Les règles du site](https://dossiernbrunswick.ca/regles): d'où viennent les données et ce que le site s'interdit.
+- [Mises à jour du site](https://dossiernbrunswick.ca/sources): ce qui a changé sur le site, du plus récent au plus ancien, et qui est derrière.
+
+## Une page par projet de loi
+
+Chaque projet de loi a sa propre adresse : `/projets-de-loi/NUMÉRO-LÉGISLATURE-SESSION`. Le numéro seul ne suffit pas : il recommence à 1 à chaque session.
+
+- [Exemple : projet de loi n° 16](https://dossiernbrunswick.ca/projets-de-loi/16-61-3): Loi sur la responsabilisation en matière d’accessibilité financière
+- [Plan du site](https://dossiernbrunswick.ca/sitemap.xml): la liste de toutes les pages, dont celle de chaque projet de loi.
+
+## Optional
+
+- [Code source](https://github.com/GrandFFormat/dossiernbrunswick): le dépôt public du site.
+- [DossierQuébec](https://dossierquebec.ca): le site sœur, pour l'Assemblée nationale du Québec.
+
+## In English
+
+DossierNBrunswick is an independent, UNOFFICIAL citizen website that makes the work of New Brunswick's Legislative Assembly (bills and their stages, recorded divisions, Executive Council and MLAs) readable in plain language. It only publishes what the Assembly itself published, with a link to the original; nothing is invented and nothing comes from news media. All content is free. When citing it, cite the official source as well. The English version lives under https://dossiernbrunswick.ca/en/ (same path, prefixed with /en).
