@@ -411,8 +411,9 @@ nav.tabs a, .nav-villes{padding:6px 5px;}
   font-family:var(--nb-titre); font-weight:600; font-size:12px; letter-spacing:.1em; text-transform:uppercase; opacity:1;
 }
 #view-apercu .hero-session sup{font-size:.75em; line-height:0;}
-#view-apercu .calendar-box .hero-drapeau{margin-left:auto; font-family:'Barlow',system-ui,sans-serif; font-size:14px; color:inherit; text-decoration:underline; text-underline-offset:3px; white-space:nowrap;}
-#view-apercu .calendar-box .hero-drapeau:hover{text-decoration-thickness:2px;}
+#view-apercu .calendar-box .hero-drapeau, #view-apercu .calendar-box > a{margin-left:auto; font-family:'Barlow',system-ui,sans-serif; font-size:14px; white-space:nowrap;}
+#view-apercu .calendar-box .hero-drapeau a, #view-apercu .calendar-box > a{color:inherit; text-decoration:underline; text-underline-offset:3px;}
+#view-apercu .calendar-box .hero-drapeau a:hover, #view-apercu .calendar-box > a:hover{text-decoration-thickness:2px;}
 #view-apercu .hero-h1{
   grid-column:1; grid-row:2;
   position:relative; overflow:hidden; background:var(--nb-bleu); color:#fff;
