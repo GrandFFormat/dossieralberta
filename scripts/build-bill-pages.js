@@ -22,7 +22,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, readdirSync
 import { PAGES_EN } from './pages-en.js';
 import { slugMinistre, norm } from './build-minister-pages.js';
 
-const SITE = 'https://dossiernbrunswick.ca';
+const SITE = 'https://dossieralberta.ca';
 const DOSSIER = 'projets-de-loi';
 const echapper = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const texte = (html) => String(html ?? '').replace(/<details[\s\S]*?<\/details>/g, '').replace(/([^.!?])\s*<\/li>/g, '$1. ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();

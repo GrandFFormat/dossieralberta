@@ -19,7 +19,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { slugMinistre } from './build-minister-pages.js';
 import { PAGES_EN } from './pages-en.js';
 
-const BASE = 'https://dossiernbrunswick.ca';
+const BASE = 'https://dossieralberta.ca';
 const SRC = 'gabarit.html';
 const CSS_PATH = 'commun/dq.css';
 const JS_PATH = 'commun/dq.js';
@@ -308,7 +308,7 @@ const ORGANISATION = {
   name: 'DossierAlberta',
   url: `${BASE}/`,
   logo: { '@type': 'ImageObject', url: `${BASE}/commun/nb-512.png`, width: 512, height: 512 },
-  sameAs: ['https://github.com/GrandFFormat/dossiernbrunswick'],
+  sameAs: ['https://github.com/GrandFFormat/dossieralberta'],
 };
 function jsonLd(page) {
   const donnees = page.url === '/'

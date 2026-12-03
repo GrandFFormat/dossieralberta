@@ -455,7 +455,7 @@ const translations = {
     'footer.villes':"Cities:",
     'maj.sub':"What changed on DossierAlberta, newest first",
     'bd.intro1':"Hi! My name is",
-    'bd.intro3':"I'm 45, and dossiernbrunswick.ca is your first step into democracy!",
+    'bd.intro3':"I'm 45, and dossieralberta.ca is your first step into democracy!",
     'bd.mot1':"If we want people to understand politics, it has to be brought down to their level.",
     'bd.mot2':"When I first tried to take an interest in it, on top of not knowing the jargon, bills came as two lines… and fifty PDFs. Most people would simply walk away.",
     'bd.mot3':"So I had an idea: use artificial intelligence first to read through all of it, then to put it in plain words. That's how DossierQuébec was born — and now DossierAlberta.",
@@ -1409,7 +1409,7 @@ const slugElu = (n) => String(n || '').normalize('NFD').replace(/[̀-ͯ]/g, '').
 // Un clic copie le résumé et le lien, sans menu (Martin, 22 oct. 2026) ; ✓ le confirme.
 function ouvrirPartageElu(bouton, nom){
   const isEn = currentLang === 'en';
-  const lien = `https://dossiernbrunswick.ca/ministres?elu=${slugElu(nom)}${isEn ? '&lang=en' : ''}`;
+  const lien = `https://dossieralberta.ca/ministres?elu=${slugElu(nom)}${isEn ? '&lang=en' : ''}`;
   const texte = `${resumeElu(nom, isEn)} ${lien}`;
   const fait = () => {
     const avant = bouton.innerHTML;
@@ -5057,7 +5057,7 @@ function shareChallenge(billId, count, platform, evt){
   const num = b ? b.num : '';
   const title = b ? (isEn ? (b.titleEn || b.title) : b.title) : '';
   const n = Number(count).toLocaleString(isEn ? 'en-CA' : 'fr-CA');
-  const url = 'https://dossiernbrunswick.ca/' + paramLangue(true);
+  const url = 'https://dossieralberta.ca/' + paramLangue(true);
   const text = Number(count) < 1
     ? (isEn ? `Bill no. ${num} — ${title}, explained in plain language:` : `Le projet de loi n° ${num} — ${title}, expliqué en clair :`)
     : isEn
@@ -5150,7 +5150,7 @@ function shareBill(billId, platform, evt){
   if(!b) return;
   const title = isEn ? (b.titleEn || b.title) : b.title;
   // L'adresse de la page du projet (scripts/build-bill-pages.js) : c'est elle que Google indexe.
-  const url = (b.legislature && b.introSession ? `https://dossiernbrunswick.ca/projets-de-loi/${b.num}-${b.legislature}-${b.introSession}` : `https://dossiernbrunswick.ca/projets-de-loi?pl=${encodeURIComponent(b.num)}`) + paramLangue(false);
+  const url = (b.legislature && b.introSession ? `https://dossieralberta.ca/projets-de-loi/${b.num}-${b.legislature}-${b.introSession}` : `https://dossieralberta.ca/projets-de-loi?pl=${encodeURIComponent(b.num)}`) + paramLangue(false);
   const text = isEn
     ? `Bill no. ${b.num} — ${title}`
     : `Projet de loi n° ${b.num} — ${title}`;

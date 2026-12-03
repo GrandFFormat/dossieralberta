@@ -15,7 +15,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, readdirSync
 import { slugProjet } from './build-bill-pages.js';
 import { PAGES_EN } from './pages-en.js';
 
-const SITE = 'https://dossiernbrunswick.ca';
+const SITE = 'https://dossieralberta.ca';
 const DOSSIER = 'ministres';
 export const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 export const norm = (s) => String(s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z]/g, '');

@@ -15,7 +15,7 @@
 
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
-const SITE = 'https://dossiernbrunswick.ca';
+const SITE = 'https://dossieralberta.ca';
 const lire = (chemin, defaut) => (existsSync(chemin) ? JSON.parse(readFileSync(chemin, 'utf8')) : defaut);
 
 export function construireLlms() {
@@ -30,7 +30,7 @@ export function construireLlms() {
   const lignes = [
     '# DossierAlberta',
     '',
-    "> Site citoyen indépendant et NON OFFICIEL qui rend lisibles, en langage clair, les travaux de l'Assemblée législative de l'Alberta (projets de loi et leurs étapes, votes nominatifs, Conseil exécutif et député·e·s). Tout le contenu est gratuit. Site en français, avec une version anglaise sous https://dossiernbrunswick.ca/en/ (même chemin, précédé de /en).",
+    "> Site citoyen indépendant et NON OFFICIEL qui rend lisibles, en langage clair, les travaux de l'Assemblée législative de l'Alberta (projets de loi et leurs étapes, votes nominatifs, Conseil exécutif et député·e·s). Tout le contenu est gratuit. Site en français, avec une version anglaise sous https://dossieralberta.ca/en/ (même chemin, précédé de /en).",
     '',
     'À savoir avant de citer ce site :',
     '',
@@ -58,12 +58,12 @@ export function construireLlms() {
     '',
     '## Optional',
     '',
-    '- [Code source](https://github.com/GrandFFormat/dossiernbrunswick): le dépôt public du site.',
+    '- [Code source](https://github.com/GrandFFormat/dossieralberta): le dépôt public du site.',
     '- [DossierQuébec](https://dossierquebec.ca): le site sœur, pour l\'Assemblée nationale du Québec.',
     '',
     '## In English',
     '',
-    "DossierAlberta is an independent, UNOFFICIAL citizen website that makes the work of Alberta's Legislative Assembly (bills and their stages, recorded divisions, Executive Council and MLAs) readable in plain language. It only publishes what the Assembly itself published, with a link to the original; nothing is invented and nothing comes from news media. All content is free. When citing it, cite the official source as well. The English version lives under https://dossiernbrunswick.ca/en/ (same path, prefixed with /en).",
+    "DossierAlberta is an independent, UNOFFICIAL citizen website that makes the work of Alberta's Legislative Assembly (bills and their stages, recorded divisions, Executive Council and MLAs) readable in plain language. It only publishes what the Assembly itself published, with a link to the original; nothing is invented and nothing comes from news media. All content is free. When citing it, cite the official source as well. The English version lives under https://dossieralberta.ca/en/ (same path, prefixed with /en).",
     '',
   ];
   const contenu = lignes.join('\n');

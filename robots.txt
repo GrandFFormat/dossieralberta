@@ -5,4 +5,4 @@ Allow: /
 # propre balise noindex, et /api/ un en-tête X-Robots-Tag (vercel.json) : on ne les bloque pas
 # ici, parce qu'un robot à qui l'on interdit de lire une page ne voit jamais le noindex qu'elle contient.
 
-Sitemap: https://dossiernbrunswick.ca/sitemap.xml
+Sitemap: https://dossieralberta.ca/sitemap.xml

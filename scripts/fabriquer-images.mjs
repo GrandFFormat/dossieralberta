@@ -3,11 +3,12 @@
 //   commun/nb.svg                        l'icône vectorielle (onglet du navigateur)
 //   commun/nb-48.png, nb-180.png, nb-512.png
 //   favicon.ico                          un .ico qui contient le PNG de 48 px
-//   dossiernbrunswick-partage.png        l'image de partage, 1200 × 630 (format exact de Facebook, Reddit, X ;
-//                                        l'ancienne dossiernbrunswick-cover.png de 1702 px reste en place)
+//   dossieralberta-partage.png        l'image de partage, 1200 × 630 (format exact de Facebook, Reddit, X ;
+//                                        )
 //
-// Même mise en page que l'image de partage de DossierQuébec ; l'étoile jaune du drapeau
-// remplace la feuille d'érable, comme dans l'en-tête (commun/nb.css).
+// Même mise en page que l'image de partage de DossierQuébec. Alberta (3 déc. 2026) : la fleur de lys
+// blanche du drapeau franco-albertain (commun/lys-franco-albertain.png, découpée dans le drapeau officiel)
+// sur le bleu du drapeau, comme l'affiche de la version française.
 //
 // Usage : node scripts/fabriquer-images.mjs
 
@@ -15,14 +16,14 @@ import { writeFileSync, readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { chromium } from 'playwright';
 
-const BLEU = '#0033a0', ROUGE = '#e4002b', JAUNE = '#ffd100', ENCRE = '#131313', PAPIER = '#f2f0ea';
-const ETOILE = '50,0 61,35 98,35 68,57 79,91 50,70 21,91 32,57 2,35 39,35';
+const BLEU = '#030e84', BLEU2 = '#2546c8', OR = '#feba35', ENCRE = '#131313', PAPIER = '#f2f0ea';
+const LYS = `data:image/png;base64,${readFileSync('commun/lys-franco-albertain.png').toString('base64')}`;
 
-// L'icône : l'étoile jaune sur la tuile bleue, coins carrés comme le monogramme de DQ.
+// L'icône : la fleur de lys blanche sur la tuile bleue, coins carrés comme le monogramme de DQ.
+// (258 × 374 : la lys est plus haute que large ; 34 × 49 dans une tuile de 64.)
 const ICONE = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="DossierAlberta">
   <rect width="64" height="64" fill="${BLEU}"/>
-  <rect y="52" width="64" height="12" fill="${ROUGE}"/>
-  <polygon transform="translate(10 4) scale(.44)" points="${ETOILE}" fill="${JAUNE}"/>
+  <image href="${LYS}" x="15" y="7.5" width="34" height="49"/>
 </svg>
 `;
 
@@ -36,20 +37,20 @@ const COUVERTURE = `<!doctype html><html><head><meta charset="utf-8"><style>
   .carte{position:relative;width:100%;height:100%;background:${PAPIER};padding:58px 60px}
   h1{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:124px;line-height:.9;letter-spacing:-.01em;color:${ENCRE};display:flex;align-items:center;gap:22px}
   h1 b{color:${BLEU};font-weight:700}
-  h1 svg{width:56px;height:56px;flex:none}
+  h1 img{width:62px;height:90px;flex:none;background:${BLEU};padding:10px 12px;box-sizing:content-box}
   .filet{width:360px;height:7px;background:${ENCRE};margin:32px 0 30px}
   h2{font-weight:700;font-size:52px;letter-spacing:-.01em;color:${ENCRE};text-transform:uppercase}
   h2 span{color:transparent;-webkit-text-stroke:2px ${ENCRE}}
   .bas{position:absolute;left:60px;bottom:54px;max-width:470px;line-height:1.35;font-weight:600;font-size:22px;letter-spacing:.06em;color:#555;text-transform:uppercase}
-  .adresse{position:absolute;right:60px;bottom:48px;background:${JAUNE};border:4px solid ${ENCRE};box-shadow:10px 10px 0 ${ENCRE};padding:12px 24px;font-weight:700;font-size:30px;letter-spacing:.06em;color:${ENCRE}}
-  .drapeau{position:absolute;left:0;right:0;top:0;height:10px;background:linear-gradient(90deg,${BLEU} 0 40%,${JAUNE} 40% 60%,${ROUGE} 60%)}
+  .adresse{position:absolute;right:60px;bottom:48px;background:#e3e8fb;border:4px solid ${ENCRE};box-shadow:10px 10px 0 ${ENCRE};padding:12px 24px;font-weight:700;font-size:30px;letter-spacing:.06em;color:${ENCRE}}
+  .drapeau{position:absolute;left:0;right:0;top:0;height:10px;background:linear-gradient(90deg,${BLEU} 0 50%,${BLEU2} 50%)}
 </style></head><body><div class="carte">
   <div class="drapeau"></div>
-  <h1><span>DOSSIER<b>NBRUNSWICK</b></span><svg viewBox="0 0 100 100"><polygon points="${ETOILE}" fill="${JAUNE}"/></svg></h1>
+  <h1><span>DOSSIER<b>ALBERTA</b></span><img src="${LYS}" alt=""></h1>
   <div class="filet"></div>
   <h2>Qui siège, <span>qui légifère,</span> qui vote quoi.</h2>
   <p class="bas">Site citoyen indépendant<br>Vraies données publiques</p>
-  <p class="adresse">DOSSIERNBRUNSWICK.CA</p>
+  <p class="adresse">DOSSIERALBERTA.CA</p>
 </div></body></html>`;
 
 // Un .ico n'est qu'un petit en-tête devant une image PNG.
@@ -77,8 +78,8 @@ try {
   await page.goto(pathToFileURL('scripts/').href);   // les polices locales se chargent depuis file://
   await page.setContent(COUVERTURE, { waitUntil: 'load' });
   await page.evaluate(() => document.fonts.ready);
-  await page.screenshot({ path: 'dossiernbrunswick-partage.png' });
-  console.log('images faites : commun/nb.svg, nb-48/180/512.png, favicon.ico, dossiernbrunswick-partage.png');
+  await page.screenshot({ path: 'dossieralberta-partage.png' });
+  console.log('images faites : commun/nb.svg, nb-48/180/512.png, favicon.ico, dossieralberta-partage.png');
 } finally {
   await navigateur.close();
 }

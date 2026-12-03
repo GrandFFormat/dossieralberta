@@ -20,7 +20,7 @@ const VILLES = { quebec: 'Québec', montreal: 'Montréal', levis: 'Lévis', long
 const PAR_JOUR = 5;
 // Le site d'où part le message (la table messages_utilisateurs est partagée avec DossierQuébec :
 // le message porte « [DossierAlberta] » en tête pour qu'on sache d'où il vient).
-const SITE = (process.env.PUBLIC_SITE_URL || 'https://dossiernbrunswick.ca').replace(/\/$/, '');
+const SITE = (process.env.PUBLIC_SITE_URL || 'https://dossieralberta.ca').replace(/\/$/, '');
 const MARQUE = '[DossierAlberta]';
 
 const NUMERO = /^[\p{L}\p{N} ._\-/]{1,80}$/u;

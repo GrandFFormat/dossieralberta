@@ -18,7 +18,7 @@ const HTML_PATH = 'gabarit.html';   // le MODÈLE, jamais servi : les pages en s
 // avant les réécritures, donc un /feed.xml statique court-circuiterait la
 // fonction api/feed.js qui compte les lectures. api/ n'est pas servi tel quel.
 const FEED_PATH = 'api/feed-data.xml';
-const SITE = 'https://dossiernbrunswick.ca';
+const SITE = 'https://dossieralberta.ca';
 const START_MARKER = '/* NEWS_DATA_START';
 const END_MARKER = '/* NEWS_DATA_END */';
 const MAX_ITEMS = 80; // le front paginera par fenêtres de 7 jours

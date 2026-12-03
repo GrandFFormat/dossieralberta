@@ -21,7 +21,7 @@ import { dirname } from 'node:path';
 import * as cheerio from 'cheerio';
 import { PAGES_EN } from './pages-en.js';
 
-const SITE = 'https://dossiernbrunswick.ca';
+const SITE = 'https://dossieralberta.ca';
 const DOSSIER = 'en';
 
 // « index.html » → « / », « ministres/susan-holt.html » → « /ministres/susan-holt ».

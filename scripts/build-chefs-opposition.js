@@ -12,7 +12,7 @@ import { slugProjet } from './build-bill-pages.js';
 import { PAGES_EN } from './pages-en.js';
 import { slugMinistre, esc, norm, lire, dateFr, dateEn, ICONES_RESEAUX, nomReseau, citeSource, deux, PARTIS, classeurPresence, LEG, LEG_EN } from './build-minister-pages.js';
 
-const SITE = 'https://dossiernbrunswick.ca';
+const SITE = 'https://dossieralberta.ca';
 const DOSSIER = 'deputes';
 const NOMS_PARTIS = { NPD: 'Nouveau Parti démocratique', PTP: 'Parti tory progressiste' };
 

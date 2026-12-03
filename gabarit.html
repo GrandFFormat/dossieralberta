@@ -8,14 +8,8 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-6CZX26581K"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-6CZX26581K', { content_group: 'Assemblée' });
-</script>
+<!-- Google Analytics : la propriété de l'Alberta n'existe pas encore (3 déc. 2026). La balise du N.-B. (G-6CZX26581K)
+     est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
 <script src="/commun/consentement.js" defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -46,7 +40,7 @@
 </script>
 <title>DossierAlberta — Conseil exécutif, projets de loi et votes de l'Assemblée législative</title>
 <meta name="description" content="Suivez l'Assemblée législative de l'Alberta en un coup d'œil : Conseil exécutif et député·e·s, projets de loi et leurs étapes réelles, votes nominatifs. Site citoyen indépendant, vraies données publiques.">
-<link rel="canonical" href="https://dossiernbrunswick.ca/">
+<link rel="canonical" href="https://dossieralberta.ca/">
 <!-- Plus de <link rel="alternate"> vers /feed.xml : le flux RSS est réservé aux abonné·e·s depuis le
      21 oct. 2026 (api/feed.js), chacun avec son adresse personnelle dans Mon dossier. -->
 <meta name="robots" content="index, follow">
@@ -58,8 +52,8 @@
 <meta property="og:locale" content="fr_CA">
 <meta property="og:title" content="DossierAlberta — Conseil exécutif, projets de loi et votes de l'Assemblée législative">
 <meta property="og:description" content="Suivez l'Assemblée législative de l'Alberta : Conseil exécutif, projets de loi et leurs étapes réelles, votes nominatifs. Site citoyen indépendant, vraies données publiques.">
-<meta property="og:url" content="https://dossiernbrunswick.ca/">
-<meta property="og:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+<meta property="og:url" content="https://dossieralberta.ca/">
+<meta property="og:image" content="https://dossieralberta.ca/dossieralberta-partage.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="DossierAlberta — veille citoyenne de l'Assemblée législative de l'Alberta">
@@ -68,7 +62,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="DossierAlberta — Conseil exécutif, projets de loi et votes de l'Assemblée législative">
 <meta name="twitter:description" content="Suivez l'Assemblée législative de l'Alberta : Conseil exécutif, projets de loi, votes nominatifs. Site citoyen indépendant.">
-<meta name="twitter:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+<meta name="twitter:image" content="https://dossieralberta.ca/dossieralberta-partage.png">
 
 <link rel="icon" type="image/svg+xml" href="/commun/nb.svg">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -82,14 +76,14 @@
   "@context": "https://schema.org",
   "@type": "WebSite",
   "name": "DossierAlberta",
-  "url": "https://dossiernbrunswick.ca/",
+  "url": "https://dossieralberta.ca/",
   "description": "Veille citoyenne indépendante de l'Assemblée législative de l'Alberta : Conseil exécutif et député·e·s, projets de loi et leurs étapes réelles, votes nominatifs — vraies données publiques.",
   "inLanguage": "fr-CA",
   "publisher": {
     "@type": "Organization",
     "name": "DossierAlberta",
-    "url": "https://dossiernbrunswick.ca/",
-    "logo": "https://dossiernbrunswick.ca/commun/nb-512.png"
+    "url": "https://dossieralberta.ca/",
+    "logo": "https://dossieralberta.ca/commun/nb-512.png"
   }
 }
 </script>
@@ -1124,7 +1118,7 @@ function goToFederal(evt){
         <div class="createur-bulle">
           <span data-i18n="bd.intro1">Bonjour, moi c'est</span>
           <strong class="createur-nom">Martin Archambault</strong>
-          <span data-i18n="bd.intro3">j'ai 45 ans et dossiernbrunswick.ca, c'est votre premier pas vers la démocratie !</span>
+          <span data-i18n="bd.intro3">j'ai 45 ans et dossieralberta.ca, c'est votre premier pas vers la démocratie !</span>
         </div>
       </div>
       <!-- Le mot de Martin (27 sept. 2026), le même que sur DossierCanada. -->
@@ -1165,7 +1159,7 @@ function goToFederal(evt){
   <span class="footer-right-group">
     <a class="footer-gh" href="/regles" data-i18n="footer.regles">Les règles</a>
     <!-- N.-B. (Martin, 7 nov. 2026) : abonnement, café, flux RSS des abonné·e·s et crédit Flaticon retirés pour l'instant. -->
-    <a class="footer-gh" href="https://github.com/GrandFFormat/dossiernbrunswick" target="_blank" rel="noopener" data-i18n="footer.source">Code source</a>
+    <a class="footer-gh" href="https://github.com/GrandFFormat/dossieralberta" target="_blank" rel="noopener" data-i18n="footer.source">Code source</a>
   </span>
   </div>
 </footer>
