@@ -38,7 +38,6 @@ export function construireLlms() {
     "- Aucune donnée n'est inventée : une information manquante reste vide, ou le site dit qu'elle manque.",
     "- Source primaire seulement : l'Assemblée législative de l'Alberta. Rien n'est tiré des médias.",
     "- Les votes nominatifs sont lus dans les procès-verbaux de l'Assemblée, le seul endroit où les noms sont consignés. La plupart des projets de loi sont adoptés de vive voix : l'absence de vote nominatif ne veut pas dire « unanime ».",
-    "- Les courriels des député·e·s ne sont pas publiés : assembly.ab.ca les masque, et le site ne contourne aucune protection.",
     `- Les règles complètes : ${SITE}/regles`,
     '',
     "## Assemblée législative de l'Alberta",
