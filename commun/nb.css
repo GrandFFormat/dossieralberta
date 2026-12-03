@@ -909,15 +909,15 @@ html[data-theme="dark"] #view-apercu .ch-badge.ch-rang{color:var(--gold);}
 html[data-theme="dark"]:not([lang="en"]){--nb-surligne:#2546c8;}
 html[data-theme="dark"]:not([lang="en"]) #view-apercu .hero-manifesto p b{color:#fff;}
 
-/* Alberta FR (Martin, 3 déc. 2026) : la rose sauvage dans l'affiche bleue, la fleur de lys blanche
-   dans le bloc bleu des chiffres, à droite (les deux découpées dans le drapeau franco-albertain). */
-html:not([lang="en"]) #view-apercu .hero-h1::after{opacity:1; right:32px; bottom:32px; width:150px; height:148px;
-  -webkit-mask:none; mask:none; background:url("/commun/rose-franco-albertain.png") center / contain no-repeat;}
+/* Alberta FR (Martin, 3 déc. 2026) : la fleur de lys blanche dans l'affiche bleue ; la rose sauvage
+   (découpée dans le drapeau franco-albertain) dans le bloc bleu des chiffres, à droite. */
+html:not([lang="en"]) #view-apercu .hero-h1::after{background:#fff; opacity:1; right:36px; bottom:36px; width:118px; height:171px;
+  -webkit-mask:var(--nb-lys) center / contain no-repeat; mask:var(--nb-lys) center / contain no-repeat;}
 html:not([lang="en"]) #view-apercu .stat-band{position:relative; overflow:hidden;}
 html:not([lang="en"]) #view-apercu .stat-band > *{position:relative; z-index:1;}
 html:not([lang="en"]) #view-apercu .stat-band::after{
-  content:''; position:absolute; right:36px; bottom:36px; width:118px; height:171px; pointer-events:none;
-  background:#fff; -webkit-mask:var(--nb-lys) center / contain no-repeat; mask:var(--nb-lys) center / contain no-repeat;
+  content:''; position:absolute; right:32px; bottom:32px; width:150px; height:148px; pointer-events:none;
+  background:url("/commun/rose-franco-albertain.png") center / contain no-repeat;
 }
-@media (max-width:900px){ html:not([lang="en"]) #view-apercu .stat-band::after{width:70px; height:102px; right:16px; bottom:16px;}
-  html:not([lang="en"]) #view-apercu .hero-h1::after{width:70px; height:69px; right:16px; bottom:16px;} }
+@media (max-width:900px){ html:not([lang="en"]) #view-apercu .stat-band::after{width:70px; height:69px; right:16px; bottom:16px;}
+  html:not([lang="en"]) #view-apercu .hero-h1::after{width:70px; height:102px; right:16px; bottom:16px;} }
