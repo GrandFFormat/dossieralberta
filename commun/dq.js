@@ -3629,7 +3629,7 @@ function renderNews(){
   const hasMore = newsItems.length > visible.length;
   const moreBtn = isEn ? "+ Show more" : "+ Voir plus";
   const noMore = !newsItems.length
-    ? (isEn ? 'Motions are not yet read by the site.' : 'Les motions ne sont pas encore lues par le site.')
+    ? (isEn ? 'No motion in the last 2 weeks.' : 'Aucune motion dans les 2 dernières semaines.')
     : (isEn ? 'Only the last 2 weeks are shown.' : 'Seules les 2 dernières semaines sont affichées.');
 
   // DISSOLUTION : sans explication, « Quoi de neuf » affichant des entrées de
@@ -3662,15 +3662,19 @@ function renderNews(){
   `).join('') + (hasMore ? `<button class="bill-more" style="margin-top:14px; border:none; cursor:pointer;" onclick="loadMoreNews()">${moreBtn}</button>` : `<div class="no-results">${noMore}</div>`);
 }
 
-// N.-B. (Martin, 3 déc. 2026) : « Quoi de neuf » montre les motions, une ligne courte chacune.
-// Un clic ouvre la source officielle : le Feuilleton et Avis (PDF) d'où vient la motion.
+// « Quoi de neuf » montre les motions, une ligne courte chacune (Alberta : texte officiel en anglais).
+// Un clic ouvre le texte, qui l'a proposée et le procès-verbal (PDF) d'où vient la motion.
 function detailMotion(m, isEn){
   const url = isEn ? m.sourceEn : m.sourceFr;
   if(!url) return '';
-  const d = url.match(/o(\d{2})(\d{2})(\d{2})[ef]\.pdf$/i);
-  const quand = d ? new Date(2000 + Number(d[1]), Number(d[2]) - 1, Number(d[3])).toLocaleDateString(isEn ? 'en-CA' : 'fr-CA', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
-  const lien = isEn ? `Order and Notice Paper${quand ? ` of ${quand}` : ''} (PDF)` : `Feuilleton et Avis${quand ? ` du ${quand}` : ''} (PDF)`;
-  return `<p class="nb-motion-source">${isEn ? 'Source:' : 'Source :'} <a href="${url}" target="_blank" rel="noopener">${lien}</a></p>`;
+  // Alberta : la source est le procès-verbal du jour (Votes and Proceedings, AAAAMMJJ_…_vp.pdf), en anglais seulement.
+  const d = url.match(/\/(\d{4})(\d{2})(\d{2})_\d{4}_\d{2}_vp\.pdf$/i);
+  const quand = d ? new Date(Number(d[1]), Number(d[2]) - 1, Number(d[3])).toLocaleDateString(isEn ? 'en-CA' : 'fr-CA', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+  const lien = isEn ? `Votes and Proceedings${quand ? ` of ${quand}` : ''} (PDF)` : `Procès-verbal${quand ? ` du ${quand.replace(/^1 /, '1er ')}` : ''} (PDF, en anglais)`;
+  const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const auteur = m.auteur ? `<p class="nb-motion-source">${isEn ? 'Moved by' : 'Proposée par'} ${esc(m.auteur)}</p>` : '';
+  const texte = m.texte ? `<p class="nb-motion-texte" lang="en">${esc(m.texte)}</p>` : '';
+  return `${auteur}${texte}<p class="nb-motion-source">${isEn ? 'Source:' : 'Source :'} <a href="${url}" target="_blank" rel="noopener">${lien}</a></p>`;
 }
 
 // Une seule motion ouverte à la fois, comme les projets de loi (name= le fait déjà dans les navigateurs récents).

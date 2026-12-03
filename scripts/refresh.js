@@ -49,6 +49,7 @@ const SCRAPERS = [
   // bloque pas le reste.
   ['Résumés IA des projets qui n’en ont pas', ['scrapers/ab-resumes.js'], { soft: true }],
   ['Scrape : votes nominatifs (Votes and Proceedings, assembly.ab.ca)', ['scrapers/votes.js']],
+  ['Scrape : motions (Votes and Proceedings, assembly.ab.ca)', ['scrapers/motions.js'], { soft: true }],
 ];
 
 const failed = [];      // sources critiques → déclenchent l'alerte (run rouge)

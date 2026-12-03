@@ -28,7 +28,7 @@ const MOIS_EN = ['January','February','March','April','May','June','July','Augus
 
 function labels(iso) {
   const [a, m, j] = iso.split('-').map(Number);
-  return { fr: `${j} ${MOIS_FR[m - 1]} ${a}`, en: `${MOIS_EN[m - 1]} ${j}, ${a}` };
+  return { fr: `${j === 1 ? "1er" : j} ${MOIS_FR[m - 1]} ${a}`, en: `${MOIS_EN[m - 1]} ${j}, ${a}` };
 }
 
 function court(s, max = 105) {
@@ -60,6 +60,7 @@ function main() {
     adopteeAmendee: ['adoptée avec amendement', 'carried as amended'],
     rejetee: ['rejetée', 'defeated'],
     retiree: ['retirée', 'withdrawn'],
+    debatAjourne: ['débat ajourné', 'debate adjourned'],
   };
   const sujet = (t, langue) => {
     const debut = langue === 'fr'
@@ -74,16 +75,18 @@ function main() {
     if (!st) continue;
     const date = m.statut === 'aDebattre' ? m.premiereParution : m.dateStatut;
     if (!date) continue;
-    const typeFr = m.type === 'gouvernement' ? 'gouvernement' : 'opposition';
-    const typeEn = m.type === 'gouvernement' ? 'Government' : 'Opposition';
-    const sFr = sujet(m.dispositifFr, 'fr'), sEn = sujet(m.dispositifEn, 'en');
+    // Alberta : « Government Motions » ou « Motions Other Than Government Motions » (simples député·e·s,
+    // de tout parti). Le texte officiel n'existe qu'en anglais : la ligne française le cite tel quel.
+    const typeFr = m.type === 'gouvernement' ? 'gouvernement' : 'député·e';
+    const typeEn = m.type === 'gouvernement' ? 'Government' : 'Private Member';
+    const sEn = court(sujet(m.dispositifEn, 'en').replace(/^the Legislative Assembly\s+/i, '').replace(/^\(a\)\s*/, ''), 150);
     items.push({
       date,
-      text: `Motion ${m.num} (${typeFr}), ${st[0]}${sFr ? ` : ${sFr}` : ''}`,
+      text: `Motion ${m.num} (${typeFr}), ${st[0]}${sEn ? ` : « ${sEn} » (en anglais)` : ''}`,
       textEn: `Motion ${m.num} (${typeEn}), ${st[1]}${sEn ? `: ${sEn}` : ''}`,
-      link: m.sourceFr || m.sourceEn || 'https://www.assembly.ab.ca/fr/travaux/feuilleton',
-      guid: `motion-${m.num}-${m.statut}-${date}`,
-      motion: { sourceFr: m.sourceFr || m.sourceEn || '', sourceEn: m.sourceEn || m.sourceFr || '' },
+      link: m.sourceEn || 'https://www.assembly.ab.ca/assembly-business/assembly-records/votes-and-proceedings',
+      guid: `motion-${m.type}-${m.num}-${m.statut}-${date}`,
+      motion: { sourceFr: m.sourceEn || '', sourceEn: m.sourceEn || '', auteur: m.auteurEn || '', texte: m.texteEn || '' },
     });
   }
 
@@ -112,7 +115,7 @@ function main() {
 
   // Martin (3 déc. 2026) : la page ne montre que les 14 derniers jours (2 semaines). Le robot passe chaque jour ;
   // le flux RSS garde tout l'historique.
-  const depuis = new Date(Date.now() - 14 * 864e5).toLocaleDateString('en-CA', { timeZone: 'America/Moncton' });
+  const depuis = new Date(Date.now() - 14 * 864e5).toLocaleDateString('en-CA', { timeZone: 'America/Edmonton' });
   const semaine = retenus.filter((it) => it.date >= depuis);
 
   const block =
@@ -133,14 +136,14 @@ function main() {
 }
 
 // Le strict nécessaire de RSS 2.0, sans dépendance. Dates au format RFC 822
-// exigé par le standard, à midi heure de Montréal pour ne pas glisser d'un jour
+// exigé par le standard, à midi heure d’Edmonton pour ne pas glisser d'un jour
 // en UTC. Tout texte passe par xml() : un « & » dans un titre de loi (fréquent)
 // suffirait sinon à rendre le flux illisible.
 function xml(s) {
   return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 function rfc822(iso) {
-  return new Date(`${iso}T12:00:00-04:00`).toUTCString();
+  return new Date(`${iso}T12:00:00-07:00`).toUTCString();
 }
 function rss(items) {
   const entries = items.map((it) => `    <item>
