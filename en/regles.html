@@ -6,14 +6,8 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-6CZX26581K"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-6CZX26581K', { content_group: 'Assemblée' });
-</script>
+<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise du N.-B. (G-6CZX26581K)
+     est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
 <script src="/commun/consentement.js" defer=""></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -44,10 +38,10 @@
 </script>
 <title>DossierAlberta’s sourcing rules — DossierAlberta</title>
 <meta name="description" content="DossierAlberta’s nine sourcing rules: never invented data, primary sources only, no media, word-for-word quotes, no verdict.">
-<link rel="canonical" href="https://dossiernbrunswick.ca/en/regles">
-<link rel="alternate" hreflang="fr-CA" href="https://dossiernbrunswick.ca/regles">
-<link rel="alternate" hreflang="en-CA" href="https://dossiernbrunswick.ca/en/regles">
-<link rel="alternate" hreflang="x-default" href="https://dossiernbrunswick.ca/regles">
+<link rel="canonical" href="https://dossieralberta.ca/en/regles">
+<link rel="alternate" hreflang="fr-CA" href="https://dossieralberta.ca/regles">
+<link rel="alternate" hreflang="en-CA" href="https://dossieralberta.ca/en/regles">
+<link rel="alternate" hreflang="x-default" href="https://dossieralberta.ca/regles">
 
 
 
@@ -63,17 +57,17 @@
 <meta property="og:locale:alternate" content="fr_CA">
 <meta property="og:title" content="DossierAlberta’s sourcing rules — DossierAlberta">
 <meta property="og:description" content="DossierAlberta’s nine sourcing rules: never invented data, primary sources only, no media, word-for-word quotes, no verdict.">
-<meta property="og:url" content="https://dossiernbrunswick.ca/en/regles">
-<meta property="og:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+<meta property="og:url" content="https://dossieralberta.ca/en/regles">
+<meta property="og:image" content="https://dossieralberta.ca/dossieralberta-partage.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="DossierAlberta — veille citoyenne de l'Assemblée législative du Nouveau-Brunswick">
+<meta property="og:image:alt" content="DossierAlberta — veille citoyenne de l'Assemblée législative de l’Alberta">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="DossierAlberta’s sourcing rules — DossierAlberta">
 <meta name="twitter:description" content="DossierAlberta’s nine sourcing rules: never invented data, primary sources only, no media, word-for-word quotes, no verdict.">
-<meta name="twitter:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+<meta name="twitter:image" content="https://dossieralberta.ca/dossieralberta-partage.png">
 
 <link rel="icon" type="image/svg+xml" href="/commun/nb.svg">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -91,19 +85,19 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://dossiernbrunswick.ca/en/"
+      "item": "https://dossieralberta.ca/en/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "The rules",
-      "item": "https://dossiernbrunswick.ca/en/regles"
+      "item": "https://dossieralberta.ca/en/regles"
     }
   ]
 }
 </script>
 <link rel="stylesheet" href="/commun/dq.css">
-<!-- Le design du Nouveau-Brunswick, posé par-dessus dq.css. Il apporte ses polices (Barlow,
+<!-- Le design de l’Alberta, posé par-dessus dq.css. Il apporte ses polices (Barlow,
      servies par le site, commun/polices/) : plus rien n'est chargé chez Google Fonts. -->
 <link rel="stylesheet" href="/commun/nb.css">
 </head>
@@ -149,8 +143,7 @@
         <span data-i18n="nav.villes">Cities</span>
       </summary>
       <ul>
-        <!-- Les volets de ville (N.-B.) : Fredericton depuis le 19 nov. 2026. Barre oblique finale obligatoire. -->
-        <li><a href="/fredericton/?lang=en">Fredericton</a></li>
+        <!-- Alberta : aucun volet de ville pour l'instant (le volet Fredericton du N.-B. est retiré). -->
         <li class="villes-rtv"><a id="lienRtv" href="/en/represente-ta-ville">+ <span data-i18n="nav.rtv">Represent your city</span></a></li>
       </ul>
     </details>
@@ -264,7 +257,7 @@ function goToFederal(evt){
       </li>
       <li class="regle">
         <h2 class="regle-titre"><span class="regle-no">2</span><span data-i18n="regles.2.h">Primary sources only</span></h2>
-        <p data-i18n="regles.2.p">We quote the institution itself, never someone talking about it: New Brunswick's <b>Legislative Assembly</b> (legnb.ca) for bills, their stages, the recorded divisions written in its Journals, the MLAs and the Executive Council.</p>
+        <p data-i18n="regles.2.p">We quote the institution itself, never someone talking about it: Alberta's <b>Legislative Assembly</b> (assembly.ab.ca) for bills, their stages, the recorded divisions written in its Votes and Proceedings, the MLAs and the Executive Council.</p>
       </li>
       <li class="regle">
         <h2 class="regle-titre"><span class="regle-no">3</span><span data-i18n="regles.3.h">No news media</span></h2>
@@ -272,7 +265,7 @@ function goToFederal(evt){
       </li>
       <li class="regle">
         <h2 class="regle-titre"><span class="regle-no">4</span><span data-i18n="regles.4.h">We respect a website's refusal</span></h2>
-        <p data-i18n="regles.4.p">If a website asks automated tools not to read it, we do not read it, even when it would be technically possible. We also respect the pace it asks for: legnb.ca asks for ten seconds between two reads, and the site waits for them. We never work around a CAPTCHA or an anti-bot protection: that is why the MLAs' email addresses, which legnb.ca masks, do not appear here. When access is blocked, we write to the organization to ask for permission.</p>
+        <p data-i18n="regles.4.p">If a website asks automated tools not to read it, we do not read it, even when it would be technically possible. We also keep a slow pace: ten seconds between two reads on assembly.ab.ca, even though the site asks for nothing. We never work around a CAPTCHA or an anti-bot protection. When access is blocked, we write to the organization to ask for permission.</p>
       </li>
       <li class="regle">
         <h2 class="regle-titre"><span class="regle-no">5</span><span data-i18n="regles.5.h">Promises are quoted word for word</span></h2>
@@ -383,11 +376,11 @@ function goToFederal(evt){
     </span>
   </nav>
   <div class="footer-inner">
-  <span class="footer-left-line"><span id="footerLeft">Unofficial site — public data from New Brunswick's Legislative Assembly ·</span> <span id="footerRight">A project by</span> <a class="footer-etmoi" id="footerDafr" href="https://www.dafrsolution.com/en" target="_blank" rel="noopener">DAFR Solution</a></span>
+  <span class="footer-left-line"><span id="footerLeft">Unofficial site — public data from Alberta's Legislative Assembly ·</span> <span id="footerRight">A project by</span> <a class="footer-etmoi" id="footerDafr" href="https://www.dafrsolution.com/en" target="_blank" rel="noopener">DAFR Solution</a></span>
   <span class="footer-right-group">
     <a class="footer-gh" href="/en/regles" data-i18n="footer.regles">The rules</a>
     <!-- N.-B. (Martin, 7 nov. 2026) : abonnement, café, flux RSS des abonné·e·s et crédit Flaticon retirés pour l'instant. -->
-    <a class="footer-gh" href="https://github.com/GrandFFormat/dossiernbrunswick" target="_blank" rel="noopener" data-i18n="footer.source">Source code</a>
+    <a class="footer-gh" href="https://github.com/GrandFFormat/dossieralberta" target="_blank" rel="noopener" data-i18n="footer.source">Source code</a>
   </span>
   </div>
 </footer>

@@ -6,14 +6,8 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-6CZX26581K"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-6CZX26581K', { content_group: 'Assemblée' });
-</script>
+<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise du N.-B. (G-6CZX26581K)
+     est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
 <script src="/commun/consentement.js" defer=""></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -43,11 +37,11 @@
 })();
 </script>
 <title>Legislative Assembly glossary — DossierAlberta</title>
-<meta name="description" content="First reading, royal assent, recorded division: the vocabulary of New Brunswick’s Legislative Assembly explained simply, with sources.">
-<link rel="canonical" href="https://dossiernbrunswick.ca/en/lexique">
-<link rel="alternate" hreflang="fr-CA" href="https://dossiernbrunswick.ca/lexique">
-<link rel="alternate" hreflang="en-CA" href="https://dossiernbrunswick.ca/en/lexique">
-<link rel="alternate" hreflang="x-default" href="https://dossiernbrunswick.ca/lexique">
+<meta name="description" content="First reading, royal assent, recorded division: the vocabulary of Alberta’s Legislative Assembly explained simply, with sources.">
+<link rel="canonical" href="https://dossieralberta.ca/en/lexique">
+<link rel="alternate" hreflang="fr-CA" href="https://dossieralberta.ca/lexique">
+<link rel="alternate" hreflang="en-CA" href="https://dossieralberta.ca/en/lexique">
+<link rel="alternate" hreflang="x-default" href="https://dossieralberta.ca/lexique">
 
 
 
@@ -62,18 +56,18 @@
 <meta property="og:locale" content="en_CA">
 <meta property="og:locale:alternate" content="fr_CA">
 <meta property="og:title" content="Legislative Assembly glossary — DossierAlberta">
-<meta property="og:description" content="First reading, royal assent, recorded division: the vocabulary of New Brunswick’s Legislative Assembly explained simply, with sources.">
-<meta property="og:url" content="https://dossiernbrunswick.ca/en/lexique">
-<meta property="og:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+<meta property="og:description" content="First reading, royal assent, recorded division: the vocabulary of Alberta’s Legislative Assembly explained simply, with sources.">
+<meta property="og:url" content="https://dossieralberta.ca/en/lexique">
+<meta property="og:image" content="https://dossieralberta.ca/dossieralberta-partage.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="DossierAlberta — veille citoyenne de l'Assemblée législative du Nouveau-Brunswick">
+<meta property="og:image:alt" content="DossierAlberta — veille citoyenne de l'Assemblée législative de l’Alberta">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Legislative Assembly glossary — DossierAlberta">
-<meta name="twitter:description" content="First reading, royal assent, recorded division: the vocabulary of New Brunswick’s Legislative Assembly explained simply, with sources.">
-<meta name="twitter:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+<meta name="twitter:description" content="First reading, royal assent, recorded division: the vocabulary of Alberta’s Legislative Assembly explained simply, with sources.">
+<meta name="twitter:image" content="https://dossieralberta.ca/dossieralberta-partage.png">
 
 <link rel="icon" type="image/svg+xml" href="/commun/nb.svg">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -91,19 +85,19 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://dossiernbrunswick.ca/en/"
+      "item": "https://dossieralberta.ca/en/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Glossary",
-      "item": "https://dossiernbrunswick.ca/en/lexique"
+      "item": "https://dossieralberta.ca/en/lexique"
     }
   ]
 }
 </script>
 <link rel="stylesheet" href="/commun/dq.css">
-<!-- Le design du Nouveau-Brunswick, posé par-dessus dq.css. Il apporte ses polices (Barlow,
+<!-- Le design de l’Alberta, posé par-dessus dq.css. Il apporte ses polices (Barlow,
      servies par le site, commun/polices/) : plus rien n'est chargé chez Google Fonts. -->
 <link rel="stylesheet" href="/commun/nb.css">
 </head>
@@ -149,8 +143,7 @@
         <span data-i18n="nav.villes">Cities</span>
       </summary>
       <ul>
-        <!-- Les volets de ville (N.-B.) : Fredericton depuis le 19 nov. 2026. Barre oblique finale obligatoire. -->
-        <li><a href="/fredericton/?lang=en">Fredericton</a></li>
+        <!-- Alberta : aucun volet de ville pour l'instant (le volet Fredericton du N.-B. est retiré). -->
         <li class="villes-rtv"><a id="lienRtv" href="/en/represente-ta-ville">+ <span data-i18n="nav.rtv">Represent your city</span></a></li>
       </ul>
     </details>
@@ -290,21 +283,22 @@ function goToFederal(evt){
 
     <div class="role-group-title" data-i18n="pers.g1">Inside the Assembly</div>
     <!-- #role-presidence : la légende de la présence aux votes (page Ministres) y renvoie, parce que
-         « la présidence » s'y confondait avec la première ministre (Martin, 22 sept. 2026). -->
+         « la présidence » s'y confondait avec la première ministre (Martin, 22 sept. 2026).
+         Alberta (3 déc. 2026) : titulaires vérifiés sur les sites officiels (assembly.ab.ca et le site de chaque bureau). -->
     <div class="role-card" id="role-presidence">
       <div>
         <div class="role" data-i18n="pers.1.role">Speaker of the Legislative Assembly</div>
-        <h3>Francine Landry</h3>
-        <p data-i18n="pers.1.desc">Elected by the House, she presides over its debates and keeps order. MLA for Madawaska Les Lacs-Edmundston (Liberal Party), but the role of Speaker requires neutrality.</p>
+        <h3>Ric McIver</h3>
+        <p data-i18n="pers.1.desc">Elected by his colleagues on May 13, 2025, the 15th Speaker of the Assembly. He presides over its debates and keeps order. MLA for Calgary-Hays (United Conservative Party), but the Speaker's role requires neutrality.</p>
       </div>
     </div>
 
     <div class="role-group-title" data-i18n="pers.g2">The Crown's representative</div>
     <div class="role-card">
       <div>
-        <div class="role" data-i18n="pers.2.role">Lieutenant Governor of New Brunswick</div>
-        <h3>Louise Imbeault</h3>
-        <p data-i18n="pers.2.desc">33rd holder of the office, installed on January 22, 2025. She represents the King in New Brunswick, and she gives the Royal Assent noted on each bill page of this site.</p>
+        <div class="role" data-i18n="pers.2.role">Lieutenant Governor of Alberta</div>
+        <h3>Salma Lakhani</h3>
+        <p data-i18n="pers.2.desc">19th holder of the office, in office since August 26, 2020. She represents the King in Alberta, and she gives the Royal Assent noted on each bill page of this site.</p>
       </div>
       <span class="role-badge" data-i18n="pers.2.badge">Ceremonial + assent to laws</span>
     </div>
@@ -312,49 +306,49 @@ function goToFederal(evt){
     <div class="role-group-title" data-i18n="pers.g3">Independent watchdogs — appointed by the Assembly, not the government</div>
     <div class="role-card">
       <div>
-        <div class="role" data-i18n="pers.3.role">Auditor General of New Brunswick</div>
-        <h3>Paul Martin</h3>
-        <p data-i18n="pers.3.desc">Reports to the Assembly and the public on how public funds and resources are managed. In office since January 2022.</p>
+        <div class="role" data-i18n="pers.3.role">Auditor General of Alberta</div>
+        <h3>Phillip D. Peters</h3>
+        <p data-i18n="pers.3.desc">Independently examines government spending and management. 12th Auditor General, in office since April 29, 2026.</p>
       </div>
       <span class="role-badge" data-i18n="pers.badge.designee">Appointed officer</span>
     </div>
     <div class="role-card">
       <div>
-        <div class="role" data-i18n="pers.4.role">Ombud New Brunswick</div>
-        <h3>Marie-France Pelletier</h3>
-        <p data-i18n="pers.4.desc">Reviews complaints about the provincial public sector and also oversees access to information and privacy. In office since January 1, 2022.</p>
+        <div class="role" data-i18n="pers.4.role">Ombudsman and Public Interest Commissioner</div>
+        <h3>Kevin Brezinski</h3>
+        <p data-i18n="pers.4.desc">As Ombudsman, he investigates matters of administration, not the political decisions of elected officials. As Commissioner, he investigates wrongdoing in the public service and complaints of reprisal. Appointed for five years to both roles.</p>
       </div>
       <span class="role-badge" data-i18n="pers.badge.designee">Appointed officer</span>
     </div>
     <div class="role-card">
       <div>
         <div class="role" data-i18n="pers.5.role">Chief Electoral Officer</div>
-        <h3>Kimberly Poffenroth</h3>
-        <p data-i18n="pers.5.desc">Runs provincial elections impartially, as well as municipal elections, and supervises political financing. In office since March 2017.</p>
+        <h3>Gordon McClure</h3>
+        <p data-i18n="pers.5.desc">Heads Elections Alberta: general elections, by-elections, referendums, and the political finance laws. In office since November 2024.</p>
       </div>
       <span class="role-badge" data-i18n="pers.badge.designee">Appointed officer</span>
     </div>
     <div class="role-card">
       <div>
-        <div class="role" data-i18n="pers.6.role">Integrity Commissioner</div>
-        <h3>Charles Murray</h3>
-        <p data-i18n="pers.6.desc">Oversees conflict-of-interest rules for MLAs and senior officials, and keeps the Lobbyists' Registry. In office since January 1, 2020.</p>
+        <div class="role" data-i18n="pers.6.role">Ethics Commissioner</div>
+        <h3>Shawn McLeod</h3>
+        <p data-i18n="pers.6.desc">Administers the conflict-of-interest law for MLAs and keeps the Lobbyist Registry. Five-year term that began May 26, 2024.</p>
       </div>
       <span class="role-badge" data-i18n="pers.badge.designee">Appointed officer</span>
     </div>
     <div class="role-card">
       <div>
-        <div class="role" data-i18n="pers.7.role">Child, Youth and Senior Advocate</div>
-        <h3>Kelly Lamrock</h3>
-        <p data-i18n="pers.7.desc">Protects and defends the rights of children, youth, vulnerable adults and older adults. In office since February 7, 2022.</p>
+        <div class="role" data-i18n="pers.7.role">Information and Privacy Commissioner</div>
+        <h3>Diane McLeod</h3>
+        <p data-i18n="pers.7.desc">Protects and promotes Albertans' rights of access to information and privacy. In office since August 1, 2022.</p>
       </div>
       <span class="role-badge" data-i18n="pers.badge.designee">Appointed officer</span>
     </div>
     <div class="role-card">
       <div>
-        <div class="role" data-i18n="pers.8.role">Commissioner of Official Languages</div>
-        <h3>Shirley C. MacLean</h3>
-        <p data-i18n="pers.8.desc">Investigates complaints under the Official Languages Act and promotes both official languages. In office since January 2, 2020.</p>
+        <div class="role" data-i18n="pers.8.role">Child and Youth Advocate</div>
+        <h3>Terri Pelton</h3>
+        <p data-i18n="pers.8.desc">Advocates, individually and system-wide, for children and youth who receive certain government services. In office since April 1, 2022.</p>
       </div>
       <span class="role-badge" data-i18n="pers.badge.designee">Appointed officer</span>
     </div>
@@ -374,10 +368,10 @@ function goToFederal(evt){
 
     <div class="section-head" id="sec-lobby"><div><h2 data-i18n="h.lobby">The lobbyist registry</h2><div class="sub" data-i18n="lobby.sub">Who's paid to influence public decisions — and how to look it up</div></div></div>
     <div class="info-box" style="scroll-margin-top:12px;">
-      <p data-i18n="lobby.body" style="margin:0 0 8px;">Anyone paid to communicate with <b>public office holders</b> (ministers, MLAs, senior officials…) to influence a decision must register in the <b>Lobbyists' Registry</b>, kept by the <b>Office of the Integrity Commissioner</b>, an independent office. Lobbyists must declare their activities there.</p>
+      <p data-i18n="lobby.body" style="margin:0 0 8px;">Anyone paid to communicate with <b>public office holders</b> (ministers, MLAs, senior officials…) to influence a decision must register in <b>Alberta's Lobbyist Registry</b>, kept by the <b>Office of the Ethics Commissioner</b>, an independent office. Lobbyists declare who they work for and on what subjects.</p>
       <p data-i18n="lobby.note" style="margin:0 0 10px; color:var(--slate); font-size:12.5px;">Why this site does not reproduce the registry: it can only be consulted through the official search tool. Rather than make a copy that would be neither reliable nor up to date, we link directly to the official public tools.</p>
       <div style="font-size:12.5px; display:flex; flex-wrap:wrap; align-items:center; gap:2px 0;">
-        <a href="https://www.pxw1.snb.ca/snb9000/product.aspx?productid=A001PLOBBYSearch&amp;l=f" target="_blank" rel="noopener" style="color:var(--gold); white-space:nowrap;" data-i18n="lobby.link1">Search the registry ↗</a><span style="color:var(--line); margin:0 8px;">·</span><a href="https://www.pxw1.snb.ca/snb9000/product.aspx?productid=A001PSNBCATLOBBY&amp;l=f" target="_blank" rel="noopener" style="color:var(--gold); white-space:nowrap;" data-i18n="lobby.link2">Registry home ↗</a><span style="color:var(--line); margin:0 8px;">·</span><a href="https://oic-bci.ca/lobbyist-registry/?lang=fr" target="_blank" rel="noopener" style="color:var(--gold); white-space:nowrap;" data-i18n="lobby.link3">Integrity Commissioner ↗</a>
+        <a href="https://www.albertalobbyistregistry.ca/" target="_blank" rel="noopener" style="color:var(--gold); white-space:nowrap;" data-i18n="lobby.link1">Search the registry ↗</a><span style="color:var(--line); margin:0 8px;">·</span><a href="https://www.ethicscommissioner.ab.ca/alberta-lobbyist-registry/" target="_blank" rel="noopener" style="color:var(--gold); white-space:nowrap;" data-i18n="lobby.link3">Ethics Commissioner ↗</a>
       </div>
     </div>
 
@@ -409,7 +403,7 @@ function goToFederal(evt){
       <div class="lexique-item">
         <dt data-i18n="lex.5.t">Royal Assent</dt>
         <span class="lex-badge cat-proc" data-i18n="lexcat.proc">Process</span>
-        <dd data-i18n="lex.5.d">The very last step: the Lieutenant-Governor gives official assent, and the bill formally becomes a law of New Brunswick.</dd>
+        <dd data-i18n="lex.5.d">The very last step: the Lieutenant-Governor gives official assent, and the bill formally becomes a law of Alberta.</dd>
       </div>
       <div class="lexique-item">
         <dt data-i18n="lex.6.t">Committee</dt>
@@ -429,17 +423,17 @@ function goToFederal(evt){
       <div class="lexique-item">
         <dt data-i18n="lex.7.t">Recorded vote</dt>
         <span class="lex-badge cat-votes" data-i18n="lexcat.votes">Votes</span>
-        <dd data-i18n="lex.7.d">A vote where each MLA's name and choice (for or against) are written in the Assembly's Journals — as opposed to a voice vote, where only the result is noted. In New Brunswick, most bills pass by voice vote.</dd>
+        <dd data-i18n="lex.7.d">A vote where each MLA's name and choice (for or against) are written in the Assembly's Votes and Proceedings — as opposed to a voice vote, where only the result is noted. In Alberta, most bills pass by voice vote.</dd>
       </div>
       <div class="lexique-item">
-        <dt data-i18n="lex.8.t">Journal of the Assembly</dt>
+        <dt data-i18n="lex.8.t">Votes and Proceedings</dt>
         <span class="lex-badge cat-votes" data-i18n="lexcat.votes">Votes</span>
         <dd data-i18n="lex.8.d">The official, summarized record of each sitting: decisions, votes, documents tabled. It is there, and only there, that names are written down during a recorded division.</dd>
       </div>
       <div class="lexique-item">
-        <dt data-i18n="lex.9.t">Debates journal (Journal des débats)</dt>
+        <dt data-i18n="lex.9.t">Hansard</dt>
         <span class="lex-badge cat-votes" data-i18n="lexcat.votes">Votes</span>
-        <dd data-i18n="lex.9.d">The complete, word-for-word transcript of everything said in the House — unlike the Journal of the Assembly, which only summarizes the decisions.</dd>
+        <dd data-i18n="lex.9.d">The complete, word-for-word transcript of everything said in the House — unlike the Votes and Proceedings, which only summarize the decisions.</dd>
       </div>
       <div class="lexique-item">
         <dt data-i18n="lex.10.t">House leader</dt>
@@ -459,7 +453,7 @@ function goToFederal(evt){
       <div class="lexique-item">
         <dt data-i18n="lex.13.t">Attendance (%)</dt>
         <span class="lex-badge cat-outils" data-i18n="lexcat.outils">Citizen tools</span>
-        <dd data-i18n="lex.13.d">The figure shown under each MLA: out of the recorded divisions written in the legislature's Journals, the share in which this person appears as for or against — meaning they were present to vote, whichever way they voted. The count starts with the legislature's first recorded division, or on the day of a by-election for a member elected later. The Assembly publishes no official attendance; this is an indicator of presence, not an official measure. Recorded divisions are rare in New Brunswick: the figure rests on few votes.</dd>
+        <dd data-i18n="lex.13.d">The figure shown under each MLA: out of the recorded divisions written in the legislature's Votes and Proceedings, the share in which this person appears as for or against — meaning they were present to vote, whichever way they voted. The count starts with the legislature's first recorded division, or on the day of a by-election for a member elected later. The Assembly publishes no official attendance; this is an indicator of presence, not an official measure. Recorded divisions are rare in Alberta: the figure rests on few votes.</dd>
       </div>
     </dl>
     </div>
@@ -473,7 +467,7 @@ function goToFederal(evt){
 
     <div class="bill">
       <h3 data-i18n="apropos.sources.h">Public sources used here</h3>
-      <p style="font-size:13px; line-height:1.7; color:var(--slate);" data-i18n="apropos.sources.p"><b style="color:var(--ink)">Bills</b> — legnb.ca, “Status of Legislation” for each session of the legislature, in French and English: stages, dates of each reading.<br><b style="color:var(--ink)">Bill details</b> (type, sponsor, official text) — legnb.ca, each bill's page in both languages.<br><b style="color:var(--ink)">Bill summaries</b> — generated by artificial intelligence (Claude API) from the official text as introduced, one pass per language; each summary is labelled as such on the site.<br><b style="color:var(--ink)">Recorded divisions</b> — the Assembly's daily Journals (PDF, legnb.ca), the only place where names are recorded.<br><b style="color:var(--ink)">Executive Council</b> — legnb.ca, Executive Council page, in French and English.<br><b style="color:var(--ink)">MLAs</b> — legnb.ca, official list of sitting members. Their email addresses are not shown: legnb.ca masks them.<br><b style="color:var(--ink)">Attendance (%)</b> — calculated from the recorded divisions above (see the definition in the glossary); no outside source.</p>
+      <p style="font-size:13px; line-height:1.7; color:var(--slate);" data-i18n="apropos.sources.p"><b style="color:var(--ink)">Bills</b> — assembly.ab.ca, the Assembly Dashboard for each session of the legislature, in English only: stages, dates of each reading.<br><b style="color:var(--ink)">Bill details</b> (type, sponsor, official text) — assembly.ab.ca, same dashboard; the official text is the bill PDF as introduced.<br><b style="color:var(--ink)">Bill summaries</b> — generated by artificial intelligence (Claude API) from the official text as introduced (Alberta publishes its bills in English only); the French summary is written directly from that English text. Each summary is labelled as such on the site.<br><b style="color:var(--ink)">Recorded divisions</b> — the Assembly's daily Votes and Proceedings (PDF, assembly.ab.ca), the only place where names are recorded.<br><b style="color:var(--ink)">Executive Council</b> — assembly.ab.ca, current roles listed on each MLA's page.<br><b style="color:var(--ink)">MLAs</b> — assembly.ab.ca, official list of sitting members, and each member's page for the constituency email.<br><b style="color:var(--ink)">Attendance (%)</b> — calculated from the recorded divisions above (see the definition in the glossary); no outside source.</p>
     </div>
 
     </div>
@@ -565,11 +559,11 @@ function goToFederal(evt){
     </span>
   </nav>
   <div class="footer-inner">
-  <span class="footer-left-line"><span id="footerLeft">Unofficial site — public data from New Brunswick's Legislative Assembly ·</span> <span id="footerRight">A project by</span> <a class="footer-etmoi" id="footerDafr" href="https://www.dafrsolution.com/en" target="_blank" rel="noopener">DAFR Solution</a></span>
+  <span class="footer-left-line"><span id="footerLeft">Unofficial site — public data from Alberta's Legislative Assembly ·</span> <span id="footerRight">A project by</span> <a class="footer-etmoi" id="footerDafr" href="https://www.dafrsolution.com/en" target="_blank" rel="noopener">DAFR Solution</a></span>
   <span class="footer-right-group">
     <a class="footer-gh" href="/en/regles" data-i18n="footer.regles">The rules</a>
     <!-- N.-B. (Martin, 7 nov. 2026) : abonnement, café, flux RSS des abonné·e·s et crédit Flaticon retirés pour l'instant. -->
-    <a class="footer-gh" href="https://github.com/GrandFFormat/dossiernbrunswick" target="_blank" rel="noopener" data-i18n="footer.source">Source code</a>
+    <a class="footer-gh" href="https://github.com/GrandFFormat/dossieralberta" target="_blank" rel="noopener" data-i18n="footer.source">Source code</a>
   </span>
   </div>
 </footer>

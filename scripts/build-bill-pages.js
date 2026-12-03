@@ -125,7 +125,7 @@ export function construirePagesProjets() {
     const parrain = nomDuParrain(b.sponsor);
     const etapeFr = (b.note || '').replace(/ le (\d{4}-\d{2}-\d{2})/g, (_, d) => ` le ${dateFr(d)}`);
     const etapeEn = (b.noteEn || '').replace(/ on (\d{4}-\d{2}-\d{2})/g, (_, d) => ` on ${dateEn(d)}`);
-    const baseFr = resume || [`${b.title}.`, etapeFr ? `${etapeFr}.` : '', parrain ? `Parrain : ${parrain}.` : '', 'Assemblée législative de l'Alberta.'].filter(Boolean).join(' ');
+    const baseFr = resume || [`${b.title}.`, etapeFr ? `${etapeFr}.` : '', parrain ? `Parrain : ${parrain}.` : '', 'Assemblée législative de l’Alberta.'].filter(Boolean).join(' ');
     const baseEn = resumeEn || [`${titreEn}.`, etapeEn ? `${etapeEn}.` : '', parrain ? `Sponsor: ${parrain}.` : '', 'Legislative Assembly of Alberta.'].filter(Boolean).join(' ');
     const desc = couper(`${nomFr} : ${baseFr}`, 160);
     const descEn = couper(`${nomEn}: ${baseEn}`, 160);

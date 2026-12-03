@@ -1,0 +1,517 @@
+<!DOCTYPE html><html lang="en"><head>
+<!-- Consentement (Loi 25) : par défaut, Google Analytics n'a PAS le droit de déposer de témoins.
+     La bannière (commun/consentement.js) passe analytics_storage à « granted » après « Accepter ». -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+</script>
+<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise du N.-B. (G-6CZX26581K)
+     est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
+<script src="/commun/consentement.js" defer=""></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+/* La langue, avant d'afficher quoi que ce soit — EXACTEMENT la décision de langueDeDepart
+   (commun/dq.js) : « ?lang=en » dans l'adresse, sinon le choix gardé dans dvq:langue (commun à
+   tout le site) ; en revenant par Précédent ou Suivant, le choix gardé passe avant l'adresse.
+   En anglais, la page reste cachée le temps que dq.js la traduise : 1,5 s au plus, même s'il
+   échoue. lang="en" n'est posé qu'au moment de traduire (dq.js) : si la traduction n'arrive pas,
+   la page française ne s'annonce pas en anglais.
+   Tout est dans une fonction : une variable globale ici entrerait en collision avec les
+   déclarations de dq.js et le ferait planter en entier. */
+(function(){
+  try{
+    var valide = function(l){ return l === 'en' || l === 'fr'; };
+    var gardee = null;
+    try{ gardee = localStorage.getItem('dvq:langue'); }catch(e){}
+    var q = new URLSearchParams(location.search).get('lang');
+    var nav = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+    var parHistorique = !!nav && nav.type === 'back_forward';
+    var choix = (parHistorique && valide(gardee)) ? gardee : (valide(q) ? q : gardee);
+    if(choix !== 'en') return;
+    var racine = document.documentElement;
+    racine.classList.add('dq-en');
+    setTimeout(function(){ racine.classList.add('dq-pret'); }, 1500);
+  }catch(e){}
+})();
+</script>
+<title>Bill 54 (Alta.): Election Statutes Amendment Act, 2025 — DossierAlberta</title>
+<meta name="description" content="Bill 54: Election Statutes Amendment Act, 2025. Received Royal Assent on May 15, 2025 (SA 2025 c7). Sponsor: Mickey Amery. Legislative Assembly of Alberta.">
+<link rel="canonical" href="https://dossieralberta.ca/en/projets-de-loi/54-31-1">
+<link rel="alternate" hreflang="fr-CA" href="https://dossieralberta.ca/projets-de-loi/54-31-1">
+<link rel="alternate" hreflang="en-CA" href="https://dossieralberta.ca/en/projets-de-loi/54-31-1">
+<link rel="alternate" hreflang="x-default" href="https://dossieralberta.ca/projets-de-loi/54-31-1">
+
+
+
+<!-- Plus de <link rel="alternate"> vers /feed.xml : le flux RSS est réservé aux abonné·e·s depuis le
+     21 oct. 2026 (api/feed.js), chacun avec son adresse personnelle dans Mon dossier. -->
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0E4FC1">
+
+<!-- Open Graph (aperçu au partage : Facebook, LinkedIn, iMessage…) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DossierAlberta">
+<meta property="og:locale" content="en_CA">
+<meta property="og:locale:alternate" content="fr_CA">
+<meta property="og:title" content="Bill 54 (Alta.): Election Statutes Amendment Act, 2025 — DossierAlberta">
+<meta property="og:description" content="Bill 54: Election Statutes Amendment Act, 2025. Received Royal Assent on May 15, 2025 (SA 2025 c7). Sponsor: Mickey Amery. Legislative Assembly of Alberta.">
+<meta property="og:url" content="https://dossieralberta.ca/en/projets-de-loi/54-31-1">
+<meta property="og:image" content="https://dossieralberta.ca/dossieralberta-partage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DossierAlberta — veille citoyenne de l'Assemblée législative de l’Alberta">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bill 54 (Alta.): Election Statutes Amendment Act, 2025 — DossierAlberta">
+<meta name="twitter:description" content="Bill 54: Election Statutes Amendment Act, 2025. Received Royal Assent on May 15, 2025 (SA 2025 c7). Sponsor: Mickey Amery. Legislative Assembly of Alberta.">
+<meta name="twitter:image" content="https://dossieralberta.ca/dossieralberta-partage.png">
+
+<link rel="icon" type="image/svg+xml" href="/commun/nb.svg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/commun/nb-48.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/commun/nb-512.png">
+<link rel="apple-touch-icon" href="/commun/nb-512.png">
+
+<!-- Données structurées (aide Google à comprendre le site) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dossieralberta.ca/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Bills",
+          "item": "https://dossieralberta.ca/en/projets-de-loi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Bill 54",
+          "item": "https://dossieralberta.ca/en/projets-de-loi/54-31-1"
+        }
+      ]
+    },
+    {
+      "@type": "Legislation",
+      "name": "Election Statutes Amendment Act, 2025",
+      "alternateName": "Bill 54",
+      "legislationIdentifier": "31-1-54",
+      "legislationJurisdiction": "Alberta",
+      "legislationType": "Government Bill",
+      "inLanguage": "en-CA",
+      "legislationDate": "2025-04-29",
+      "author": {
+        "@type": "Person",
+        "name": "Mickey Amery",
+        "url": "https://dossieralberta.ca/en/ministres/mickey-amery"
+      },
+      "sameAs": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=1&sectionb=d&btn=i",
+      "url": "https://dossieralberta.ca/en/projets-de-loi/54-31-1"
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/commun/dq.css">
+<!-- Le design de l’Alberta, posé par-dessus dq.css. Il apporte ses polices (Barlow,
+     servies par le site, commun/polices/) : plus rien n'est chargé chez Google Fonts. -->
+<link rel="stylesheet" href="/commun/nb.css">
+</head>
+<body data-page="projets" data-donnees="bills,deputesRaw,stats" class="lang-en">
+
+<!-- Ticker brutaliste : bande noire défilante — contenu rempli avec les VRAIES
+     données par renderTicker() (appelé une fois les datasets chargés). -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="ticker-text" id="tickerA">● DossierAlberta — site citoyen indépendant · vraies données publiques&nbsp;&nbsp;&nbsp;</span>
+    <span class="ticker-text" id="tickerB">● DossierAlberta — site citoyen indépendant · vraies données publiques&nbsp;&nbsp;&nbsp;</span>
+  </div>
+</div>
+
+<div id="dq-topbar">
+<header class="top">
+  <div class="brand">
+    <div class="brand-text" role="button" tabindex="0" aria-label="Retour à l'aperçu" onclick="goToTab('apercu')">
+      <!-- Volontairement un div, et non un titre de niveau 1 : le nom du site se
+           répète sur chaque page, alors que le titre de niveau 1 doit annoncer
+           le sujet de LA page. C'est le titre de une de la vue active qui joue
+           ce rôle, et le générateur de pages de section s'en assure.
+           (Pas de balise écrite en toutes lettres dans ce commentaire : elle
+           fausserait les outils qui comptent les titres à l'expression
+           régulière.) -->
+      <div class="brand-title">Dossier<span class="brand-blue">Alberta</span></div>
+      <p>Qui siège, qui légifère, qui vote quoi</p>
+    </div>
+    <!-- Feuille d'érable : passerelle vers le site fédéral DossierCanada.
+         Flippe jaune ↔ rouge toutes les 20 s (voir le script plus bas). -->
+    <a class="maple-flip" id="mapleFlip" role="button" tabindex="0" title="Aller au site fédéral — DossierCanada" aria-label="Aller au site fédéral — DossierCanada" onclick="goToFederal(event)">
+      <svg viewBox="-2015 -2000 4030 4030" aria-hidden="true"><path fill="currentColor" d="m-90 2030 45-863a95 95 0 0 0-111-98l-859 151 116-320a65 65 0 0 0-20-73l-941-762 212-99a65 65 0 0 0 34-79l-186-572 542 115a65 65 0 0 0 73-38l105-247 423 454a65 65 0 0 0 111-57l-204-1052 327 189a65 65 0 0 0 91-27l332-652 332 652a65 65 0 0 0 91 27l327-189-204 1052a65 65 0 0 0 111 57l423-454 105 247a65 65 0 0 0 73 38l542-115-186 572a65 65 0 0 0 34 79l212 99-941 762a65 65 0 0 0-20 73l116 320-859-151a95 95 0 0 0-111 98l45 863z"></path></svg>
+    </a>
+    <!-- LES VILLES, EN PASTILLE (Martin, 9 novembre 2026). Elle était devenue un onglet le
+         7 novembre. Deux raisons de la ramener ici : ce menu ne mène pas à une section du site
+         mais à d'AUTRES sites, et dans la barre il vivait à l'intérieur d'un conteneur qui défile
+         (nav.tabs, overflow-x:auto). Or overflow-x:auto force overflow-y:auto : le panneau qui
+         descend sous la barre était découpé, donc invisible, et son débordement faisait
+         apparaître une barre de défilement grise en travers des onglets. Hors de la barre, le
+         conflit n'existe pas. -->
+    <details class="villes-menu" id="villesMenu">
+      <summary class="city-flip nav-villes" title="Les volets municipaux" aria-label="Les volets municipaux">
+        <span data-i18n="nav.villes">Cities</span>
+      </summary>
+      <ul>
+        <!-- Alberta : aucun volet de ville pour l'instant (le volet Fredericton du N.-B. est retiré). -->
+        <li class="villes-rtv"><a id="lienRtv" href="/en/represente-ta-ville">+ <span data-i18n="nav.rtv">Represent your city</span></a></li>
+      </ul>
+    </details>
+    <!-- Les volets municipaux (DossierVille) : un bouton « Villes » qui ouvre la liste.
+         Vrais liens <a href> : le clavier, le clic du milieu et « ouvrir dans un
+         nouvel onglet » fonctionnent sans une ligne de code. La barre oblique finale
+         est OBLIGATOIRE — sans elle, les chemins relatifs du volet (assets/, data/)
+         se résolvent depuis la racine du site. Plus de rel="nofollow" depuis le
+         21 sept. 2026 : les volets sont ouverts aux moteurs de recherche. Le chemin dit /quebec/ : c'est la
+         liste, sous « Villes », qui dit qu'il s'agit de la ville. -->
+  </div>
+  <!-- Nav DANS la ligne du header (maquette : logo | menu | contrôles sur
+       UNE seule rangée). Sur mobile, le nav devient le panneau plein écran
+       du hamburger (position:fixed), peu importe où il vit dans le DOM. -->
+  <nav class="tabs">
+    <div class="close-menu" id="closeMenuBtn"><span data-i18n="nav.close">Close</span> ✕</div>
+    <!-- De vrais liens, pas des <button> : un moteur de recherche ne suit pas un bouton, et
+         /ministres, /projets-de-loi, /votes et /lexique n'avaient aucun lien qu'il puisse suivre. -->
+    <a href="/en/" data-view="apercu"><span class="n">01</span><span data-i18n="nav.apercu">Overview</span></a>
+    <a href="/en/ministres" data-view="ministres"><span class="n">02</span><span data-i18n="nav.ministres">Ministers</span></a>
+    <a class="active" aria-current="page" href="/en/projets-de-loi" data-view="projets"><span class="n">03</span><span data-i18n="nav.projets">Bills</span></a>
+    <!-- Votes a quitté la barre le 30 oct. 2026 : les votes vivent dans les cartes des projets de
+         loi, et /votes reste lié du pied de page et de la page des projets. -->
+    <!-- N.-B. : l'onglet Archives, comme chez DQ (Martin, 9 nov. 2026), même avant la première
+         législature terminée. Toujours pas de page Promesses : aucune promesse du N.-B. -->
+    <a href="/en/archives" data-view="archives"><span class="n">04</span><span data-i18n="nav.archives">Archives</span></a>
+    <a href="/en/lexique" data-view="lexique"><span class="n">05</span><span data-i18n="nav.lexique">Glossary</span></a>
+    <a href="/mon-dossier?lang=en" data-view="mondossier" class="nav-mondossier"><span class="n">★</span><span data-i18n="nav.mondossier">My file</span></a>
+    <!-- Le menu des villes a quitté la barre d'onglets le 9 novembre 2026 : il est redevenu la
+         pastille à côté du nom du site, comme chez DossierQuébec. Voir .brand plus haut. -->
+  </nav>
+  <div class="header-ctrls">
+    <a class="lien-reddit" href="https://www.reddit.com/r/DossierCanada/" target="_blank" rel="noopener" aria-label="r/DossierCanada (Reddit)" title="r/DossierCanada"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#FF4500"></circle><g fill="#fff"><ellipse cx="12" cy="14" rx="7" ry="4.8"></ellipse><circle cx="5.4" cy="11.6" r="1.7"></circle><circle cx="18.6" cy="11.6" r="1.7"></circle><circle cx="17" cy="5.6" r="1.4"></circle></g><path d="M12 9.5l1-4.2 3.6.8" fill="none" stroke="#fff"></path><circle cx="9.3" cy="13.3" r="1.2" fill="#FF4500"></circle><circle cx="14.7" cy="13.3" r="1.2" fill="#FF4500"></circle><path d="M9.2 16.2c1.6 1.1 4 1.1 5.6 0" fill="none" stroke="#FF4500" stroke-linecap="round"></path></svg></a>
+    <a class="lien-benevoles" href="/en/benevoles" aria-label="Bénévoles / Volunteers" title="Bénévoles / Volunteers"><img class="paix-clair" src="/commun/paix-plein.svg" alt="" width="21" height="22"><img class="paix-sombre" src="/commun/paix-contour.svg" alt="" width="21" height="22"></a>
+    <div class="font-size-ctrl" id="fontSizeCtrl">
+      <button id="fontMinus" aria-label="Réduire le texte">A−</button>
+      <span id="fontPct">100%</span>
+      <button id="fontPlus" aria-label="Agrandir le texte">A+</button>
+    </div>
+    <!-- Aucun contenu textuel : l'icône est dessinée en CSS. Le nom accessible
+         vient donc entièrement de aria-label, que le JS tient à jour. -->
+    <button class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Passer au thème sombre" title="Passer au thème sombre"></button>
+    <button class="lang-toggle" id="langToggle">Français</button>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+</div>
+
+<script>
+/* Bascule le bloc logo+menu en mode compact après un peu de défilement.
+   Hystérésis (80 vs 20) pour éviter le clignotement autour du seuil. */
+(function(){
+  var bar = document.getElementById('dq-topbar');
+  var compact = false;
+  function onScroll(){
+    var y = window.scrollY;
+    if(!compact && y > 80){ compact = true; bar.classList.add('compact'); }
+    else if(compact && y < 20){ compact = false; bar.classList.remove('compact'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+})();
+
+// Ouvre le site fédéral DossierCanada dans un nouvel onglet.
+function goToFederal(evt){
+  if(evt) evt.stopPropagation();
+  window.open('https://dossiercanada.ca/', '_blank', 'noopener');
+}
+// Feuille d'érable : flippe jaune ↔ rouge toutes les 20 secondes.
+(function(){
+  var leaf = document.getElementById('mapleFlip');
+  if(!leaf) return;
+  setInterval(function(){ leaf.classList.toggle('is-red'); }, 20000);
+})();
+
+// Menu « Villes » : compte les clics vers chaque volet municipal (événement
+// personnalisé Vercel Web Analytics — onglet « Events » du tableau de bord), et
+// referme le menu quand on clique ailleurs ou qu'on appuie sur Échap.
+(function(){
+  var menu = document.getElementById('villesMenu');
+  if(!menu) return;
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.va) window.va('event', { name: 'clic_icone_ville', data: { ville: a.getAttribute('href') } });
+    });
+  });
+  document.addEventListener('click', function(e){ if(menu.open && !menu.contains(e.target)) menu.open = false; });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && menu.open){ menu.open = false; menu.querySelector('summary').focus(); } });
+})();
+</script>
+
+<div class="app">
+
+  <!-- APERÇU -->
+  <section class="view active" id="view-projets">
+    <nav class="fil-ariane" aria-label="Breadcrumb"><a href="/en/" data-i18n="fil.accueil">Home</a><span class="sep" aria-hidden="true">›</span><a href="/en/projets-de-loi" data-i18n="fil.projets">Bills</a><span class="sep" aria-hidden="true">›</span><span aria-current="page">Bill 54</span></nav>
+    <!-- Hero de vue (refonte brutaliste) -->
+    <div class="view-hero">
+      <div class="hero-h1 hero-h1-md">
+        <h1 class="hero-sujet">Bill 54: Election Statutes Amendment Act, 2025</h1>
+        <span data-i18n="projhero.l1">Bills,</span>
+        <span class="hero-outline" data-i18n="projhero.l2">translated plainly.</span>
+      </div>
+      <p class="view-hero-sub" data-i18n="projhero.sub">Every bill with its real stage and the date of each reading. The full text is always one click away on assembly.ab.ca.</p>
+
+      <!-- Recherche façon maquette + 4 filtres rapides (actif = noir/jaune) -->
+      <div class="projets-controls">
+        <div class="brutal-search">
+          <span class="bs-icon" aria-hidden="true">🔍</span>
+          <input type="text" id="searchBills" data-i18n-placeholder="ph.searchBills" placeholder="Number, title or keyword…">
+        </div>
+        <!-- Tri par activité. La logique existait déjà (toggleBillsSort) mais
+             AUCUN bouton ne la déclenchait : la liste était figée sur « activité
+             la plus récente » sans que personne puisse en sortir. -->
+        <button class="sort-toggle" id="sortToggle" onclick="toggleBillsSort()">↓ Activité récente</button>
+        <div class="quick-filters" id="billsQuickFilters"></div>
+      </div>
+    </div>
+
+    <!-- Bande légende : le chemin d'un projet (les 3 étapes RÉELLES du site) -->
+    <div class="legend-strip bleed">
+      <span class="legend-label" data-i18n="legend.label">A bill's path:</span>
+      <span class="legend-chips">
+        <span class="bstep">Première lecture</span><span class="legend-arrow">→</span>
+        <a class="bstep bstep-lien" href="/en/lexique#etape-etude">Deuxième lecture et comité</a><span class="legend-arrow">→</span>
+        <a class="bstep bstep-lien" href="/en/lexique#etape-adoption">Troisième lecture / Sanction</a>
+      </span>
+      <!-- #etapes : les étapes du Lexique, plutôt que le haut de la page (lobbyistes d'abord). -->
+      <a class="legend-link" href="/en/lexique#etapes" data-i18n="legend.link">What are these stages? → Glossary</a>
+    </div>
+    <!-- Les votes nominaux sont dans chaque carte (« Qui a voté… ») ; la liste complète, motions
+         comprises, reste sur /votes (30 oct. 2026). -->
+    <p class="archives-note" id="lienTousVotes"><a href="/en/votes" data-i18n="projets.tousvotes">All recorded votes, motions included →</a></p>
+
+    <!-- Titre de résultats (change avec le filtre actif) -->
+    <div class="section-head min-group-head" id="billsResultHead">
+      <div><h2 id="billsResultTitle">Tous les projets</h2></div>
+      <span class="head-note" id="billsResultNote"></span>
+    </div>
+
+    <div id="billsList"><article class="bill-prerendu">
+<h2>Bill 54: Election Statutes Amendment Act, 2025</h2>
+<p>Received Royal Assent on May 15, 2025 (SA 2025 c7) · Sponsor: <a href="/en/ministres/mickey-amery">Mickey Amery</a></p>
+<p><em>No plain-language summary for this bill yet: the official text, on assembly.ab.ca, is the reference.</em></p><details class="bill-votes"><summary>Who voted for or against</summary><p class="bill-votes-note"><b>No list of names exists for this law.</b> It was passed by voice: members answer from their seats, and only the outcome is written in the Assembly’s Journal. No one is counted.</p><p class="bill-votes-note">A list of names exists only for a <b>recorded division</b>: each member is then counted for or against, and their name is written in the Journal. <a href="https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&amp;session=1&amp;sectionb=d&amp;btn=i" target="_blank" rel="noopener">The bill on the Assembly’s website</a>.</p></details>
+<p><a href="https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&amp;session=1&amp;sectionb=d&amp;btn=i" rel="noopener">The bill on the Legislative Assembly website (assembly.ab.ca)</a></p>
+</article></div>
+    <div class="prerendu" data-prerendu="bills">
+      <h2>Other bills of the 1st session</h2>
+      <ul aria-label="Bills">
+        <li><a href="/en/projets-de-loi/Pr6-31-1">Bill Pr6</a> — Burman University Amendment Act, 2025</li>
+        <li><a href="/en/projets-de-loi/Pr5-31-1">Bill Pr5</a> — Community Foundation of Lethbridge and Southwestern Alberta Act</li>
+        <li><a href="/en/projets-de-loi/55-31-1">Bill 55</a> — Health Statutes Amendment Act, 2025</li>
+        <li><a href="/en/projets-de-loi/53-31-1">Bill 53</a> — Compassionate Intervention Act</li>
+        <li><a href="/en/projets-de-loi/52-31-1">Bill 52</a> — Energy and Utilities Statutes Amendment Act, 2025</li>
+        <li><a href="/en/projets-de-loi/51-31-1">Bill 51</a> — Education Amendment Act, 2025</li>
+        <li><a href="/en/projets-de-loi/50-31-1">Bill 50</a> — Municipal Affairs Statutes Amendment Act, 2025</li>
+        <li><a href="/en/projets-de-loi/49-31-1">Bill 49</a> — Public Safety and Emergency Services Statutes Amendment Act, 2025</li>
+        <li><a href="/en/projets-de-loi/48-31-1">Bill 48</a> — iGaming Alberta Act</li>
+        <li><a href="/en/projets-de-loi/47-31-1">Bill 47</a> — Automobile Insurance Act</li>
+        <li><a href="/en/projets-de-loi/46-31-1">Bill 46</a> — Information and Privacy Statutes Amendment Act, 2025</li>
+        <li><a href="/en/projets-de-loi/45-31-1">Bill 45</a> — Critical Infrastructure Defence Amendment Act, 2025</li>
+        <li><a href="/en/projets-de-loi/44-31-1">Bill 44</a> — Agricultural Operation Practices Amendment Act, 2025</li>
+        <li><a href="/en/projets-de-loi/41-31-1">Bill 41</a> — Wildlife Amendment Act, 2025</li>
+        <li><a href="/en/projets-de-loi/40-31-1">Bill 40</a> — Professional Governance Act</li>
+        <li><a href="/en/projets-de-loi/39-31-1">Bill 39</a> — Financial Statutes Amendment Act, 2025 ($)</li>
+        <li><a href="/en/projets-de-loi/38-31-1">Bill 38</a> — Red Tape Reduction Statutes Amendment Act, 2025</li>
+        <li><a href="/en/projets-de-loi/37-31-1">Bill 37</a> — Mental Health Services Protection Amendment Act, 2025</li>
+        <li><a href="/en/projets-de-loi/206-31-1">Bill 206</a> — Child and Youth Advocate (Parent and Guardian Liaison) Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/43-31-1">Bill 43</a> — Appropriation (Supplementary Supply) Act, 2025 ($)</li>
+        <li><a href="/en/projets-de-loi/42-31-1">Bill 42</a> — Appropriation Act, 2025 ($)</li>
+        <li><a href="/en/projets-de-loi/36-31-1">Bill 36</a> — Miscellaneous Statutes Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/35-31-1">Bill 35</a> — All-season Resorts Act</li>
+        <li><a href="/en/projets-de-loi/34-31-1">Bill 34</a> — Access to Information Act</li>
+        <li><a href="/en/projets-de-loi/33-31-1">Bill 33</a> — Protection of Privacy Act</li>
+        <li><a href="/en/projets-de-loi/32-31-1">Bill 32</a> — Financial Statutes Amendment Act, 2024 (No. 2) ($)</li>
+        <li><a href="/en/projets-de-loi/31-31-1">Bill 31</a> — Justice Statutes Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/30-31-1">Bill 30</a> — Service Alberta Statutes Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/29-31-1">Bill 29</a> — Fairness and Safety in Sport Act</li>
+        <li><a href="/en/projets-de-loi/28-31-1">Bill 28</a> — Meat Inspection Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/27-31-1">Bill 27</a> — Education Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/26-31-1">Bill 26</a> — Health Statutes Amendment Act, 2024 (No. 2)</li>
+        <li><a href="/en/projets-de-loi/25-31-1">Bill 25</a> — Early Learning and Child Care Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/24-31-1">Bill 24</a> — Alberta Bill of Rights Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/210-31-1">Bill 210</a> — Employment Standards (Protecting Workers’ Tips) Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/213-31-1">Bill 213</a> — Cancer Care Delivery Standards Act</li>
+        <li><a href="/en/projets-de-loi/215-31-1">Bill 215</a> — Prohibiting Ownership of Agricultural Lands (Pension Plans and Trust Corporations) Act</li>
+        <li><a href="/en/projets-de-loi/209-31-1">Bill 209</a> — Reconciliation Implementation Act</li>
+        <li><a href="/en/projets-de-loi/Pr4-31-1">Bill Pr4</a> — Rosebud School of the Arts Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/Pr3-31-1">Bill Pr3</a> — Providence Renewal Centre Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/Pr2-31-1">Bill Pr2</a> — Community Foundation of Medicine Hat and Southeastern Alberta Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/22-31-1">Bill 22</a> — Health Statutes Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/21-31-1">Bill 21</a> — Emergency Statutes Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/20-31-1">Bill 20</a> — Municipal Affairs Statutes Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/18-31-1">Bill 18</a> — Provincial Priorities Act</li>
+        <li><a href="/en/projets-de-loi/214-31-1">Bill 214</a> — Eastern Slopes Protection Act</li>
+        <li><a href="/en/projets-de-loi/212-31-1">Bill 212</a> — Organ and Tissue Donor Information Agreement Act</li>
+        <li><a href="/en/projets-de-loi/211-31-1">Bill 211</a> — Arts and Creative Economy Advisory Council Act</li>
+        <li><a href="/en/projets-de-loi/204-31-1">Bill 204</a> — Municipal Government (National Urban Parks) Amendment Act, 2023</li>
+        <li><a href="/en/projets-de-loi/19-31-1">Bill 19</a> — Utilities Affordability Statutes Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/17-31-1">Bill 17</a> — Canadian Centre of Recovery Excellence Act</li>
+        <li><a href="/en/projets-de-loi/16-31-1">Bill 16</a> — Red Tape Reduction Statutes Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/13-31-1">Bill 13</a> — Real Property Governance Act</li>
+        <li><a href="/en/projets-de-loi/12-31-1">Bill 12</a> — Consumer Protection (Life Leases) Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/11-31-1">Bill 11</a> — Public Safety Statutes Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/10-31-1">Bill 10</a> — Financial Statutes Amendment Act, 2024 ($)</li>
+        <li><a href="/en/projets-de-loi/207-31-1">Bill 207</a> — Skilled Trades and Apprenticeship Education (Valuing Skilled Workers) Amendment Act, 2024</li>
+        <li><a href="/en/projets-de-loi/208-31-1">Bill 208</a> — Psycho-Educational Assessment Access Act</li>
+        <li><a href="/en/projets-de-loi/205-31-1">Bill 205</a> — Housing Statutes (Housing Security) Amendment Act, 2023</li>
+        <li><a href="/en/projets-de-loi/203-31-1">Bill 203</a> — Foreign Credential Advisory Committee Act</li>
+        <li><a href="/en/projets-de-loi/15-31-1">Bill 15</a> — Appropriation (Supplementary Supply) Act, 2024 ($)</li>
+        <li><a href="/en/projets-de-loi/14-31-1">Bill 14</a> — Appropriation Act, 2024 ($)</li>
+        <li><a href="/en/projets-de-loi/Pr1-31-1">Bill Pr1</a> — St. Joseph’s College Amendment Act, 2023</li>
+        <li><a href="/en/projets-de-loi/9-31-1">Bill 9</a> — Miscellaneous Statutes Amendment Act, 2023</li>
+        <li><a href="/en/projets-de-loi/8-31-1">Bill 8</a> — Justice Statutes Amendment Act, 2023</li>
+        <li><a href="/en/projets-de-loi/7-31-1">Bill 7</a> — Engineering and Geoscience Professions Amendment Act, 2023</li>
+        <li><a href="/en/projets-de-loi/6-31-1">Bill 6</a> — Public Health Amendment Act, 2023</li>
+        <li><a href="/en/projets-de-loi/5-31-1">Bill 5</a> — Public Sector Employers Amendment Act, 2023</li>
+        <li><a href="/en/projets-de-loi/4-31-1">Bill 4</a> — Tax Statutes Amendment Act, 2023 ($)</li>
+        <li><a href="/en/projets-de-loi/3-31-1">Bill 3</a> — Opioid Damages and Health Care Costs Recovery Amendment Act, 2023</li>
+        <li><a href="/en/projets-de-loi/2-31-1">Bill 2</a> — Alberta Pension Protection Act</li>
+        <li><a href="/en/projets-de-loi/1-31-1">Bill 1</a> — Alberta Taxpayer Protection Amendment Act, 2023</li>
+        <li><a href="/en/projets-de-loi/202-31-1">Bill 202</a> — Education (Class Size and Composition) Amendment Act, 2023</li>
+        <li><a href="/en/projets-de-loi/201-31-1">Bill 201</a> — Alberta Health Care Insurance (Access Fees) Amendment Act, 2023</li>
+      </ul>
+      <p class="pr-note"><a href="/en/projets-de-loi">All bills →</a></p>
+    </div>
+
+
+    <!-- Reste des projets (3e et suivants) — la bande jaune ci-dessus
+         s'intercale ainsi entre le 2e et le 3e projet. -->
+    <div id="billsListRest"></div>
+  </section>
+
+  <!-- MINISTRES & DÉPUTÉS -->
+  
+
+  <!-- PROJETS DE LOI -->
+  
+
+  <!-- VOTES -->
+  
+
+  <!-- L'ABONNEMENT FACULTATIF (retiré le 27 sept. 2026, remis le 21 oct. 2026). Le texte du site et
+       le suivi restent gratuits ; l'abonnement vend des outils en plus, aucun municipal. Chaque outil
+       porte son état : « Disponible » seulement s'il est réellement livré. La zone #abEtat (s'abonner,
+       gérer, annuler) est remplie par renderAbonnement (commun/dq.js) depuis /api/abonnement. -->
+  <!-- N.-B. (Martin, 7 nov. 2026) : vue de l'abonnement retirée pour l'instant (à reprendre de DossierQuébec). -->
+
+  <!-- REPRÉSENTEZ VOTRE VILLE (Martin, 9 novembre 2026). Jusqu'ici la pastille « Villes »
+       envoyait vers le formulaire de DossierQuébec, avec une liste de villes québécoises :
+       quelqu'un de Bathurst n'y trouvait rien. DossierAlberta a maintenant la sienne, avec les
+       quinze villes de la province et l'état de chacune, relevé le 8 novembre 2026.
+       Les textes vivent en double (.fr-txt / .en-txt) : c'est une page à part, qui ne sert
+       qu'ici, et scripts/build-en.js en tire la version anglaise. Le formulaire poste sur
+       /api/represente, qui envoie le tout par courriel. -->
+  
+
+  <!-- ARCHIVES (N.-B., Martin, 9 nov. 2026) : copiée de DQ. Les législatures terminées, une carte
+       chacune (projets de loi, votes), dessinées par commun/dq.js (renderArchives) depuis
+       data/archives/index.json. La 61e y entrera seule à l'ouverture de la 62e ; d'ici là, la
+       page le dit. Pas de promesses ni d'anciens ministres, contrairement à DQ. -->
+  
+
+  <!-- LEXIQUE (fusion : personnes, lexique, apropos) -->
+  
+
+  <!-- PAGE CACHÉE — la BD « l'idée derrière le site ». Aucun onglet n'y mène :
+       accessible seulement par le « et moi » du bas de page (à côté de
+       « Construit avec Claude »). goToTab('bd') fonctionne sans bouton d'onglet. -->
+  <!-- /mon-dossier : l'espace de la personne connectée, côté ASSEMBLÉE seulement (Martin,
+       22 sept. 2026 : « mes dossiers provincial et les villes doivent être complètement séparés »).
+       Les villes y ont leur section (#villes) depuis le 30 sept. 2026 ; avant, /mes-dossiers. Tout le contenu
+       est rempli par commun/dq.js (renderMonDossier) : rien de personnel n'est dans le HTML. -->
+  <!-- LES RÈGLES (Martin, 5 oct. 2026 : « on pourrait quasiment faire une page de ça… à côté de
+       Facebook »). Les règles de sources du site, écrites une fois pour être montrées à quelqu'un :
+       tout ce que les encadrés de méthode disent page par page, réuni. Lien dans le pied de page. -->
+  
+
+  <!-- N.-B. (Martin, 23 nov. 2026) : la page des bénévoles, ouverte par l'icône V de l'en-tête. -->
+  
+
+  <!-- LA PAGE 404 (Martin, 6 oct. 2026 : « faut une page drôle 404 », puis : avec le jaune et tout
+       le kit du site, « morte dans l'œuf », et pas de blanc sur noir). Vercel sert 404.html, avec le
+       code 404, pour toute adresse qui n'existe pas ; avant, c'était le message brut de l'hébergeur,
+       en anglais. Fabriquée comme les autres pages (scripts/build-section-pages.js, vue
+       « introuvable »), donc avec l'en-tête, le menu et le pied du site.
+       « Morte dans l'œuf » est le libellé des projets de loi jamais rendus plus loin que la
+       présentation. Le faux vote est ÉTIQUETÉ comme une blague : ce site n'invente jamais de donnée. -->
+  
+
+  <!-- L'ABONNEMENT FACULTATIF (retiré le 27 sept. 2026, remis le 21 oct. 2026). Le texte du site et
+       le suivi restent gratuits ; l'abonnement vend des outils en plus, aucun municipal. Chaque outil
+       porte son état : « Disponible » seulement s'il est réellement livré. La zone #abEtat (s'abonner,
+       gérer, annuler) est remplie par renderAbonnement (commun/dq.js) depuis /api/abonnement. -->
+
+  
+
+  
+
+</div>
+
+<!-- Footer maquette : texte à gauche (avec « construit avec Claude » suivi du
+     lien caché « et moi » vers la BD), liens texte en majuscules à droite. -->
+<footer>
+  <nav class="footer-nav" aria-label="Plan du site">
+    <a href="/en/" data-i18n="nav.apercu">Overview</a>
+    <a href="/en/ministres" data-i18n="nav.ministres">Ministers</a>
+    <a href="/en/projets-de-loi" data-i18n="nav.projets">Bills</a>
+    <a href="/en/votes" data-i18n="nav.votes">Votes</a>
+    <a href="/en/archives" data-i18n="nav.archives">Archives</a>
+    <a href="/en/lexique" data-i18n="nav.lexique">Glossary</a>
+    <a href="/en/sources" data-i18n="fil.bd">Site updates</a>
+    <a href="/mon-dossier?lang=en" data-i18n="nav.mondossier">My file</a>
+    <span class="footer-nav-villes"><span data-i18n="footer.villes">Cities:</span>
+      <a class="lienRtv" href="/en/represente-ta-ville">+ <span data-i18n="nav.rtv">Represent your city</span></a>
+    </span>
+  </nav>
+  <div class="footer-inner">
+  <span class="footer-left-line"><span id="footerLeft">Unofficial site — public data from Alberta's Legislative Assembly ·</span> <span id="footerRight">A project by</span> <a class="footer-etmoi" id="footerDafr" href="https://www.dafrsolution.com/en" target="_blank" rel="noopener">DAFR Solution</a></span>
+  <span class="footer-right-group">
+    <a class="footer-gh" href="/en/regles" data-i18n="footer.regles">The rules</a>
+    <!-- N.-B. (Martin, 7 nov. 2026) : abonnement, café, flux RSS des abonné·e·s et crédit Flaticon retirés pour l'instant. -->
+    <a class="footer-gh" href="https://github.com/GrandFFormat/dossieralberta" target="_blank" rel="noopener" data-i18n="footer.source">Source code</a>
+  </span>
+  </div>
+</footer>
+
+<button id="backToTop" class="dq-remonter" aria-label="Remonter en haut" title="Remonter en haut" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M12 19V5"></path><path d="M5 12l7-7 7 7"></path></svg>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/commun/apercu.js"></script>
+<script src="/commun/dq.js"></script>
+<!-- Vercel Web Analytics — sans cookie, sans donnée personnelle (donc pas de
+     bannière de consentement requise). Le script est servi automatiquement par
+     Vercel quand Web Analytics est activé dans le tableau de bord du projet. -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer="" src="/_vercel/insights/script.js"></script>
+
+
+</body></html>

@@ -1,11 +1,11 @@
-// Scraper — les projets de loi de la législature en cours de l'Alberta, au format de DossierQuébec.
+// Scraper — les projets de loi de la législature en cours de l’Alberta, au format de DossierQuébec.
 //
-// Source : le tableau de bord de l'Assemblée législative de l'Alberta (assembly.ab.ca, « Assembly
+// Source : le tableau de bord de l'Assemblée législative de l’Alberta (assembly.ab.ca, « Assembly
 // Dashboard », onglet des projets de loi). Une seule page par session contient TOUT : titre, parrain,
 // type, amendements, PDF du projet, et chaque passage en Chambre (lecture, date, issue). Aucune
 // fiche à lire une à une.
 //
-// Pièges de l'Alberta, réglés ici :
+// Pièges de l’Alberta, réglés ici :
 //   1. L'ASSEMBLÉE NE PUBLIE QU'EN ANGLAIS : pas de titre français officiel. Le titre français vient
 //      de data/titres-fr.json (traduction faite à part, marquée non officielle : titleFrOfficiel
 //      false) ; sans traduction, le titre anglais sert dans les deux langues.
@@ -246,7 +246,7 @@ async function main() {
     source: `${HOTE}${TABLEAU(leg, derniere)}`,
     legislature: leg,
     scrapedAt: new Date().toISOString(),
-    avis: "Seuls les documents publiés par l'Assemblée législative de l'Alberta font foi. L'Assemblée publie en anglais ; les titres français sont des traductions non officielles.",
+    avis: "Seuls les documents publiés par l'Assemblée législative de l’Alberta font foi. L'Assemblée publie en anglais ; les titres français sont des traductions non officielles.",
     count: bills.length,
     bills,
   }, null, 2) + '\n');

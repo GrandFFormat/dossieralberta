@@ -1,4 +1,4 @@
-// Scraper — les député·e·s (MLA) de l'Assemblée législative de l'Alberta ET le Conseil exécutif,
+// Scraper — les député·e·s (MLA) de l'Assemblée législative de l’Alberta ET le Conseil exécutif,
 // au format de DossierQuébec : data/deputes.json ({ name, officiel, riding, party, partyFull,
 // assnatId… }) et data/ministers.json ({ name, role, roleEn, party, assnatId }).
 //
@@ -48,7 +48,8 @@ const lireJson = (p, defaut) => (existsSync(p) ? JSON.parse(readFileSync(p, 'utf
 function decouperNom(brut) {
   const [famille, ...reste] = String(brut).split(',').map((s) => s.trim()).filter(Boolean);
   const prenom = reste.join(' ')
-    .replace(/\b(KC|QC|ECA|MD|PhD|The|Honourable|Hon\.|Member|Mr\.?|Mrs\.?|Ms\.?|Dr\.?|Miss)\b/g, ' ')
+    // Le titre seul, entouré d'espaces : « Mr. » part en entier (\b laissait le point : « . Eric »).
+    .replace(/(^|\s)(KC|QC|ECA|MD|PhD|The|Honourable|Hon\.|Member|Mr\.?|Mrs\.?|Ms\.?|Dr\.?|Miss)(?=\s|$)/g, ' ')
     .replace(/\s+/g, ' ').trim();
   return { famille, prenom };
 }

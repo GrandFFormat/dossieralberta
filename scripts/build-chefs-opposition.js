@@ -85,12 +85,12 @@ export function construirePagesChefs() {
     // N.-B. : pas de promesses (section retirée, Martin, 7 nov. 2026).
     let desc = `${c.name} (${c.party}, ${riding}) : ${c.roles[0].charAt(0).toLowerCase() + c.roles[0].slice(1)}. Projets de loi, présence aux votes et biographie.`;
     if (desc.length > 165) desc = `${c.name} (${c.party}, ${riding}). Projets de loi parrainés, présence aux votes et biographie.`;
-    if (desc.length < 120) desc += ' Assemblée législative de l'Alberta.';
+    if (desc.length < 120) desc += ' Assemblée législative de l’Alberta.';
     if (desc.length < 120) desc += ' Fiche à jour.';
 
     const base = `/${DOSSIER}/photos/${slug}`;
     const photo = existsSync(`${DOSSIER}/photos/${slug}.webp`)
-      ? `<figure class="min-photo"><img src="${base}.webp" srcset="${base}.webp 1x, ${base}@2x.webp 2x" width="200" height="200" alt="${esc(c.name)}"><figcaption>${deux('Photo :', 'Photo:')} <a href="https://www.assembly.ab.ca/" rel="noopener">${deux('Assemblée législative de l'Alberta', 'Legislative Assembly of Alberta')}</a></figcaption></figure>` : '';
+      ? `<figure class="min-photo"><img src="${base}.webp" srcset="${base}.webp 1x, ${base}@2x.webp 2x" width="200" height="200" alt="${esc(c.name)}"><figcaption>${deux('Photo :', 'Photo:')} <a href="https://www.assembly.ab.ca/" rel="noopener">${deux('Assemblée législative de l’Alberta', 'Legislative Assembly of Alberta')}</a></figcaption></figure>` : '';
     const reseaux = c.reseaux ?? [];
 
     const fiche = `<section class="view active" id="view-ministre" data-titre-en="${esc(`${c.name}, ${c.bandeau[1]} — DossierAlberta`.length <= 65 ? `${c.name}, ${c.bandeau[1]} — DossierAlberta` : `${c.name}, ${c.party} — DossierAlberta`)}">

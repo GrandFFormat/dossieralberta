@@ -2,1568 +2,2084 @@
 <!-- Écrit par scripts/build-section-pages.js (PAGES, puis VILLES et PAGES_VILLE) : ne pas modifier à la main. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://dossiernbrunswick.ca/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://dossieralberta.ca/</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://dossieralberta.ca/en/</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://dossieralberta.ca/ministres</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://dossieralberta.ca/en/ministres</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/votes</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://dossieralberta.ca/votes</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/votes</loc>
-    <lastmod>2026-12-02</lastmod>
+    <loc>https://dossieralberta.ca/en/votes</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/represente-ta-ville</loc>
-    <lastmod>2026-11-09</lastmod>
+    <loc>https://dossieralberta.ca/represente-ta-ville</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/represente-ta-ville</loc>
-    <lastmod>2026-11-09</lastmod>
+    <loc>https://dossieralberta.ca/en/represente-ta-ville</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/archives</loc>
-    <lastmod>2026-11-09</lastmod>
+    <loc>https://dossieralberta.ca/archives</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/archives</loc>
-    <lastmod>2026-11-09</lastmod>
+    <loc>https://dossieralberta.ca/en/archives</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/lexique</loc>
-    <lastmod>2026-11-09</lastmod>
+    <loc>https://dossieralberta.ca/lexique</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/lexique</loc>
-    <lastmod>2026-11-09</lastmod>
+    <loc>https://dossieralberta.ca/en/lexique</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/regles</loc>
-    <lastmod>2026-11-09</lastmod>
+    <loc>https://dossieralberta.ca/regles</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/regles</loc>
-    <lastmod>2026-11-09</lastmod>
+    <loc>https://dossieralberta.ca/en/regles</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/benevoles</loc>
-    <lastmod>2026-11-23</lastmod>
+    <loc>https://dossieralberta.ca/benevoles</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/benevoles</loc>
-    <lastmod>2026-11-23</lastmod>
+    <loc>https://dossieralberta.ca/en/benevoles</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/sources</loc>
-    <lastmod>2026-11-23</lastmod>
+    <loc>https://dossieralberta.ca/sources</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/sources</loc>
-    <lastmod>2026-11-23</lastmod>
+    <loc>https://dossieralberta.ca/en/sources</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/16-61-3</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/44-31-2</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/44-31-2</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/39-31-2</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/39-31-2</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/219-31-2</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/16-61-3</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/219-31-2</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/15-61-3</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/217-31-2</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/15-61-3</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/217-31-2</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/14-61-3</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/45-31-2</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/14-61-3</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/45-31-2</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/10-61-3</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/43-31-2</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/10-61-3</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/43-31-2</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/9-61-3</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/42-31-2</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/9-61-3</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/42-31-2</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/8-61-3</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/218-31-2</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/8-61-3</loc>
-    <lastmod>2026-11-20</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/218-31-2</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/6-61-3</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/213-31-2</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/213-31-2</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/41-31-2</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/41-31-2</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/40-31-2</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/40-31-2</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/35-31-2</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/35-31-2</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/216-31-2</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/216-31-2</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/37-31-2</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/37-31-2</loc>
+    <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/38-31-2</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/38-31-2</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/36-31-2</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/36-31-2</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/215-31-2</loc>
     <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/6-61-3</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/215-31-2</loc>
     <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/13-61-3</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/34-31-2</loc>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/13-61-3</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/34-31-2</loc>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/12-61-3</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/214-31-2</loc>
+    <lastmod>2026-11-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/12-61-3</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/214-31-2</loc>
+    <lastmod>2026-11-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/5-61-3</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/33-31-2</loc>
+    <lastmod>2026-11-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/5-61-3</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/33-31-2</loc>
+    <lastmod>2026-11-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/4-61-3</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/211-31-2</loc>
+    <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/4-61-3</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/211-31-2</loc>
+    <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/3-61-3</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/Pr2-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/3-61-3</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/Pr2-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/2-61-3</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/Pr1-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/2-61-3</loc>
-    <lastmod>2026-11-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/Pr1-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/11-61-3</loc>
-    <lastmod>2026-11-04</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/207-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/11-61-3</loc>
-    <lastmod>2026-11-04</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/207-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/7-61-3</loc>
-    <lastmod>2026-10-28</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/32-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/7-61-3</loc>
-    <lastmod>2026-10-28</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/32-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/1-61-3</loc>
-    <lastmod>2026-10-20</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/31-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/1-61-3</loc>
-    <lastmod>2026-10-20</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/31-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/51-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/30-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/51-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/30-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/50-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/29-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/50-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/29-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/49-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/28-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/49-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/28-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/48-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/27-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/48-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/27-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/47-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/26-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/47-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/26-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/46-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/25-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/46-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/25-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/45-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/24-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/45-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/24-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/44-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/22-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/44-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/22-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/43-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/18-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/43-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/18-31-2</loc>
+    <lastmod>2026-05-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/42-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/212-31-2</loc>
+    <lastmod>2026-05-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/42-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/212-31-2</loc>
+    <lastmod>2026-05-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/41-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/210-31-2</loc>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/41-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/210-31-2</loc>
+    <lastmod>2026-05-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/40-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/209-31-2</loc>
+    <lastmod>2026-04-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/40-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/209-31-2</loc>
+    <lastmod>2026-04-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/39-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/208-31-2</loc>
+    <lastmod>2026-04-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/39-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/208-31-2</loc>
+    <lastmod>2026-04-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/38-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/23-31-2</loc>
+    <lastmod>2026-04-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/38-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/23-31-2</loc>
+    <lastmod>2026-04-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/37-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/21-31-2</loc>
+    <lastmod>2026-04-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/37-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/21-31-2</loc>
+    <lastmod>2026-04-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/36-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/15-31-2</loc>
+    <lastmod>2026-04-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/36-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/15-31-2</loc>
+    <lastmod>2026-04-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/35-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/35-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/34-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/34-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/33-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/33-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/32-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/32-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/31-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/31-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/30-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/30-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/29-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/29-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/28-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/28-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/27-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/27-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/26-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/26-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/25-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/25-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/24-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/24-61-2</loc>
-    <lastmod>2026-06-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/23-61-2</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/20-31-2</loc>
     <lastmod>2026-03-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/23-61-2</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/20-31-2</loc>
     <lastmod>2026-03-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/22-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/19-31-2</loc>
+    <lastmod>2026-03-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/22-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/19-31-2</loc>
+    <lastmod>2026-03-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/21-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/17-31-2</loc>
+    <lastmod>2026-03-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/21-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/17-31-2</loc>
+    <lastmod>2026-03-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/20-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/16-31-2</loc>
+    <lastmod>2026-03-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/20-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/16-31-2</loc>
+    <lastmod>2026-03-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/19-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/205-31-2</loc>
+    <lastmod>2026-03-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/19-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/205-31-2</loc>
+    <lastmod>2026-03-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/18-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/206-31-2</loc>
+    <lastmod>2026-03-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/18-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/206-31-2</loc>
+    <lastmod>2026-03-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/17-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/14-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/17-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/14-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/16-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/13-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/16-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/13-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/15-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/12-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/15-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/12-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/14-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/11-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/14-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/11-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/13-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/10-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/13-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/10-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/12-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/9-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/12-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/9-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/11-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/8-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/11-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/8-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/10-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/7-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/10-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/7-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/9-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/6-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/9-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/6-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/8-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/5-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/8-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/5-31-2</loc>
+    <lastmod>2025-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/7-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/204-31-2</loc>
+    <lastmod>2025-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/7-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/204-31-2</loc>
+    <lastmod>2025-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/6-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/4-31-2</loc>
+    <lastmod>2025-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/6-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/4-31-2</loc>
+    <lastmod>2025-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/5-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/3-31-2</loc>
+    <lastmod>2025-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/5-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/3-31-2</loc>
+    <lastmod>2025-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/4-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/1-31-2</loc>
+    <lastmod>2025-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/4-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/1-31-2</loc>
+    <lastmod>2025-11-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/3-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/203-31-2</loc>
+    <lastmod>2025-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/3-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/203-31-2</loc>
+    <lastmod>2025-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/2-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/202-31-2</loc>
+    <lastmod>2025-11-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/2-61-2</loc>
-    <lastmod>2025-12-12</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/202-31-2</loc>
+    <lastmod>2025-11-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/1-61-2</loc>
-    <lastmod>2025-10-21</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/201-31-2</loc>
+    <lastmod>2025-10-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/1-61-2</loc>
-    <lastmod>2025-10-21</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/201-31-2</loc>
+    <lastmod>2025-10-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/36-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/2-31-2</loc>
+    <lastmod>2025-10-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/36-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/2-31-2</loc>
+    <lastmod>2025-10-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/35-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/Pr6-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/35-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/Pr6-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/34-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/Pr5-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/34-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/Pr5-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/33-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/55-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/33-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/55-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/32-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/54-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/32-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/54-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/31-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/53-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/31-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/53-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/30-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/52-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/30-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/52-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/29-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/51-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/29-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/51-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/28-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/50-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/28-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/50-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/27-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/49-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/27-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/49-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/26-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/48-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/26-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/48-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/25-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/47-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/25-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/47-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/24-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/46-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/24-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/46-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/23-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/45-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/23-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/45-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/22-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/44-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/22-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/44-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/21-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/41-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/21-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/41-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/20-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/40-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/20-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/40-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/18-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/39-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/18-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/39-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/17-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/38-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/17-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/38-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/16-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/37-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/16-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/37-31-1</loc>
+    <lastmod>2025-05-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/15-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/206-31-1</loc>
+    <lastmod>2025-03-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/15-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/206-31-1</loc>
+    <lastmod>2025-03-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/14-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/43-31-1</loc>
+    <lastmod>2025-03-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/14-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/43-31-1</loc>
+    <lastmod>2025-03-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/13-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/42-31-1</loc>
+    <lastmod>2025-03-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/13-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/42-31-1</loc>
+    <lastmod>2025-03-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/12-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/36-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/12-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/36-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/11-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/35-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/11-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/35-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/10-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/34-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/10-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/34-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/9-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/33-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/9-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/33-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/8-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/32-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/8-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/32-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/7-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/31-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/7-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/31-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/6-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/30-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/6-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/30-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/4-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/29-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/4-61-1</loc>
-    <lastmod>2025-06-06</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/29-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/19-61-1</loc>
-    <lastmod>2025-05-29</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/28-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/19-61-1</loc>
-    <lastmod>2025-05-29</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/28-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/5-61-1</loc>
-    <lastmod>2024-12-13</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/27-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/5-61-1</loc>
-    <lastmod>2024-12-13</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/27-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/3-61-1</loc>
-    <lastmod>2024-12-13</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/26-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/3-61-1</loc>
-    <lastmod>2024-12-13</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/26-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/2-61-1</loc>
-    <lastmod>2024-12-13</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/25-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/2-61-1</loc>
-    <lastmod>2024-12-13</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/25-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/projets-de-loi/1-61-1</loc>
-    <lastmod>2024-11-20</lastmod>
+    <loc>https://dossieralberta.ca/projets-de-loi/24-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/projets-de-loi/1-61-1</loc>
-    <lastmod>2024-11-20</lastmod>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/24-31-1</loc>
+    <lastmod>2024-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres/susan-holt</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/210-31-1</loc>
+    <lastmod>2024-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres/susan-holt</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/210-31-1</loc>
+    <lastmod>2024-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres/lyne-chantal-boudreau</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/213-31-1</loc>
+    <lastmod>2024-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres/lyne-chantal-boudreau</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/213-31-1</loc>
+    <lastmod>2024-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres/chuck-chiasson</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/215-31-1</loc>
+    <lastmod>2024-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres/chuck-chiasson</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/215-31-1</loc>
+    <lastmod>2024-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres/keith-chiasson</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/209-31-1</loc>
+    <lastmod>2024-11-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres/keith-chiasson</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/209-31-1</loc>
+    <lastmod>2024-11-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres/jean-claude-d-amours</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/Pr4-31-1</loc>
+    <lastmod>2024-05-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres/jean-claude-d-amours</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/Pr4-31-1</loc>
+    <lastmod>2024-05-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres/john-dornan</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/Pr3-31-1</loc>
+    <lastmod>2024-05-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres/john-dornan</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/Pr3-31-1</loc>
+    <lastmod>2024-05-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres/pat-finnigan</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/Pr2-31-1</loc>
+    <lastmod>2024-05-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres/pat-finnigan</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/Pr2-31-1</loc>
+    <lastmod>2024-05-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres/robert-gauvin</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/22-31-1</loc>
+    <lastmod>2024-05-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres/robert-gauvin</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/22-31-1</loc>
+    <lastmod>2024-05-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres/john-herron</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/21-31-1</loc>
+    <lastmod>2024-05-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres/john-herron</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/21-31-1</loc>
+    <lastmod>2024-05-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres/david-hickey</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/20-31-1</loc>
+    <lastmod>2024-05-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres/david-hickey</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/20-31-1</loc>
+    <lastmod>2024-05-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres/claire-johnson</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/18-31-1</loc>
+    <lastmod>2024-05-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres/claire-johnson</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/18-31-1</loc>
+    <lastmod>2024-05-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres/aaron-kennedy</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/214-31-1</loc>
+    <lastmod>2024-05-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres/aaron-kennedy</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/214-31-1</loc>
+    <lastmod>2024-05-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres/rene-legacy</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/212-31-1</loc>
+    <lastmod>2024-05-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres/rene-legacy</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/212-31-1</loc>
+    <lastmod>2024-05-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres/gilles-lepage</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/211-31-1</loc>
+    <lastmod>2024-05-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres/gilles-lepage</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/211-31-1</loc>
+    <lastmod>2024-05-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres/robert-mckee</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/204-31-1</loc>
+    <lastmod>2024-05-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres/robert-mckee</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/204-31-1</loc>
+    <lastmod>2024-05-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres/cindy-miles</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/19-31-1</loc>
+    <lastmod>2024-05-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres/cindy-miles</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/19-31-1</loc>
+    <lastmod>2024-05-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres/luke-randall</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/17-31-1</loc>
+    <lastmod>2024-05-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres/luke-randall</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/17-31-1</loc>
+    <lastmod>2024-05-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres/isabelle-theriault</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/16-31-1</loc>
+    <lastmod>2024-05-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres/isabelle-theriault</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/16-31-1</loc>
+    <lastmod>2024-05-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/ministres/alyson-townsend</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/13-31-1</loc>
+    <lastmod>2024-05-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/ministres/alyson-townsend</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/13-31-1</loc>
+    <lastmod>2024-05-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/deputes/margaret-johnson</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/12-31-1</loc>
+    <lastmod>2024-05-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/deputes/margaret-johnson</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/12-31-1</loc>
+    <lastmod>2024-05-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/deputes/david-coon</loc>
+    <loc>https://dossieralberta.ca/projets-de-loi/11-31-1</loc>
+    <lastmod>2024-05-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://dossiernbrunswick.ca/en/deputes/david-coon</loc>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/11-31-1</loc>
+    <lastmod>2024-05-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/10-31-1</loc>
+    <lastmod>2024-05-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/10-31-1</loc>
+    <lastmod>2024-05-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/207-31-1</loc>
+    <lastmod>2024-05-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/207-31-1</loc>
+    <lastmod>2024-05-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/208-31-1</loc>
+    <lastmod>2024-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/208-31-1</loc>
+    <lastmod>2024-05-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/205-31-1</loc>
+    <lastmod>2024-04-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/205-31-1</loc>
+    <lastmod>2024-04-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/203-31-1</loc>
+    <lastmod>2024-03-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/203-31-1</loc>
+    <lastmod>2024-03-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/15-31-1</loc>
+    <lastmod>2024-03-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/15-31-1</loc>
+    <lastmod>2024-03-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/14-31-1</loc>
+    <lastmod>2024-03-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/14-31-1</loc>
+    <lastmod>2024-03-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/Pr1-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/Pr1-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/9-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/9-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/8-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/8-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/7-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/7-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/6-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/6-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/5-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/5-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/4-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/4-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/3-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/3-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/2-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/2-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/1-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/1-31-1</loc>
+    <lastmod>2023-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/202-31-1</loc>
+    <lastmod>2023-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/202-31-1</loc>
+    <lastmod>2023-11-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/projets-de-loi/201-31-1</loc>
+    <lastmod>2023-11-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/projets-de-loi/201-31-1</loc>
+    <lastmod>2023-11-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/danielle-smith</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/danielle-smith</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/mike-ellis</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/mike-ellis</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/adriana-lagrange</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/adriana-lagrange</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/andrew-boitchenko</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/andrew-boitchenko</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/brian-m-jean</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/brian-m-jean</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/dale-nally</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/dale-nally</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/dan-williams</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/dan-williams</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/demetrios-nicolaides</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/demetrios-nicolaides</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/devin-dreeshen</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/devin-dreeshen</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/grant-hunter</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/grant-hunter</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/jason-nixon</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/jason-nixon</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/joseph-schow</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/joseph-schow</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/justin-wright</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/justin-wright</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/martin-long</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/martin-long</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/mickey-amery</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/mickey-amery</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/muhammad-yaseen</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/muhammad-yaseen</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/myles-mcdougall</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/myles-mcdougall</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/nate-glubish</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/nate-glubish</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/nathan-neudorf</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/nathan-neudorf</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/r-j-sigurdson</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/r-j-sigurdson</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/rajan-sawhney</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/rajan-sawhney</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/rick-wilson</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/rick-wilson</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/searle-turton</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/searle-turton</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/tanya-fir</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/tanya-fir</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/tara-sawyer</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/tara-sawyer</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/ministres/todd-loewen</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/ministres/todd-loewen</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/deputes/naheed-k-nenshi</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://dossieralberta.ca/en/deputes/naheed-k-nenshi</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

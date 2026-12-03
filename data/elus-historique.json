@@ -1,5 +1,350 @@
 {
-  "source": null,
-  "note": "Alberta : aucune donnée pour l'instant.",
-  "elus": {}
+ "source": null,
+ "note": "Alberta : aucune donnée pour l'instant.",
+ "elus": {
+  "757": {
+   "name": "David Eggen",
+   "party": "NPD"
+  },
+  "808": {
+   "name": "Ric McIver",
+   "party": "UCP"
+  },
+  "814": {
+   "name": "Danielle Smith",
+   "party": "UCP"
+  },
+  "832": {
+   "name": "Mike Ellis",
+   "party": "UCP"
+  },
+  "838": {
+   "name": "Joe Ceci",
+   "party": "NPD"
+  },
+  "842": {
+   "name": "Lorne Dach",
+   "party": "NPD"
+  },
+  "846": {
+   "name": "Kathleen Ganley",
+   "party": "NPD"
+  },
+  "847": {
+   "name": "Nicole Goehring",
+   "party": "NPD"
+  },
+  "848": {
+   "name": "Christina Gray",
+   "party": "NPD"
+  },
+  "850": {
+   "name": "Sarah Hoffman",
+   "party": "NPD"
+  },
+  "869": {
+   "name": "Marie Renaud",
+   "party": "NPD"
+  },
+  "871": {
+   "name": "Irfan Sabir",
+   "party": "NPD"
+  },
+  "872": {
+   "name": "Marlin Schmidt",
+   "party": "NPD"
+  },
+  "874": {
+   "name": "David Shepherd",
+   "party": "NPD"
+  },
+  "875": {
+   "name": "Lori Sigurdson",
+   "party": "NPD"
+  },
+  "877": {
+   "name": "Heather Sweet",
+   "party": "NPD"
+  },
+  "882": {
+   "name": "Brian M. Jean",
+   "party": "UCP"
+  },
+  "886": {
+   "name": "Scott Cyr",
+   "party": "UCP"
+  },
+  "889": {
+   "name": "Grant Hunter",
+   "party": "UCP"
+  },
+  "890": {
+   "name": "Todd Loewen",
+   "party": "UCP"
+  },
+  "892": {
+   "name": "Jason Nixon",
+   "party": "UCP"
+  },
+  "894": {
+   "name": "Angela Pitt",
+   "party": "UCP"
+  },
+  "898": {
+   "name": "Glenn van Dijken",
+   "party": "UCP"
+  },
+  "899": {
+   "name": "Tany Yao",
+   "party": "UCP"
+  },
+  "908": {
+   "name": "Devin Dreeshen",
+   "party": "UCP"
+  },
+  "909": {
+   "name": "Jasvir Deol",
+   "party": "NPD"
+  },
+  "910": {
+   "name": "Janis Irwin",
+   "party": "NPD"
+  },
+  "911": {
+   "name": "Rakhi Pancholi",
+   "party": "NPD"
+  },
+  "913": {
+   "name": "Mickey Amery",
+   "party": "UCP"
+  },
+  "914": {
+   "name": "Jackie Armstrong-Homeniuk",
+   "party": "UCP"
+  },
+  "916": {
+   "name": "Tanya Fir",
+   "party": "UCP"
+  },
+  "919": {
+   "name": "Nate Glubish",
+   "party": "UCP"
+  },
+  "920": {
+   "name": "Pete Guthrie",
+   "party": "PTP"
+  },
+  "921": {
+   "name": "Nate Horner",
+   "party": "UCP"
+  },
+  "923": {
+   "name": "Matt Jones",
+   "party": "UCP"
+  },
+  "924": {
+   "name": "Adriana LaGrange",
+   "party": "UCP"
+  },
+  "925": {
+   "name": "Martin Long",
+   "party": "UCP"
+  },
+  "926": {
+   "name": "Jackie Lovely",
+   "party": "UCP"
+  },
+  "929": {
+   "name": "Dale Nally",
+   "party": "UCP"
+  },
+  "930": {
+   "name": "Nathan Neudorf",
+   "party": "UCP"
+  },
+  "931": {
+   "name": "Demetrios Nicolaides",
+   "party": "UCP"
+  },
+  "937": {
+   "name": "Garth Rowswell",
+   "party": "UCP"
+  },
+  "940": {
+   "name": "Rajan Sawhney",
+   "party": "UCP"
+  },
+  "941": {
+   "name": "Joseph Schow",
+   "party": "UCP"
+  },
+  "945": {
+   "name": "R.J. Sigurdson",
+   "party": "UCP"
+  },
+  "946": {
+   "name": "Peter Singh",
+   "party": "UCP"
+  },
+  "947": {
+   "name": "Jason Stephan",
+   "party": "UCP"
+  },
+  "950": {
+   "name": "Searle Turton",
+   "party": "UCP"
+  },
+  "952": {
+   "name": "Dan Williams",
+   "party": "UCP"
+  },
+  "953": {
+   "name": "Rick Wilson",
+   "party": "UCP"
+  },
+  "954": {
+   "name": "Muhammad Yaseen",
+   "party": "UCP"
+  },
+  "955": {
+   "name": "Brooks Arcand-Paul",
+   "party": "NPD"
+  },
+  "956": {
+   "name": "Parmeet Singh Boparai",
+   "party": "NPD"
+  },
+  "957": {
+   "name": "Gurinder Brar",
+   "party": "NPD"
+  },
+  "958": {
+   "name": "Jodi Calahoo Stonehouse",
+   "party": "NPD"
+  },
+  "959": {
+   "name": "Amanda Chapman",
+   "party": "NPD"
+  },
+  "960": {
+   "name": "Court Ellingson",
+   "party": "NPD"
+  },
+  "961": {
+   "name": "Sarah Elmeligi",
+   "party": "NPD"
+  },
+  "962": {
+   "name": "Janet Eremenko",
+   "party": "NPD"
+  },
+  "963": {
+   "name": "Sharif Haji",
+   "party": "NPD"
+  },
+  "964": {
+   "name": "Julia Hayter",
+   "party": "NPD"
+  },
+  "965": {
+   "name": "Rhiannon Hoyle",
+   "party": "NPD"
+  },
+  "966": {
+   "name": "Nathan Ip",
+   "party": "NPD"
+  },
+  "967": {
+   "name": "Kyle Kasawski",
+   "party": "NPD"
+  },
+  "968": {
+   "name": "Samir Kayande",
+   "party": "NPD"
+  },
+  "969": {
+   "name": "Luanne Metz",
+   "party": "NPD"
+  },
+  "970": {
+   "name": "Lizette Tejada",
+   "party": "NPD"
+  },
+  "971": {
+   "name": "Peggy Wright",
+   "party": "NPD"
+  },
+  "972": {
+   "name": "Jennifer Johnson",
+   "party": "UCP"
+  },
+  "973": {
+   "name": "Andrew Boitchenko",
+   "party": "UCP"
+  },
+  "974": {
+   "name": "Eric Bouchard",
+   "party": "UCP"
+  },
+  "975": {
+   "name": "Chantelle de Jonge",
+   "party": "UCP"
+  },
+  "976": {
+   "name": "Nolan Dyck",
+   "party": "UCP"
+  },
+  "977": {
+   "name": "Brandon Lunty",
+   "party": "UCP"
+  },
+  "978": {
+   "name": "Myles McDougall",
+   "party": "UCP"
+  },
+  "979": {
+   "name": "Chelsae Petrovic",
+   "party": "UCP"
+  },
+  "980": {
+   "name": "Scott Sinclair",
+   "party": "UCP"
+  },
+  "981": {
+   "name": "Ron Wiebe",
+   "party": "UCP"
+  },
+  "982": {
+   "name": "Justin Wright",
+   "party": "UCP"
+  },
+  "983": {
+   "name": "Diana Batten",
+   "party": "NPD"
+  },
+  "984": {
+   "name": "Nagwan Al-Guneid",
+   "party": "NPD"
+  },
+  "985": {
+   "name": "Rob Miyashiro",
+   "party": "NPD"
+  },
+  "986": {
+   "name": "Tara Sawyer",
+   "party": "UCP"
+  },
+  "987": {
+   "name": "Naheed K. Nenshi",
+   "party": "NPD"
+  },
+  "988": {
+   "name": "Gurtej Singh Brar",
+   "party": "NPD"
+  },
+  "989": {
+   "name": "Kyle Campbell",
+   "party": "NPD"
+  }
+ }
 }

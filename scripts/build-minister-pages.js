@@ -159,14 +159,14 @@ export function construirePagesMinistres() {
     const titre = `${titreCourt} — DossierAlberta`;
     let desc = `${m.name} (${m.party}${riding ? `, ${riding}` : ''}) : ${roles[0]}. Ses fonctions, ses projets de loi, sa présence aux votes et sa biographie.`;
     if (desc.length > 165) desc = `${m.name} : ${roles[0]}`.slice(0, 100).replace(/\s+\S*$/, '') + '. Fonctions, projets de loi, votes, biographie.';
-    if (desc.length < 120) desc += ' Gouvernement de l'Alberta.';
+    if (desc.length < 120) desc += ' Gouvernement de l’Alberta.';
     if (desc.length < 120) desc += ' Fiche à jour sur DossierAlberta.';
 
     // N.-B. : le portrait officiel de l'Assemblée législative (assembly.ab.ca), en WebP à 200 et 400 px
     // (ministres/photos/<slug>.webp, repris de la version du 7 nov. 2026), sinon Wikimedia Commons.
     const photoParti = existsSync(`${DOSSIER}/photos/${slug}.webp`) ? `/${DOSSIER}/photos/${slug}.jpg` : null;
     if (photoParti) w.photo = null;
-    const photo = photoParti ? `<figure class="min-photo"><img src="${photoParti.replace(/.jpg$/, '.webp')}" srcset="${photoParti.replace(/.jpg$/, '.webp')} 1x, ${photoParti.replace(/.jpg$/, '@2x.webp')} 2x" width="200" height="200" alt="${esc(m.name)}"><figcaption>${deux('Photo :', 'Photo:')} <a href="https://www.assembly.ab.ca/" rel="noopener">${deux('Assemblée législative de l'Alberta', 'Legislative Assembly of Alberta')}</a></figcaption></figure>`
+    const photo = photoParti ? `<figure class="min-photo"><img src="${photoParti.replace(/.jpg$/, '.webp')}" srcset="${photoParti.replace(/.jpg$/, '.webp')} 1x, ${photoParti.replace(/.jpg$/, '@2x.webp')} 2x" width="200" height="200" alt="${esc(m.name)}"><figcaption>${deux('Photo :', 'Photo:')} <a href="https://www.assembly.ab.ca/" rel="noopener">${deux('Assemblée législative de l’Alberta', 'Legislative Assembly of Alberta')}</a></figcaption></figure>`
       : w.photo ?`<figure class="min-photo"><img src="${esc(w.photo.src)}" width="${w.photo.largeur}" height="${w.photo.hauteur}" alt="${esc(m.name)}"><figcaption>${esc(w.photo.auteur)}, ${w.photo.licenceUrl ? `<a href="${esc(w.photo.licenceUrl)}" rel="noopener license">${esc(w.photo.licence)}</a>` : esc(w.photo.licence)} · <a href="${esc(w.photo.fiche)}" rel="noopener">Wikimedia Commons</a></figcaption></figure>` : '';
 
     const fiche = `<section class="view active" id="view-ministre" data-titre-en="${esc(`${m.name}, minister — DossierAlberta`)}">
@@ -174,7 +174,7 @@ export function construirePagesMinistres() {
     <div class="view-hero min-hero">
       <div class="min-colphoto">${photo}${(reseaux[slug] || []).length ? `<p class="min-reseaux">${reseaux[slug].map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener" title="${nomReseau(u)}" aria-label="${nomReseau(u)}">${ICONES_RESEAUX[nomReseau(u)] || nomReseau(u)}</a>`).join('')}</p>` : ''}</div>
       <div class="min-tete">
-        <h1 class="hero-h1 hero-h1-md"><span class="hero-sujet">${chefsGouv[slug] ? deux(esc(chefsGouv[slug].fr), esc(chefsGouv[slug].en)) : deux('Ministre de l'Alberta', 'Alberta minister')}</span><span>${esc(m.name)}</span></h1>
+        <h1 class="hero-h1 hero-h1-md"><span class="hero-sujet">${chefsGouv[slug] ? deux(esc(chefsGouv[slug].fr), esc(chefsGouv[slug].en)) : deux('Ministre de l’Alberta', 'Alberta minister')}</span><span>${esc(m.name)}</span></h1>
         <p class="view-hero-sub">${deux(`${esc(m.name)} est ${esc(joint)} dans le gouvernement Smith (au ${dateFr(auj)}).`, `${esc(m.name)} is a member of the Smith government’s Executive Council (as of ${dateEn(auj)}).`)}</p>
         <button class="follow-btn" onclick="toggleFollow('${esc(m.name.replace(/'/g, "\\'"))}')" data-i18n="btn.follow">Suivre</button>
       </div>
@@ -215,7 +215,7 @@ export function construirePagesMinistres() {
           { '@type': 'ListItem', position: 2, name: 'Ministres et député·e·s', item: `${SITE}/ministres` },
           { '@type': 'ListItem', position: 3, name: m.name, item: url },
         ] },
-        { '@type': 'Person', name: m.name, url, jobTitle: roles, memberOf: [{ '@type': 'PoliticalParty', name: partiFr }, { '@type': 'GovernmentOrganization', name: 'Conseil exécutif de l'Alberta' }],
+        { '@type': 'Person', name: m.name, url, jobTitle: roles, memberOf: [{ '@type': 'PoliticalParty', name: partiFr }, { '@type': 'GovernmentOrganization', name: 'Conseil exécutif de l’Alberta' }],
           ...(photoParti || w.photo ? { image: SITE + (photoParti ? photoParti.replace(/.jpg$/, '.webp') : w.photo.src) } : {}), ...((w.url || reseaux[slug]) ? { sameAs: [...(w.url ? [w.url] : []), ...(w.wikidata ? [`https://www.wikidata.org/wiki/${w.wikidata}`] : []), ...(reseaux[slug] || [])] } : {}) },
       ],
     }, null, 1).replace(/</g, '\\u003c');

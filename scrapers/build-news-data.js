@@ -156,7 +156,7 @@ function rss(items) {
     <title>DossierAlberta — Quoi de neuf</title>
     <link>${SITE}/</link>
     <atom:link href="${SITE}/${FEED_PATH}" rel="self" type="application/rss+xml"/>
-    <description>Les motions de l'Assemblée législative de l'Alberta : inscrites au Feuilleton, adoptées, rejetées ou retirées. Site citoyen indépendant, données publiques officielles.</description>
+    <description>Les motions de l'Assemblée législative de l’Alberta : inscrites au Feuilleton, adoptées, rejetées ou retirées. Site citoyen indépendant, données publiques officielles.</description>
     <language>fr-CA</language>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
 ${entries}

@@ -213,7 +213,7 @@ const translations = {
     'btn.follow':"+ Suivre",'btn.following':"✓ Suivi",
     'btn.viewSummary':"+ Voir le résumé",'btn.hideSummary':"− Masquer le résumé",
     'btn.viewFull':"Voir la fiche officielle sur assembly.ab.ca →",
-    'footer.left':"Site non officiel — données publiques de l'Assemblée législative de l'Alberta ·",
+    'footer.left':"Site non officiel — données publiques de l'Assemblée législative de l’Alberta ·",
     'footer.right':"Une réalisation de",
     'footer.source':"Code source",
   },
@@ -934,7 +934,7 @@ function applyAssemblyState(){
 
 /* ALBERTA : LA BASCULE DE LANGUE EN DRAPEAUX (reprise du N.-B., Martin, 3 déc. 2026).
    Une seule case, celle de l'AUTRE langue : FR porte le drapeau franco-albertain, EN le drapeau
-   de l'Alberta. Les deux images viennent des fichiers officiels d'alberta.ca (Alberta emblems),
+   de l’Alberta. Les deux images viennent des fichiers officiels d'alberta.ca (Alberta emblems),
    réduites sans retouche. applyLanguage appelle cette fonction avant que le reste du fichier soit lu. */
 function poserBasculeLangue(b){
   const ab = '<img class="lg-drapeau" src="/commun/drapeau-ab.png" alt="" width="28" height="14">';
@@ -2902,7 +2902,7 @@ Click to activate it (the code is already filled in):
 ${lien}
 
 Code: ${code}`
-      : `Je vous offre ${quoi} à DossierAlberta : projets de loi, votes et élu·e·s de l'Assemblée législative de l'Alberta, avec les outils des abonné·e·s.
+      : `Je vous offre ${quoi} à DossierAlberta : projets de loi, votes et élu·e·s de l'Assemblée législative de l’Alberta, avec les outils des abonné·e·s.
 
 Cliquez pour l’activer (le code est déjà inscrit) :
 ${lien}
@@ -3870,7 +3870,7 @@ function renderDeputes(filter){
 // groupes plutôt que de garder la priorité "Conseil des ministres" en premier.
 // Chefs de l'opposition qui ont leur fiche /deputes/<slug> (data/site/chefsOpposition.json, scripts/build-chefs-opposition.js).
 // N.-B. : la cheffe de l'opposition officielle et le chef du tiers parti (fiches de assembly.ab.ca, 7 nov. 2026).
-const CHEFS_OPPOSITION = ['Margaret Johnson', 'David Coon'];
+const CHEFS_OPPOSITION = ['Naheed K. Nenshi'];   // Alberta : le chef de l’opposition officielle (rôle « Leader of the Official Opposition » sur sa fiche)
 // Même slug que scripts/build-minister-pages.js (slugMinistre).
 function slugMinistre(nom){ return String(nom).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
 function personCard(p){
@@ -4058,7 +4058,7 @@ function renderMinistres(filter){
       ? `All elected members — ${ministresSortMode === 'desc' ? 'most present at votes first' : 'least present at votes first'} (${combined.length} shown)`
       : `Tou·te·s les élu·e·s — ${ministresSortMode === 'desc' ? 'les plus présents aux votes d’abord' : 'les moins présents aux votes d’abord'} (${combined.length} affiché·e·s)`}</span><span class="tri-vote">${triVoteHtml()}</span><span class="tri-vote-avis">${isEn
       ? '<b>A low rank does not always mean absent by choice.</b> A missed vote can be an official mission, an illness or a scheduling conflict: the Assembly’s register does not give the reason. Distance can also play a part: some ridings are very far from Edmonton. The Speaker and Deputy Speakers vote little or not at all, out of neutrality.'
-      : '<b>Un bas de classement ne veut pas toujours dire absent par choix.</b> Un vote manqué peut être une mission officielle, une maladie ou un conflit d’horaire : le registre de l’Assemblée n’en donne pas la raison. La distance peut entrer en compte aussi : certaines circonscriptions sont très loin d'Edmonton. La présidence et les vice-présidences votent peu ou pas du tout, par neutralité.'}</span>`;
+      : '<b>Un bas de classement ne veut pas toujours dire absent par choix.</b> Un vote manqué peut être une mission officielle, une maladie ou un conflit d’horaire : le registre de l’Assemblée n’en donne pas la raison. La distance peut entrer en compte aussi : certaines circonscriptions sont très loin d’Edmonton. La présidence et les vice-présidences votent peu ou pas du tout, par neutralité.'}</span>`;
     grid.innerHTML = combined.length
       ? combined.map(personCard).join('')
       : `<div class="no-results">${isEn ? 'No results for this search.' : 'Aucun résultat pour cette recherche.'}</div>`;

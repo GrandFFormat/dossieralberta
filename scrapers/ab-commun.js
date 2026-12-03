@@ -1,4 +1,4 @@
-// Ce que les scrapers de l'Alberta partagent (repris de ceux du Nouveau-Brunswick, 3 déc. 2026).
+// Ce que les scrapers de l’Alberta partagent (repris de ceux du Nouveau-Brunswick, 3 déc. 2026).
 //
 // Règle n° 1 : jamais de donnée inventée, jamais de protection contournée. Le robot se présente
 // pour ce qu'il est (USER_AGENT). Un 403, un 404 ou un défi anti-robot est une réponse : lire()
@@ -157,7 +157,7 @@ export const PARTIS = {
 };
 
 const MOIS_EN = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
-/** Les dates de l'Assemblée de l'Alberta : « Oct 23, 2025 pm », « May 14, 2026, with exceptions ». */
+/** Les dates de l'Assemblée de l’Alberta : « Oct 23, 2025 pm », « May 14, 2026, with exceptions ». */
 export function dateAlberta(s) {
   const m = String(s ?? '').match(/\b([A-Z][a-z]{2})[a-z]*\.?\s+(\d{1,2}),\s*(\d{4})\b/);
   if (!m) return null;

@@ -6,14 +6,8 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-6CZX26581K"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-6CZX26581K', { content_group: 'Assemblée' });
-</script>
+<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise du N.-B. (G-6CZX26581K)
+     est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
 <script src="/commun/consentement.js" defer=""></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -42,12 +36,12 @@
   }catch(e){}
 })();
 </script>
-<title>New Brunswick’s Executive Council and MLAs — DossierAlberta</title>
-<meta name="description" content="Who sits on New Brunswick’s Executive Council: each minister and their portfolios, then the 49 MLAs of the Legislative Assembly, party by party.">
-<link rel="canonical" href="https://dossiernbrunswick.ca/en/ministres">
-<link rel="alternate" hreflang="fr-CA" href="https://dossiernbrunswick.ca/ministres">
-<link rel="alternate" hreflang="en-CA" href="https://dossiernbrunswick.ca/en/ministres">
-<link rel="alternate" hreflang="x-default" href="https://dossiernbrunswick.ca/ministres">
+<title>Alberta’s Executive Council and MLAs — DossierAlberta</title>
+<meta name="description" content="Who sits on Alberta’s Executive Council: each minister and their portfolios, then the 87 MLAs of the Legislative Assembly, party by party.">
+<link rel="canonical" href="https://dossieralberta.ca/en/ministres">
+<link rel="alternate" hreflang="fr-CA" href="https://dossieralberta.ca/ministres">
+<link rel="alternate" hreflang="en-CA" href="https://dossieralberta.ca/en/ministres">
+<link rel="alternate" hreflang="x-default" href="https://dossieralberta.ca/ministres">
 
 
 
@@ -61,19 +55,19 @@
 <meta property="og:site_name" content="DossierAlberta">
 <meta property="og:locale" content="en_CA">
 <meta property="og:locale:alternate" content="fr_CA">
-<meta property="og:title" content="New Brunswick’s Executive Council and MLAs — DossierAlberta">
-<meta property="og:description" content="Who sits on New Brunswick’s Executive Council: each minister and their portfolios, then the 49 MLAs of the Legislative Assembly, party by party.">
-<meta property="og:url" content="https://dossiernbrunswick.ca/en/ministres">
-<meta property="og:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+<meta property="og:title" content="Alberta’s Executive Council and MLAs — DossierAlberta">
+<meta property="og:description" content="Who sits on Alberta’s Executive Council: each minister and their portfolios, then the 87 MLAs of the Legislative Assembly, party by party.">
+<meta property="og:url" content="https://dossieralberta.ca/en/ministres">
+<meta property="og:image" content="https://dossieralberta.ca/dossieralberta-partage.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="DossierAlberta — veille citoyenne de l'Assemblée législative du Nouveau-Brunswick">
+<meta property="og:image:alt" content="DossierAlberta — veille citoyenne de l'Assemblée législative de l’Alberta">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="New Brunswick’s Executive Council and MLAs — DossierAlberta">
-<meta name="twitter:description" content="Who sits on New Brunswick’s Executive Council: each minister and their portfolios, then the 49 MLAs of the Legislative Assembly, party by party.">
-<meta name="twitter:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+<meta name="twitter:title" content="Alberta’s Executive Council and MLAs — DossierAlberta">
+<meta name="twitter:description" content="Who sits on Alberta’s Executive Council: each minister and their portfolios, then the 87 MLAs of the Legislative Assembly, party by party.">
+<meta name="twitter:image" content="https://dossieralberta.ca/dossieralberta-partage.png">
 
 <link rel="icon" type="image/svg+xml" href="/commun/nb.svg">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -91,19 +85,19 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://dossiernbrunswick.ca/en/"
+      "item": "https://dossieralberta.ca/en/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Ministers and MLAs",
-      "item": "https://dossiernbrunswick.ca/en/ministres"
+      "item": "https://dossieralberta.ca/en/ministres"
     }
   ]
 }
 </script>
 <link rel="stylesheet" href="/commun/dq.css">
-<!-- Le design du Nouveau-Brunswick, posé par-dessus dq.css. Il apporte ses polices (Barlow,
+<!-- Le design de l’Alberta, posé par-dessus dq.css. Il apporte ses polices (Barlow,
      servies par le site, commun/polices/) : plus rien n'est chargé chez Google Fonts. -->
 <link rel="stylesheet" href="/commun/nb.css">
 </head>
@@ -149,8 +143,7 @@
         <span data-i18n="nav.villes">Cities</span>
       </summary>
       <ul>
-        <!-- Les volets de ville (N.-B.) : Fredericton depuis le 19 nov. 2026. Barre oblique finale obligatoire. -->
-        <li><a href="/fredericton/?lang=en">Fredericton</a></li>
+        <!-- Alberta : aucun volet de ville pour l'instant (le volet Fredericton du N.-B. est retiré). -->
         <li class="villes-rtv"><a id="lienRtv" href="/en/represente-ta-ville">+ <span data-i18n="nav.rtv">Represent your city</span></a></li>
       </ul>
     </details>
@@ -252,7 +245,7 @@ function goToFederal(evt){
     <!-- Hero de vue (refonte brutaliste) -->
     <div class="view-hero">
       <h1 class="hero-h1 hero-h1-md">
-        <span class="hero-sujet" data-i18n="sujet.ministres">New Brunswick ministers and MLAs</span>
+        <span class="hero-sujet" data-i18n="sujet.ministres">Alberta ministers and MLAs</span>
         <span data-i18n="minhero.l1">Executive Council</span>
         <span class="hero-outline" data-i18n="minhero.l2">&amp; the whole Assembly.</span>
       </h1>
@@ -308,7 +301,7 @@ function goToFederal(evt){
         <li data-i18n="lp.officiel">This is not an official measure: the Assembly does not publish attendance, and a missed vote does not tell why.</li>
       </ul>
       <p class="lp-asterisque" data-i18n="lp.aster">* The Assembly's President is not the same as the Premier: the President runs the debates and stays neutral, while the Premier heads the government and votes like the other members. <a href="/en/lexique#role-presidence">See the Assembly's presidency in the Glossary →</a></p>
-      <p class="lp-asterisque lp-asterisque-suite" data-i18n="lp.aster2">** Updated every week: the site rereads the recorded divisions written in the Assembly's Journals and recalculates each person's rate, then the median, the colours and the numbers above. A vote shows up here once its Journal is published.</p>
+      <p class="lp-asterisque lp-asterisque-suite" data-i18n="lp.aster2">** Updated every week: the site rereads the recorded divisions written in the Assembly's Votes and Proceedings and recalculates each person's rate, then the median, the colours and the numbers above. A vote shows up here once its Journal is published.</p>
     </div>
 
     <div class="role-group-title" id="combinedTitle" style="display:none;"></div>
@@ -319,32 +312,39 @@ function goToFederal(evt){
            d'abord ; un second clic sur la flèche active revient à l'ordre habituel. Remplie par
            updateMinistresSortLabel (commun/dq.js). -->
       <div class="tri-vote-rang"><h2 data-i18n="h.ministres2">The ministers</h2><span class="tri-vote" id="triVoteMinistres"></span></div>
-      <span class="head-note"><span id="ministresCount"></span><span data-i18n="min.sub2b"> members of the Executive Council in office (legnb.ca)</span><br><span data-i18n="min.legende43">Attendance and bills sponsored: the current legislature only. “n/a” and 0 for anyone who has not yet voted or sponsored a bill in it.</span></span>
+      <span class="head-note"><span id="ministresCount"></span><span data-i18n="min.sub2b"> members of the Executive Council in office (assembly.ab.ca)</span><br><span data-i18n="min.legende43">Attendance and bills sponsored: the current legislature only. “n/a” and 0 for anyone who has not yet voted or sponsored a bill in it.</span></span>
     </div>
     <div class="grid" id="ministresGrid"></div>
     <div class="prerendu" data-prerendu="ministers">
       <ul aria-label="Executive Council">
-        <li><b><a href="/en/ministres/susan-holt">Susan Holt</a></b> — Premier · President of the Executive Council · Minister responsible for Official Languages <span class="pr-meta">(LIB)</span></li>
-        <li><b><a href="/en/ministres/lyne-chantal-boudreau">Lyne Chantal Boudreau</a></b> — Minister of Seniors · Minister responsible for Women and Gender Equity <span class="pr-meta">(LIB)</span></li>
-        <li><b><a href="/en/ministres/chuck-chiasson">Chuck Chiasson</a></b> — Minister of Transportation and Infrastructure <span class="pr-meta">(LIB)</span></li>
-        <li><b><a href="/en/ministres/keith-chiasson">Keith Chiasson</a></b> — Minister of Indigenous Affairs <span class="pr-meta">(LIB)</span></li>
-        <li><b><a href="/en/ministres/jean-claude-d-amours">Jean-Claude D'Amours</a></b> — Minister of Post-Secondary Education, Training and Labour · Minister of Intergovernmental Affairs · Minister responsible for Immigration · Minister responsible for Military Affairs · Minister responsible for the Research and Productivity Council <span class="pr-meta">(LIB)</span></li>
-        <li><b><a href="/en/ministres/john-dornan">John Dornan</a></b> — Minister of Health <span class="pr-meta">(LIB)</span></li>
-        <li><b><a href="/en/ministres/pat-finnigan">Pat Finnigan</a></b> — Minister of Agriculture, Aquaculture and Fisheries <span class="pr-meta">(LIB)</span></li>
-        <li><b><a href="/en/ministres/robert-gauvin">Robert Gauvin</a></b> — Minister of Public Safety · Minister responsible for La Francophonie <span class="pr-meta">(LIB)</span></li>
-        <li><b><a href="/en/ministres/john-herron">John Herron</a></b> — Minister of Natural Resources <span class="pr-meta">(LIB)</span></li>
-        <li><b><a href="/en/ministres/david-hickey">David Hickey</a></b> — Minister responsible for the New Brunswick Housing Corporation <span class="pr-meta">(LIB)</span></li>
-        <li><b><a href="/en/ministres/claire-johnson">Claire Johnson</a></b> — Minister of Education and Early Childhood Development <span class="pr-meta">(LIB)</span></li>
-        <li><b><a href="/en/ministres/aaron-kennedy">Aaron Kennedy</a></b> — Minister of Local Government · Minister responsible for Service New Brunswick <span class="pr-meta">(LIB)</span></li>
-        <li><b><a href="/en/ministres/rene-legacy">René Legacy</a></b> — Deputy Premier · Minister of Finance and Treasury Board · Minister of Energy · Minister responsible for the Right to Information and Protection of Privacy Act <span class="pr-meta">(LIB)</span></li>
-        <li><b><a href="/en/ministres/gilles-lepage">Gilles LePage</a></b> — Minister of Environment and Climate Change · Minister responsible for the Regional Development Corporation <span class="pr-meta">(LIB)</span></li>
-        <li><b><a href="/en/ministres/robert-mckee">Robert McKee</a></b> — Minister of Justice · Attorney General · Minister responsible for Addictions and Mental Health Services <span class="pr-meta">(LIB)</span></li>
-        <li><b><a href="/en/ministres/cindy-miles">Cindy Miles</a></b> — Minister of Social Development · Minister responsible for the Economic and Social Inclusion Corporation <span class="pr-meta">(LIB)</span></li>
-        <li><b><a href="/en/ministres/luke-randall">Luke Randall</a></b> — Minister responsible for Opportunities NB · Minister responsible for Economic Development and Small Business · Minister responsible for NB Liquor and Cannabis NB · Minister responsible for the Regulatory Accountability and Reporting Act <span class="pr-meta">(LIB)</span></li>
-        <li><b><a href="/en/ministres/isabelle-theriault">Isabelle Thériault</a></b> — Minister of Tourism, Heritage and Culture <span class="pr-meta">(LIB)</span></li>
-        <li><b><a href="/en/ministres/alyson-townsend">Alyson Townsend</a></b> — Minister responsible for Labour <span class="pr-meta">(LIB)</span></li>
+        <li><b><a href="/en/ministres/danielle-smith">Danielle Smith</a></b> — President of the Executive Council (Premier) · Minister of Intergovernmental Relations <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/mike-ellis">Mike Ellis</a></b> — Deputy Premier · Minister of Public Safety and Emergency Services <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/adriana-lagrange">Adriana LaGrange</a></b> — Minister of Hospital and Surgical Health Services <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/andrew-boitchenko">Andrew Boitchenko</a></b> — Minister of Tourism and Sport <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/brian-m-jean">Brian M. Jean</a></b> — Minister of Energy and Minerals <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/dale-nally">Dale Nally</a></b> — Minister of Service Alberta and Red Tape Reduction <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/dan-williams">Dan Williams</a></b> — Minister of Municipal Affairs <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/demetrios-nicolaides">Demetrios Nicolaides</a></b> — Minister of Education and Childcare <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/devin-dreeshen">Devin Dreeshen</a></b> — Minister of Transportation and Economic Corridors <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/grant-hunter">Grant Hunter</a></b> — Minister of Environment and Protected Areas <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/jason-nixon">Jason Nixon</a></b> — President of Treasury Board and Minister of Finance <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/joseph-schow">Joseph Schow</a></b> — Minister of Jobs, Economy, Trade, and Immigration <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/justin-wright">Justin Wright</a></b> — Minister of Primary and Preventative Health Services <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/martin-long">Martin Long</a></b> — Minister of Infrastructure <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/mickey-amery">Mickey Amery</a></b> — Minister of Justice <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/muhammad-yaseen">Muhammad Yaseen</a></b> — Associate Minister of Multiculturalism <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/myles-mcdougall">Myles McDougall</a></b> — Minister of Advanced Education <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/nate-glubish">Nate Glubish</a></b> — Minister of Technology and Innovation <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/nathan-neudorf">Nathan Neudorf</a></b> — Minister of Assisted Living and Social Services <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/r-j-sigurdson">R.J. Sigurdson</a></b> — Minister of Affordability and Utilities <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/rajan-sawhney">Rajan Sawhney</a></b> — Minister of Indigenous Relations <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/rick-wilson">Rick Wilson</a></b> — Minister of Mental Health and Addiction <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/searle-turton">Searle Turton</a></b> — Minister of Children and Family Services <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/tanya-fir">Tanya Fir</a></b> — Minister of Arts, Culture and Status of Women <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/tara-sawyer">Tara Sawyer</a></b> — Minister of Agriculture and Irrigation <span class="pr-meta">(UCP)</span></li>
+        <li><b><a href="/en/ministres/todd-loewen">Todd Loewen</a></b> — Ministry of Forestry and Parks <span class="pr-meta">(UCP)</span></li>
       </ul>
-      <p class="pr-note">New Brunswick’s Executive Council has 19 members, including Susan Holt, Premier (as of December 3, 2026). Official source: <a href="https://www.legnb.ca/fr/parlementaires/conseil-executif" rel="noopener">legnb.ca</a>.</p>
+      <p class="pr-note">Alberta’s Executive Council has 26 members, including Danielle Smith, President of the Executive Council (Premier) (as of December 3, 2026). Official source: <a href="https://www.assembly.ab.ca/fr/parlementaires/conseil-executif" rel="noopener">assembly.ab.ca</a>.</p>
     </div>
 
     <!-- N.-B. (Martin, 7 nov. 2026) : pas de bande « Finances publiques » : ses données sont celles de
@@ -357,40 +357,70 @@ function goToFederal(evt){
     <div class="grid" id="deputesList"></div>
     <div class="prerendu" data-prerendu="deputesRaw">
       <ul aria-label="The rest of the Assembly">
-        <li>Richard Ames — Carleton-York <span class="pr-meta">(PC)</span></li>
-        <li>Guy Arseneault — Restigouche-Est <span class="pr-meta">(LIB)</span></li>
-        <li>Kris Austin — Fredericton-Grand Lake <span class="pr-meta">(PC)</span></li>
-        <li>Kathy Bockus — Sainte-Croix <span class="pr-meta">(PC)</span></li>
-        <li>Benoît Bourque — Beausoleil-Grand-Bouctouche-Kent <span class="pr-meta">(LIB)</span></li>
-        <li>Michelle Conroy — Miramichi-Est <span class="pr-meta">(PC)</span></li>
-        <li>David Coon — Fredericton-Lincoln <span class="pr-meta">(VERT)</span></li>
-        <li>Ryan Cullins — Fredericton-York <span class="pr-meta">(PC)</span></li>
-        <li>Alexandre Cédric Doucet — Moncton-Est <span class="pr-meta">(LIB)</span></li>
-        <li>Bill Hogan — Woodstock-Hartland <span class="pr-meta">(PC)</span></li>
-        <li>Margaret Johnson — Carleton-Victoria <span class="pr-meta">(PC)</span></li>
-        <li>Sam Johnston — Baie-de-Miramichi-Neguac <span class="pr-meta">(LIB)</span></li>
-        <li>Francine Landry — Madawaska-Les-Lacs-Edmundston <span class="pr-meta">(LIB)</span></li>
-        <li>Jacques LeBlanc — Shediac-Cap-Acadie <span class="pr-meta">(LIB)</span></li>
-        <li>Marco LeBlanc — Belle-Baie-Belledune <span class="pr-meta">(LIB)</span></li>
-        <li>Ian Lee — Fundy-The Isles-Saint John Lorneville <span class="pr-meta">(PC)</span></li>
-        <li>Eric Mallet — Shippagan-Les-Îles <span class="pr-meta">(LIB)</span></li>
-        <li>Megan Mitton — Tantramar <span class="pr-meta">(VERT)</span></li>
-        <li>Don Monahan — Arcadia-Butternut Valley-Maple Hills <span class="pr-meta">(PC)</span></li>
-        <li>Bill Oliver — Kings-Centre <span class="pr-meta">(PC)</span></li>
-        <li>Luc Robichaud — Hautes-Terres-Nepisiguit <span class="pr-meta">(LIB)</span></li>
-        <li>Kevin Russell — Miramichi-Ouest <span class="pr-meta">(PC)</span></li>
-        <li>Glen Savoie — Saint John-Est <span class="pr-meta">(PC)</span></li>
-        <li>Tammy Scott-Wallace — Sussex-Three Rivers <span class="pr-meta">(PC)</span></li>
-        <li>Tania Sodhi — Moncton-Nord-Ouest <span class="pr-meta">(LIB)</span></li>
-        <li>Natacha Vautour — Dieppe-Memramcook <span class="pr-meta">(LIB)</span></li>
-        <li>Rob Weir — Riverview <span class="pr-meta">(PC)</span></li>
-        <li>Kate Wilcott — Saint John-Ouest-Lancaster <span class="pr-meta">(LIB)</span></li>
-        <li>Mary Wilson — Oromocto-Sunbury <span class="pr-meta">(PC)</span></li>
-        <li>Sherry Wilson — Albert-Riverview <span class="pr-meta">(PC)</span></li>
+        <li>Nagwan Al-Guneid — Calgary-Glenmore <span class="pr-meta">(NPD)</span></li>
+        <li>Brooks Arcand-Paul — Edmonton-West Henday <span class="pr-meta">(NPD)</span></li>
+        <li>Jackie Armstrong-Homeniuk — Fort Saskatchewan-Vegreville <span class="pr-meta">(UCP)</span></li>
+        <li>Diana Batten — Calgary-Acadia <span class="pr-meta">(NPD)</span></li>
+        <li>Parmeet Singh Boparai — Calgary-Falconridge <span class="pr-meta">(NPD)</span></li>
+        <li>Eric Bouchard — Calgary-Lougheed <span class="pr-meta">(UCP)</span></li>
+        <li>Gurtej Singh Brar — Edmonton-Ellerslie <span class="pr-meta">(NPD)</span></li>
+        <li>Gurinder Brar — Calgary-North East <span class="pr-meta">(NPD)</span></li>
+        <li>Jodi Calahoo Stonehouse — Edmonton-Rutherford <span class="pr-meta">(NPD)</span></li>
+        <li>Kyle Campbell — Calgary-Shaw <span class="pr-meta">(NPD)</span></li>
+        <li>Joe Ceci — Calgary-Buffalo <span class="pr-meta">(NPD)</span></li>
+        <li>Amanda Chapman — Calgary-Beddington <span class="pr-meta">(NPD)</span></li>
+        <li>Scott Cyr — Bonnyville-Cold Lake-St. Paul <span class="pr-meta">(UCP)</span></li>
+        <li>Lorne Dach — Edmonton-McClung <span class="pr-meta">(NPD)</span></li>
+        <li>Chantelle de Jonge — Chestermere-Strathmore <span class="pr-meta">(UCP)</span></li>
+        <li>Jasvir Deol — Edmonton-Meadows <span class="pr-meta">(NPD)</span></li>
+        <li>Nolan Dyck — Grande Prairie <span class="pr-meta">(UCP)</span></li>
+        <li>David Eggen — Edmonton-North West <span class="pr-meta">(NPD)</span></li>
+        <li>Court Ellingson — Calgary-Foothills <span class="pr-meta">(NPD)</span></li>
+        <li>Sarah Elmeligi — Banff-Kananaskis <span class="pr-meta">(NPD)</span></li>
+        <li>Janet Eremenko — Calgary-Currie <span class="pr-meta">(NPD)</span></li>
+        <li>Kathleen Ganley — Calgary-Mountain View <span class="pr-meta">(NPD)</span></li>
+        <li>Nicole Goehring — Edmonton-Castle Downs <span class="pr-meta">(NPD)</span></li>
+        <li>Christina Gray — Edmonton-Mill Woods <span class="pr-meta">(NPD)</span></li>
+        <li>Pete Guthrie — Airdrie-Cochrane <span class="pr-meta">(PTP)</span></li>
+        <li>Sharif Haji — Edmonton-Decore <span class="pr-meta">(NPD)</span></li>
+        <li>Julia Hayter — Calgary-Edgemont <span class="pr-meta">(NPD)</span></li>
+        <li>Sarah Hoffman — Edmonton-Glenora <span class="pr-meta">(NPD)</span></li>
+        <li>Nate Horner — Drumheller-Stettler <span class="pr-meta">(UCP)</span></li>
+        <li>Rhiannon Hoyle — Edmonton-South <span class="pr-meta">(NPD)</span></li>
+        <li>Nathan Ip — Edmonton-South West <span class="pr-meta">(NPD)</span></li>
+        <li>Janis Irwin — Edmonton-Highlands-Norwood <span class="pr-meta">(NPD)</span></li>
+        <li>Jennifer Johnson — Lacombe-Ponoka <span class="pr-meta">(UCP)</span></li>
+        <li>Matt Jones — Calgary-South East <span class="pr-meta">(UCP)</span></li>
+        <li>Kyle Kasawski — Sherwood Park <span class="pr-meta">(NPD)</span></li>
+        <li>Samir Kayande — Calgary-Elbow <span class="pr-meta">(NPD)</span></li>
+        <li>Jackie Lovely — Camrose <span class="pr-meta">(UCP)</span></li>
+        <li>Brandon Lunty — Leduc-Beaumont <span class="pr-meta">(UCP)</span></li>
+        <li>Ric McIver — Calgary-Hays <span class="pr-meta">(UCP)</span></li>
+        <li>Luanne Metz — Calgary-Varsity <span class="pr-meta">(NPD)</span></li>
+        <li>Rob Miyashiro — Lethbridge-West <span class="pr-meta">(NPD)</span></li>
+        <li>Naheed K. Nenshi — Edmonton-Strathcona <span class="pr-meta">(NPD)</span></li>
+        <li>Rakhi Pancholi — Edmonton-Whitemud <span class="pr-meta">(NPD)</span></li>
+        <li>Chelsae Petrovic — Livingstone-Macleod <span class="pr-meta">(UCP)</span></li>
+        <li>Angela Pitt — Airdrie-East <span class="pr-meta">(UCP)</span></li>
+        <li>Marie Renaud — St. Albert <span class="pr-meta">(NPD)</span></li>
+        <li>Garth Rowswell — Vermilion-Lloydminster-Wainwright <span class="pr-meta">(UCP)</span></li>
+        <li>Irfan Sabir — Calgary-Bhullar-McCall <span class="pr-meta">(NPD)</span></li>
+        <li>Marlin Schmidt — Edmonton-Gold Bar <span class="pr-meta">(NPD)</span></li>
+        <li>David Shepherd — Edmonton-City Centre <span class="pr-meta">(NPD)</span></li>
+        <li>Lori Sigurdson — Edmonton-Riverview <span class="pr-meta">(NPD)</span></li>
+        <li>Scott Sinclair — Lesser Slave Lake <span class="pr-meta">(UCP)</span></li>
+        <li>Peter Singh — Calgary-East <span class="pr-meta">(UCP)</span></li>
+        <li>Jason Stephan — Red Deer-South <span class="pr-meta">(UCP)</span></li>
+        <li>Heather Sweet — Edmonton-Manning <span class="pr-meta">(NPD)</span></li>
+        <li>Lizette Tejada — Calgary-Klein <span class="pr-meta">(NPD)</span></li>
+        <li>Glenn van Dijken — Athabasca-Barrhead-Westlock <span class="pr-meta">(UCP)</span></li>
+        <li>Ron Wiebe — Grande Prairie-Wapiti <span class="pr-meta">(UCP)</span></li>
+        <li>Peggy Wright — Edmonton-Beverly-Clareview <span class="pr-meta">(NPD)</span></li>
+        <li>Tany Yao — Fort McMurray-Wood Buffalo <span class="pr-meta">(UCP)</span></li>
       </ul>
-      <p class="pr-note">The other 30 MLAs. Official source: <a href="https://www.legnb.ca/" rel="noopener">legnb.ca</a>.</p>
+      <p class="pr-note">The other 60 MLAs. Official source: <a href="https://www.assembly.ab.ca/" rel="noopener">assembly.ab.ca</a>.</p>
     </div>
-    <div class="info-box" id="deputesInfoBox" data-i18n="trouve.info">These entries come directly from the official list of sitting MLAs at New Brunswick's Legislative Assembly. Some seats may change between updates (resignation, by-election) — this list is a snapshot taken at the last update, not an automatically updated feed.</div>
+    <div class="info-box" id="deputesInfoBox" data-i18n="trouve.info">These entries come directly from the official list of sitting MLAs at Alberta's Legislative Assembly. Some seats may change between updates (resignation, by-election) — this list is a snapshot taken at the last update, not an automatically updated feed.</div>
   </section>
 
   <!-- MINISTRES & DÉPUTÉS -->
@@ -478,11 +508,11 @@ function goToFederal(evt){
     </span>
   </nav>
   <div class="footer-inner">
-  <span class="footer-left-line"><span id="footerLeft">Unofficial site — public data from New Brunswick's Legislative Assembly ·</span> <span id="footerRight">A project by</span> <a class="footer-etmoi" id="footerDafr" href="https://www.dafrsolution.com/en" target="_blank" rel="noopener">DAFR Solution</a></span>
+  <span class="footer-left-line"><span id="footerLeft">Unofficial site — public data from Alberta's Legislative Assembly ·</span> <span id="footerRight">A project by</span> <a class="footer-etmoi" id="footerDafr" href="https://www.dafrsolution.com/en" target="_blank" rel="noopener">DAFR Solution</a></span>
   <span class="footer-right-group">
     <a class="footer-gh" href="/en/regles" data-i18n="footer.regles">The rules</a>
     <!-- N.-B. (Martin, 7 nov. 2026) : abonnement, café, flux RSS des abonné·e·s et crédit Flaticon retirés pour l'instant. -->
-    <a class="footer-gh" href="https://github.com/GrandFFormat/dossiernbrunswick" target="_blank" rel="noopener" data-i18n="footer.source">Source code</a>
+    <a class="footer-gh" href="https://github.com/GrandFFormat/dossieralberta" target="_blank" rel="noopener" data-i18n="footer.source">Source code</a>
   </span>
   </div>
 </footer>

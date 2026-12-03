@@ -2,101 +2,11 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>DossierAlberta — Quoi de neuf</title>
-    <link>https://dossiernbrunswick.ca/</link>
-    <atom:link href="https://dossiernbrunswick.ca/api/feed-data.xml" rel="self" type="application/rss+xml"/>
-    <description>Les motions de l'Assemblée législative du Nouveau-Brunswick : inscrites au Feuilleton, adoptées, rejetées ou retirées. Site citoyen indépendant, données publiques officielles.</description>
+    <link>https://dossieralberta.ca/</link>
+    <atom:link href="https://dossieralberta.ca/api/feed-data.xml" rel="self" type="application/rss+xml"/>
+    <description>Les motions de l'Assemblée législative de l'Alberta : inscrites au Feuilleton, adoptées, rejetées ou retirées. Site citoyen indépendant, données publiques officielles.</description>
     <language>fr-CA</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:18:22 GMT</lastBuildDate>
-    <item>
-      <title>Motion 13 (gouvernement), adoptée</title>
-      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261203e.pdf</link>
-      <guid isPermaLink="false">motion-13-adoptee-2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Motion 13 (gouvernement), adoptée</description>
-    </item>
-    <item>
-      <title>Motion 9 (gouvernement), adoptée : la Chambre approuve en général la politique budgétaire du gouvernement pour le compte de capital</title>
-      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261201f.pdf</link>
-      <guid isPermaLink="false">motion-9-adoptee-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate>
-      <description>Motion 9 (gouvernement), adoptée : la Chambre approuve en général la politique budgétaire du gouvernement pour le compte de capital</description>
-    </item>
-    <item>
-      <title>Motion 12 (opposition), à débattre : augmenter davantage les seuils de revenus relatifs à l’octroi d’une subvention pour soins à domicile afin de refléter le coût actuel de la vie, d’appuyer les personnes âgées et de réduire les pressions qui s’exercent sur les hôpitaux par l’élimination de barrières financières liées à l’obtention de soins à domicile</title>
-      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261201f.pdf</link>
-      <guid isPermaLink="false">motion-12-aDebattre-2026-11-19</guid>
-      <pubDate>Thu, 19 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Motion 12 (opposition), à débattre : augmenter davantage les seuils de revenus relatifs à l’octroi d’une subvention pour soins à domicile afin de refléter le coût actuel de la vie, d’appuyer les personnes âgées et de réduire les pressions qui s’exercent sur les hôpitaux par l’élimination de barrières financières liées à l’obtention de soins à domicile</description>
-    </item>
-    <item>
-      <title>Motion 11 (opposition), à débattre : adopter les recommandations sur les subventions de financement formulées par l’Association des foires et expositions du Nouveau-Brunswick, lesquelles feraient passer le montant total de la subvention pour la sensibilisation à l’agriculture de 80 000 $ par année à 410 000 $ par année (30 000 $ par foire et 20 000 $ pour l’Association des foires et expositions du Nouveau-Brunswick), • changer la structure de la subvention pour que des fonds puissent être consacrés aux besoins liés aux infrastructures, • établir, au titre de l’entente, un mécanisme d’examen et de renégociation décennal du montant de la subvention, de ses modalités et de ses conditions</title>
-      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261201f.pdf</link>
-      <guid isPermaLink="false">motion-11-aDebattre-2026-11-19</guid>
-      <pubDate>Thu, 19 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Motion 11 (opposition), à débattre : adopter les recommandations sur les subventions de financement formulées par l’Association des foires et expositions du Nouveau-Brunswick, lesquelles feraient passer le montant total de la subvention pour la sensibilisation à l’agriculture de 80 000 $ par année à 410 000 $ par année (30 000 $ par foire et 20 000 $ pour l’Association des foires et expositions du Nouveau-Brunswick), • changer la structure de la subvention pour que des fonds puissent être consacrés aux besoins liés aux infrastructures, • établir, au titre de l’entente, un mécanisme d’examen et de renégociation décennal du montant de la subvention, de ses modalités et de ses conditions</description>
-    </item>
-    <item>
-      <title>Motion 10 (opposition), à débattre : envisager et à présenter une mesure législative visant à éliminer l’impôt sur le revenu provincial sur la première tranche de 60 000 $ de revenu imposable gagné par les personnes du Nouveau-Brunswick de moins de 25 ans à titre de mesure pour attirer et maintenir en poste de jeunes travailleurs, renforcer la main-d’oeuvre du Nouveau-Brunswick et inciter les jeunes gens du Nouveau-Brunswick à bâtir leur avenir dans la province</title>
-      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261201f.pdf</link>
-      <guid isPermaLink="false">motion-10-aDebattre-2026-11-19</guid>
-      <pubDate>Thu, 19 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Motion 10 (opposition), à débattre : envisager et à présenter une mesure législative visant à éliminer l’impôt sur le revenu provincial sur la première tranche de 60 000 $ de revenu imposable gagné par les personnes du Nouveau-Brunswick de moins de 25 ans à titre de mesure pour attirer et maintenir en poste de jeunes travailleurs, renforcer la main-d’oeuvre du Nouveau-Brunswick et inciter les jeunes gens du Nouveau-Brunswick à bâtir leur avenir dans la province</description>
-    </item>
-    <item>
-      <title>Motion 7 (opposition), adoptée avec amendement : augmenter le nombre d’heures de soins directs financées qui sont fournies aux pensionnaires des foyers de soins du Nouveau-Brunswick et de le porter à au moins 4,1 heures par pensionnaire par jour, que l’Assemblée législative exhorte le gouvernement à établir une norme provinciale transparente sur les heures de soins directs dans les foyers de soins spéciaux, en fonction du niveau de soins requis par les pensionnaires et en tenant compte des normes comparables adoptées dans les autres provinces de l’Atlantique et que l’Assemblée législative exhorte le gouvernement à réaliser à l’échelle provinciale une évaluation comparative des heures de soins directs dispensées et financées dans les foyers de soins et les foyers de soins spéciaux, notamment pour déterminer l’incidence des postes vacants, de l’absentéisme et du roulement du personnel</title>
-      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261119f.pdf</link>
-      <guid isPermaLink="false">motion-7-adopteeAmendee-2026-11-19</guid>
-      <pubDate>Thu, 19 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Motion 7 (opposition), adoptée avec amendement : augmenter le nombre d’heures de soins directs financées qui sont fournies aux pensionnaires des foyers de soins du Nouveau-Brunswick et de le porter à au moins 4,1 heures par pensionnaire par jour, que l’Assemblée législative exhorte le gouvernement à établir une norme provinciale transparente sur les heures de soins directs dans les foyers de soins spéciaux, en fonction du niveau de soins requis par les pensionnaires et en tenant compte des normes comparables adoptées dans les autres provinces de l’Atlantique et que l’Assemblée législative exhorte le gouvernement à réaliser à l’échelle provinciale une évaluation comparative des heures de soins directs dispensées et financées dans les foyers de soins et les foyers de soins spéciaux, notamment pour déterminer l’incidence des postes vacants, de l’absentéisme et du roulement du personnel</description>
-    </item>
-    <item>
-      <title>Motion 8 (opposition), à débattre : élaborer une stratégie globale en matière d’abordabilité pour les familles, laquelle réduirait les obstacles financiers auxquels se heurtent les jeunes familles, ainsi qu’à étudier la possibilité d’un allègement de la taxe provinciale sur les produits et services essentiels pour enfants et de mesures pour rendre le logement, les services de garde et d’autres produits et services essentiels plus abordables pour les familles du Nouveau-Brunswick</title>
-      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261201f.pdf</link>
-      <guid isPermaLink="false">motion-8-aDebattre-2026-11-17</guid>
-      <pubDate>Tue, 17 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Motion 8 (opposition), à débattre : élaborer une stratégie globale en matière d’abordabilité pour les familles, laquelle réduirait les obstacles financiers auxquels se heurtent les jeunes familles, ainsi qu’à étudier la possibilité d’un allègement de la taxe provinciale sur les produits et services essentiels pour enfants et de mesures pour rendre le logement, les services de garde et d’autres produits et services essentiels plus abordables pour les familles du Nouveau-Brunswick</description>
-    </item>
-    <item>
-      <title>Motion 2 (opposition), adoptée avec amendement : éliminer les frais de quittance hypothécaire facturés par les prêteurs</title>
-      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261105f.pdf</link>
-      <guid isPermaLink="false">motion-2-adopteeAmendee-2026-11-05</guid>
-      <pubDate>Thu, 05 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Motion 2 (opposition), adoptée avec amendement : éliminer les frais de quittance hypothécaire facturés par les prêteurs</description>
-    </item>
-    <item>
-      <title>Motion 6 (opposition), retirée : augmenter le nombre d’heures de soins directs financées qui sont fournies aux pensionnaires des foyers de soins du Nouveau-Brunswick et de le porter à au moins 4,1 heures par pensionnaire par jour, que l’Assemblée législative exhorte le gouvernement à établir une norme provinciale transparente sur les heures de soins directs dans les foyers de soins spéciaux, en fonction du niveau de soins requis par les pensionnaires et en tenant compte des normes comparables adoptées dans les autres provinces de l’Atlantique et que l’Assemblée législative exhorte le gouvernement à réaliser à l’échelle provinciale une évaluation comparative des heures de soins directs dispensées et financées dans les foyers de soins et les foyers de soins spéciaux, notamment pour déterminer l’incidence des postes vacants, de l’absentéisme et du roulement du personnel</title>
-      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261104f.pdf</link>
-      <guid isPermaLink="false">motion-6-retiree-2026-11-04</guid>
-      <pubDate>Wed, 04 Nov 2026 16:00:00 GMT</pubDate>
-      <description>Motion 6 (opposition), retirée : augmenter le nombre d’heures de soins directs financées qui sont fournies aux pensionnaires des foyers de soins du Nouveau-Brunswick et de le porter à au moins 4,1 heures par pensionnaire par jour, que l’Assemblée législative exhorte le gouvernement à établir une norme provinciale transparente sur les heures de soins directs dans les foyers de soins spéciaux, en fonction du niveau de soins requis par les pensionnaires et en tenant compte des normes comparables adoptées dans les autres provinces de l’Atlantique et que l’Assemblée législative exhorte le gouvernement à réaliser à l’échelle provinciale une évaluation comparative des heures de soins directs dispensées et financées dans les foyers de soins et les foyers de soins spéciaux, notamment pour déterminer l’incidence des postes vacants, de l’absentéisme et du roulement du personnel</description>
-    </item>
-    <item>
-      <title>Motion 4 (opposition), adoptée avec amendement : répondre à l’appel de l’Association des optométristes du Nouveau-Brunswick et à soutenir l’élaboration d’une école satellite d’optométrie à l’Université du Nouveau-Brunswick, campus de Saint John, en partenariat avec la University of Waterloo et que l’Assemblée législative exhorte le gouvernement à fournir un appui à l’Université du Nouveau-Brunswick, campus de Saint John, et à encourager l’université à investir les fonds initiaux nécessaires pour amorcer l’élaboration du programme</title>
-      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261029f.pdf</link>
-      <guid isPermaLink="false">motion-4-adopteeAmendee-2026-10-29</guid>
-      <pubDate>Thu, 29 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Motion 4 (opposition), adoptée avec amendement : répondre à l’appel de l’Association des optométristes du Nouveau-Brunswick et à soutenir l’élaboration d’une école satellite d’optométrie à l’Université du Nouveau-Brunswick, campus de Saint John, en partenariat avec la University of Waterloo et que l’Assemblée législative exhorte le gouvernement à fournir un appui à l’Université du Nouveau-Brunswick, campus de Saint John, et à encourager l’université à investir les fonds initiaux nécessaires pour amorcer l’élaboration du programme</description>
-    </item>
-    <item>
-      <title>Motion 5 (gouvernement), adoptée</title>
-      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261028f.pdf</link>
-      <guid isPermaLink="false">motion-5-adoptee-2026-10-27</guid>
-      <pubDate>Tue, 27 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Motion 5 (gouvernement), adoptée</description>
-    </item>
-    <item>
-      <title>Motion 3 (opposition), à débattre : mettre sur pied la prestation du Nouveau-Brunswick pour les familles actives afin de fournir aux familles du Nouveau-Brunswick dont le revenu est inférieur à 80 000 $ par année une prestation de 200 $ par enfant pour les aider à couvrir les frais d’inscription à des activités sportives, culturelles et récréatives</title>
-      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261201f.pdf</link>
-      <guid isPermaLink="false">motion-3-aDebattre-2026-10-22</guid>
-      <pubDate>Thu, 22 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Motion 3 (opposition), à débattre : mettre sur pied la prestation du Nouveau-Brunswick pour les familles actives afin de fournir aux familles du Nouveau-Brunswick dont le revenu est inférieur à 80 000 $ par année une prestation de 200 $ par enfant pour les aider à couvrir les frais d’inscription à des activités sportives, culturelles et récréatives</description>
-    </item>
-    <item>
-      <title>Motion 1 (gouvernement), adoptée</title>
-      <link>https://www.legnb.ca/content/house_business/61/3/order_papers/o261022f.pdf</link>
-      <guid isPermaLink="false">motion-1-adoptee-2026-10-21</guid>
-      <pubDate>Wed, 21 Oct 2026 16:00:00 GMT</pubDate>
-      <description>Motion 1 (gouvernement), adoptée</description>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 10:40:27 GMT</lastBuildDate>
+
   </channel>
 </rss>

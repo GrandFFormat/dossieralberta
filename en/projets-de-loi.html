@@ -6,14 +6,8 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-6CZX26581K"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-6CZX26581K', { content_group: 'Assemblée' });
-</script>
+<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise du N.-B. (G-6CZX26581K)
+     est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
 <script src="/commun/consentement.js" defer=""></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -42,12 +36,12 @@
   }catch(e){}
 })();
 </script>
-<title>New Brunswick bills — DossierAlberta</title>
-<meta name="description" content="Bills before New Brunswick’s Legislative Assembly, with their actual stage, the date of each reading and a link to the official text on legnb.ca.">
-<link rel="canonical" href="https://dossiernbrunswick.ca/en/projets-de-loi">
-<link rel="alternate" hreflang="fr-CA" href="https://dossiernbrunswick.ca/projets-de-loi">
-<link rel="alternate" hreflang="en-CA" href="https://dossiernbrunswick.ca/en/projets-de-loi">
-<link rel="alternate" hreflang="x-default" href="https://dossiernbrunswick.ca/projets-de-loi">
+<title>Alberta bills — DossierAlberta</title>
+<meta name="description" content="Bills before Alberta’s Legislative Assembly, with their actual stage, the date of each reading and a link to the official text on assembly.ab.ca.">
+<link rel="canonical" href="https://dossieralberta.ca/en/projets-de-loi">
+<link rel="alternate" hreflang="fr-CA" href="https://dossieralberta.ca/projets-de-loi">
+<link rel="alternate" hreflang="en-CA" href="https://dossieralberta.ca/en/projets-de-loi">
+<link rel="alternate" hreflang="x-default" href="https://dossieralberta.ca/projets-de-loi">
 
 
 
@@ -61,19 +55,19 @@
 <meta property="og:site_name" content="DossierAlberta">
 <meta property="og:locale" content="en_CA">
 <meta property="og:locale:alternate" content="fr_CA">
-<meta property="og:title" content="New Brunswick bills — DossierAlberta">
-<meta property="og:description" content="Bills before New Brunswick’s Legislative Assembly, with their actual stage, the date of each reading and a link to the official text on legnb.ca.">
-<meta property="og:url" content="https://dossiernbrunswick.ca/en/projets-de-loi">
-<meta property="og:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+<meta property="og:title" content="Alberta bills — DossierAlberta">
+<meta property="og:description" content="Bills before Alberta’s Legislative Assembly, with their actual stage, the date of each reading and a link to the official text on assembly.ab.ca.">
+<meta property="og:url" content="https://dossieralberta.ca/en/projets-de-loi">
+<meta property="og:image" content="https://dossieralberta.ca/dossieralberta-partage.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="DossierAlberta — veille citoyenne de l'Assemblée législative du Nouveau-Brunswick">
+<meta property="og:image:alt" content="DossierAlberta — veille citoyenne de l'Assemblée législative de l’Alberta">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="New Brunswick bills — DossierAlberta">
-<meta name="twitter:description" content="Bills before New Brunswick’s Legislative Assembly, with their actual stage, the date of each reading and a link to the official text on legnb.ca.">
-<meta name="twitter:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+<meta name="twitter:title" content="Alberta bills — DossierAlberta">
+<meta name="twitter:description" content="Bills before Alberta’s Legislative Assembly, with their actual stage, the date of each reading and a link to the official text on assembly.ab.ca.">
+<meta name="twitter:image" content="https://dossieralberta.ca/dossieralberta-partage.png">
 
 <link rel="icon" type="image/svg+xml" href="/commun/nb.svg">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -91,19 +85,19 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://dossiernbrunswick.ca/en/"
+      "item": "https://dossieralberta.ca/en/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Bills",
-      "item": "https://dossiernbrunswick.ca/en/projets-de-loi"
+      "item": "https://dossieralberta.ca/en/projets-de-loi"
     }
   ]
 }
 </script>
 <link rel="stylesheet" href="/commun/dq.css">
-<!-- Le design du Nouveau-Brunswick, posé par-dessus dq.css. Il apporte ses polices (Barlow,
+<!-- Le design de l’Alberta, posé par-dessus dq.css. Il apporte ses polices (Barlow,
      servies par le site, commun/polices/) : plus rien n'est chargé chez Google Fonts. -->
 <link rel="stylesheet" href="/commun/nb.css">
 </head>
@@ -149,8 +143,7 @@
         <span data-i18n="nav.villes">Cities</span>
       </summary>
       <ul>
-        <!-- Les volets de ville (N.-B.) : Fredericton depuis le 19 nov. 2026. Barre oblique finale obligatoire. -->
-        <li><a href="/fredericton/?lang=en">Fredericton</a></li>
+        <!-- Alberta : aucun volet de ville pour l'instant (le volet Fredericton du N.-B. est retiré). -->
         <li class="villes-rtv"><a id="lienRtv" href="/en/represente-ta-ville">+ <span data-i18n="nav.rtv">Represent your city</span></a></li>
       </ul>
     </details>
@@ -252,11 +245,11 @@ function goToFederal(evt){
     <!-- Hero de vue (refonte brutaliste) -->
     <div class="view-hero">
       <h1 class="hero-h1 hero-h1-md">
-        <span class="hero-sujet" data-i18n="sujet.projets">New Brunswick bills</span>
+        <span class="hero-sujet" data-i18n="sujet.projets">Alberta bills</span>
         <span data-i18n="projhero.l1">Bills,</span>
         <span class="hero-outline" data-i18n="projhero.l2">translated plainly.</span>
       </h1>
-      <p class="view-hero-sub" data-i18n="projhero.sub">Every bill with its real stage and the date of each reading. The full text is always one click away on legnb.ca.</p>
+      <p class="view-hero-sub" data-i18n="projhero.sub">Every bill with its real stage and the date of each reading. The full text is always one click away on assembly.ab.ca.</p>
 
       <!-- Recherche façon maquette + 4 filtres rapides (actif = noir/jaune) -->
       <div class="projets-controls">
@@ -296,111 +289,149 @@ function goToFederal(evt){
     <div id="billsList"></div>
     <div class="prerendu" data-prerendu="bills">
       <ul aria-label="Bills">
-        <li><b><a href="/en/projets-de-loi/16-61-3">Bill 16</a></b> — Affordability Accountability Act <span class="pr-meta">· Introduced on 2026-12-01</span></li>
-        <li><b><a href="/en/projets-de-loi/15-61-3">Bill 15</a></b> — An Act to Amend the Electricity Act <span class="pr-meta">· Passed second reading on 2026-12-01</span></li>
-        <li><b><a href="/en/projets-de-loi/14-61-3">Bill 14</a></b> — An Act Respecting Property Tax Reform Measures <span class="pr-meta">· Passed third reading on 2026-11-20, awaiting Royal Assent</span></li>
-        <li><b><a href="/en/projets-de-loi/10-61-3">Bill 10</a></b> — An Act to Amend the Education Act <span class="pr-meta">· Passed third reading on 2026-11-20, awaiting Royal Assent</span></li>
-        <li><b><a href="/en/projets-de-loi/9-61-3">Bill 9</a></b> — An Act to Amend the Electricity Act <span class="pr-meta">· Passed third reading on 2026-11-20, awaiting Royal Assent</span></li>
-        <li><b><a href="/en/projets-de-loi/8-61-3">Bill 8</a></b> — An Act to Amend the Gaming Control Act <span class="pr-meta">· Passed third reading on 2026-11-20, awaiting Royal Assent</span></li>
-        <li><b><a href="/en/projets-de-loi/6-61-3">Bill 6</a></b> — An Act to Amend the Employment Standards Act <span class="pr-meta">· Passed third reading on 2026-11-18, awaiting Royal Assent</span></li>
-        <li><b><a href="/en/projets-de-loi/13-61-3">Bill 13</a></b> — An Act to Amend the Université de Moncton Act <span class="pr-meta">· Passed third reading on 2026-11-06, awaiting Royal Assent</span></li>
-        <li><b><a href="/en/projets-de-loi/12-61-3">Bill 12</a></b> — An Act Respecting Young Persons, Digital Markets and Technology Use <span class="pr-meta">· Passed second reading on 2026-11-06</span></li>
-        <li><b><a href="/en/projets-de-loi/5-61-3">Bill 5</a></b> — Non-disclosure Agreements Act <span class="pr-meta">· Passed third reading on 2026-11-06, awaiting Royal Assent</span></li>
-        <li><b><a href="/en/projets-de-loi/4-61-3">Bill 4</a></b> — An Act to Amend the Provincial Court Act <span class="pr-meta">· Passed third reading on 2026-11-06, awaiting Royal Assent</span></li>
-        <li><b><a href="/en/projets-de-loi/3-61-3">Bill 3</a></b> — An Act Respecting the Child, Youth, Senior and Mental Health Advocate <span class="pr-meta">· Passed third reading on 2026-11-06, awaiting Royal Assent</span></li>
-        <li><b><a href="/en/projets-de-loi/2-61-3">Bill 2</a></b> — An Act to Amend the Opioid Damages and Health Care Costs Recovery Act <span class="pr-meta">· Passed third reading on 2026-11-06, awaiting Royal Assent</span></li>
-        <li><b><a href="/en/projets-de-loi/11-61-3">Bill 11</a></b> — Addiction Treatment Services Licensing Act <span class="pr-meta">· Passed second reading on 2026-11-04</span></li>
-        <li><b><a href="/en/projets-de-loi/7-61-3">Bill 7</a></b> — An Act to Amend the Salvage Dealers Licensing Act <span class="pr-meta">· Passed second reading on 2026-10-28</span></li>
-        <li><b><a href="/en/projets-de-loi/1-61-3">Bill 1</a></b> — An Act to Perpetuate a Certain Ancient Right <span class="pr-meta">· Introduced on 2026-10-20</span></li>
-        <li><b><a href="/en/projets-de-loi/51-61-2">Bill 51</a></b> — New Brunswick Real Estate Association Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/50-61-2">Bill 50</a></b> — An Act Respecting the Enforcement of First Nations Laws and the Prosecution of Offences under First Nations Laws <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/49-61-2">Bill 49</a></b> — An Act Respecting Property Tax Reform <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/48-61-2">Bill 48</a></b> — Loan Act 2026 <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/47-61-2">Bill 47</a></b> — An Act Respecting the Energy Sector Consumer Advocate <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/46-61-2">Bill 46</a></b> — Energy Sector Consumer Advocate Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/45-61-2">Bill 45</a></b> — Mineral Resources Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/44-61-2">Bill 44</a></b> — An Act to Amend the Lobbyists’ Registration Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/43-61-2">Bill 43</a></b> — An Act to Amend the Highway Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/42-61-2">Bill 42</a></b> — An Act Respecting the Disclosure of Information to Professional Regulatory Bodies <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/41-61-2">Bill 41</a></b> — An Act to Amend the Local Governance Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/40-61-2">Bill 40</a></b> — An Act Respecting Health Quality and Patient Safety <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/39-61-2">Bill 39</a></b> — An Act Respecting the New Brunswick Income Tax Act and the Small Business Investor Tax Credit Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/38-61-2">Bill 38</a></b> — Appropriations Act 2026-2027 <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/37-61-2">Bill 37</a></b> — Supplementary Appropriations Act 2024-2025 (2) <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/36-61-2">Bill 36</a></b> — An Act to Amend the Motor Vehicle Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/35-61-2">Bill 35</a></b> — An Act to Amend the Probate Court Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/34-61-2">Bill 34</a></b> — An Act Respecting the Highway Act and the Salvage Dealers Licensing Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/33-61-2">Bill 33</a></b> — An Act Respecting the Apprenticeship and Occupational Certification Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/32-61-2">Bill 32</a></b> — An Act to Amend the Judicature Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/31-61-2">Bill 31</a></b> — Procedures Respecting Complaints Against Provincial Court Judges and Adjudicators Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/30-61-2">Bill 30</a></b> — An Act Respecting the Probate Court Act and the Public Trustee Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/29-61-2">Bill 29</a></b> — Court Jurisdiction and Proceedings Transfer Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/28-61-2">Bill 28</a></b> — Enforcement of Canadian Judgments Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/27-61-2">Bill 27</a></b> — An Act to Amend the Limitation of Actions Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/26-61-2">Bill 26</a></b> — An Act to Amend the Employment Standards Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/25-61-2">Bill 25</a></b> — An Act to Amend the Midwifery Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/24-61-2">Bill 24</a></b> — Pay Transparency Act <span class="pr-meta">· Received Royal Assent on 2026-06-12</span></li>
-        <li><b><a href="/en/projets-de-loi/23-61-2">Bill 23</a></b> — An Act Respecting the Right to a Healthy Environment <span class="pr-meta">· Defeated on 2026-03-26</span></li>
-        <li><b><a href="/en/projets-de-loi/22-61-2">Bill 22</a></b> — Supplementary Appropriations Act 2025-2026 (1) <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/21-61-2">Bill 21</a></b> — An Act to Amend the Child and Youth Well-Being Act <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/20-61-2">Bill 20</a></b> — An Act to Amend An Act Respecting Certain Parks and Streets in The City of Fredericton <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/19-61-2">Bill 19</a></b> — An Act Respecting the New Brunswick Association of Occupational Therapists <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/18-61-2">Bill 18</a></b> — Mactaquac Life Achievement Project Act <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/17-61-2">Bill 17</a></b> — An Act to Amend the Motor Vehicle Act <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/16-61-2">Bill 16</a></b> — An Act to Amend the Liquor Control Act <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/15-61-2">Bill 15</a></b> — An Act Respecting Pension Benefits <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/14-61-2">Bill 14</a></b> — Free Trade Within Canada Act <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/13-61-2">Bill 13</a></b> — An Act to Amend the Wills Act <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/12-61-2">Bill 12</a></b> — An Act to Amend the Commissioners for Taking Affidavits Act <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/11-61-2">Bill 11</a></b> — An Act to Amend the Statistics Act <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/10-61-2">Bill 10</a></b> — An Act to Amend the Gaming Control Act <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/9-61-2">Bill 9</a></b> — An Act Respecting the Emergency 911 Act <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/8-61-2">Bill 8</a></b> — An Act to Amend the Order of New Brunswick Act <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/7-61-2">Bill 7</a></b> — An Act Respecting the Early Childhood Services Act <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/6-61-2">Bill 6</a></b> — An Act to Amend the University of New Brunswick Act <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/5-61-2">Bill 5</a></b> — An Act to Amend the Opportunities New Brunswick Act <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/4-61-2">Bill 4</a></b> — An Act Respecting the Agriculture Appeal Board Act and the Bee Act <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/3-61-2">Bill 3</a></b> — An Act to Amend the Securities Act <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/2-61-2">Bill 2</a></b> — An Act to Amend the Public Health Act <span class="pr-meta">· Received Royal Assent on 2025-12-12</span></li>
-        <li><b><a href="/en/projets-de-loi/1-61-2">Bill 1</a></b> — An Act to Perpetuate a Certain Ancient Right <span class="pr-meta">· Died on the Order Paper at the end of session 2, last activity on 2025-10-21</span></li>
-        <li><b><a href="/en/projets-de-loi/36-61-1">Bill 36</a></b> — Osteopathy Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/35-61-1">Bill 35</a></b> — Status of the Artist Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/34-61-1">Bill 34</a></b> — Massage Therapy Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/33-61-1">Bill 33</a></b> — An Act to Amend the Community Funding Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/32-61-1">Bill 32</a></b> — Supplementary Appropriations Act 2023-2024 (1) <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/31-61-1">Bill 31</a></b> — Appropriations Act 2025-2026 <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/30-61-1">Bill 30</a></b> — Loan Act 2025 <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/29-61-1">Bill 29</a></b> — An Act to Amend the Executive Council Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/28-61-1">Bill 28</a></b> — An Act to Amend the Trespass Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/27-61-1">Bill 27</a></b> — An Act to Amend the Provincial Court Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/26-61-1">Bill 26</a></b> — An Act to Amend the Atlantic Provinces Harness Racing Commission Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/25-61-1">Bill 25</a></b> — An Act Respecting Subordinate Judicial Officials <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/24-61-1">Bill 24</a></b> — An Act to Amend the Mental Health Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/23-61-1">Bill 23</a></b> — An Act Respecting the Prescription Monitoring Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/22-61-1">Bill 22</a></b> — An Act Respecting Property Tax Affordability Measures <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/21-61-1">Bill 21</a></b> — An Act to Amend the New Brunswick Income Tax Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/20-61-1">Bill 20</a></b> — Special Appropriation Act 2025 <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/18-61-1">Bill 18</a></b> — An Act to Amend An Act Incorporating the New Brunswick Association of Speech-Language Pathologists and Audiologists <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/17-61-1">Bill 17</a></b> — An Act Respecting Outlaw Motorcycle Gangs <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/16-61-1">Bill 16</a></b> — An Act to Amend the Judicature Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/15-61-1">Bill 15</a></b> — An Act Respecting the Highway Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/14-61-1">Bill 14</a></b> — An Act to Amend the Fair Registration Practices in Regulated Professions Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/13-61-1">Bill 13</a></b> — An Act Respecting the Firefighters’ Compensation Act and the Workers’ Compensation Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/12-61-1">Bill 12</a></b> — An Act to Repeal the Pension Plan Sustainability and Transfer Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/11-61-1">Bill 11</a></b> — An Act to Amend the Motor Vehicle Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/10-61-1">Bill 10</a></b> — An Act Respecting Motorcycle Safety <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/9-61-1">Bill 9</a></b> — An Act to Amend the Judicature Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/8-61-1">Bill 8</a></b> — An Act Respecting the Degree Granting Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/7-61-1">Bill 7</a></b> — An Act Respecting Travel Nurses <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/6-61-1">Bill 6</a></b> — An Act to Amend the Liquor Control Act <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/4-61-1">Bill 4</a></b> — An Act Respecting Petroleum Products Pricing <span class="pr-meta">· Received Royal Assent on 2025-06-06</span></li>
-        <li><b><a href="/en/projets-de-loi/19-61-1">Bill 19</a></b> — An Act Respecting the Right to a Healthy Environment <span class="pr-meta">· Died on the Order Paper at the end of session 1, last activity on 2025-05-29</span></li>
-        <li><b><a href="/en/projets-de-loi/5-61-1">Bill 5</a></b> — Supplementary Appropriations Act 2024-2025 (1) <span class="pr-meta">· Received Royal Assent on 2024-12-13</span></li>
-        <li><b><a href="/en/projets-de-loi/3-61-1">Bill 3</a></b> — An Act to Amend The Residential Tenancies Act <span class="pr-meta">· Received Royal Assent on 2024-12-13</span></li>
-        <li><b><a href="/en/projets-de-loi/2-61-1">Bill 2</a></b> — An Act to Amend the Executive Council Act <span class="pr-meta">· Received Royal Assent on 2024-12-13</span></li>
-        <li><b><a href="/en/projets-de-loi/1-61-1">Bill 1</a></b> — An Act to Perpetuate a Certain Ancient Right <span class="pr-meta">· Died on the Order Paper at the end of session 1, last activity on 2024-11-20</span></li>
+        <li><b><a href="/en/projets-de-loi/44-31-2">Bill 44</a></b> — Justice, Public Safety and Information Statutes Amendment Act, 2026 <span class="pr-meta">· Passed third reading on 2026-12-02, awaiting Royal Assent</span></li>
+        <li><b><a href="/en/projets-de-loi/39-31-2">Bill 39</a></b> — Health Statutes Amendment Act, 2026 (No. 2) <span class="pr-meta">· Passed third reading on 2026-12-02, awaiting Royal Assent</span></li>
+        <li><b><a href="/en/projets-de-loi/219-31-2">Bill 219</a></b> — Labour Relations (Common Employer) Amendment Act, 2026 <span class="pr-meta">· Introduced on 2026-12-01</span></li>
+        <li><b><a href="/en/projets-de-loi/217-31-2">Bill 217</a></b> — Prohibiting Ownership of Agricultural Lands (Pension Plans and Trust Corporations) Act <span class="pr-meta">· Introduced on 2026-12-01</span></li>
+        <li><b><a href="/en/projets-de-loi/45-31-2">Bill 45</a></b> — Natural Gas Infrastructure Act <span class="pr-meta">· Passed third reading on 2026-12-01, awaiting Royal Assent</span></li>
+        <li><b><a href="/en/projets-de-loi/43-31-2">Bill 43</a></b> — Transportation (Safe and Sensible Roads) Statutes Amendment Act, 2026 <span class="pr-meta">· Passed third reading on 2026-12-01, awaiting Royal Assent</span></li>
+        <li><b><a href="/en/projets-de-loi/42-31-2">Bill 42</a></b> — Energy, Environment and Utilities Statutes Amendment Act, 2026 <span class="pr-meta">· Passed third reading on 2026-12-01, awaiting Royal Assent</span></li>
+        <li><b><a href="/en/projets-de-loi/218-31-2">Bill 218</a></b> — Student Financial Assistance (Interest-Free Loans) Amendment Act, 2026 <span class="pr-meta">· Introduced on 2026-11-30</span></li>
+        <li><b><a href="/en/projets-de-loi/213-31-2">Bill 213</a></b> — Alberta Personal Income Tax (Emergency Services Volunteer Tax Credits) Amendment Act, 2026 <span class="pr-meta">· Passed third reading on 2026-11-30, awaiting Royal Assent</span></li>
+        <li><b><a href="/en/projets-de-loi/41-31-2">Bill 41</a></b> — Financial Statutes Amendment Act, 2026 (No. 2) ($) <span class="pr-meta">· Passed third reading on 2026-11-25, awaiting Royal Assent</span></li>
+        <li><b><a href="/en/projets-de-loi/40-31-2">Bill 40</a></b> — Electoral Divisions Act <span class="pr-meta">· Passed third reading on 2026-11-25, awaiting Royal Assent</span></li>
+        <li><b><a href="/en/projets-de-loi/35-31-2">Bill 35</a></b> — Education and Childcare (Securing Parental Involvement) Statutes Amendment Act, 2026 <span class="pr-meta">· Passed third reading on 2026-11-24, awaiting Royal Assent</span></li>
+        <li><b><a href="/en/projets-de-loi/216-31-2">Bill 216</a></b> — Property Statutes (Grocery Store Property Controls) Amendment Act, 2026 <span class="pr-meta">· Introduced on 2026-11-23</span></li>
+        <li><b><a href="/en/projets-de-loi/37-31-2">Bill 37</a></b> — Miscellaneous Statutes Amendment Act, 2026 <span class="pr-meta">· Passed third reading on 2026-11-23, awaiting Royal Assent</span></li>
+        <li><b><a href="/en/projets-de-loi/38-31-2">Bill 38</a></b> — Advanced Education Statutes Amendment Act, 2026 <span class="pr-meta">· Passed third reading on 2026-11-19, awaiting Royal Assent</span></li>
+        <li><b><a href="/en/projets-de-loi/36-31-2">Bill 36</a></b> — Children and Family Services (Supporting Alberta Families) Statutes Amendment Act, 2026 <span class="pr-meta">· Passed third reading on 2026-11-19, awaiting Royal Assent</span></li>
+        <li><b><a href="/en/projets-de-loi/215-31-2">Bill 215</a></b> — Municipal Government (Reserve Land Use) Amendment Act, 2026 <span class="pr-meta">· Introduced on 2026-11-18</span></li>
+        <li><b><a href="/en/projets-de-loi/34-31-2">Bill 34</a></b> — Service Alberta and Red Tape Reduction Statutes Amendment Act, 2026 <span class="pr-meta">· Passed third reading on 2026-11-18, awaiting Royal Assent</span></li>
+        <li><b><a href="/en/projets-de-loi/214-31-2">Bill 214</a></b> — Alberta Health Care Insurance (Protecting Public Health Care) Amendment Act, 2026 <span class="pr-meta">· Defeated on 2026-11-30</span></li>
+        <li><b><a href="/en/projets-de-loi/33-31-2">Bill 33</a></b> — Justice Statutes Amendment Act, 2026 (No. 2) <span class="pr-meta">· Passed third reading on 2026-11-05, awaiting Royal Assent</span></li>
+        <li><b><a href="/en/projets-de-loi/211-31-2">Bill 211</a></b> — Patient Outcomes Reporting Act <span class="pr-meta">· Defeated on 2026-11-02</span></li>
+        <li><b><a href="/en/projets-de-loi/Pr2-31-2">Bill Pr2</a></b> — Prairie Bible Institute Amendment Act, 2026 <span class="pr-meta">· Received Royal Assent on 2026-05-14</span></li>
+        <li><b><a href="/en/projets-de-loi/Pr1-31-2">Bill Pr1</a></b> — The Ranchmen’s Club Ordinance Amendment Act, 2026 <span class="pr-meta">· Received Royal Assent on 2026-05-14</span></li>
+        <li><b><a href="/en/projets-de-loi/207-31-2">Bill 207</a></b> — Primary Provincial Industries Recognition Statutes Amendment Act, 2026 <span class="pr-meta">· Received Royal Assent on 2026-05-14 (SA 2026 c11)</span></li>
+        <li><b><a href="/en/projets-de-loi/32-31-2">Bill 32</a></b> — Electoral Boundaries Commission Amendment Act, 2026 <span class="pr-meta">· Received Royal Assent on 2026-05-14 (SA 2026 c7)</span></li>
+        <li><b><a href="/en/projets-de-loi/31-31-2">Bill 31</a></b> — Red Tape Reduction Statutes Amendment Act, 2026 <span class="pr-meta">· Received Royal Assent on 2026-05-14 (SA 2026 c12)</span></li>
+        <li><b><a href="/en/projets-de-loi/30-31-2">Bill 30</a></b> — Expedited 120-Day Approvals Act <span class="pr-meta">· Received Royal Assent on 2026-05-14 (SA 2026 cE-12.8)</span></li>
+        <li><b><a href="/en/projets-de-loi/29-31-2">Bill 29</a></b> — Health Statutes Amendment Act, 2026 <span class="pr-meta">· Received Royal Assent on 2026-05-14 (SA 2026 c9)</span></li>
+        <li><b><a href="/en/projets-de-loi/28-31-2">Bill 28</a></b> — Municipal Affairs and Housing Statutes Amendment Act, 2026 <span class="pr-meta">· Received Royal Assent on 2026-05-14 (SA 2026 c10)</span></li>
+        <li><b><a href="/en/projets-de-loi/27-31-2">Bill 27</a></b> — Financial Statutes Amendment Act, 2026 <span class="pr-meta">· Received Royal Assent on 2026-05-14 (SA 2026 c8)</span></li>
+        <li><b><a href="/en/projets-de-loi/26-31-2">Bill 26</a></b> — Immigration Oversight Act <span class="pr-meta">· Received Royal Assent on 2026-05-14 (SA 2026 cI-0.3)</span></li>
+        <li><b><a href="/en/projets-de-loi/25-31-2">Bill 25</a></b> — An Act to Remove Politics and Ideology from Classrooms and Amend the Education Act, 2026 <span class="pr-meta">· Received Royal Assent on 2026-05-14 (SA 2026 c13)</span></li>
+        <li><b><a href="/en/projets-de-loi/24-31-2">Bill 24</a></b> — Alberta Whisky Act <span class="pr-meta">· Received Royal Assent on 2026-05-14 (SA 2026 cA-37.7)</span></li>
+        <li><b><a href="/en/projets-de-loi/22-31-2">Bill 22</a></b> — Animal Protection Amendment Act, 2026 <span class="pr-meta">· Received Royal Assent on 2026-05-14 (SA 2026 c6)</span></li>
+        <li><b><a href="/en/projets-de-loi/18-31-2">Bill 18</a></b> — Safeguards for Last Resort Termination of Life Act <span class="pr-meta">· Received Royal Assent on 2026-05-14 (SA 2026 cS-0.3)</span></li>
+        <li><b><a href="/en/projets-de-loi/212-31-2">Bill 212</a></b> — Pharmacy Statutes (Rewards Points) Amendment Act, 2026 <span class="pr-meta">· Withdrawn on 2026-11-16</span></li>
+        <li><b><a href="/en/projets-de-loi/210-31-2">Bill 210</a></b> — Consumer Protection (Fraud Prevention Measures) Amendment Act, 2026 <span class="pr-meta">· Defeated on 2026-05-11</span></li>
+        <li><b><a href="/en/projets-de-loi/209-31-2">Bill 209</a></b> — Consumer Protection (Affordability Measures) Amendment Act, 2026 <span class="pr-meta">· Defeated on 2026-05-11</span></li>
+        <li><b><a href="/en/projets-de-loi/208-31-2">Bill 208</a></b> — Tobacco, Smoking and Vaping Reduction Amendment Act, 2026 <span class="pr-meta">· Referred on 2026-04-20 to the Standing Committee on Alberta's Economic Future</span></li>
+        <li><b><a href="/en/projets-de-loi/23-31-2">Bill 23</a></b> — Justice Statutes Amendment Act, 2026 <span class="pr-meta">· Received Royal Assent on 2026-04-16 (SA 2026, c4)</span></li>
+        <li><b><a href="/en/projets-de-loi/21-31-2">Bill 21</a></b> — Interprovincial Trade Mutual Recognition Act <span class="pr-meta">· Received Royal Assent on 2026-04-16 (SA 2026, cI-9.5)</span></li>
+        <li><b><a href="/en/projets-de-loi/15-31-2">Bill 15</a></b> — Public Safety and Emergency Services Statutes Amendment Act, 2026 <span class="pr-meta">· Received Royal Assent on 2026-04-16 (SA 2026, c5)</span></li>
+        <li><b><a href="/en/projets-de-loi/20-31-2">Bill 20</a></b> — Appropriation (Supplementary Supply) Act, 2026 ($) <span class="pr-meta">· Received Royal Assent on 2026-03-26 (SA 2026, c2)</span></li>
+        <li><b><a href="/en/projets-de-loi/19-31-2">Bill 19</a></b> — Appropriation Act, 2026 ($) <span class="pr-meta">· Received Royal Assent on 2026-03-26 (SA 2026, c1)</span></li>
+        <li><b><a href="/en/projets-de-loi/17-31-2">Bill 17</a></b> — Fiscal Measures Statutes Amendment Act, 2026 <span class="pr-meta">· Received Royal Assent on 2026-03-26 (SA 2026 c3)</span></li>
+        <li><b><a href="/en/projets-de-loi/16-31-2">Bill 16</a></b> — Traveller Protection and Destination Development Act <span class="pr-meta">· Received Royal Assent on 2026-03-26 (SA 2026, cT-6.7)</span></li>
+        <li><b><a href="/en/projets-de-loi/205-31-2">Bill 205</a></b> — Non-Disclosure Agreements Act <span class="pr-meta">· Referred on 2026-03-23 to the Standing Committee on Families and Communities</span></li>
+        <li><b><a href="/en/projets-de-loi/206-31-2">Bill 206</a></b> — Accessible Alberta Act <span class="pr-meta">· Defeated on 2026-03-23</span></li>
+        <li><b><a href="/en/projets-de-loi/14-31-2">Bill 14</a></b> — Justice Statutes Amendment Act, 2025 <span class="pr-meta">· Received Royal Assent on 2025-12-11 (SA 2025 c22)</span></li>
+        <li><b><a href="/en/projets-de-loi/13-31-2">Bill 13</a></b> — Regulated Professions Neutrality Act <span class="pr-meta">· Received Royal Assent on 2025-12-11 (SA 2025 cR-13.3)</span></li>
+        <li><b><a href="/en/projets-de-loi/12-31-2">Bill 12</a></b> — Financial Statutes Amendment Act, 2025 (No. 2) ($) <span class="pr-meta">· Received Royal Assent on 2025-12-11 (SA 2025 c20)</span></li>
+        <li><b><a href="/en/projets-de-loi/11-31-2">Bill 11</a></b> — Health Statutes Amendment Act, 2025 (No. 2) <span class="pr-meta">· Received Royal Assent on 2025-12-11 (SA 2025 c21)</span></li>
+        <li><b><a href="/en/projets-de-loi/10-31-2">Bill 10</a></b> — Red Tape Reduction Statutes Amendment Act, 2025 (No. 2) <span class="pr-meta">· Received Royal Assent on 2025-12-11 (SA 2025 c25)</span></li>
+        <li><b><a href="/en/projets-de-loi/9-31-2">Bill 9</a></b> — Protecting Alberta’s Children Statutes Amendment Act, 2025 <span class="pr-meta">· Received Royal Assent on 2025-12-11 (SA 2025 c24)</span></li>
+        <li><b><a href="/en/projets-de-loi/8-31-2">Bill 8</a></b> — Utilities Statutes Amendment Act, 2025 <span class="pr-meta">· Received Royal Assent on 2025-12-11 (SA 2025 c26)</span></li>
+        <li><b><a href="/en/projets-de-loi/7-31-2">Bill 7</a></b> — Water Amendment Act, 2025 <span class="pr-meta">· Received Royal Assent on 2025-12-11 (SA 2025 c27)</span></li>
+        <li><b><a href="/en/projets-de-loi/6-31-2">Bill 6</a></b> — Education (Prioritizing Literacy and Numeracy) Amendment Act, 2025 (No. 2) <span class="pr-meta">· Received Royal Assent on 2025-12-11 (SA 2025 c19)</span></li>
+        <li><b><a href="/en/projets-de-loi/5-31-2">Bill 5</a></b> — Miscellaneous Statutes Amendment Act, 2025 <span class="pr-meta">· Received Royal Assent on 2025-12-11 (SA 2025 c23)</span></li>
+        <li><b><a href="/en/projets-de-loi/204-31-2">Bill 204</a></b> — Public Interest Disclosure (Publicly Funded Health Entity Whistleblower Protection) Act <span class="pr-meta">· Defeated on 2026-03-09</span></li>
+        <li><b><a href="/en/projets-de-loi/4-31-2">Bill 4</a></b> — Public Safety and Emergency Services Statutes Amendment Act, 2025 (No. 2) <span class="pr-meta">· Received Royal Assent on 2025-11-26 (SA 2025 c18)</span></li>
+        <li><b><a href="/en/projets-de-loi/3-31-2">Bill 3</a></b> — Private Vocational Training Amendment Act, 2025 <span class="pr-meta">· Received Royal Assent on 2025-11-26 (SA 2025 c17)</span></li>
+        <li><b><a href="/en/projets-de-loi/1-31-2">Bill 1</a></b> — International Agreements Act <span class="pr-meta">· Received Royal Assent on 2025-11-26 (SA 2025, cI-3.8)</span></li>
+        <li><b><a href="/en/projets-de-loi/203-31-2">Bill 203</a></b> — Energy Storage Planning for Investment Act <span class="pr-meta">· Defeated on 2025-12-01</span></li>
+        <li><b><a href="/en/projets-de-loi/202-31-2">Bill 202</a></b> — Conflicts of Interest (Ethical Governance) Amendment Act, 2025 <span class="pr-meta">· Defeated on 2025-11-24</span></li>
+        <li><b><a href="/en/projets-de-loi/201-31-2">Bill 201</a></b> — Employment Standards (Protecting Workers’ Pay) Amendment Act, 2025 <span class="pr-meta">· Defeated on 2025-11-17</span></li>
+        <li><b><a href="/en/projets-de-loi/2-31-2">Bill 2</a></b> — Back to School Act <span class="pr-meta">· Received Royal Assent on 2025-10-28 (SA 2025 cB-0.5)</span></li>
+        <li><b><a href="/en/projets-de-loi/Pr6-31-1">Bill Pr6</a></b> — Burman University Amendment Act, 2025 <span class="pr-meta">· Received Royal Assent on 2025-05-15 (SA 2025 c28)</span></li>
+        <li><b><a href="/en/projets-de-loi/Pr5-31-1">Bill Pr5</a></b> — Community Foundation of Lethbridge and Southwestern Alberta Act <span class="pr-meta">· Received Royal Assent on 2025-05-15 (SA 2025 c29)</span></li>
+        <li><b><a href="/en/projets-de-loi/55-31-1">Bill 55</a></b> — Health Statutes Amendment Act, 2025 <span class="pr-meta">· Received Royal Assent on 2025-05-15 (SA 2025 c10)</span></li>
+        <li><b><a href="/en/projets-de-loi/54-31-1">Bill 54</a></b> — Election Statutes Amendment Act, 2025 <span class="pr-meta">· Received Royal Assent on 2025-05-15 (SA 2025 c7)</span></li>
+        <li><b><a href="/en/projets-de-loi/53-31-1">Bill 53</a></b> — Compassionate Intervention Act <span class="pr-meta">· Received Royal Assent on 2025-05-15 (SA 2025 cC-21.5)</span></li>
+        <li><b><a href="/en/projets-de-loi/52-31-1">Bill 52</a></b> — Energy and Utilities Statutes Amendment Act, 2025 <span class="pr-meta">· Received Royal Assent on 2025-05-15 (SA 2025 c8)</span></li>
+        <li><b><a href="/en/projets-de-loi/51-31-1">Bill 51</a></b> — Education Amendment Act, 2025 <span class="pr-meta">· Received Royal Assent on 2025-05-15 (SA 2025 c6)</span></li>
+        <li><b><a href="/en/projets-de-loi/50-31-1">Bill 50</a></b> — Municipal Affairs Statutes Amendment Act, 2025 <span class="pr-meta">· Received Royal Assent on 2025-05-15 (SA 2025 c13)</span></li>
+        <li><b><a href="/en/projets-de-loi/49-31-1">Bill 49</a></b> — Public Safety and Emergency Services Statutes Amendment Act, 2025 <span class="pr-meta">· Received Royal Assent on 2025-05-15 (SA 2025 c14)</span></li>
+        <li><b><a href="/en/projets-de-loi/48-31-1">Bill 48</a></b> — iGaming Alberta Act <span class="pr-meta">· Received Royal Assent on 2025-05-15 (SA 2025 cI-0.2)</span></li>
+        <li><b><a href="/en/projets-de-loi/47-31-1">Bill 47</a></b> — Automobile Insurance Act <span class="pr-meta">· Received Royal Assent on 2025-05-15 (SA 2025 cA-47)</span></li>
+        <li><b><a href="/en/projets-de-loi/46-31-1">Bill 46</a></b> — Information and Privacy Statutes Amendment Act, 2025 <span class="pr-meta">· Received Royal Assent on 2025-05-15 (SA 2025 c11)</span></li>
+        <li><b><a href="/en/projets-de-loi/45-31-1">Bill 45</a></b> — Critical Infrastructure Defence Amendment Act, 2025 <span class="pr-meta">· Received Royal Assent on 2025-05-15 (SA 2025 c5)</span></li>
+        <li><b><a href="/en/projets-de-loi/44-31-1">Bill 44</a></b> — Agricultural Operation Practices Amendment Act, 2025 <span class="pr-meta">· Received Royal Assent on 2025-05-15 (SA 2025 c4)</span></li>
+        <li><b><a href="/en/projets-de-loi/41-31-1">Bill 41</a></b> — Wildlife Amendment Act, 2025 <span class="pr-meta">· Received Royal Assent on 2025-05-15 (SA 2025 c16)</span></li>
+        <li><b><a href="/en/projets-de-loi/40-31-1">Bill 40</a></b> — Professional Governance Act <span class="pr-meta">· Received Royal Assent on 2025-05-15 (SA 2025 cP-25.5)</span></li>
+        <li><b><a href="/en/projets-de-loi/39-31-1">Bill 39</a></b> — Financial Statutes Amendment Act, 2025 ($) <span class="pr-meta">· Received Royal Assent on 2025-05-15 (SA 2025 c9)</span></li>
+        <li><b><a href="/en/projets-de-loi/38-31-1">Bill 38</a></b> — Red Tape Reduction Statutes Amendment Act, 2025 <span class="pr-meta">· Received Royal Assent on 2025-05-15 (SA 2025 c15)</span></li>
+        <li><b><a href="/en/projets-de-loi/37-31-1">Bill 37</a></b> — Mental Health Services Protection Amendment Act, 2025 <span class="pr-meta">· Received Royal Assent on 2025-05-15 (SA 2025 c12)</span></li>
+        <li><b><a href="/en/projets-de-loi/206-31-1">Bill 206</a></b> — Child and Youth Advocate (Parent and Guardian Liaison) Amendment Act, 2024 <span class="pr-meta">· Received Royal Assent on 2025-03-27 (SA 2025 c3)</span></li>
+        <li><b><a href="/en/projets-de-loi/43-31-1">Bill 43</a></b> — Appropriation (Supplementary Supply) Act, 2025 ($) <span class="pr-meta">· Received Royal Assent on 2025-03-27 (SA 2025 c2)</span></li>
+        <li><b><a href="/en/projets-de-loi/42-31-1">Bill 42</a></b> — Appropriation Act, 2025 ($) <span class="pr-meta">· Received Royal Assent on 2025-03-27 (SA 2025 c1)</span></li>
+        <li><b><a href="/en/projets-de-loi/36-31-1">Bill 36</a></b> — Miscellaneous Statutes Amendment Act, 2024 <span class="pr-meta">· Received Royal Assent on 2024-12-05 (SA 2024 c19)</span></li>
+        <li><b><a href="/en/projets-de-loi/35-31-1">Bill 35</a></b> — All-season Resorts Act <span class="pr-meta">· Received Royal Assent on 2024-12-05 (SA 2024 cA-38.5)</span></li>
+        <li><b><a href="/en/projets-de-loi/34-31-1">Bill 34</a></b> — Access to Information Act <span class="pr-meta">· Received Royal Assent on 2024-12-05 (SA 2024 cA-1.4)</span></li>
+        <li><b><a href="/en/projets-de-loi/33-31-1">Bill 33</a></b> — Protection of Privacy Act <span class="pr-meta">· Received Royal Assent on 2024-12-05 (SA 2024 cP-28.5)</span></li>
+        <li><b><a href="/en/projets-de-loi/32-31-1">Bill 32</a></b> — Financial Statutes Amendment Act, 2024 (No. 2) ($) <span class="pr-meta">· Received Royal Assent on 2024-12-05 (SA 2024 c15)</span></li>
+        <li><b><a href="/en/projets-de-loi/31-31-1">Bill 31</a></b> — Justice Statutes Amendment Act, 2024 <span class="pr-meta">· Received Royal Assent on 2024-12-05</span></li>
+        <li><b><a href="/en/projets-de-loi/30-31-1">Bill 30</a></b> — Service Alberta Statutes Amendment Act, 2024 <span class="pr-meta">· Received Royal Assent on 2024-12-05 (SA 2024 c20)</span></li>
+        <li><b><a href="/en/projets-de-loi/29-31-1">Bill 29</a></b> — Fairness and Safety in Sport Act <span class="pr-meta">· Received Royal Assent on 2024-12-05 (SA 2024 cF-2.5)</span></li>
+        <li><b><a href="/en/projets-de-loi/28-31-1">Bill 28</a></b> — Meat Inspection Amendment Act, 2024 <span class="pr-meta">· Received Royal Assent on 2024-12-05 (SA 2024 c18)</span></li>
+        <li><b><a href="/en/projets-de-loi/27-31-1">Bill 27</a></b> — Education Amendment Act, 2024 <span class="pr-meta">· Received Royal Assent on 2024-12-05 (SA 2024 c14)</span></li>
+        <li><b><a href="/en/projets-de-loi/26-31-1">Bill 26</a></b> — Health Statutes Amendment Act, 2024 (No. 2) <span class="pr-meta">· Received Royal Assent on 2024-12-05 (SA 2024 c16)</span></li>
+        <li><b><a href="/en/projets-de-loi/25-31-1">Bill 25</a></b> — Early Learning and Child Care Amendment Act, 2024 <span class="pr-meta">· Received Royal Assent on 2024-12-05 (SA 2024 c13)</span></li>
+        <li><b><a href="/en/projets-de-loi/24-31-1">Bill 24</a></b> — Alberta Bill of Rights Amendment Act, 2024 <span class="pr-meta">· Received Royal Assent on 2024-12-05 (SA 2024 c12)</span></li>
+        <li><b><a href="/en/projets-de-loi/210-31-1">Bill 210</a></b> — Employment Standards (Protecting Workers’ Tips) Amendment Act, 2024 <span class="pr-meta">· Defeated on 2025-04-28</span></li>
+        <li><b><a href="/en/projets-de-loi/213-31-1">Bill 213</a></b> — Cancer Care Delivery Standards Act <span class="pr-meta">· Died on the Order Paper at the end of session 1, last activity on 2024-12-03</span></li>
+        <li><b><a href="/en/projets-de-loi/215-31-1">Bill 215</a></b> — Prohibiting Ownership of Agricultural Lands (Pension Plans and Trust Corporations) Act <span class="pr-meta">· Died on the Order Paper at the end of session 1, last activity on 2024-11-28</span></li>
+        <li><b><a href="/en/projets-de-loi/209-31-1">Bill 209</a></b> — Reconciliation Implementation Act <span class="pr-meta">· Defeated on 2025-04-14</span></li>
+        <li><b><a href="/en/projets-de-loi/Pr4-31-1">Bill Pr4</a></b> — Rosebud School of the Arts Amendment Act, 2024 <span class="pr-meta">· Received Royal Assent on 2024-05-30 (SA 2024 c23)</span></li>
+        <li><b><a href="/en/projets-de-loi/Pr3-31-1">Bill Pr3</a></b> — Providence Renewal Centre Amendment Act, 2024 <span class="pr-meta">· Received Royal Assent on 2024-05-30 (SA 2024 c22)</span></li>
+        <li><b><a href="/en/projets-de-loi/Pr2-31-1">Bill Pr2</a></b> — Community Foundation of Medicine Hat and Southeastern Alberta Amendment Act, 2024 <span class="pr-meta">· Received Royal Assent on 2024-05-30 (SA 2024 c21)</span></li>
+        <li><b><a href="/en/projets-de-loi/22-31-1">Bill 22</a></b> — Health Statutes Amendment Act, 2024 <span class="pr-meta">· Received Royal Assent on 2024-05-30 (SA 2024 c10)</span></li>
+        <li><b><a href="/en/projets-de-loi/21-31-1">Bill 21</a></b> — Emergency Statutes Amendment Act, 2024 <span class="pr-meta">· Received Royal Assent on 2024-05-30 (SA 2024 c9)</span></li>
+        <li><b><a href="/en/projets-de-loi/20-31-1">Bill 20</a></b> — Municipal Affairs Statutes Amendment Act, 2024 <span class="pr-meta">· Received Royal Assent on 2024-05-30 (SA 2024 c11)</span></li>
+        <li><b><a href="/en/projets-de-loi/18-31-1">Bill 18</a></b> — Provincial Priorities Act <span class="pr-meta">· Received Royal Assent on 2024-05-30 (SA 2024 cP-35.5)</span></li>
+        <li><b><a href="/en/projets-de-loi/214-31-1">Bill 214</a></b> — Eastern Slopes Protection Act <span class="pr-meta">· Died on the Order Paper at the end of session 1, last activity on 2024-05-29</span></li>
+        <li><b><a href="/en/projets-de-loi/212-31-1">Bill 212</a></b> — Organ and Tissue Donor Information Agreement Act <span class="pr-meta">· Defeated on 2025-05-12</span></li>
+        <li><b><a href="/en/projets-de-loi/211-31-1">Bill 211</a></b> — Arts and Creative Economy Advisory Council Act <span class="pr-meta">· Defeated on 2025-05-05</span></li>
+        <li><b><a href="/en/projets-de-loi/204-31-1">Bill 204</a></b> — Municipal Government (National Urban Parks) Amendment Act, 2023 <span class="pr-meta">· Received Royal Assent on 2024-05-16 (SA 2024 c5)</span></li>
+        <li><b><a href="/en/projets-de-loi/19-31-1">Bill 19</a></b> — Utilities Affordability Statutes Amendment Act, 2024 <span class="pr-meta">· Received Royal Assent on 2024-05-16 (SA 2024 c8)</span></li>
+        <li><b><a href="/en/projets-de-loi/17-31-1">Bill 17</a></b> — Canadian Centre of Recovery Excellence Act <span class="pr-meta">· Received Royal Assent on 2024-05-16 (SA 2024 cC-1.5)</span></li>
+        <li><b><a href="/en/projets-de-loi/16-31-1">Bill 16</a></b> — Red Tape Reduction Statutes Amendment Act, 2024 <span class="pr-meta">· Received Royal Assent on 2024-05-16 (SA 2024 c7)</span></li>
+        <li><b><a href="/en/projets-de-loi/13-31-1">Bill 13</a></b> — Real Property Governance Act <span class="pr-meta">· Received Royal Assent on 2024-05-16 (SA 2024 cR-5.3)</span></li>
+        <li><b><a href="/en/projets-de-loi/12-31-1">Bill 12</a></b> — Consumer Protection (Life Leases) Amendment Act, 2024 <span class="pr-meta">· Received Royal Assent on 2024-05-16 (SA 2024 c3)</span></li>
+        <li><b><a href="/en/projets-de-loi/11-31-1">Bill 11</a></b> — Public Safety Statutes Amendment Act, 2024 <span class="pr-meta">· Received Royal Assent on 2024-05-16 (SA 2024 c6)</span></li>
+        <li><b><a href="/en/projets-de-loi/10-31-1">Bill 10</a></b> — Financial Statutes Amendment Act, 2024 ($) <span class="pr-meta">· Received Royal Assent on 2024-05-16 (SA 2024 c4)</span></li>
+        <li><b><a href="/en/projets-de-loi/207-31-1">Bill 207</a></b> — Skilled Trades and Apprenticeship Education (Valuing Skilled Workers) Amendment Act, 2024 <span class="pr-meta">· Defeated on 2024-05-13</span></li>
+        <li><b><a href="/en/projets-de-loi/208-31-1">Bill 208</a></b> — Psycho-Educational Assessment Access Act <span class="pr-meta">· Defeated on 2025-04-07</span></li>
+        <li><b><a href="/en/projets-de-loi/205-31-1">Bill 205</a></b> — Housing Statutes (Housing Security) Amendment Act, 2023 <span class="pr-meta">· Defeated on 2024-04-22</span></li>
+        <li><b><a href="/en/projets-de-loi/203-31-1">Bill 203</a></b> — Foreign Credential Advisory Committee Act <span class="pr-meta">· Received Royal Assent on 2024-03-28 (SA 2024 cF-16.5)</span></li>
+        <li><b><a href="/en/projets-de-loi/15-31-1">Bill 15</a></b> — Appropriation (Supplementary Supply) Act, 2024 ($) <span class="pr-meta">· Received Royal Assent on 2024-03-28 (SA 2024 c2)</span></li>
+        <li><b><a href="/en/projets-de-loi/14-31-1">Bill 14</a></b> — Appropriation Act, 2024 ($) <span class="pr-meta">· Received Royal Assent on 2024-03-28 (SA 2024 c1)</span></li>
+        <li><b><a href="/en/projets-de-loi/Pr1-31-1">Bill Pr1</a></b> — St. Joseph’s College Amendment Act, 2023 <span class="pr-meta">· Received Royal Assent on 2023-12-07 (SA 2023 c14)</span></li>
+        <li><b><a href="/en/projets-de-loi/9-31-1">Bill 9</a></b> — Miscellaneous Statutes Amendment Act, 2023 <span class="pr-meta">· Received Royal Assent on 2023-12-07 (SA 2023 c9)</span></li>
+        <li><b><a href="/en/projets-de-loi/8-31-1">Bill 8</a></b> — Justice Statutes Amendment Act, 2023 <span class="pr-meta">· Received Royal Assent on 2023-12-07 (SA 2023 c8)</span></li>
+        <li><b><a href="/en/projets-de-loi/7-31-1">Bill 7</a></b> — Engineering and Geoscience Professions Amendment Act, 2023 <span class="pr-meta">· Received Royal Assent on 2023-12-07 (SA 2023 c7)</span></li>
+        <li><b><a href="/en/projets-de-loi/6-31-1">Bill 6</a></b> — Public Health Amendment Act, 2023 <span class="pr-meta">· Received Royal Assent on 2023-12-07 (SA 2023 c11)</span></li>
+        <li><b><a href="/en/projets-de-loi/5-31-1">Bill 5</a></b> — Public Sector Employers Amendment Act, 2023 <span class="pr-meta">· Received Royal Assent on 2023-12-07 (SA 2023 c12)</span></li>
+        <li><b><a href="/en/projets-de-loi/4-31-1">Bill 4</a></b> — Tax Statutes Amendment Act, 2023 ($) <span class="pr-meta">· Received Royal Assent on 2023-12-07 (SA 2023 c13)</span></li>
+        <li><b><a href="/en/projets-de-loi/3-31-1">Bill 3</a></b> — Opioid Damages and Health Care Costs Recovery Amendment Act, 2023 <span class="pr-meta">· Received Royal Assent on 2023-12-07 (SA 2023 c10)</span></li>
+        <li><b><a href="/en/projets-de-loi/2-31-1">Bill 2</a></b> — Alberta Pension Protection Act <span class="pr-meta">· Received Royal Assent on 2023-12-07 (SA 2023 cA-29.5)</span></li>
+        <li><b><a href="/en/projets-de-loi/1-31-1">Bill 1</a></b> — Alberta Taxpayer Protection Amendment Act, 2023 <span class="pr-meta">· Received Royal Assent on 2023-12-07 (SA 2023 c6)</span></li>
+        <li><b><a href="/en/projets-de-loi/202-31-1">Bill 202</a></b> — Education (Class Size and Composition) Amendment Act, 2023 <span class="pr-meta">· Defeated on 2023-11-27</span></li>
+        <li><b><a href="/en/projets-de-loi/201-31-1">Bill 201</a></b> — Alberta Health Care Insurance (Access Fees) Amendment Act, 2023 <span class="pr-meta">· Died on the Order Paper at the end of session 1, last activity on 2023-11-20</span></li>
       </ul>
-      <p class="pr-note">The 103 bills, most recently active first. Full text of each: <a href="https://www.legnb.ca/" rel="noopener">legnb.ca</a>.</p>
+      <p class="pr-note">The 141 bills, most recently active first. Full text of each: <a href="https://www.assembly.ab.ca/" rel="noopener">assembly.ab.ca</a>.</p>
     </div>
 
 
@@ -494,11 +525,11 @@ function goToFederal(evt){
     </span>
   </nav>
   <div class="footer-inner">
-  <span class="footer-left-line"><span id="footerLeft">Unofficial site — public data from New Brunswick's Legislative Assembly ·</span> <span id="footerRight">A project by</span> <a class="footer-etmoi" id="footerDafr" href="https://www.dafrsolution.com/en" target="_blank" rel="noopener">DAFR Solution</a></span>
+  <span class="footer-left-line"><span id="footerLeft">Unofficial site — public data from Alberta's Legislative Assembly ·</span> <span id="footerRight">A project by</span> <a class="footer-etmoi" id="footerDafr" href="https://www.dafrsolution.com/en" target="_blank" rel="noopener">DAFR Solution</a></span>
   <span class="footer-right-group">
     <a class="footer-gh" href="/en/regles" data-i18n="footer.regles">The rules</a>
     <!-- N.-B. (Martin, 7 nov. 2026) : abonnement, café, flux RSS des abonné·e·s et crédit Flaticon retirés pour l'instant. -->
-    <a class="footer-gh" href="https://github.com/GrandFFormat/dossiernbrunswick" target="_blank" rel="noopener" data-i18n="footer.source">Source code</a>
+    <a class="footer-gh" href="https://github.com/GrandFFormat/dossieralberta" target="_blank" rel="noopener" data-i18n="footer.source">Source code</a>
   </span>
   </div>
 </footer>

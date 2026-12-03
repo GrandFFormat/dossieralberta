@@ -8,14 +8,8 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-6CZX26581K"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-6CZX26581K', { content_group: 'Assemblée' });
-</script>
+<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise du N.-B. (G-6CZX26581K)
+     est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
 <script src="/commun/consentement.js" defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -45,11 +39,11 @@
 })();
 </script>
 <title>Mises à jour du site — DossierAlberta</title>
-<meta name="description" content="Ce qui change sur DossierAlberta, site citoyen indépendant qui rend lisible l'Assemblée législative du Nouveau-Brunswick, et qui est derrière le projet.">
-<link rel="canonical" href="https://dossiernbrunswick.ca/sources">
-<link rel="alternate" hreflang="fr-CA" href="https://dossiernbrunswick.ca/sources">
-<link rel="alternate" hreflang="en-CA" href="https://dossiernbrunswick.ca/en/sources">
-<link rel="alternate" hreflang="x-default" href="https://dossiernbrunswick.ca/sources">
+<meta name="description" content="Ce qui change sur DossierAlberta, site citoyen indépendant qui rend lisible l'Assemblée législative de l’Alberta, et qui est derrière le projet.">
+<link rel="canonical" href="https://dossieralberta.ca/sources">
+<link rel="alternate" hreflang="fr-CA" href="https://dossieralberta.ca/sources">
+<link rel="alternate" hreflang="en-CA" href="https://dossieralberta.ca/en/sources">
+<link rel="alternate" hreflang="x-default" href="https://dossieralberta.ca/sources">
 <!-- Plus de <link rel="alternate"> vers /feed.xml : le flux RSS est réservé aux abonné·e·s depuis le
      21 oct. 2026 (api/feed.js), chacun avec son adresse personnelle dans Mon dossier. -->
 <meta name="robots" content="index, follow">
@@ -60,18 +54,18 @@
 <meta property="og:site_name" content="DossierAlberta">
 <meta property="og:locale" content="fr_CA">
 <meta property="og:title" content="Mises à jour du site — DossierAlberta">
-<meta property="og:description" content="Ce qui change sur DossierAlberta, site citoyen indépendant qui rend lisible l'Assemblée législative du Nouveau-Brunswick, et qui est derrière le projet.">
-<meta property="og:url" content="https://dossiernbrunswick.ca/sources">
-<meta property="og:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+<meta property="og:description" content="Ce qui change sur DossierAlberta, site citoyen indépendant qui rend lisible l'Assemblée législative de l’Alberta, et qui est derrière le projet.">
+<meta property="og:url" content="https://dossieralberta.ca/sources">
+<meta property="og:image" content="https://dossieralberta.ca/dossieralberta-partage.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="DossierAlberta — veille citoyenne de l'Assemblée législative du Nouveau-Brunswick">
+<meta property="og:image:alt" content="DossierAlberta — veille citoyenne de l'Assemblée législative de l’Alberta">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Mises à jour du site — DossierAlberta">
-<meta name="twitter:description" content="Ce qui change sur DossierAlberta, site citoyen indépendant qui rend lisible l'Assemblée législative du Nouveau-Brunswick, et qui est derrière le projet.">
-<meta name="twitter:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+<meta name="twitter:description" content="Ce qui change sur DossierAlberta, site citoyen indépendant qui rend lisible l'Assemblée législative de l’Alberta, et qui est derrière le projet.">
+<meta name="twitter:image" content="https://dossieralberta.ca/dossieralberta-partage.png">
 
 <link rel="icon" type="image/svg+xml" href="/commun/nb.svg">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -89,19 +83,19 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Accueil",
-      "item": "https://dossiernbrunswick.ca/"
+      "item": "https://dossieralberta.ca/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Mises à jour du site",
-      "item": "https://dossiernbrunswick.ca/sources"
+      "item": "https://dossieralberta.ca/sources"
     }
   ]
 }
 </script>
 <link rel="stylesheet" href="/commun/dq.css">
-<!-- Le design du Nouveau-Brunswick, posé par-dessus dq.css. Il apporte ses polices (Barlow,
+<!-- Le design de l’Alberta, posé par-dessus dq.css. Il apporte ses polices (Barlow,
      servies par le site, commun/polices/) : plus rien n'est chargé chez Google Fonts. -->
 <link rel="stylesheet" href="/commun/nb.css">
 </head>
@@ -150,8 +144,7 @@
         <span data-i18n="nav.villes">Villes</span>
       </summary>
       <ul>
-        <!-- Les volets de ville (N.-B.) : Fredericton depuis le 19 nov. 2026. Barre oblique finale obligatoire. -->
-        <li><a href="/fredericton/">Fredericton</a></li>
+        <!-- Alberta : aucun volet de ville pour l'instant (le volet Fredericton du N.-B. est retiré). -->
         <li class="villes-rtv"><a id="lienRtv" href="/represente-ta-ville">+ <span data-i18n="nav.rtv">Représentez votre ville</span></a></li>
       </ul>
     </details>
@@ -267,7 +260,7 @@ function goToFederal(evt){
         <div class="createur-bulle">
           <span data-i18n="bd.intro1">Bonjour, moi c'est</span>
           <strong class="createur-nom">Martin Archambault</strong>
-          <span data-i18n="bd.intro3">j'ai 45 ans et dossiernbrunswick.ca, c'est votre premier pas vers la démocratie !</span>
+          <span data-i18n="bd.intro3">j'ai 45 ans et dossieralberta.ca, c'est votre premier pas vers la démocratie !</span>
         </div>
       </div>
       <!-- Le mot de Martin (27 sept. 2026), le même que sur DossierCanada. -->
@@ -282,28 +275,9 @@ function goToFederal(evt){
       <ol class="maj-liste" id="journalListe" aria-live="polite"></ol>
     <div class="prerendu" data-prerendu="journal">
       <ul aria-label="Mises à jour du site">
-        <li><span class="pr-meta">3 décembre 2026 —</span> <b>Les motions dans « Quoi de neuf »</b> Le fil de l’accueil montre maintenant les motions de l’Assemblée, lues dans le Feuilleton : leur numéro, leur statut et leur texte officiel. Un clic donne la source.</li>
-        <li><span class="pr-meta">3 décembre 2026 —</span> <b>Projets récents en attendant les visites</b> Tant que peu de projets ont été consultés, les plus récemment actifs complètent la bande de l’accueil, marqués « Récent ».</li>
-        <li><span class="pr-meta">3 décembre 2026 —</span> <b>Résumés des projets 15 et 16</b> Les projets de loi 15 (centres de données et électricité) et 16 (accessibilité financière) ont maintenant leur résumé en langage clair, en français et en anglais.</li>
-        <li><span class="pr-meta">3 décembre 2026 —</span> <b>Fin du challenge</b> Le bouton « Demander une explication » et ses compteurs sont retirés : sans pétition en ligne au Nouveau-Brunswick, ils ne menaient à rien. L’accueil montre les projets les plus consultés.</li>
-        <li><span class="pr-meta">3 décembre 2026 —</span> <b>Les projets les plus consultés</b> L’accueil montre maintenant les 10 projets de loi les plus consultés des 30 derniers jours, trois à la fois. Les visites sont comptées sans témoin.</li>
-        <li><span class="pr-meta">3 décembre 2026 —</span> <b>Projets signalés alignés</b> Sur l’accueil, l’étape, le bouton et le partage des projets signalés sont maintenant à la même hauteur d’une carte à l’autre.</li>
-        <li><span class="pr-meta">23 novembre 2026 —</span> <b>Page Bénévoles</b> Une nouvelle page explique comment proposer ou corriger un résumé de projet de loi sur r/DossierCanada. Une icône en forme de V y mène depuis le haut du site.</li>
-        <li><span class="pr-meta">23 novembre 2026 —</span> <b>Accueil sur téléphone</b> La page d’accueil ne déborde plus sur téléphone et les projets signalés s’affichent sur une seule colonne.</li>
-        <li><span class="pr-meta">23 novembre 2026 —</span> <b>Icône Reddit</b> Une icône en haut du site mène à r/DossierCanada, où chacun peut proposer ou corriger un résumé de projet de loi.</li>
-        <li><span class="pr-meta">22 novembre 2026 —</span> <b>Thème sombre anglais en gris</b> En anglais, le thème sombre passe d’un fond brun-rouge à un fond gris. Les accents rouges restent.</li>
-        <li><span class="pr-meta">20 novembre 2026 —</span> <b>Fredericton en bleu</b> Le volet Fredericton prend le bleu du site provincial au lieu du rouge, en français comme en anglais.</li>
-        <li><span class="pr-meta">19 novembre 2026 —</span> <b>Volet Fredericton</b> Les décisions du conseil municipal de Fredericton, lues dans les procès-verbaux de la Ville en anglais et en français : 279 résolutions, du 12 janvier au 24 août 2026, puis les ordres du jour jusqu’au 9 novembre. Avec la recherche de son quartier et de son conseiller, et le budget d’immobilisations 2025. Accessible par le menu Villes.</li>
-        <li><span class="pr-meta">13 novembre 2026 —</span> <b>Image de partage</b> Un lien vers le site partagé sur Facebook montre l’image de partage en entier, refaite au format de 1200 × 630 pixels, sans rien de rogné sur les côtés.</li>
-        <li><span class="pr-meta">12 novembre 2026 —</span> <b>Chefs de parti</b> La fiche de David Coon affiche ses réseaux sociaux officiels. La fiche de Susan Holt mentionne qu’elle dirige le Parti libéral.</li>
-        <li><span class="pr-meta">11 novembre 2026 —</span> <b>Réseaux sociaux des ministres</b> Les fiches de 16 ministres sur 19 affichent leurs comptes Facebook, X ou Instagram, relevés sur leur fiche officielle du Parti libéral du N.-B.</li>
-        <li><span class="pr-meta">11 novembre 2026 —</span> <b>Flux RSS du Nouveau-Brunswick</b> L’adresse /feed.xml sert maintenant les nouvelles de l’Assemblée législative du Nouveau-Brunswick. Elle affichait un avis d’un autre site.</li>
-        <li><span class="pr-meta">10 novembre 2026 —</span> <b>Bouton de don retiré</b> Le bouton « Offre-moi un café » ne paraît plus sous les projets de loi ni au pied des pages.</li>
-        <li><span class="pr-meta">9 novembre 2026 —</span> <b>Menu lisible en thème sombre</b> En thème sombre, l’onglet du menu survolé par la souris restait en texte foncé, presque invisible. Il passe maintenant au rouge clair.</li>
-        <li><span class="pr-meta">9 novembre 2026 —</span> <b>Archives et Représentez votre ville</b> Nouvel onglet Archives : les législatures terminées y entreront, la 61e à l’ouverture de la 62e. La pastille Villes revient à côté du nom du site. Elle mène à la nouvelle page Représentez votre ville, avec les villes du Nouveau-Brunswick et leur prix.</li>
-        <li><span class="pr-meta">9 novembre 2026 —</span> <b>Deux drapeaux, deux langues</b> La version anglaise porte maintenant les couleurs du drapeau du Nouveau-Brunswick, rouge et or ; la version française garde celles du drapeau acadien. Le choix de langue se fait par les drapeaux, en haut à droite.</li>
+        <li><span class="pr-meta">3 décembre 2026 —</span> <b>Ouverture de DossierAlberta</b> Premier jour du site : projets de loi, député·e·s, Conseil exécutif et votes nominatifs de la 31e législature de l'Assemblée législative de l'Alberta.</li>
       </ul>
-      <p class="pr-note">Les 20 plus récentes, sur 25.</p>
+      <p class="pr-note">Du plus récent au plus ancien.</p>
     </div>
       <button type="button" class="maj-plus" id="journalPlus" hidden></button>
     </div>
@@ -394,11 +368,11 @@ function goToFederal(evt){
     </span>
   </nav>
   <div class="footer-inner">
-  <span class="footer-left-line"><span id="footerLeft">Site non officiel — données publiques de l'Assemblée législative du Nouveau-Brunswick ·</span> <span id="footerRight">Une réalisation de</span> <a class="footer-etmoi" id="footerDafr" href="https://www.dafrsolution.com" target="_blank" rel="noopener">DAFR Solution</a></span>
+  <span class="footer-left-line"><span id="footerLeft">Site non officiel — données publiques de l'Assemblée législative de l’Alberta ·</span> <span id="footerRight">Une réalisation de</span> <a class="footer-etmoi" id="footerDafr" href="https://www.dafrsolution.com" target="_blank" rel="noopener">DAFR Solution</a></span>
   <span class="footer-right-group">
     <a class="footer-gh" href="/regles" data-i18n="footer.regles">Les règles</a>
     <!-- N.-B. (Martin, 7 nov. 2026) : abonnement, café, flux RSS des abonné·e·s et crédit Flaticon retirés pour l'instant. -->
-    <a class="footer-gh" href="https://github.com/GrandFFormat/dossiernbrunswick" target="_blank" rel="noopener" data-i18n="footer.source">Code source</a>
+    <a class="footer-gh" href="https://github.com/GrandFFormat/dossieralberta" target="_blank" rel="noopener" data-i18n="footer.source">Code source</a>
   </span>
   </div>
 </footer>

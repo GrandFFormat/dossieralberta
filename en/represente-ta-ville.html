@@ -6,14 +6,8 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google tag (gtag.js) -->
-<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-6CZX26581K"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-6CZX26581K', { content_group: 'Assemblée' });
-</script>
+<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise du N.-B. (G-6CZX26581K)
+     est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
 <script src="/commun/consentement.js" defer=""></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -43,11 +37,11 @@
 })();
 </script>
 <title>Represent your city — DossierAlberta</title>
-<meta name="description" content="Put your city council’s decisions in plain language on DossierAlberta: how it works, what it costs, and the price for every New Brunswick city.">
-<link rel="canonical" href="https://dossiernbrunswick.ca/en/represente-ta-ville">
-<link rel="alternate" hreflang="fr-CA" href="https://dossiernbrunswick.ca/represente-ta-ville">
-<link rel="alternate" hreflang="en-CA" href="https://dossiernbrunswick.ca/en/represente-ta-ville">
-<link rel="alternate" hreflang="x-default" href="https://dossiernbrunswick.ca/represente-ta-ville">
+<meta name="description" content="Put your city council’s decisions in plain language on DossierAlberta: how it works, what it costs, and the price for every Alberta city.">
+<link rel="canonical" href="https://dossieralberta.ca/en/represente-ta-ville">
+<link rel="alternate" hreflang="fr-CA" href="https://dossieralberta.ca/represente-ta-ville">
+<link rel="alternate" hreflang="en-CA" href="https://dossieralberta.ca/en/represente-ta-ville">
+<link rel="alternate" hreflang="x-default" href="https://dossieralberta.ca/represente-ta-ville">
 
 
 
@@ -62,18 +56,18 @@
 <meta property="og:locale" content="en_CA">
 <meta property="og:locale:alternate" content="fr_CA">
 <meta property="og:title" content="Represent your city — DossierAlberta">
-<meta property="og:description" content="Put your city council’s decisions in plain language on DossierAlberta: how it works, what it costs, and the price for every New Brunswick city.">
-<meta property="og:url" content="https://dossiernbrunswick.ca/en/represente-ta-ville">
-<meta property="og:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+<meta property="og:description" content="Put your city council’s decisions in plain language on DossierAlberta: how it works, what it costs, and the price for every Alberta city.">
+<meta property="og:url" content="https://dossieralberta.ca/en/represente-ta-ville">
+<meta property="og:image" content="https://dossieralberta.ca/dossieralberta-partage.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="DossierAlberta — veille citoyenne de l'Assemblée législative du Nouveau-Brunswick">
+<meta property="og:image:alt" content="DossierAlberta — veille citoyenne de l'Assemblée législative de l’Alberta">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Represent your city — DossierAlberta">
-<meta name="twitter:description" content="Put your city council’s decisions in plain language on DossierAlberta: how it works, what it costs, and the price for every New Brunswick city.">
-<meta name="twitter:image" content="https://dossiernbrunswick.ca/dossiernbrunswick-partage.png">
+<meta name="twitter:description" content="Put your city council’s decisions in plain language on DossierAlberta: how it works, what it costs, and the price for every Alberta city.">
+<meta name="twitter:image" content="https://dossieralberta.ca/dossieralberta-partage.png">
 
 <link rel="icon" type="image/svg+xml" href="/commun/nb.svg">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -91,19 +85,19 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://dossiernbrunswick.ca/en/"
+      "item": "https://dossieralberta.ca/en/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Représentez votre ville",
-      "item": "https://dossiernbrunswick.ca/en/represente-ta-ville"
+      "item": "https://dossieralberta.ca/en/represente-ta-ville"
     }
   ]
 }
 </script>
 <link rel="stylesheet" href="/commun/dq.css">
-<!-- Le design du Nouveau-Brunswick, posé par-dessus dq.css. Il apporte ses polices (Barlow,
+<!-- Le design de l’Alberta, posé par-dessus dq.css. Il apporte ses polices (Barlow,
      servies par le site, commun/polices/) : plus rien n'est chargé chez Google Fonts. -->
 <link rel="stylesheet" href="/commun/nb.css">
 </head>
@@ -149,8 +143,7 @@
         <span data-i18n="nav.villes">Cities</span>
       </summary>
       <ul>
-        <!-- Les volets de ville (N.-B.) : Fredericton depuis le 19 nov. 2026. Barre oblique finale obligatoire. -->
-        <li><a href="/fredericton/?lang=en">Fredericton</a></li>
+        <!-- Alberta : aucun volet de ville pour l'instant (le volet Fredericton du N.-B. est retiré). -->
         <li class="villes-rtv"><a id="lienRtv" href="/en/represente-ta-ville">+ <span data-i18n="nav.rtv">Represent your city</span></a></li>
       </ul>
     </details>
@@ -253,7 +246,7 @@ function goToFederal(evt){
       <h1 class="hero-h1 rtv-h1">Represent your city</h1>
       <p class="view-hero-sub">
         
-        DossierAlberta puts the Legislative Assembly in plain language. The same can be done for a city council — its decisions, its votes, its spending. <b>No New Brunswick city is covered yet.</b> Raise your hand and yours could be the first. <a class="rtv-lien" href="https://dossierquebec.ca/montreal/?lang=en" target="_blank" rel="noopener">See what it looks like, on the City of Montréal →</a>
+        DossierAlberta puts the Legislative Assembly in plain language. The same can be done for a city council — its decisions, its votes, its spending. <b>No Alberta city is covered yet.</b> Raise your hand and yours could be the first. <a class="rtv-lien" href="https://dossierquebec.ca/montreal/?lang=en" target="_blank" rel="noopener">See what it looks like, on the City of Montréal →</a>
       </p>
     </div>
 
@@ -280,35 +273,7 @@ function goToFederal(evt){
         </tbody></table>
         </details>
 
-        <details class="rtv-menu"><summary class="rtv-menu-titre">New Brunswick cities and their prices</summary>
-        <p class="rtv-villes-titre"><b>The fifteen largest</b>
-          <span class="rtv-archaique-legende">Surveyed 8 November 2026. A city with no mark can be delivered as is.</span></p>
-        <table class="rtv-villes">
-          <tbody><tr><th>#</th><th>City</th><th>Population (2021)</th><th>Price per month</th></tr>
-          <tr class="rtv-permission"><td>1</td><td>Moncton</td><td>79,470</td><td>$100 <span class="rtv-etat">Permission</span></td></tr>
-          <tr><td>2</td><td>Saint John</td><td>69,895</td><td>$100</td></tr>
-          <tr class="rtv-permission"><td>3</td><td>Fredericton</td><td>63,116</td><td>$100 <span class="rtv-etat">Permission</span></td></tr>
-          <tr class="rtv-bloquee"><td>4</td><td>Dieppe</td><td>28,114</td><td><span class="rtv-etat">Blocked</span></td></tr>
-          <tr class="rtv-bloquee"><td>5</td><td>Riverview</td><td>20,584</td><td><span class="rtv-etat">Blocked</span></td></tr>
-          <tr><td>6</td><td>Quispamsis</td><td>18,768</td><td>$50</td></tr>
-          <tr class="rtv-bloquee"><td>7</td><td>Miramichi</td><td>17,692</td><td><span class="rtv-etat">Blocked</span></td></tr>
-          <tr class="rtv-archaique"><td>8</td><td>Edmundston</td><td>16,437</td><td>$75</td></tr>
-          <tr><td>9</td><td>Tracadie</td><td>16,043</td><td>$50</td></tr>
-          <tr><td>10</td><td>Bathurst</td><td>12,157</td><td>$50</td></tr>
-          <tr class="rtv-permission"><td>11</td><td>Rothesay</td><td>11,977</td><td>$50 <span class="rtv-etat">Permission</span></td></tr>
-          <tr class="rtv-barree"><td>12</td><td>Cap-Acadie</td><td>9,159</td><td><span class="rtv-etat">Nothing to follow</span></td></tr>
-          <tr class="rtv-archaique"><td>13</td><td>Oromocto</td><td>9,045</td><td>$75</td></tr>
-          <tr class="rtv-barree"><td>14</td><td>Shediac</td><td>7,535</td><td><span class="rtv-etat">Nothing to follow</span></td></tr>
-          <tr class="rtv-barree"><td>15</td><td>Campbellton</td><td>7,047</td><td><span class="rtv-etat">Nothing to follow</span></td></tr>
-        </tbody></table>
-        <ul class="rtv-legende">
-          <li class="rtv-permission"><span class="rtv-etat">Permission</span> the city’s terms of use require written permission. We ask for it before publishing.</li>
-          <li class="rtv-bloquee"><span class="rtv-etat">Blocked</span> the site answers an automated reader with a challenge page instead of the document. We do not work around that.</li>
-          <li class="rtv-barree"><span class="rtv-etat">Nothing to follow</span> the city has published nothing since 2023. There is no report to make.</li>
-          <li><span class="rtv-archaique-puce"></span> scanned minutes: they have to be read as images, hence $25 more a month.</li>
-        </ul>
-        <p class="rtv-note">Population from the 2021 Census of Canada. Any city not on this list is under 7,000 people, at $50 a month.</p>
-        </details>
+        <!-- Alberta (3 déc. 2026) : le relevé des villes du N.-B. (droits, blocages, populations) est retiré ; aucun relevé fait pour l’Alberta. -->
 
         <details class="rtv-menu"><summary class="rtv-menu-titre">Terms</summary>
         <p>Sponsorship is taken in three-month blocks. One sponsor per city. If several want the same city, sealed bids, best offer wins.</p>
@@ -317,7 +282,7 @@ function goToFederal(evt){
       </div>
 
       <form class="rtv-form" id="rtvForm" onsubmit="event.preventDefault(); rtvEnvoyer(this)">
-        <label><span>Your city</span><input name="ville" required="" maxlength="80" placeholder="Bathurst, Tracadie, Quispamsis…"></label>
+        <label><span>Your city</span><input name="ville" required="" maxlength="80" placeholder="Calgary, Red Deer, Lethbridge…"></label>
         <label><span>Your name or your organization's</span><input name="nom" required="" maxlength="120"></label>
         <label><span>Your email</span><input name="courriel" type="email" required="" maxlength="200"></label>
         <fieldset>
@@ -419,11 +384,11 @@ function goToFederal(evt){
     </span>
   </nav>
   <div class="footer-inner">
-  <span class="footer-left-line"><span id="footerLeft">Unofficial site — public data from New Brunswick's Legislative Assembly ·</span> <span id="footerRight">A project by</span> <a class="footer-etmoi" id="footerDafr" href="https://www.dafrsolution.com/en" target="_blank" rel="noopener">DAFR Solution</a></span>
+  <span class="footer-left-line"><span id="footerLeft">Unofficial site — public data from Alberta's Legislative Assembly ·</span> <span id="footerRight">A project by</span> <a class="footer-etmoi" id="footerDafr" href="https://www.dafrsolution.com/en" target="_blank" rel="noopener">DAFR Solution</a></span>
   <span class="footer-right-group">
     <a class="footer-gh" href="/en/regles" data-i18n="footer.regles">The rules</a>
     <!-- N.-B. (Martin, 7 nov. 2026) : abonnement, café, flux RSS des abonné·e·s et crédit Flaticon retirés pour l'instant. -->
-    <a class="footer-gh" href="https://github.com/GrandFFormat/dossiernbrunswick" target="_blank" rel="noopener" data-i18n="footer.source">Source code</a>
+    <a class="footer-gh" href="https://github.com/GrandFFormat/dossieralberta" target="_blank" rel="noopener" data-i18n="footer.source">Source code</a>
   </span>
   </div>
 </footer>
