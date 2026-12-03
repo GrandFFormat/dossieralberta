@@ -411,6 +411,8 @@ nav.tabs a, .nav-villes{padding:6px 5px;}
   font-family:var(--nb-titre); font-weight:600; font-size:12px; letter-spacing:.1em; text-transform:uppercase; opacity:1;
 }
 #view-apercu .hero-session sup{font-size:.75em; line-height:0;}
+#view-apercu .hero-drapeau{display:block; margin-bottom:14px; color:#fff; text-decoration:underline; text-underline-offset:3px; letter-spacing:.06em;}
+#view-apercu .hero-drapeau:hover{color:var(--nb-surligne, #fff); text-decoration-thickness:2px;}
 #view-apercu .hero-h1{
   grid-column:1; grid-row:2;
   position:relative; overflow:hidden; background:var(--nb-bleu); color:#fff;
