@@ -45,7 +45,7 @@
   --nb-bleu:#030e84;
   --nb-bleu-fonce:#020a5e;
   --nb-bleu-nuit:#01063f;
-  --nb-rouge:#ca3766;
+  --nb-rouge:#2546c8;   /* Alberta FR : un 2e bleu, plus vif (Martin : « bleu blanc ») */
   /* Le rouge quand il sert d’ENCRE (un lien, un chiffre, un filet) et non de fond plein : les
      deux usages ne peuvent pas partager un jeton, puisqu’en thème sombre l’encre doit
      s’éclaircir et le fond rester profond. */
@@ -54,15 +54,22 @@
      replis #5B6570 et #fff, les mêmes dans les deux thèmes. */
   --muted:var(--slate);
   --bg:var(--card);
-  --nb-rouge-fonce:#9c2049;
-  --nb-jaune:#feba35;
+  --nb-rouge-fonce:#1a2f95;
+  --nb-jaune:#ffffff;   /* Alberta FR : le blanc du drapeau */
+  --nb-surligne:#d6ddf8;   /* le surligneur et la sélection */
+  --nb-rose-fleur:#ca3766;   /* la rose sauvage du drapeau franco-albertain */
   --nb-filet:rgba(29,31,32,.16);
   --nb-titre:'Barlow Condensed', system-ui, sans-serif;
   /* ALBERTA (Martin, 3 déc. 2026) : la fleur de lys du drapeau franco-albertain remplace l'étoile
-     acadienne ; la rose sauvage remplace les vagues du N.-B. en anglais. Dessins maison, en masque. */
+     acadienne ; la rose sauvage remplace les vagues du N.-B. en anglais. Dessins maison, en masque. Anglais (Martin) : les Rocheuses. */
   --nb-lys:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='%23000'%3E %3Cpath d='M50 3C39 16 33 32 40 52h20C67 32 61 16 50 3z'/%3E %3Cpath d='M38 55C31 38 16 31 7 40c-7 8-3 21 8 21-6-6-4-14 4-13 8 1 13 8 15 14z'/%3E %3Cpath d='M62 55C69 38 84 31 93 40c7 8 3 21-8 21 6-6 4-14-4-13-8 1-13 8-15 14z'/%3E %3Crect x='28' y='56' width='44' height='9' rx='2'/%3E %3Cpath d='M41 67c-1 12-6 21-15 27h13c6-6 9-15 9-27z'/%3E %3Cpath d='M59 67c1 12 6 21 15 27H61c-6-6-9-15-9-27z'/%3E %3Cpath d='M46 67h8l-1 30h-6z'/%3E%3C/g%3E%3C/svg%3E");
   --nb-rose:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3Cmask id='m'%3E%3Crect width='100' height='100' fill='%23fff'/%3E%3Cg stroke='%23000' stroke-width='3.5' stroke-linecap='round'%3E%3Cpath d='M50 50L78.2 11.2'/%3E%3Cpath d='M50 50L95.7 64.8'/%3E%3Cpath d='M50 50L50.0 98.0'/%3E%3Cpath d='M50 50L4.3 64.8'/%3E%3Cpath d='M50 50L21.8 11.2'/%3E%3C/g%3E%3Ccircle cx='50' cy='50' r='12' fill='%23000'/%3E%3C/mask%3E%3C/defs%3E%3Cg mask='url(%23m)' fill='%23000'%3E%3Ccircle cx='50.0' cy='25.0' r='21'/%3E%3Ccircle cx='73.8' cy='42.3' r='21'/%3E%3Ccircle cx='64.7' cy='70.2' r='21'/%3E%3Ccircle cx='35.3' cy='70.2' r='21'/%3E%3Ccircle cx='26.2' cy='42.3' r='21'/%3E%3C/g%3E%3Ccircle cx='50' cy='50' r='6.5' fill='%23000'/%3E%3C/svg%3E");
-  --nb-symbole:var(--nb-lys);
+  --nb-roc:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 100'%3E%3Cdefs%3E%3Cmask id='m'%3E%3Crect width='200' height='100' fill='%23fff'/%3E%3Cg fill='none' stroke='%23000' stroke-width='3.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M28 54l6-4 5 5 5-6 5 5'/%3E%3Cpath d='M71 32l7-5 6 6 6-6 7 6 5-4'/%3E%3Cpath d='M120 46l5-3 4 4 5-4 5 4'/%3E%3C/g%3E%3C/mask%3E%3C/defs%3E%3Cpath mask='url(%23m)' fill='%23000' d='M0 100L40 36 58 58 86 10 116 48 130 30 166 76 178 64 200 100z'/%3E%3C/svg%3E");
+  /* Français : la rose dans l'affiche, la fleur de lys dans la boîte et devant le nom (les 2 fleurs du drapeau). */
+  --nb-hero-symbole:var(--nb-rose);
+  --nb-hero-couleur:var(--nb-rose-fleur);
+  --nb-boite-symbole:var(--nb-lys);
+  --nb-boite-couleur:#ffffff;
 
   --ink:#1d1f20;
   --ink-2:#424244;
@@ -72,7 +79,7 @@
   --line:#1d1f20;
   --line-soft:#e1e1e4;
   --slate:#5d5d60;
-  --sur-clair:#01063f;   /* le texte sur le jaune : bleu nuit */
+  --sur-clair:#01063f;   /* le texte sur le « jaune » (bleu pâle en français) : bleu nuit */
   --sur-fonce:#ffffff;
   --gold:#030e84;
   --gold-soft:#e7e8f6;
@@ -81,7 +88,7 @@
   --gold-pale:#b6b9e6;
   --gold-paler:#e7e8f6;
   --ink-bg:#01063f;
-  --yellow:#feba35;
+  --yellow:#e3e8fb;
   --green:#1f7a3f;
   --green-soft:#d3ecdc;
   --red:#ca3766;
@@ -92,7 +99,7 @@
 }
 /* Le sombre du cahier : un bleu nuit, pas un gris. */
 html[data-theme="dark"]{
-  --nb-rouge-encre:#ff8fb3;
+  --nb-rouge-encre:#8fa2ff;
   --nb-filet:rgba(255,255,255,.18);
   --ink:#f1f1f3;
   --ink-2:#c9cbd1;
@@ -109,7 +116,7 @@ html[data-theme="dark"]{
   --gold-pale:#b6b9e6;
   --gold-paler:#e7e8f6;
   --ink-bg:#01063f;
-  --yellow:#feba35;
+  --yellow:#e3e8fb;
   --green:#5fcb8a;
   --green-soft:#123a26;
   --red:#ff8fb3;
@@ -318,7 +325,7 @@ html[data-theme="dark"] .band-blue{ --slate:#c8cbee; --gold:#b6b9e6; }
 /* ---------- 4. LES PIÈCES ---------- */
 
 body{background:var(--paper); color:var(--ink);}
-::selection{background:var(--nb-jaune); color:var(--nb-bleu-nuit);}
+::selection{background:var(--nb-surligne); color:var(--nb-bleu-nuit);}
 
 /* Les titres : Barlow Condensed, 600, en capitales, interligne serré. */
 h1, h2, h3, .hero-h1, .section-head h2, .view h2, .stat-cell b{
@@ -335,11 +342,11 @@ h1, h2, h3, .hero-h1, .section-head h2, .view h2, .stat-cell b{
 #dq-topbar{border-bottom:1px solid var(--nb-filet);}
 .brand-text .brand-title{font-family:var(--nb-titre); font-weight:600; font-size:22px; letter-spacing:.02em; text-transform:none; white-space:nowrap;}
 .brand-blue{color:var(--nb-rouge-encre);}
-html[data-theme="dark"] .brand-blue{color:#ff8fb3;}
+html[data-theme="dark"] .brand-blue{color:#8fa2ff;}
 /* La fleur de lys dorée devant le nom (Alberta, 3 déc. 2026 ; avant, l'étoile du N.-B.), à la place de la feuille d'érable de DQ (Martin,
    7 nov. 2026). Décor seulement. La feuille d'érable reste après le nom : c'est la passerelle
    vers DossierCanada (Martin, 8 nov. 2026). */
-.brand-text .brand-title::before{content:''; display:inline-block; width:.85em; height:.85em; vertical-align:-.08em; background:var(--nb-jaune); margin-right:8px; -webkit-mask:var(--nb-lys) center / contain no-repeat; mask:var(--nb-lys) center / contain no-repeat;}
+.brand-text .brand-title::before{content:''; display:inline-block; width:.85em; height:.85em; vertical-align:-.08em; background:var(--gold); margin-right:8px; -webkit-mask:var(--nb-lys) center / contain no-repeat; mask:var(--nb-lys) center / contain no-repeat;}
 
 /* Les onglets : numérotés, le numéro en rouge ; l'onglet courant en bleu, sans pastille. */
 nav.tabs a{font-family:var(--nb-titre); font-weight:600; font-size:14px; padding:6px 6px; border-color:transparent;}
@@ -412,9 +419,9 @@ nav.tabs a, .nav-villes{padding:6px 5px;}
 #view-apercu .hero-session[hidden] + .hero-h1{grid-row:1 / 3; padding-top:56px;}
 /* Le symbole (fleur de lys en français, rose sauvage en anglais), en bas à droite du bloc bleu : décor seulement. */
 #view-apercu .hero-h1::after{
-  content:''; position:absolute; right:-40px; bottom:-30px; width:280px; height:280px;
-  background:var(--nb-jaune); opacity:.9; pointer-events:none;
-  -webkit-mask:var(--nb-symbole) center / contain no-repeat; mask:var(--nb-symbole) center / contain no-repeat;
+  content:''; position:absolute; right:-45px; bottom:-45px; width:240px; height:240px;
+  background:var(--nb-hero-couleur); opacity:.95; pointer-events:none;
+  -webkit-mask:var(--nb-hero-symbole) center / contain no-repeat; mask:var(--nb-hero-symbole) center / contain no-repeat;
 }
 #view-apercu .hero-h1 > span{position:relative; z-index:1;}
 #view-apercu .hero-h1 .hero-sujet{
@@ -437,7 +444,7 @@ nav.tabs a, .nav-villes{padding:6px 5px;}
 #view-apercu .hero-manifesto p{font-size:22px; line-height:1.45; font-weight:400;}
 @media (max-width:900px){ #view-apercu .hero-manifesto p{font-size:19px;} }
 /* Ce que le site cherche à faire, surligné au marqueur jaune (Martin, 8 nov. 2026). */
-#view-apercu .hero-manifesto p b{font-weight:700; color:var(--nb-bleu-nuit); background:linear-gradient(transparent 12%, var(--nb-jaune) 12%, var(--nb-jaune) 92%, transparent 92%); padding:0 3px; -webkit-box-decoration-break:clone; box-decoration-break:clone;}
+#view-apercu .hero-manifesto p b{font-weight:700; color:var(--nb-bleu-nuit); background:linear-gradient(transparent 12%, var(--nb-surligne) 12%, var(--nb-surligne) 92%, transparent 92%); padding:0 3px; -webkit-box-decoration-break:clone; box-decoration-break:clone;}
 #view-apercu .hero-cta{
   background:var(--nb-rouge); color:#fff; border:0; box-shadow:none; padding:12px 22px;
   font-family:var(--nb-titre); font-weight:600; font-size:16px; letter-spacing:.04em;
@@ -513,7 +520,7 @@ footer::before{
   color:var(--nb-rouge-encre); background:transparent; border:0; padding:0; margin:0 0 10px;
   font-family:var(--nb-titre); font-weight:600; font-size:13px; letter-spacing:.1em;
 }
-html[data-theme="dark"] .hero-h1 .hero-sujet{color:#ff8fb3;}
+html[data-theme="dark"] .hero-h1 .hero-sujet{color:#8fa2ff;}
 .hero-outline{-webkit-text-stroke:0; color:inherit;}
 .hero-blue{color:var(--gold);}
 .hero-h1-md{
@@ -523,7 +530,7 @@ html[data-theme="dark"] .hero-h1 .hero-sujet{color:#ff8fb3;}
 
 /* Le sombre : le rouge du drapeau passe sous le seuil de lecture sur le bleu nuit, on prend
    sa version claire pour les petits textes (numéros d'onglet)  */
-html[data-theme="dark"] nav.tabs a .n{color:#ff8fb3;}
+html[data-theme="dark"] nav.tabs a .n{color:#8fa2ff;}
 html[data-theme="dark"] .hero-h1-md, html[data-theme="dark"] .section-head{border-bottom-color:var(--gold);}
 
 /* dq.css fait défiler la barre d'onglets à l'horizontale ; la liste des villes, qui s'ouvre
@@ -562,7 +569,7 @@ html[data-theme="dark"] #view-apercu .calendar-box.nb-etat .status{color:#dbe4ff
 #view-apercu .ch-badge{background:transparent; border:0; color:var(--nb-rouge-encre); font-family:var(--nb-titre); font-weight:700; font-size:22px; padding:0; box-shadow:none;}
 #view-apercu .ch-title{font-size:15px; font-weight:500; line-height:1.35; color:var(--ink); margin:8px 0 12px;}
 /* N.-B. (Martin, 3 déc. 2026) : l'étape, le bouton et le partage alignés d'une carte à l'autre, peu importe la longueur du titre. */
-#view-apercu .ch-stage{display:inline-block; margin-top:auto; background:var(--red-soft); color:var(--nb-rouge-fonce); border:0; font-size:11px; letter-spacing:.04em; text-transform:uppercase; padding:3px 10px;}
+#view-apercu .ch-stage{display:inline-block; margin-top:auto; background:var(--gold-soft); color:var(--nb-rouge-fonce); border:0; font-size:11px; letter-spacing:.04em; text-transform:uppercase; padding:3px 10px;}
 #view-apercu .ch-demand{background:transparent; border:0; color:var(--nb-bleu); font-size:12px; font-weight:600; letter-spacing:.04em; text-transform:uppercase; padding:0; margin-top:14px; box-shadow:none;}
 #view-apercu .nb-agir{display:flex; flex-wrap:wrap; gap:6px; margin:14px 0 0; font-size:13px; color:var(--slate);}
 #view-apercu .nb-agir a{color:var(--nb-bleu-fonce); text-decoration:underline;}
@@ -572,7 +579,7 @@ html[data-theme="dark"] #view-apercu .ch-card{box-shadow:0 0 0 1px rgba(255,255,
 html[data-theme="dark"] #view-apercu .ch-num,
 html[data-theme="dark"] #view-apercu .ch-demand{color:var(--gold);}
 html[data-theme="dark"] #view-apercu .ch-badge{color:#ff6b80;}
-html[data-theme="dark"] #view-apercu .ch-stage{background:#5a1636; color:#ffd0d7;}
+html[data-theme="dark"] #view-apercu .ch-stage{background:#141c63; color:#c8cbee;}
 
 /* 3. Projets récents (2/3) et les deux boîtes (1/3). Les cartes n'ont pas de colonne de droite. */
 .nb-recents{display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:48px; align-items:start; padding:48px 0 56px;}
@@ -584,7 +591,7 @@ html[data-theme="dark"] #view-apercu .ch-stage{background:#5a1636; color:#ffd0d7
 .nb-boite.promo-accueil{background:var(--nb-bleu);}
 .nb-boite.nb-commandite{background:var(--nb-rouge);}
 /* Le symbole en or, coupé par le coin de la boîte bleue. */
-.nb-boite.promo-accueil::after{content:''; position:absolute; top:-30px; right:-30px; width:120px; height:120px; background:var(--nb-jaune); -webkit-mask:var(--nb-symbole) center / contain no-repeat; mask:var(--nb-symbole) center / contain no-repeat;}
+.nb-boite.promo-accueil::after{content:''; position:absolute; top:-30px; right:-30px; width:120px; height:120px; background:var(--nb-boite-couleur); -webkit-mask:var(--nb-boite-symbole) center / contain no-repeat; mask:var(--nb-boite-symbole) center / contain no-repeat;}
 .nb-boite .promo-sur{position:relative; z-index:1; margin:0 0 6px; font-family:'Barlow',system-ui,sans-serif; font-weight:600; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--nb-jaune);}
 .nb-boite h2{position:relative; z-index:1; margin:0 0 8px; max-width:none; font-family:var(--nb-titre); font-weight:600; font-size:24px; line-height:1; letter-spacing:-.015em; text-transform:uppercase; color:#fff;}
 .nb-boite.promo-accueil h2{max-width:220px;}
@@ -679,6 +686,8 @@ html[data-theme="dark"] .nb-ligne-num, html[data-theme="dark"] .nb-ligne-fleche,
 
 /* La feuille d'érable collée au nom, à la même distance que l'étoile (Martin, 8 nov. 2026). */
 #dq-topbar .brand .maple-flip{margin-left:-6px;}
+/* Alberta FR (bleu et blanc) : la feuille prend le bleu vif, le « jaune » de DQ étant ici un bleu pâle. */
+html:not([lang="en"]) .maple-flip:not(.is-red){color:var(--nb-rouge-encre);}
 html.entete-etroite #dq-topbar .brand .maple-flip,
 html.etroit #dq-topbar .brand .maple-flip{margin-left:0;}
 
@@ -768,7 +777,11 @@ html[lang="en"]{
   --gold-pale:#b4c1e4;
   --gold-paler:#e7ecf7;
   --ink-bg:#061a4a;
-  --nb-symbole:var(--nb-rose);
+  --nb-surligne:#feba35;
+  --nb-hero-symbole:var(--nb-roc);
+  --nb-hero-couleur:#ffffff;
+  --nb-boite-symbole:var(--nb-roc);
+  --nb-boite-couleur:#ffffff;
 }
 html[lang="en"][data-theme="dark"]{
   --nb-rouge-encre:#9db4ff;
@@ -793,7 +806,8 @@ html[lang="en"][data-theme="dark"] .band-blue{--gold:#feba35;}
 html[lang="en"] .brand-text .brand-title::before{content:none;}
 
 /* L'affiche : chiffres sur l'or, chapô sans surligneur (la rose vient de --nb-symbole). */
-html[lang="en"] #view-apercu .hero-h1::after{right:-60px; bottom:-60px; width:230px; height:230px;}
+html[lang="en"] #view-apercu .hero-h1::after{right:-6px; bottom:-2px; width:250px; height:125px;}
+html[lang="en"] .nb-boite.promo-accueil::after{top:-6px; right:-10px; width:130px; height:65px;}
 html[lang="en"] #view-apercu .hero-manifesto p b{background:none; padding:0; color:var(--ink);}
 html[lang="en"] #view-apercu .stat-band{background:var(--nb-jaune); color:#1d1f20;}
 html[lang="en"] #view-apercu .stat-cell + .stat-cell{border-color:rgba(29,31,32,.22);}
@@ -892,3 +906,7 @@ html[data-theme="dark"] #view-apercu .ch-badge.ch-rang{color:var(--gold);}
 /* Martin (3 déc. 2026) : la source surlignée en jaune, texte bleu foncé. */
 #band-actu .nb-motion-corps p.nb-motion-source{display:inline-block; background:var(--nb-jaune); color:var(--nb-bleu); padding:2px 6px; font-size:13px;}
 #band-actu .nb-motion-source a{color:var(--nb-bleu);}
+
+/* Alberta FR, thème sombre : le surligneur passe au bleu vif, texte blanc (le bleu pâle manquait de contraste). */
+html[data-theme="dark"]:not([lang="en"]){--nb-surligne:#2546c8;}
+html[data-theme="dark"]:not([lang="en"]) #view-apercu .hero-manifesto p b{color:#fff;}
