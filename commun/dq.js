@@ -932,17 +932,17 @@ function applyAssemblyState(){
     : 'L\'Assemblée a été dissoute le 27 août 2026 : ces 125 personnes ne sont plus députées — ce sont les sortant·e·s de la 43e législature. Les personnes élues le 5 octobre paraîtront ici à l\'ouverture de la nouvelle Assemblée, le 17 novembre. Leur bilan de votes ci-dessous reste celui de cette législature.';
 }
 
-/* N.-B. : LA BASCULE DE LANGUE EN DRAPEAUX (Martin, 9 nov. 2026, maquette du design).
-   Une seule case, celle de l'AUTRE langue, comme le mot « English » avant (Martin) : FR porte
-   le drapeau acadien, EN le drapeau du N.-B. (un seul drapeau chacun, Martin). Les dessins sont ici,
-   dans la fonction : applyLanguage l'appelle avant que le reste du fichier soit lu. */
+/* ALBERTA : LA BASCULE DE LANGUE EN DRAPEAUX (reprise du N.-B., Martin, 3 déc. 2026).
+   Une seule case, celle de l'AUTRE langue : FR porte le drapeau franco-albertain, EN le drapeau
+   de l'Alberta. Les deux images viennent des fichiers officiels d'alberta.ca (Alberta emblems),
+   réduites sans retouche. applyLanguage appelle cette fonction avant que le reste du fichier soit lu. */
 function poserBasculeLangue(b){
-  const nb = '<img class="lg-drapeau" src="/commun/drapeau-nb.svg" alt="" width="22" height="14">';   // le vrai drapeau (Wikimedia Commons, domaine public)
-  const acadie = '<svg class="lg-drapeau" viewBox="0 0 30 20" aria-hidden="true"><rect width="10" height="20" fill="#0033a0"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#e4002b"/><path fill="#ffd100" d="M5 2.2l.9 2.6h2.7l-2.2 1.6.8 2.6L5 7.4 2.8 9l.8-2.6-2.2-1.6h2.7z"/></svg>';
+  const ab = '<img class="lg-drapeau" src="/commun/drapeau-ab.png" alt="" width="28" height="14">';
+  const franco = '<img class="lg-drapeau" src="/commun/drapeau-franco-albertain.png" alt="" width="23" height="14">';
   const fr = currentLang !== 'en';
   b.classList.add('lang-drapeaux');
-  b.innerHTML = fr ? '<span class="lg" lang="en">' + nb + '<b>EN</b></span>'
-                  : '<span class="lg" lang="fr">' + acadie + '<b>FR</b></span>';
+  b.innerHTML = fr ? '<span class="lg" lang="en">' + ab + '<b>EN</b></span>'
+                  : '<span class="lg" lang="fr">' + franco + '<b>FR</b></span>';
   const t = fr ? 'English version' : 'Version française';
   b.setAttribute('aria-label', t);
   b.setAttribute('title', t);
