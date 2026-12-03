@@ -909,9 +909,14 @@ html[data-theme="dark"] #view-apercu .ch-badge.ch-rang{color:var(--gold);}
 html[data-theme="dark"]:not([lang="en"]){--nb-surligne:#2546c8;}
 html[data-theme="dark"]:not([lang="en"]) #view-apercu .hero-manifesto p b{color:#fff;}
 
-/* Alberta FR (Martin, 3 déc. 2026) : la rose sauvage dessinée comme celle du drapeau franco-albertain
-   (pétales échancrés, points blancs au centre) ; l'ancienne, cœur foncé et rayons, faisait coquelicot. */
-html:not([lang="en"]) #view-apercu .hero-h1::after{
-  -webkit-mask:none; mask:none; opacity:1;
+/* Alberta FR (Martin, 3 déc. 2026) : la fleur de lys blanche dans l'affiche bleue ; la rose sauvage
+   (dessinée comme sur le drapeau franco-albertain) dans le bloc bleu des chiffres, à droite. */
+html:not([lang="en"]) #view-apercu .hero-h1::after{background:#fff; opacity:1;
+  -webkit-mask:var(--nb-lys) center / contain no-repeat; mask:var(--nb-lys) center / contain no-repeat;}
+html:not([lang="en"]) #view-apercu .stat-band{position:relative; overflow:hidden;}
+html:not([lang="en"]) #view-apercu .stat-band > *{position:relative; z-index:1;}
+html:not([lang="en"]) #view-apercu .stat-band::after{
+  content:''; position:absolute; right:-45px; bottom:-45px; width:240px; height:240px; pointer-events:none;
   background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='%23ca3766'%3E%3Ccircle cx='50' cy='50' r='27'/%3E%3Ccircle cx='45.5' cy='21.4' r='15.5'/%3E%3Ccircle cx='62.3' cy='23.7' r='15.5'/%3E%3Ccircle cx='75.8' cy='36.8' r='15.5'/%3E%3Ccircle cx='78.8' cy='53.5' r='15.5'/%3E%3Ccircle cx='70.5' cy='70.5' r='15.5'/%3E%3Ccircle cx='55.5' cy='78.5' r='15.5'/%3E%3Ccircle cx='36.8' cy='75.8' r='15.5'/%3E%3Ccircle cx='24.6' cy='64.1' r='15.5'/%3E%3Ccircle cx='21.4' cy='45.5' r='15.5'/%3E%3Ccircle cx='28.8' cy='30.2' r='15.5'/%3E%3C/g%3E%3Cg fill='%23fff'%3E%3Ccircle cx='50' cy='50' r='3.6'/%3E%3Ccircle cx='58.7' cy='55.0' r='1.8'/%3E%3Ccircle cx='50.0' cy='60.0' r='1.8'/%3E%3Ccircle cx='41.3' cy='55.0' r='1.8'/%3E%3Ccircle cx='41.3' cy='45.0' r='1.8'/%3E%3Ccircle cx='50.0' cy='40.0' r='1.8'/%3E%3Ccircle cx='58.7' cy='45.0' r='1.8'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat;
 }
+@media (max-width:900px){ html:not([lang="en"]) #view-apercu .stat-band::after{width:120px; height:120px; right:-24px; bottom:-24px;} }
