@@ -24,7 +24,7 @@ async function compter(req) {
   await fetch(`${url}/rest/v1/feed_hits`, {
     method: 'POST',
     headers: { apikey: key, Authorization: `Bearer ${key}`, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
-    body: JSON.stringify({ ua: `[NB] ${ua}`.slice(0, 300), abonnes: m ? Number(m[1]) : null }),
+    body: JSON.stringify({ ua: `[AB] ${ua}`.slice(0, 300), abonnes: m ? Number(m[1]) : null }),
     signal: AbortSignal.timeout(800),
   });
 }
