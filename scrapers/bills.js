@@ -187,7 +187,8 @@ function resumeDe(leg, ses, num) {
 async function main() {
   const { leg, ses: derniere } = await sessionEnCours();
   console.log(`${leg}e législature, session en cours : ${derniere}`);
-  const deputes = lireJson('data/deputes.json')?.deputes || [];
+  const lus = lireJson('data/deputes.json') || {};
+  const deputes = [...(lus.deputes || []), ...(lus.anciens || [])];
   const deputeParMid = new Map(deputes.filter((d) => d.mid).map((d) => [String(d.mid), d]));
 
   const bills = [];

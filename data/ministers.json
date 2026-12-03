@@ -1,141 +1,190 @@
 {
-  "source": "https://www.legnb.ca/en/members/executive-council",
-  "sourceFr": "https://www.legnb.ca/fr/parlementaires/conseil-executif",
-  "scrapedAt": "2026-12-02T09:42:59.199Z",
-  "count": 19,
+  "source": "https://www.assembly.ab.ca/members/members-of-the-legislative-assembly",
+  "sourceFr": "https://www.assembly.ab.ca/members/members-of-the-legislative-assembly",
+  "scrapedAt": "2026-12-03T10:39:24.169Z",
+  "count": 26,
   "ministers": [
     {
-      "name": "Susan Holt",
-      "role": "Première ministre · Présidente du Conseil exécutif · Ministre responsable des Langues officielles",
-      "roleEn": "Premier · President of the Executive Council · Minister responsible for Official Languages",
-      "party": "LIB",
-      "assnatId": 182
+      "name": "Danielle Smith",
+      "role": "Première ministre et présidente du Conseil exécutif · Ministre des Relations intergouvernementales",
+      "roleEn": "President of the Executive Council (Premier) · Minister of Intergovernmental Relations",
+      "party": "UCP",
+      "assnatId": 814
     },
     {
-      "name": "Lyne Chantal Boudreau",
-      "role": "Ministre des Aînés · Ministre responsable de l’équité des femmes et des genres",
-      "roleEn": "Minister of Seniors · Minister responsible for Women and Gender Equity",
-      "party": "LIB",
-      "assnatId": 208
+      "name": "Mike Ellis",
+      "role": "Vice-premier ministre · Ministre de la Sécurité publique et des Services d'urgence",
+      "roleEn": "Deputy Premier · Minister of Public Safety and Emergency Services",
+      "party": "UCP",
+      "assnatId": 832
     },
     {
-      "name": "Chuck Chiasson",
-      "role": "Ministre des Transports et de l'Infrastructure",
-      "roleEn": "Minister of Transportation and Infrastructure",
-      "party": "LIB",
-      "assnatId": 11
+      "name": "Adriana LaGrange",
+      "role": "Ministre des Services hospitaliers et chirurgicaux",
+      "roleEn": "Minister of Hospital and Surgical Health Services",
+      "party": "UCP",
+      "assnatId": 924
     },
     {
-      "name": "Keith Chiasson",
-      "role": "Ministre des Affaires autochtones",
-      "roleEn": "Minister of Indigenous Affairs",
-      "party": "LIB",
-      "assnatId": 49
+      "name": "Andrew Boitchenko",
+      "role": "Ministre du Tourisme et du Sport",
+      "roleEn": "Minister of Tourism and Sport",
+      "party": "UCP",
+      "assnatId": 973
     },
     {
-      "name": "Jean-Claude D'Amours",
-      "role": "Ministre de l'Éducation postsecondaire, de la Formation et du Travail · Ministre des Affaires intergouvernementales · Ministre responsable de l'Immigration · Ministre responsable des Affaires militaires · Ministre responsable du Conseil de la recherche et de la productivité",
-      "roleEn": "Minister of Post-Secondary Education, Training and Labour · Minister of Intergovernmental Affairs · Minister responsible for Immigration · Minister responsible for Military Affairs · Minister responsible for the Research and Productivity Council",
-      "party": "LIB",
-      "assnatId": 9
+      "name": "Brian M. Jean",
+      "role": "Ministre de l'Énergie et des Minéraux",
+      "roleEn": "Minister of Energy and Minerals",
+      "party": "UCP",
+      "assnatId": 882
     },
     {
-      "name": "John Dornan",
-      "role": "Ministre de la Santé",
-      "roleEn": "Minister of Health",
-      "party": "LIB",
-      "assnatId": 202
+      "name": "Dale Nally",
+      "role": "Ministre de Service Alberta et de l'Allègement réglementaire",
+      "roleEn": "Minister of Service Alberta and Red Tape Reduction",
+      "party": "UCP",
+      "assnatId": 929
     },
     {
-      "name": "Pat Finnigan",
-      "role": "Ministre de l'Agriculture, de l’Aquaculture et des Pêches",
-      "roleEn": "Minister of Agriculture, Aquaculture and Fisheries",
-      "party": "LIB",
-      "assnatId": 192
+      "name": "Dan Williams",
+      "role": "Ministre des Affaires municipales",
+      "roleEn": "Minister of Municipal Affairs",
+      "party": "UCP",
+      "assnatId": 952
     },
     {
-      "name": "Robert Gauvin",
-      "role": "Ministre de la Sécurité publique · Ministre responsable de la Francophonie",
-      "roleEn": "Minister of Public Safety · Minister responsible for La Francophonie",
-      "party": "LIB",
-      "assnatId": 46
+      "name": "Demetrios Nicolaides",
+      "role": "Ministre de l'Éducation et des Services de garde",
+      "roleEn": "Minister of Education and Childcare",
+      "party": "UCP",
+      "assnatId": 931
     },
     {
-      "name": "John Herron",
-      "role": "Ministre des Ressources naturelles",
-      "roleEn": "Minister of Natural Resources",
-      "party": "LIB",
-      "assnatId": 199
+      "name": "Devin Dreeshen",
+      "role": "Ministre des Transports et des Corridors économiques",
+      "roleEn": "Minister of Transportation and Economic Corridors",
+      "party": "UCP",
+      "assnatId": 908
     },
     {
-      "name": "David Hickey",
-      "role": "Ministre responsable de la Société d’habitation du Nouveau-Brunswick",
-      "roleEn": "Minister responsible for the New Brunswick Housing Corporation",
-      "party": "LIB",
-      "assnatId": 203
+      "name": "Grant Hunter",
+      "role": "Ministre de l'Environnement et des Aires protégées",
+      "roleEn": "Minister of Environment and Protected Areas",
+      "party": "UCP",
+      "assnatId": 889
     },
     {
-      "name": "Claire Johnson",
-      "role": "Ministre de l’Éducation et du Développement de la petite enfance",
-      "roleEn": "Minister of Education and Early Childhood Development",
-      "party": "LIB",
-      "assnatId": 194
+      "name": "Jason Nixon",
+      "role": "Président du Conseil du Trésor et ministre des Finances",
+      "roleEn": "President of Treasury Board and Minister of Finance",
+      "party": "UCP",
+      "assnatId": 892
     },
     {
-      "name": "Aaron Kennedy",
-      "role": "Ministre des Gouvernements locaux · Ministre responsable de Services Nouveau-Brunswick",
-      "roleEn": "Minister of Local Government · Minister responsible for Service New Brunswick",
-      "party": "LIB",
-      "assnatId": 200
+      "name": "Joseph Schow",
+      "role": "Ministre de l'Emploi, de l'Économie, du Commerce et de l'Immigration",
+      "roleEn": "Minister of Jobs, Economy, Trade, and Immigration",
+      "party": "UCP",
+      "assnatId": 941
     },
     {
-      "name": "René Legacy",
-      "role": "Vice-premier ministre · Ministre des Finances et du Conseil du Trésor · Ministre de l’Énergie · Ministre responsable de la Loi sur le droit à l’information et la protection de la vie privée",
-      "roleEn": "Deputy Premier · Minister of Finance and Treasury Board · Minister of Energy · Minister responsible for the Right to Information and Protection of Privacy Act",
-      "party": "LIB",
-      "assnatId": 157
+      "name": "Justin Wright",
+      "role": "Ministre des Soins de santé primaires et préventifs",
+      "roleEn": "Minister of Primary and Preventative Health Services",
+      "party": "UCP",
+      "assnatId": 982
     },
     {
-      "name": "Gilles LePage",
-      "role": "Ministre de l'Environnement et du Changement climatique · Ministre responsable de la Société de développement régional",
-      "roleEn": "Minister of Environment and Climate Change · Minister responsible for the Regional Development Corporation",
-      "party": "LIB",
-      "assnatId": 37
+      "name": "Martin Long",
+      "role": "Ministre de l'Infrastructure",
+      "roleEn": "Minister of Infrastructure",
+      "party": "UCP",
+      "assnatId": 925
     },
     {
-      "name": "Robert McKee",
-      "role": "Ministre de la Justice · Procureur général · Ministre responsable des Services de santé mentale et de traitement des dépendances",
-      "roleEn": "Minister of Justice · Attorney General · Minister responsible for Addictions and Mental Health Services",
-      "party": "LIB",
-      "assnatId": 30
+      "name": "Mickey Amery",
+      "role": "Ministre de la Justice",
+      "roleEn": "Minister of Justice",
+      "party": "UCP",
+      "assnatId": 913
     },
     {
-      "name": "Cindy Miles",
-      "role": "Ministre du Développement social · Ministre responsable de la Société de l’inclusion économique et sociale",
-      "roleEn": "Minister of Social Development · Minister responsible for the Economic and Social Inclusion Corporation",
-      "party": "LIB",
-      "assnatId": 207
+      "name": "Muhammad Yaseen",
+      "role": "Ministre associé du Multiculturalisme",
+      "roleEn": "Associate Minister of Multiculturalism",
+      "party": "UCP",
+      "assnatId": 954
     },
     {
-      "name": "Luke Randall",
-      "role": "Ministre responsable d’Opportunités NB · Ministre responsable du Développement économique et des Petites Entreprises · Ministre responsable d’Alcool NB et de Cannabis NB · Ministre responsable de la Loi sur la responsabilisation et la présentation de rapports en matière de réglementation",
-      "roleEn": "Minister responsible for Opportunities NB · Minister responsible for Economic Development and Small Business · Minister responsible for NB Liquor and Cannabis NB · Minister responsible for the Regulatory Accountability and Reporting Act",
-      "party": "LIB",
-      "assnatId": 206
+      "name": "Myles McDougall",
+      "role": "Ministre de l'Enseignement supérieur",
+      "roleEn": "Minister of Advanced Education",
+      "party": "UCP",
+      "assnatId": 978
     },
     {
-      "name": "Isabelle Thériault",
-      "role": "Ministre du Tourisme, du Patrimoine et de la Culture",
-      "roleEn": "Minister of Tourism, Heritage and Culture",
-      "party": "LIB",
-      "assnatId": 5
+      "name": "Nate Glubish",
+      "role": "Ministre de la Technologie et de l'Innovation",
+      "roleEn": "Minister of Technology and Innovation",
+      "party": "UCP",
+      "assnatId": 919
     },
     {
-      "name": "Alyson Townsend",
-      "role": "Ministre responsable du Travail",
-      "roleEn": "Minister responsible for Labour",
-      "party": "LIB",
-      "assnatId": 201
+      "name": "Nathan Neudorf",
+      "role": "Ministre des Résidences avec services et des Services sociaux",
+      "roleEn": "Minister of Assisted Living and Social Services",
+      "party": "UCP",
+      "assnatId": 930
+    },
+    {
+      "name": "R.J. Sigurdson",
+      "role": "Ministre de l'Abordabilité et des Services publics",
+      "roleEn": "Minister of Affordability and Utilities",
+      "party": "UCP",
+      "assnatId": 945
+    },
+    {
+      "name": "Rajan Sawhney",
+      "role": "Ministre des Relations avec les Autochtones",
+      "roleEn": "Minister of Indigenous Relations",
+      "party": "UCP",
+      "assnatId": 940
+    },
+    {
+      "name": "Rick Wilson",
+      "role": "Ministre de la Santé mentale et des Dépendances",
+      "roleEn": "Minister of Mental Health and Addiction",
+      "party": "UCP",
+      "assnatId": 953
+    },
+    {
+      "name": "Searle Turton",
+      "role": "Ministre des Services à l'enfance et à la famille",
+      "roleEn": "Minister of Children and Family Services",
+      "party": "UCP",
+      "assnatId": 950
+    },
+    {
+      "name": "Tanya Fir",
+      "role": "Ministre des Arts, de la Culture et de la Condition féminine",
+      "roleEn": "Minister of Arts, Culture and Status of Women",
+      "party": "UCP",
+      "assnatId": 916
+    },
+    {
+      "name": "Tara Sawyer",
+      "role": "Ministre de l'Agriculture et de l'Irrigation",
+      "roleEn": "Minister of Agriculture and Irrigation",
+      "party": "UCP",
+      "assnatId": 986
+    },
+    {
+      "name": "Todd Loewen",
+      "role": "Ministre des Forêts et des Parcs",
+      "roleEn": "Ministry of Forestry and Parks",
+      "party": "UCP",
+      "assnatId": 890
     }
   ]
 }
