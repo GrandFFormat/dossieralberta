@@ -28,7 +28,6 @@ Chaque projet de loi a sa propre adresse : `/projets-de-loi/NUMÉRO-LÉGISLATURE
 
 ## Optional
 
-
 - [DossierQuébec](https://dossierquebec.ca): le site sœur, pour l'Assemblée nationale du Québec.
 
 ## In English

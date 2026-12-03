@@ -15,5 +15,22 @@
   ],
   "source": "https://www.assembly.ab.ca/members/members-of-the-legislative-assembly/member-information?mid=0987&legl=31",
   "reseaux": []
+ },
+ {
+  "name": "Pete Guthrie",
+  "party": "PTP",
+  "femme": false,
+  "roles": [
+   "Chef du Parti tory progressiste"
+  ],
+  "rolesEn": [
+   "Leader of the Progressive Tory Party"
+  ],
+  "bandeau": [
+   "Chef du Parti tory progressiste",
+   "Leader of the Progressive Tory Party"
+  ],
+  "source": "https://www.elections.ab.ca/political-participants/parties/",
+  "reseaux": []
  }
 ]

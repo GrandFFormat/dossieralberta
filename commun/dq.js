@@ -3871,7 +3871,7 @@ function renderDeputes(filter){
 // groupes plutôt que de garder la priorité "Conseil des ministres" en premier.
 // Chefs de l'opposition qui ont leur fiche /deputes/<slug> (data/site/chefsOpposition.json, scripts/build-chefs-opposition.js).
 // N.-B. : la cheffe de l'opposition officielle et le chef du tiers parti (fiches de assembly.ab.ca, 7 nov. 2026).
-const CHEFS_OPPOSITION = ['Naheed K. Nenshi'];   // Alberta : le chef de l’opposition officielle (rôle « Leader of the Official Opposition » sur sa fiche)
+const CHEFS_OPPOSITION = ['Naheed K. Nenshi', 'Pete Guthrie'];   // Alberta : le chef de l’opposition officielle (rôle « Leader of the Official Opposition » sur sa fiche)
 // Même slug que scripts/build-minister-pages.js (slugMinistre).
 function slugMinistre(nom){ return String(nom).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
 function personCard(p){

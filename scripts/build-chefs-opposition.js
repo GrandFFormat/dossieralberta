@@ -99,7 +99,7 @@ export function construirePagesChefs() {
       <div class="min-colphoto">${photo}${reseaux.length ? `<p class="min-reseaux">${reseaux.map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener" title="${nomReseau(u)}" aria-label="${nomReseau(u)}">${ICONES_RESEAUX[nomReseau(u)] || nomReseau(u)}</a>`).join('')}</p>` : ''}</div>
       <div class="min-tete">
         <h1 class="hero-h1 hero-h1-md"><span class="hero-sujet">${deux(esc(c.bandeau[0]), esc(c.bandeau[1]))}</span><span>${esc(c.name)}</span></h1>
-        <p class="view-hero-sub">${deux(`${esc(c.name)} est ${esc(c.roles.map((r) => r.charAt(0).toLowerCase() + r.slice(1)).join(' et '))}, député${e} de ${esc(riding)} (au ${dateFr(auj)}).`, `${esc(c.name)} is ${esc(c.rolesEn.map((r) => r.replace(/^(\w)/, (x) => x.toLowerCase())).map((r) => 'the ' + r).join(' and '))}, MLA for ${esc(riding)} (as of ${dateEn(auj)}).`)}</p>
+        <p class="view-hero-sub">${deux(`${esc(c.name)} est ${esc(c.roles.map((r) => r.charAt(0).toLowerCase() + r.slice(1)).join(' et '))}, député${e} ${/^[AEIOUÉÈ]/i.test(riding) ? "d’" : "de "}${esc(riding)} (au ${dateFr(auj)}).`, `${esc(c.name)} is ${esc(c.rolesEn.map((r) => r.replace(/^(\w)/, (x) => x.toLowerCase())).map((r) => 'the ' + r).join(' and '))}, MLA for ${esc(riding)} (as of ${dateEn(auj)}).`)}</p>
         <button class="follow-btn" onclick="toggleFollow('${esc(c.name.replace(/'/g, "\\'"))}')" data-i18n="btn.follow">Suivre</button>
       </div>
     </div>
