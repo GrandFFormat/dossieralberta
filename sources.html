@@ -8,8 +8,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise de l'ancien site
-     est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
+<!-- Google Analytics : propriété DossierAlberta (3 déc. 2026). -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-77C75PCNQ0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-77C75PCNQ0', { content_group: 'Assemblée' });
+</script>
 <script src="/commun/consentement.js" defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -267,8 +273,8 @@ function goToFederal(evt){
       <div class="createur-mot">
         <p class="createur-lead" data-i18n="bd.mot1">Si on veut que les gens comprennent la politique, il faut la ramener à leur niveau.</p>
         <p data-i18n="bd.mot2">Quand j'ai voulu m'y intéresser, en plus de ne pas connaître le jargon, les projets de loi tenaient en deux lignes… et cinquante PDF. Le commun des mortels passait son chemin.</p>
-        <p data-i18n="bd.mot3">J'ai eu l'idée de me servir de l'intelligence artificielle pour, d'abord, analyser tout ça, et ensuite le vulgariser. C'est comme ça que DossierQuébec est né, puis DossierAlberta.</p>
-        <p data-i18n="bd.mot4">En plus du récapitulatif écrit par l'IA, j'ai mis à la disposition des gens un lexique qui explique les fondements du jargon politique. Je suis l'Éducaloi de la politique !</p>
+        <p data-i18n="bd.mot3">J'ai eu l'idée de me servir de l'intelligence artificielle pour, d'abord, analyser tout ça et ensuite le vulgariser. C'est comme ça que DossierQuébec est né, puis DossierAlberta.</p>
+        <p data-i18n="bd.mot4">En plus du récapitulatif écrit par l'IA, j'ai mis à la disposition des gens un lexique qui explique les fondements du jargon politique.</p>
       </div>
     </div>
     <div class="maj" id="journal">

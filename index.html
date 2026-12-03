@@ -8,8 +8,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise de l'ancien site
-     est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
+<!-- Google Analytics : propriété DossierAlberta (3 déc. 2026). -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-77C75PCNQ0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-77C75PCNQ0', { content_group: 'Assemblée' });
+</script>
 <script src="/commun/consentement.js" defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -317,15 +323,15 @@ function goToFederal(evt){
       </div>
       <a class="nb-voir-tout" href="/projets-de-loi" data-i18n="apercu.voirtout">Voir tout →</a>
     </div>
-    <div class="nb-recents-sub" data-i18n="apercu.recent.sub">Cliquez un projet pour lire son résumé en langage clair, son étape et les votes.</div>
+    <div class="nb-recents-sub" data-i18n="apercu.recent.sub">Cliquez un projet pour voir son étape, les votes et son résumé en langage clair.</div>
     <div id="body-projets-recents">
     <div id="apercuBills"></div>
     <div class="prerendu" data-prerendu="apercuBills">
       <ul aria-label="Projets de loi récemment actifs">
-        <li><b><a href="/projets-de-loi/44-31-2">Projet de loi n° 44</a></b> — Justice, Public Safety and Information Statutes Amendment Act, 2026 <span class="pr-meta">· Adopté en troisième lecture le 2026-12-02, en attente de la sanction royale</span></li>
-        <li><b><a href="/projets-de-loi/39-31-2">Projet de loi n° 39</a></b> — Health Statutes Amendment Act, 2026 (No. 2) <span class="pr-meta">· Adopté en troisième lecture le 2026-12-02, en attente de la sanction royale</span></li>
-        <li><b><a href="/projets-de-loi/219-31-2">Projet de loi n° 219</a></b> — Labour Relations (Common Employer) Amendment Act, 2026 <span class="pr-meta">· Déposé le 2026-12-01</span></li>
-        <li><b><a href="/projets-de-loi/217-31-2">Projet de loi n° 217</a></b> — Prohibiting Ownership of Agricultural Lands (Pension Plans and Trust Corporations) Act <span class="pr-meta">· Déposé le 2026-12-01</span></li>
+        <li><b><a href="/projets-de-loi/44-31-2">Projet de loi n° 44</a></b> — Loi de 2026 modifiant diverses lois en matière de justice, de sécurité publique et d'information <span class="pr-meta">· Adopté en troisième lecture le 2026-12-02, en attente de la sanction royale</span></li>
+        <li><b><a href="/projets-de-loi/39-31-2">Projet de loi n° 39</a></b> — Loi de 2026 modifiant diverses lois sur la santé (no 2) <span class="pr-meta">· Adopté en troisième lecture le 2026-12-02, en attente de la sanction royale</span></li>
+        <li><b><a href="/projets-de-loi/219-31-2">Projet de loi n° 219</a></b> — Loi de 2026 modifiant la Loi sur les relations de travail (employeur commun) <span class="pr-meta">· Déposé le 2026-12-01</span></li>
+        <li><b><a href="/projets-de-loi/217-31-2">Projet de loi n° 217</a></b> — Loi interdisant la propriété de terres agricoles (régimes de retraite et sociétés de fiducie) <span class="pr-meta">· Déposé le 2026-12-01</span></li>
       </ul>
       <p class="pr-note">Source officielle : <a href="https://www.assembly.ab.ca/" rel="noopener">assembly.ab.ca</a>.</p>
     </div>
@@ -355,7 +361,7 @@ function goToFederal(evt){
       <h2 id="commanditeTitre" data-i18n="commandite.h">Commanditez votre ville</h2>
       <p class="promo-texte" data-i18n="commandite.p">Ouvrez le suivi du conseil municipal de votre ville : ordres du jour, votes et résolutions en langage clair. Une commandite locale finance la couverture d'une ville.</p>
       <a class="hero-cta lienRtv" href="/represente-ta-ville" data-i18n="commandite.cta">Commanditer →</a>
-      <p class="nb-commandite-villes" data-i18n="commandite.villes">Edmundston, Miramichi, Campbellton… encore sans couverture</p>
+      <p class="nb-commandite-villes" data-i18n="commandite.villes">Lethbridge, Red Deer, Medicine Hat… encore sans couverture</p>
     </div>
     </aside>
     </div>

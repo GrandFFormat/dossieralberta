@@ -194,7 +194,7 @@ function main() {
     const decompte = (v) => `${v.pour.length} / ${v.contre.length}`;   // N.-B. : pas d'abstention consignée
     return `<details class="bill-votes" data-objet="${objet}"><summary>${titre}${en ? ': ' : ' : '}${decompte(liste[n - 1])}${n > 1 ? ` (${liste[n - 1].stage ? liste[n - 1].stage + ' · ' : ''}${n} ${en ? 'recorded votes' : 'votes nominaux'})` : ''}</summary><p class="bill-votes-note">${en
       ? 'Every recorded division on this bill, oldest first, as written in the Assembly’s Journal. A name in grey: this person no longer sits in the Assembly.'
-      : 'Chaque vote nom par nom sur ce projet, du plus ancien au plus récent, tel que consigné au Journal de l’Assemblée. Un nom en gris : cette personne ne siège plus à l’Assemblée.'}</p>${liste.map(carte).join('')}</details>`;
+      : 'Chaque vote nom par nom sur ce projet, du plus ancien au plus récent, tel que consigné aux procès-verbaux de l’Assemblée. Un nom en gris : cette personne ne siège plus à l’Assemblée.'}</p>${liste.map(carte).join('')}</details>`;
   };
   // « Mémoires déposés » (21 oct. 2026, cinquième outil de l'abonnement). Seul le NOMBRE est public :
   // la liste est servie aux abonné·e·s par api/export.js?jeu=consultations, que commun/dq.js

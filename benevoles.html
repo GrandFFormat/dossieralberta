@@ -8,8 +8,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise de l'ancien site
-     est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
+<!-- Google Analytics : propriété DossierAlberta (3 déc. 2026). -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-77C75PCNQ0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-77C75PCNQ0', { content_group: 'Assemblée' });
+</script>
 <script src="/commun/consentement.js" defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -253,15 +259,15 @@ function goToFederal(evt){
     </div>
     <ol class="regles-liste">
       <li class="regle">
-        <h2 class="regle-titre"><span class="regle-no">1</span><span data-i18n="benevoles.1.h">Choisissez un projet de loi</span></h2>
+        <h2 class="regle-titre"><span class="regle-no">7</span><span data-i18n="benevoles.1.h">Choisissez un projet de loi</span></h2>
         <p data-i18n="benevoles.1.p">Prenez un projet qui vous intéresse dans la <a href="/projets-de-loi">liste des projets de loi</a> puis lisez son texte officiel.</p>
       </li>
       <li class="regle">
-        <h2 class="regle-titre"><span class="regle-no">2</span><span data-i18n="benevoles.2.h">Proposez votre résumé</span></h2>
+        <h2 class="regle-titre"><span class="regle-no">8</span><span data-i18n="benevoles.2.h">Proposez votre résumé</span></h2>
         <p data-i18n="benevoles.2.p">Publiez votre résumé ou votre correction sur <a href="https://www.reddit.com/r/DossierCanada/" target="_blank" rel="noopener">r/DossierCanada</a> avec un lien vers le projet. Quelques courtes puces suffisent : ce que le projet change et qui il touche, sans dire si c'est une bonne idée.</p>
       </li>
       <li class="regle">
-        <h2 class="regle-titre"><span class="regle-no">3</span><span data-i18n="benevoles.3.h">On vérifie, puis on publie</span></h2>
+        <h2 class="regle-titre"><span class="regle-no">9</span><span data-i18n="benevoles.3.h">On vérifie, puis on publie</span></h2>
         <p data-i18n="benevoles.3.p">Votre texte est comparé au projet de loi officiel puis relu par une personne. Il remplace ensuite le résumé IA sur le site, avec votre nom d'utilisateur.</p>
       </li>
     </ol>

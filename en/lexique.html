@@ -6,8 +6,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise de l'ancien site
-     est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
+<!-- Google Analytics : propriété DossierAlberta (3 déc. 2026). -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-77C75PCNQ0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-77C75PCNQ0', { content_group: 'Assemblée' });
+</script>
 <script src="/commun/consentement.js" defer=""></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -290,6 +296,7 @@ function goToFederal(evt){
         <div class="role" data-i18n="pers.1.role">Speaker of the Legislative Assembly</div>
         <h3>Ric McIver</h3>
         <p data-i18n="pers.1.desc">Elected by his colleagues on May 13, 2025, the 15th Speaker of the Assembly. He presides over its debates and keeps order. MLA for Calgary-Hays (United Conservative Party), but the Speaker's role requires neutrality.</p>
+        <p class="role-source"><a href="https://www.assembly.ab.ca/learn/the-legislative-assembly/roles/speaker-and-presiding-officers" target="_blank" rel="noopener" data-i18n="pers.source">Official source →</a></p>
       </div>
     </div>
 
@@ -299,6 +306,7 @@ function goToFederal(evt){
         <div class="role" data-i18n="pers.2.role">Lieutenant Governor of Alberta</div>
         <h3>Salma Lakhani</h3>
         <p data-i18n="pers.2.desc">19th holder of the office, in office since August 26, 2020. She represents the King in Alberta, and she gives the Royal Assent noted on each bill page of this site.</p>
+        <p class="role-source"><a href="https://www.lieutenantgovernor.ab.ca" target="_blank" rel="noopener" data-i18n="pers.source">Official source →</a></p>
       </div>
       <span class="role-badge" data-i18n="pers.2.badge">Ceremonial + assent to laws</span>
     </div>
@@ -309,6 +317,7 @@ function goToFederal(evt){
         <div class="role" data-i18n="pers.3.role">Auditor General of Alberta</div>
         <h3>Phillip D. Peters</h3>
         <p data-i18n="pers.3.desc">Independently examines government spending and management. 12th Auditor General, in office since April 29, 2026.</p>
+        <p class="role-source"><a href="https://www.assembly.ab.ca/learn/the-legislative-assembly/roles/independent-officers-of-the-legislature" target="_blank" rel="noopener" data-i18n="pers.source">Official source →</a></p>
       </div>
       <span class="role-badge" data-i18n="pers.badge.designee">Appointed officer</span>
     </div>
@@ -317,6 +326,7 @@ function goToFederal(evt){
         <div class="role" data-i18n="pers.4.role">Ombudsman and Public Interest Commissioner</div>
         <h3>Kevin Brezinski</h3>
         <p data-i18n="pers.4.desc">As Ombudsman, he investigates matters of administration, not the political decisions of elected officials. As Commissioner, he investigates wrongdoing in the public service and complaints of reprisal. Appointed for five years to both roles.</p>
+        <p class="role-source"><a href="https://www.assembly.ab.ca/learn/the-legislative-assembly/roles/independent-officers-of-the-legislature" target="_blank" rel="noopener" data-i18n="pers.source">Official source →</a></p>
       </div>
       <span class="role-badge" data-i18n="pers.badge.designee">Appointed officer</span>
     </div>
@@ -325,6 +335,7 @@ function goToFederal(evt){
         <div class="role" data-i18n="pers.5.role">Chief Electoral Officer</div>
         <h3>Gordon McClure</h3>
         <p data-i18n="pers.5.desc">Heads Elections Alberta: general elections, by-elections, referendums, and the political finance laws. In office since November 2024.</p>
+        <p class="role-source"><a href="https://www.assembly.ab.ca/learn/the-legislative-assembly/roles/independent-officers-of-the-legislature" target="_blank" rel="noopener" data-i18n="pers.source">Official source →</a></p>
       </div>
       <span class="role-badge" data-i18n="pers.badge.designee">Appointed officer</span>
     </div>
@@ -333,6 +344,7 @@ function goToFederal(evt){
         <div class="role" data-i18n="pers.6.role">Ethics Commissioner</div>
         <h3>Shawn McLeod</h3>
         <p data-i18n="pers.6.desc">Administers the conflict-of-interest law for MLAs and keeps the Lobbyist Registry. Five-year term that began May 26, 2024.</p>
+        <p class="role-source"><a href="https://www.assembly.ab.ca/learn/the-legislative-assembly/roles/independent-officers-of-the-legislature" target="_blank" rel="noopener" data-i18n="pers.source">Official source →</a></p>
       </div>
       <span class="role-badge" data-i18n="pers.badge.designee">Appointed officer</span>
     </div>
@@ -341,6 +353,7 @@ function goToFederal(evt){
         <div class="role" data-i18n="pers.7.role">Information and Privacy Commissioner</div>
         <h3>Diane McLeod</h3>
         <p data-i18n="pers.7.desc">Protects and promotes Albertans' rights of access to information and privacy. In office since August 1, 2022.</p>
+        <p class="role-source"><a href="https://www.assembly.ab.ca/learn/the-legislative-assembly/roles/independent-officers-of-the-legislature" target="_blank" rel="noopener" data-i18n="pers.source">Official source →</a></p>
       </div>
       <span class="role-badge" data-i18n="pers.badge.designee">Appointed officer</span>
     </div>
@@ -349,6 +362,7 @@ function goToFederal(evt){
         <div class="role" data-i18n="pers.8.role">Child and Youth Advocate</div>
         <h3>Terri Pelton</h3>
         <p data-i18n="pers.8.desc">Advocates, individually and system-wide, for children and youth who receive certain government services. In office since April 1, 2022.</p>
+        <p class="role-source"><a href="https://www.assembly.ab.ca/learn/the-legislative-assembly/roles/independent-officers-of-the-legislature" target="_blank" rel="noopener" data-i18n="pers.source">Official source →</a></p>
       </div>
       <span class="role-badge" data-i18n="pers.badge.designee">Appointed officer</span>
     </div>
@@ -368,7 +382,7 @@ function goToFederal(evt){
 
     <div class="section-head" id="sec-lobby"><div><h2 data-i18n="h.lobby">The lobbyist registry</h2><div class="sub" data-i18n="lobby.sub">Who's paid to influence public decisions — and how to look it up</div></div></div>
     <div class="info-box" style="scroll-margin-top:12px;">
-      <p data-i18n="lobby.body" style="margin:0 0 8px;">Anyone paid to communicate with <b>public office holders</b> (ministers, MLAs, senior officials…) to influence a decision must register in <b>Alberta's Lobbyist Registry</b>, kept by the <b>Office of the Ethics Commissioner</b>, an independent office. Lobbyists declare who they work for and on what subjects.</p>
+      <p data-i18n="lobby.body" style="margin:0 0 8px;">Lobbyists covered by the Act, paid to communicate with <b>public office holders</b> (ministers, MLAs, senior officials…) to influence a decision must register in <b>Alberta's Lobbyist Registry</b>, kept by the <b>Office of the Ethics Commissioner</b>, an independent office. Lobbyists declare who they work for and on what subjects.</p>
       <p data-i18n="lobby.note" style="margin:0 0 10px; color:var(--slate); font-size:12.5px;">Why this site does not reproduce the registry: it can only be consulted through the official search tool. Rather than make a copy that would be neither reliable nor up to date, we link directly to the official public tools.</p>
       <div style="font-size:12.5px; display:flex; flex-wrap:wrap; align-items:center; gap:2px 0;">
         <a href="https://www.albertalobbyistregistry.ca/" target="_blank" rel="noopener" style="color:var(--gold); white-space:nowrap;" data-i18n="lobby.link1">Search the registry ↗</a><span style="color:var(--line); margin:0 8px;">·</span><a href="https://www.ethicscommissioner.ab.ca/alberta-lobbyist-registry/" target="_blank" rel="noopener" style="color:var(--gold); white-space:nowrap;" data-i18n="lobby.link3">Ethics Commissioner ↗</a>
@@ -446,14 +460,14 @@ function goToFederal(evt){
         <dd data-i18n="lex.11.d">The MLA in charge of making sure members of their parliamentary group are present for votes and follow the party line.</dd>
       </div>
       <div class="lexique-item">
-        <dt data-i18n="lex.12.t">Minister Delegate / Minister Responsible for</dt>
+        <dt data-i18n="lex.12.t">Associate Minister / Minister Responsible for</dt>
         <span class="lex-badge cat-pers" data-i18n="lexcat.pers">People &amp; roles</span>
         <dd data-i18n="lex.12.d">A minister who isn't the main head of a department, but who officially holds responsibility for a specific file within or alongside it.</dd>
       </div>
       <div class="lexique-item">
         <dt data-i18n="lex.13.t">Attendance (%)</dt>
         <span class="lex-badge cat-outils" data-i18n="lexcat.outils">Citizen tools</span>
-        <dd data-i18n="lex.13.d">The figure shown under each MLA: out of the recorded divisions written in the legislature's Votes and Proceedings, the share in which this person appears as for or against — meaning they were present to vote, whichever way they voted. The count starts with the legislature's first recorded division, or on the day of a by-election for a member elected later. The Assembly publishes no official attendance; this is an indicator of presence, not an official measure. A voice vote leaves no names: it is not part of the count.</dd>
+        <dd data-i18n="lex.13.d">The figure shown under each MLA: out of the recorded divisions written in the legislature's Votes and Proceedings, the share in which this person appears as for or against — meaning they were present to vote, whichever way they voted. The count starts with the legislature's first recorded division, or at the member's first vote for someone elected later (by-election). The Assembly publishes no official attendance; this is an indicator of presence, not an official measure. A voice vote leaves no names: it is not part of the count.</dd>
       </div>
     </dl>
     </div>

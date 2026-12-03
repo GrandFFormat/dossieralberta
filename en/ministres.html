@@ -6,8 +6,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise de l'ancien site
-     est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
+<!-- Google Analytics : propriété DossierAlberta (3 déc. 2026). -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-77C75PCNQ0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-77C75PCNQ0', { content_group: 'Assemblée' });
+</script>
 <script src="/commun/consentement.js" defer=""></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -300,8 +306,8 @@ function goToFederal(evt){
         <li data-i18n="lp.nd"><b>n/a</b>: no recorded vote for this person.</li>
         <li data-i18n="lp.officiel">This is not an official measure: the Assembly does not publish attendance, and a missed vote does not tell why.</li>
       </ul>
-      <p class="lp-asterisque" data-i18n="lp.aster">* The Assembly's President is not the same as the Premier: the President runs the debates and stays neutral, while the Premier heads the government and votes like the other members. <a href="/en/lexique#role-presidence">See the Assembly's presidency in the Glossary →</a></p>
-      <p class="lp-asterisque lp-asterisque-suite" data-i18n="lp.aster2">** Updated every week: the site rereads the recorded divisions written in the Assembly's Votes and Proceedings and recalculates each person's rate, then the median, the colours and the numbers above. A vote shows up here once its Journal is published.</p>
+      <p class="lp-asterisque" data-i18n="lp.aster">* The Speaker of the Assembly is not the same as the Premier: the Speaker runs the debates and stays neutral, while the Premier heads the government and votes like the other members. <a href="/en/lexique#role-presidence">See the Assembly's presidency in the Glossary →</a></p>
+      <p class="lp-asterisque lp-asterisque-suite" data-i18n="lp.aster2">** The site rereads the recorded divisions written in the Assembly's Votes and Proceedings and recalculates each person's rate, then the median, the colours and the numbers above. A vote shows up here once its Votes and Proceedings are published.</p>
     </div>
 
     <div class="role-group-title" id="combinedTitle" style="display:none;"></div>

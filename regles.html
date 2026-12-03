@@ -8,8 +8,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise de l'ancien site
-     est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
+<!-- Google Analytics : propriété DossierAlberta (3 déc. 2026). -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-77C75PCNQ0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-77C75PCNQ0', { content_group: 'Assemblée' });
+</script>
 <script src="/commun/consentement.js" defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -262,30 +268,18 @@ function goToFederal(evt){
       </li>
       <li class="regle">
         <h2 class="regle-titre"><span class="regle-no">3</span><span data-i18n="regles.3.h">Aucun média</span></h2>
-        <p data-i18n="regles.3.p">Rien n'est tiré de la presse québécoise ou canadienne. Les médias ont retiré leur contenu de l'usage par l'intelligence artificielle, et nos demandes d'autorisation sont restées sans réponse. Une promesse faite en conférence de presse, mais jamais publiée par le parti, n'apparaît donc pas sur le site.</p>
+        <p data-i18n="regles.3.p">Rien n'est tiré des médias. Tout vient des documents publiés par les institutions elles-mêmes.</p>
       </li>
       <li class="regle">
         <h2 class="regle-titre"><span class="regle-no">4</span><span data-i18n="regles.4.h">On respecte les refus des sites</span></h2>
         <p data-i18n="regles.4.p">Si un site demande aux outils automatisés de ne pas le lire, on ne le lit pas, même quand ce serait techniquement possible. On garde aussi un rythme lent : dix secondes entre deux lectures sur assembly.ab.ca, même si le site ne demande rien. On ne contourne jamais un CAPTCHA ni une protection contre les robots. Quand l'accès est bloqué, on écrit à l'organisme pour demander la permission.</p>
       </li>
       <li class="regle">
-        <h2 class="regle-titre"><span class="regle-no">5</span><span data-i18n="regles.5.h">Les promesses sont citées mot pour mot</span></h2>
-        <p data-i18n="regles.5.p">Chaque promesse est une citation exacte du document du parti. Une citation qui ne se retrouve pas telle quelle dans la source est rejetée automatiquement, tout comme une citation coupée en plein mot. Chaque carte porte un lien « Voir la source », qui mène au document d'origine. Ce garde-fou existe parce qu'à la toute première saisie, deux promesses sur quatre étaient fausses.</p>
+        <h2 class="regle-titre"><span class="regle-no">5</span><span data-i18n="regles.8.h">Le texte officiel fait toujours foi</span></h2>
+        <p data-i18n="regles.8.p">Les résumés en langage clair sont faits à partir du texte officiel et le texte intégral reste à un clic. En cas d'écart, c'est le document d'origine qui compte. Le site est indépendant et n'a aucun caractère officiel.</p>
       </li>
       <li class="regle">
-        <h2 class="regle-titre"><span class="regle-no">6</span><span data-i18n="regles.6.h">La même règle pour tous les partis</span></h2>
-        <p data-i18n="regles.6.p">On publie tous les engagements concrets que chaque parti a mis sur son site, sans plafond et sans tri par importance. Le nombre de cartes varie d'un parti à l'autre : il reflète ce que chacun a publié, pas un choix du site.</p>
-      </li>
-      <li class="regle">
-        <h2 class="regle-titre"><span class="regle-no">7</span><span data-i18n="regles.7.h">Aucun verdict</span></h2>
-        <p data-i18n="regles.7.p">Le site ne dit jamais « promesse tenue » ou « promesse brisée ». Il met côte à côte la promesse et l'action, chacune avec sa source. C'est vous qui jugez.</p>
-      </li>
-      <li class="regle">
-        <h2 class="regle-titre"><span class="regle-no">8</span><span data-i18n="regles.8.h">Le texte officiel fait toujours foi</span></h2>
-        <p data-i18n="regles.8.p">Les résumés en langage clair sont faits à partir du texte officiel, et le texte intégral reste à un clic. En cas d'écart, c'est le document d'origine qui compte. Le site est indépendant et n'a aucun caractère officiel.</p>
-      </li>
-      <li class="regle">
-        <h2 class="regle-titre"><span class="regle-no">9</span><span data-i18n="regles.9.h">On explique ce qui manque</span></h2>
+        <h2 class="regle-titre"><span class="regle-no">6</span><span data-i18n="regles.9.h">On explique ce qui manque</span></h2>
         <p data-i18n="regles.9.p">Quand une source est absente ou incomplète, la page le dit et dit pourquoi. Une absence ne doit jamais être lue comme un silence du parti ou de la Ville.</p>
       </li>
     </ol>

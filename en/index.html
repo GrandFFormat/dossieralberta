@@ -6,8 +6,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise de l'ancien site
-     est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
+<!-- Google Analytics : propriété DossierAlberta (3 déc. 2026). -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-77C75PCNQ0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-77C75PCNQ0', { content_group: 'Assemblée' });
+</script>
 <script src="/commun/consentement.js" defer=""></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -316,7 +322,7 @@ function goToFederal(evt){
       </div>
       <a class="nb-voir-tout" href="/en/projets-de-loi" data-i18n="apercu.voirtout">See all →</a>
     </div>
-    <div class="nb-recents-sub" data-i18n="apercu.recent.sub">Click a bill to read its plain-language summary, its stage and the votes.</div>
+    <div class="nb-recents-sub" data-i18n="apercu.recent.sub">Click a bill to see its stage, the votes and its plain-language summary.</div>
     <div id="body-projets-recents">
     <div id="apercuBills"></div>
     <div class="prerendu" data-prerendu="apercuBills">
@@ -354,7 +360,7 @@ function goToFederal(evt){
       <h2 id="commanditeTitre" data-i18n="commandite.h">Sponsor your city</h2>
       <p class="promo-texte" data-i18n="commandite.p">Open the follow-up of your city's council: agendas, votes and resolutions in plain language. A local sponsorship funds a city's coverage.</p>
       <a class="hero-cta lienRtv" href="/en/represente-ta-ville" data-i18n="commandite.cta">Sponsor →</a>
-      <p class="nb-commandite-villes" data-i18n="commandite.villes">Edmundston, Miramichi, Campbellton… still without coverage</p>
+      <p class="nb-commandite-villes" data-i18n="commandite.villes">Lethbridge, Red Deer, Medicine Hat… still without coverage</p>
     </div>
     </aside>
     </div>

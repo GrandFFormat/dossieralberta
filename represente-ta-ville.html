@@ -8,8 +8,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise de l'ancien site
-     est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
+<!-- Google Analytics : propriété DossierAlberta (3 déc. 2026). -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-77C75PCNQ0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-77C75PCNQ0', { content_group: 'Assemblée' });
+</script>
 <script src="/commun/consentement.js" defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -263,7 +269,7 @@ function goToFederal(evt){
 
         <details class="rtv-menu" open><summary class="rtv-menu-titre"><span class="fr-txt">Les prix</span><span class="en-txt">Prices</span></summary>
         <p><b class="fr-txt">Démarrage : 500 $, une fois.</b><b class="en-txt">Setup: $500, once.</b>
-          <span class="fr-txt">On charge les décisions des deux derniers mois. Un conseil ne siège pas du 1<sup>er</sup> au 31 : deux mois garantissent un mois complet, et la personne qui s'abonne reçoit tout de suite un vrai résumé. Toutes les villes ne publient pas leurs procès-verbaux de façon moderne, et aller les chercher est l'essentiel du travail.</span><span class="en-txt">We load the decisions of the last two months. A council does not sit from the 1st to the 31st: two months guarantee one full month, so whoever subscribes gets a real summary right away. Not every city publishes its minutes in a modern way, and digging them out is most of the work.</span></p>
+          <span class="fr-txt">On charge les décisions des deux derniers mois. Un conseil ne siège pas du 1<sup>er</sup> au 31 : deux mois garantissent un mois complet et la personne qui s'abonne reçoit tout de suite un vrai résumé. Toutes les villes ne publient pas leurs procès-verbaux de façon moderne et aller les chercher est l'essentiel du travail.</span><span class="en-txt">We load the decisions of the last two months. A council does not sit from the 1st to the 31st: two months guarantee one full month, so whoever subscribes gets a real summary right away. Not every city publishes its minutes in a modern way, and digging them out is most of the work.</span></p>
         <p><b class="fr-txt">Ensuite, par mois :</b><b class="en-txt">Then, per month:</b></p>
         <table class="rtv-grille">
           <tr><td><span class="fr-txt">Ville de moins de 50 000 habitant·e·s</span><span class="en-txt">City under 50,000 people</span></td><td><span class="fr-txt">50 $</span><span class="en-txt">$50</span></td></tr>

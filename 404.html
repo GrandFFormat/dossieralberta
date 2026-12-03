@@ -8,8 +8,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise de l'ancien site
-     est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
+<!-- Google Analytics : propriété DossierAlberta (3 déc. 2026). -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-77C75PCNQ0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-77C75PCNQ0', { content_group: 'Assemblée' });
+</script>
 <script src="/commun/consentement.js" defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -268,7 +274,7 @@ function goToFederal(evt){
         <li class="rate" data-i18n="p404.e3">Étude en comité</li>
         <li class="rate" data-i18n="p404.e4">Sanction royale</li>
       </ul>
-      <p class="p404-blague" data-i18n="p404.blague">Ce vote est une blague : il n'a jamais eu lieu, et il n'y a pas 404 député·e·s. Sur ce site, c'est la seule donnée inventée. <a href="/votes">Les vrais votes sont ici.</a></p>
+      <p class="p404-blague" data-i18n="p404.blague">Ce vote est une blague : il n'a jamais eu lieu et il n'y a pas 404 député·e·s. Sur ce site, c'est la seule donnée inventée. <a href="/votes">Les vrais votes sont ici.</a></p>
     </div>
 
     <ul class="p404-liens">

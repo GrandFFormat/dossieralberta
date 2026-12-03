@@ -8,8 +8,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise de l'ancien site
-     est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
+<!-- Google Analytics : propriété DossierAlberta (3 déc. 2026). -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-77C75PCNQ0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-77C75PCNQ0', { content_group: 'Assemblée' });
+</script>
 <script src="/commun/consentement.js" defer></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -291,6 +297,7 @@ function goToFederal(evt){
         <div class="role" data-i18n="pers.1.role">Président de l'Assemblée législative</div>
         <h3>Ric McIver</h3>
         <p data-i18n="pers.1.desc">Élu par ses collègues le 13 mai 2025, 15<sup>e</sup> président de l'Assemblée. Il préside les débats et y fait respecter l'ordre. Député de Calgary-Hays (Parti conservateur uni), mais son rôle de présidence exige la neutralité.</p>
+        <p class="role-source"><a href="https://www.assembly.ab.ca/learn/the-legislative-assembly/roles/speaker-and-presiding-officers" target="_blank" rel="noopener" data-i18n="pers.source">Source officielle →</a></p>
       </div>
     </div>
 
@@ -299,7 +306,8 @@ function goToFederal(evt){
       <div>
         <div class="role" data-i18n="pers.2.role">Lieutenante-gouverneure de l’Alberta</div>
         <h3>Salma Lakhani</h3>
-        <p data-i18n="pers.2.desc">19<sup>e</sup> titulaire du poste, en fonction depuis le 26 août 2020. Elle représente le Roi en Alberta, et c'est elle qui donne la sanction royale citée dans chaque fiche de projet de loi de ce site.</p>
+        <p data-i18n="pers.2.desc">19<sup>e</sup> titulaire du poste, en fonction depuis le 26 août 2020. Elle représente le Roi en Alberta et c'est elle qui donne la sanction royale citée dans chaque fiche de projet de loi de ce site.</p>
+        <p class="role-source"><a href="https://www.lieutenantgovernor.ab.ca" target="_blank" rel="noopener" data-i18n="pers.source">Source officielle →</a></p>
       </div>
       <span class="role-badge" data-i18n="pers.2.badge">Cérémoniel + sanction des lois</span>
     </div>
@@ -310,6 +318,7 @@ function goToFederal(evt){
         <div class="role" data-i18n="pers.3.role">Vérificateur général de l’Alberta</div>
         <h3>Phillip D. Peters</h3>
         <p data-i18n="pers.3.desc">Examine de façon indépendante les dépenses et la gestion du gouvernement. 12<sup>e</sup> titulaire, en poste depuis le 29 avril 2026.</p>
+        <p class="role-source"><a href="https://www.assembly.ab.ca/learn/the-legislative-assembly/roles/independent-officers-of-the-legislature" target="_blank" rel="noopener" data-i18n="pers.source">Source officielle →</a></p>
       </div>
       <span class="role-badge" data-i18n="pers.badge.designee">Personne désignée</span>
     </div>
@@ -318,6 +327,7 @@ function goToFederal(evt){
         <div class="role" data-i18n="pers.4.role">Ombudsman et commissaire à l'intérêt public</div>
         <h3>Kevin Brezinski</h3>
         <p data-i18n="pers.4.desc">Comme ombudsman, il enquête sur l'administration publique, pas sur les décisions politiques des élu·e·s. Comme commissaire, il enquête sur les actes répréhensibles dans la fonction publique et sur les représailles. Nommé pour cinq ans aux deux fonctions.</p>
+        <p class="role-source"><a href="https://www.assembly.ab.ca/learn/the-legislative-assembly/roles/independent-officers-of-the-legislature" target="_blank" rel="noopener" data-i18n="pers.source">Source officielle →</a></p>
       </div>
       <span class="role-badge" data-i18n="pers.badge.designee">Personne désignée</span>
     </div>
@@ -325,7 +335,8 @@ function goToFederal(evt){
       <div>
         <div class="role" data-i18n="pers.5.role">Directeur général des élections</div>
         <h3>Gordon McClure</h3>
-        <p data-i18n="pers.5.desc">Dirige Elections Alberta : élections générales et partielles, référendums, et les lois sur le financement politique. En poste depuis novembre 2024.</p>
+        <p data-i18n="pers.5.desc">Dirige Elections Alberta : élections générales et partielles, référendums et les lois sur le financement politique. En poste depuis novembre 2024.</p>
+        <p class="role-source"><a href="https://www.assembly.ab.ca/learn/the-legislative-assembly/roles/independent-officers-of-the-legislature" target="_blank" rel="noopener" data-i18n="pers.source">Source officielle →</a></p>
       </div>
       <span class="role-badge" data-i18n="pers.badge.designee">Personne désignée</span>
     </div>
@@ -334,6 +345,7 @@ function goToFederal(evt){
         <div class="role" data-i18n="pers.6.role">Commissaire à l'éthique</div>
         <h3>Shawn McLeod</h3>
         <p data-i18n="pers.6.desc">Applique la loi sur les conflits d'intérêts des député·e·s et tient le registre des lobbyistes. Mandat de cinq ans commencé le 26 mai 2024.</p>
+        <p class="role-source"><a href="https://www.assembly.ab.ca/learn/the-legislative-assembly/roles/independent-officers-of-the-legislature" target="_blank" rel="noopener" data-i18n="pers.source">Source officielle →</a></p>
       </div>
       <span class="role-badge" data-i18n="pers.badge.designee">Personne désignée</span>
     </div>
@@ -342,6 +354,7 @@ function goToFederal(evt){
         <div class="role" data-i18n="pers.7.role">Commissaire à l'information et à la protection de la vie privée</div>
         <h3>Diane McLeod</h3>
         <p data-i18n="pers.7.desc">Protège et fait valoir le droit d'accès à l'information et le droit à la vie privée des Albertain·e·s. En poste depuis le 1<sup>er</sup> août 2022.</p>
+        <p class="role-source"><a href="https://www.assembly.ab.ca/learn/the-legislative-assembly/roles/independent-officers-of-the-legislature" target="_blank" rel="noopener" data-i18n="pers.source">Source officielle →</a></p>
       </div>
       <span class="role-badge" data-i18n="pers.badge.designee">Personne désignée</span>
     </div>
@@ -350,6 +363,7 @@ function goToFederal(evt){
         <div class="role" data-i18n="pers.8.role">Défenseure des enfants et des jeunes</div>
         <h3>Terri Pelton</h3>
         <p data-i18n="pers.8.desc">Défend, un par un et dans l'ensemble, les enfants et les jeunes qui reçoivent certains services du gouvernement. En poste depuis le 1<sup>er</sup> avril 2022.</p>
+        <p class="role-source"><a href="https://www.assembly.ab.ca/learn/the-legislative-assembly/roles/independent-officers-of-the-legislature" target="_blank" rel="noopener" data-i18n="pers.source">Source officielle →</a></p>
       </div>
       <span class="role-badge" data-i18n="pers.badge.designee">Personne désignée</span>
     </div>
@@ -369,7 +383,7 @@ function goToFederal(evt){
 
     <div class="section-head" id="sec-lobby"><div><h2 data-i18n="h.lobby">Le registre des lobbyistes</h2><div class="sub" data-i18n="lobby.sub">Qui est payé pour influencer les décisions publiques — et comment le consulter</div></div></div>
     <div class="info-box" style="scroll-margin-top:12px;">
-      <p data-i18n="lobby.body" style="margin:0 0 8px;">Toute personne payée pour communiquer avec des <b>titulaires de charge publique</b> (ministres, député·e·s, hauts fonctionnaires…) afin d'influencer une décision doit s'inscrire au <b>registre des lobbyistes de l’Alberta</b>, tenu par le <b>Bureau du commissaire à l'éthique</b>, un bureau indépendant. Les lobbyistes y déclarent pour qui ils travaillent et sur quels sujets.</p>
+      <p data-i18n="lobby.body" style="margin:0 0 8px;">Les lobbyistes visés par la loi, payés pour communiquer avec des <b>titulaires de charge publique</b> (ministres, député·e·s, hauts fonctionnaires…) afin d'influencer une décision doit s'inscrire au <b>registre des lobbyistes de l’Alberta</b>, tenu par le <b>Bureau du commissaire à l'éthique</b>, un bureau indépendant. Les lobbyistes y déclarent pour qui ils travaillent et sur quels sujets.</p>
       <p data-i18n="lobby.note" style="margin:0 0 10px; color:var(--slate); font-size:12.5px;">Pourquoi ce site ne reproduit pas ce registre : il n'est consultable qu'à travers l'outil de recherche officiel. Plutôt que d'en faire une copie qui ne serait ni fiable ni à jour, on renvoie directement aux outils publics officiels.</p>
       <div style="font-size:12.5px; display:flex; flex-wrap:wrap; align-items:center; gap:2px 0;">
         <a href="https://www.albertalobbyistregistry.ca/" target="_blank" rel="noopener" style="color:var(--gold); white-space:nowrap;" data-i18n="lobby.link1">Rechercher dans le registre ↗</a><span style="color:var(--line); margin:0 8px;">·</span><a href="https://www.ethicscommissioner.ab.ca/alberta-lobbyist-registry/" target="_blank" rel="noopener" style="color:var(--gold); white-space:nowrap;" data-i18n="lobby.link3">Commissaire à l'éthique ↗</a>
@@ -404,7 +418,7 @@ function goToFederal(evt){
       <div class="lexique-item">
         <dt data-i18n="lex.5.t">Sanction royale</dt>
         <span class="lex-badge cat-proc" data-i18n="lexcat.proc">Processus</span>
-        <dd data-i18n="lex.5.d">La toute dernière étape : le ou la lieutenant-gouverneur·e donne son assentiment officiel, et le projet de loi devient formellement une loi de l’Alberta.</dd>
+        <dd data-i18n="lex.5.d">La toute dernière étape : le ou la lieutenant-gouverneur·e donne son assentiment officiel et le projet de loi devient formellement une loi de l’Alberta.</dd>
       </div>
       <div class="lexique-item">
         <dt data-i18n="lex.6.t">Comité</dt>
@@ -429,7 +443,7 @@ function goToFederal(evt){
       <div class="lexique-item">
         <dt data-i18n="lex.8.t">Procès-verbaux (Votes and Proceedings)</dt>
         <span class="lex-badge cat-votes" data-i18n="lexcat.votes">Votes</span>
-        <dd data-i18n="lex.8.d">Le compte rendu officiel, mais résumé, de chaque séance : décisions, votes, dépôts de documents. C'est là, et seulement là, que sont consignés les noms lors d'un vote par appel nominal.</dd>
+        <dd data-i18n="lex.8.d">Le compte rendu officiel, mais résumé, de chaque séance : décisions, votes, dépôts de documents. C'est là et seulement là, que sont consignés les noms lors d'un vote par appel nominal.</dd>
       </div>
       <div class="lexique-item">
         <dt data-i18n="lex.9.t">Hansard</dt>
@@ -447,14 +461,14 @@ function goToFederal(evt){
         <dd data-i18n="lex.11.d">Le député chargé de s'assurer que les membres de son groupe parlementaire sont présents aux votes et suivent la ligne du parti.</dd>
       </div>
       <div class="lexique-item">
-        <dt data-i18n="lex.12.t">Ministre délégué / Ministre responsable de</dt>
+        <dt data-i18n="lex.12.t">Ministre associé·e / Ministre responsable de</dt>
         <span class="lex-badge cat-pers" data-i18n="lexcat.pers">Personnes et rôles</span>
         <dd data-i18n="lex.12.d">Un ministre qui n'est pas le grand titulaire d'un ministère, mais qui a la charge officielle d'un dossier précis à l'intérieur ou en marge de celui-ci.</dd>
       </div>
       <div class="lexique-item">
         <dt data-i18n="lex.13.t">Présence (%)</dt>
         <span class="lex-badge cat-outils" data-i18n="lexcat.outils">Outils citoyens</span>
-        <dd data-i18n="lex.13.d">Le chiffre affiché sous chaque député·e : sur les votes par appel nominal consignés dans les procès-verbaux de la législature, la part de ceux où cette personne apparaît comme pour ou contre — donc était présente pour voter, peu importe le sens de son vote. Le compte débute au premier vote de la législature, ou au jour de l'élection partielle pour une personne élue en cours de route. L'Assemblée ne publie pas d'assiduité officielle ; c'est un indicateur de présence, pas une mesure officielle. Un vote de vive voix ne laisse aucun nom : il n'entre pas dans le calcul.</dd>
+        <dd data-i18n="lex.13.d">Le chiffre affiché sous chaque député·e : sur les votes par appel nominal consignés dans les procès-verbaux de la législature, la part de ceux où cette personne apparaît comme pour ou contre — donc était présente pour voter, peu importe le sens de son vote. Le compte débute au premier vote de la législature, ou au premier vote de la personne si elle a été élue en cours de route (élection partielle). L'Assemblée ne publie pas d'assiduité officielle ; c'est un indicateur de présence, pas une mesure officielle. Un vote de vive voix ne laisse aucun nom : il n'entre pas dans le calcul.</dd>
       </div>
     </dl>
     </div>
@@ -462,7 +476,7 @@ function goToFederal(evt){
     <!-- Bande jaune « suggérer un terme » (maquette) — le canal de contact
          existant est la page Facebook : pas de courriel inventé. -->
 
-    <div class="section-head" id="sec-apropos"><div><h2 data-i18n="h.apropos">D'où viennent ces données, et comment aller plus loin</h2></div></div>
+    <div class="section-head" id="sec-apropos"><div><h2 data-i18n="h.apropos">D'où viennent ces données et comment aller plus loin</h2></div></div>
 
     <div id="body-apropos">
 
@@ -474,7 +488,7 @@ function goToFederal(evt){
         <b style="color:var(--ink)">Résumés des projets de loi</b> — générés par intelligence artificielle (API Claude) à partir du texte officiel tel que déposé, en anglais (l’Alberta ne publie ses projets de loi qu'en anglais) ; le résumé français est rédigé directement depuis ce texte anglais. Chaque résumé est identifié comme tel sur le site.<br>
         <b style="color:var(--ink)">Votes nominatifs</b> — les procès-verbaux quotidiens de l'Assemblée (« Votes and Proceedings », PDF, assembly.ab.ca), le seul endroit où les noms sont consignés.<br>
         <b style="color:var(--ink)">Conseil exécutif</b> — assembly.ab.ca, rôles en cours inscrits sur la fiche de chaque député·e (en anglais ; les titres français sont traduits ici, sans valeur officielle).<br>
-        <b style="color:var(--ink)">Député·e·s</b> — assembly.ab.ca, liste officielle des parlementaires en fonction, et leur fiche pour le courriel de circonscription.<br>
+        <b style="color:var(--ink)">Député·e·s</b> — assembly.ab.ca, liste officielle des parlementaires en fonction et leur fiche pour le courriel de circonscription.<br>
         <b style="color:var(--ink)">Présence (%)</b> — calculée à partir des votes nominatifs ci-dessus (voir la définition dans le lexique) ; aucune source externe.
       </p>
     </div>

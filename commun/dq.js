@@ -369,8 +369,8 @@ const translations = {
     'lex.9.t':"Hansard", 'lex.9.d':"The complete, word-for-word transcript of everything said in the House — unlike the Votes and Proceedings, which only summarize the decisions.",
     'lex.10.t':"House leader", 'lex.10.d':"The MLA responsible for organizing their group's proceedings at the Assembly — a bit like the conductor of the calendar and debates for their party.",
     'lex.11.t':"Whip", 'lex.11.d':"The MLA in charge of making sure members of their parliamentary group are present for votes and follow the party line.",
-    'lex.12.t':"Minister Delegate / Minister Responsible for", 'lex.12.d':"A minister who isn't the main head of a department, but who officially holds responsibility for a specific file within or alongside it.",
-    'lex.13.t':"Attendance (%)", 'lex.13.d':"The figure shown under each MLA: out of the recorded divisions written in the legislature's Votes and Proceedings, the share in which this person appears as for or against — meaning they were present to vote, whichever way they voted. The count starts with the legislature's first recorded division, or on the day of a by-election for a member elected later. The Assembly publishes no official attendance; this is an indicator of presence, not an official measure. A voice vote leaves no names: it is not part of the count.",
+    'lex.12.t':"Associate Minister / Minister Responsible for", 'lex.12.d':"A minister who isn't the main head of a department, but who officially holds responsibility for a specific file within or alongside it.",
+    'lex.13.t':"Attendance (%)", 'lex.13.d':"The figure shown under each MLA: out of the recorded divisions written in the legislature's Votes and Proceedings, the share in which this person appears as for or against — meaning they were present to vote, whichever way they voted. The count starts with the legislature's first recorded division, or at the member's first vote for someone elected later (by-election). The Assembly publishes no official attendance; this is an indicator of presence, not an official measure. A voice vote leaves no names: it is not part of the count.",
     // Who's involved
     'pers.sub':"The public roles we hadn't covered yet — real names, real current functions",
     'pers.g1':"Inside the Assembly",
@@ -389,7 +389,8 @@ const translations = {
     'pers.info':"These people hold official public functions and are appointed through a legally defined process — that's what makes the information above public. That doesn't mean everything about them becomes public: I stick to their official function here, as with the rest of the site.",
     'h.lobby':"The lobbyist registry",
     'lobby.sub':"Who's paid to influence public decisions — and how to look it up",
-    'lobby.body':"Anyone paid to communicate with <b>public office holders</b> (ministers, MLAs, senior officials…) to influence a decision must register in <b>Alberta's Lobbyist Registry</b>, kept by the <b>Office of the Ethics Commissioner</b>, an independent office. Lobbyists declare who they work for and on what subjects.",
+    'pers.source':"Official source →",
+    'lobby.body':"Lobbyists covered by the Act, paid to communicate with <b>public office holders</b> (ministers, MLAs, senior officials…) to influence a decision must register in <b>Alberta's Lobbyist Registry</b>, kept by the <b>Office of the Ethics Commissioner</b>, an independent office. Lobbyists declare who they work for and on what subjects.",
     'lobby.note':"Why this site does not reproduce the registry: it can only be consulted through the official search tool. Rather than make a copy that would be neither reliable nor up to date, we link directly to the official public tools.",
     'lobby.link1':"Search the registry ↗",
     'lobby.link2':"Registry home ↗",
@@ -405,7 +406,7 @@ const translations = {
     'apropos.claude.p':"I can write this backend and help you deploy it when you're ready — this is exactly the kind of project where <b style=\"color:var(--ink)\">Claude Code</b> is especially useful, because it can work directly inside a repository, run sync scripts, and iterate on deployment with you.",
     // Overview page
     'apercu.composition.sub':"Seats by party",
-    'apercu.recent.sub':"Click a bill to read its plain-language summary, its stage and the votes.",
+    'apercu.recent.sub':"Click a bill to see its stage, the votes and its plain-language summary.",
     'maj.h':"Site updates",
     'sujet.apercu':"Alberta's Legislative Assembly in plain language",
     'sujet.ministres':"Alberta ministers and MLAs",
@@ -438,8 +439,8 @@ const translations = {
     'lp.formule':"<b>88%</b>: out of 100 recorded divisions held since their first vote of the legislature, the person voted in 88 — yea or nay, whichever way.",
     'lp.debut':"The count starts at each person's first vote: someone elected mid-term is not counted absent from votes held before they arrived.",
     'lp.pres':"<b>—</b>: the Speaker of the Assembly*. To stay neutral, the Speaker only votes to break a tie: a low rate would not mean an absence.",
-    'lp.aster2':"** Updated every week: the site rereads the recorded divisions written in the Assembly's Votes and Proceedings and recalculates each person's rate, then the median, the colours and the numbers above. A vote shows up here once its Journal is published.",
-    'lp.aster':"* The Assembly's President is not the same as the Premier: the President runs the debates and stays neutral, while the Premier heads the government and votes like the other members. <a href=\"/lexique#role-presidence\">See the Assembly's presidency in the Glossary →</a>",
+    'lp.aster2':"** The site rereads the recorded divisions written in the Assembly's Votes and Proceedings and recalculates each person's rate, then the median, the colours and the numbers above. A vote shows up here once its Votes and Proceedings are published.",
+    'lp.aster':"* The Speaker of the Assembly is not the same as the Premier: the Speaker runs the debates and stays neutral, while the Premier heads the government and votes like the other members. <a href=\"/lexique#role-presidence\">See the Assembly's presidency in the Glossary →</a>",
     'lp.nd':"<b>n/a</b>: no recorded vote for this person.",
     'lp.officiel':"This is not an official measure: the Assembly does not publish attendance, and a missed vote does not tell why.",
     'promo.sur':"Free account",
@@ -447,7 +448,7 @@ const translations = {
     'promo.h':"Follow the bills that matter to you",
     'promo.p':"No password: a link arrives by email. Up to 3 bills followed in My file.",
     'apercu.voirtout':"See all →",'apercu.source':'Official source: <a href="https://www.assembly.ab.ca/" target="_blank" rel="noopener">assembly.ab.ca</a>',
-    'commandite.villes':"Edmundston, Miramichi, Campbellton… still without coverage",
+    'commandite.villes':"Lethbridge, Red Deer, Medicine Hat… still without coverage",
     'commandite.sur':"Sponsorship",'commandite.h':"Sponsor your city",'commandite.p':"Open the follow-up of your city's council: agendas, votes and resolutions in plain language. A local sponsorship funds a city's coverage.",'commandite.cta':"Sponsor →",
     'promo.diss':"The bills of the 43rd legislature died when the Assembly was dissolved on August 27: following will resume with the first bills of the new legislature, convened on November 17, 2026.",
     'promo.compte.h':"Your account",
@@ -500,7 +501,7 @@ const translations = {
     'regles.2.h':"Primary sources only",
     'regles.2.p':"We quote the institution itself, never someone talking about it: Alberta's <b>Legislative Assembly</b> (assembly.ab.ca) for bills, their stages, the recorded divisions written in its Votes and Proceedings, the MLAs and the Executive Council.",
     'regles.3.h':"No news media",
-    'regles.3.p':"Nothing is taken from the Québec or Canadian press. News outlets have withdrawn their content from use by artificial intelligence, and our requests for permission went unanswered. A promise made at a press conference but never published by the party therefore does not appear on the site.",
+    'regles.3.p':"Nothing is taken from the media. Everything comes from documents published by the institutions themselves.",
     'regles.4.h':"We respect a website's refusal",
     'regles.4.p':"If a website asks automated tools not to read it, we do not read it, even when it would be technically possible. We also keep a slow pace: ten seconds between two reads on assembly.ab.ca, even though the site asks for nothing. We never work around a CAPTCHA or an anti-bot protection. When access is blocked, we write to the organization to ask for permission.",
     'regles.5.h':"Promises are quoted word for word",
@@ -3628,7 +3629,7 @@ function renderNews(){
   const hasMore = newsItems.length > visible.length;
   const moreBtn = isEn ? "+ Show more" : "+ Voir plus";
   const noMore = !newsItems.length
-    ? (isEn ? 'No motion dealt with or placed on the Order Paper in the last 2 weeks.' : 'Aucune motion réglée ou inscrite au Feuilleton dans les 2 dernières semaines.')
+    ? (isEn ? 'Motions are not yet read by the site.' : 'Les motions ne sont pas encore lues par le site.')
     : (isEn ? 'Only the last 2 weeks are shown.' : 'Seules les 2 dernières semaines sont affichées.');
 
   // DISSOLUTION : sans explication, « Quoi de neuf » affichant des entrées de
@@ -4234,9 +4235,9 @@ function statusLabel(s, step){
       : (isEn ? 'Died along the way' : 'Tombé en cours de route');
   }
   if(isEn){
-    return s==='sanctionne' ? 'Assented to' : s==='laisse_de_cote' ? 'On ice' : 'Under review';
+    return s==='sanctionne' ? 'Assented to' : s==='laisse_de_cote' ? 'Did not pass' : 'Under review';
   }
-  return s==='sanctionne' ? 'Sanctionnée' : s==='laisse_de_cote' ? 'Sur la glace' : 'À l\'étude';
+  return s==='sanctionne' ? 'Sanctionnée' : s==='laisse_de_cote' ? 'N’a pas abouti' : 'À l\'étude';
 }
 function statusClass(s){
   if(legislatureFinie() && s !== 'sanctionne') return 'status-mort';
@@ -5623,7 +5624,7 @@ function renderVotes(keyword){
           <div class="vc-counts">
             <span class="vcc pour"><b>${v.totals.pour}</b> ${isEn?'yea':'pour'}</span>
             <span class="vcc contre"><b>${v.totals.contre}</b> ${isEn?'nay':'contre'}</span>
-            <span class="vcc abst"><b>${v.totals.abstentions}</b> ${isEn?'abst.':'abst.'}</span>
+            ${v.totals.abstentions ? `<span class="vcc abst"><b>${v.totals.abstentions}</b> abst.</span>` : ''}
           </div>
           <span class="vc-toggle" id="vctog-vc-${v.id}">+</span>
         </div>

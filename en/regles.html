@@ -6,8 +6,14 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 </script>
-<!-- Google Analytics : la propriété de l’Alberta n'existe pas encore (3 déc. 2026). La balise de l'ancien site
-     est retirée pour ne pas mêler les visites. Poser ici la balise gtag.js de la nouvelle propriété. -->
+<!-- Google Analytics : propriété DossierAlberta (3 déc. 2026). -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-77C75PCNQ0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-77C75PCNQ0', { content_group: 'Assemblée' });
+</script>
 <script src="/commun/consentement.js" defer=""></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -261,30 +267,18 @@ function goToFederal(evt){
       </li>
       <li class="regle">
         <h2 class="regle-titre"><span class="regle-no">3</span><span data-i18n="regles.3.h">No news media</span></h2>
-        <p data-i18n="regles.3.p">Nothing is taken from the Québec or Canadian press. News outlets have withdrawn their content from use by artificial intelligence, and our requests for permission went unanswered. A promise made at a press conference but never published by the party therefore does not appear on the site.</p>
+        <p data-i18n="regles.3.p">Nothing is taken from the media. Everything comes from documents published by the institutions themselves.</p>
       </li>
       <li class="regle">
         <h2 class="regle-titre"><span class="regle-no">4</span><span data-i18n="regles.4.h">We respect a website's refusal</span></h2>
         <p data-i18n="regles.4.p">If a website asks automated tools not to read it, we do not read it, even when it would be technically possible. We also keep a slow pace: ten seconds between two reads on assembly.ab.ca, even though the site asks for nothing. We never work around a CAPTCHA or an anti-bot protection. When access is blocked, we write to the organization to ask for permission.</p>
       </li>
       <li class="regle">
-        <h2 class="regle-titre"><span class="regle-no">5</span><span data-i18n="regles.5.h">Promises are quoted word for word</span></h2>
-        <p data-i18n="regles.5.p">Every promise is an exact quote from the party's document. A quote that cannot be found as is in the source is rejected automatically, and so is a quote cut off mid-word. Every card carries a “See the source” link to the original document. This safeguard exists because, in the very first batch, two promises out of four were wrong.</p>
-      </li>
-      <li class="regle">
-        <h2 class="regle-titre"><span class="regle-no">6</span><span data-i18n="regles.6.h">The same rule for every party</span></h2>
-        <p data-i18n="regles.6.p">We publish every concrete commitment each party has put on its website, with no cap and no ranking by importance. The number of cards varies from party to party: it reflects what each one has published, not a choice made by the site.</p>
-      </li>
-      <li class="regle">
-        <h2 class="regle-titre"><span class="regle-no">7</span><span data-i18n="regles.7.h">No verdict</span></h2>
-        <p data-i18n="regles.7.p">The site never says “promise kept” or “promise broken”. It places the promise and the action side by side, each with its source. You are the judge.</p>
-      </li>
-      <li class="regle">
-        <h2 class="regle-titre"><span class="regle-no">8</span><span data-i18n="regles.8.h">The official text always prevails</span></h2>
+        <h2 class="regle-titre"><span class="regle-no">5</span><span data-i18n="regles.8.h">The official text always prevails</span></h2>
         <p data-i18n="regles.8.p">Plain-language summaries are made from the official text, and the full text is always one click away. If anything differs, the original document is the one that counts. The site is independent and has no official status.</p>
       </li>
       <li class="regle">
-        <h2 class="regle-titre"><span class="regle-no">9</span><span data-i18n="regles.9.h">We explain what is missing</span></h2>
+        <h2 class="regle-titre"><span class="regle-no">6</span><span data-i18n="regles.9.h">We explain what is missing</span></h2>
         <p data-i18n="regles.9.p">When a source is absent or incomplete, the page says so and says why. An absence must never be read as silence from the party or the city.</p>
       </li>
     </ol>
