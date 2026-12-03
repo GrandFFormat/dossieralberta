@@ -200,7 +200,7 @@ const PAGES = [
     fichier: 'ministres.html', vue: 'ministres', onglet: 'ministres', url: '/ministres',
     donnees: ['ministers', 'deputesRaw', 'deputeEmails', 'presences', 'historiqueLeg', 'billsParrains'],
     title: 'Le Conseil exécutif de l'Alberta — DossierAlberta',
-    desc: "Qui siège au Conseil exécutif de l'Alberta : chaque ministre et ses portefeuilles, puis les 49 député·e·s de l'Assemblée législative, parti par parti.",
+    desc: "Qui siège au Conseil exécutif de l'Alberta : chaque ministre et ses portefeuilles, puis les 87 député·e·s de l'Assemblée législative, parti par parti.",
     fil: 'Ministres et député·e·s', cle: 'fil.ministres', frequence: 'weekly', priorite: '0.8',
   },
   {
@@ -820,7 +820,7 @@ console.log(`✓ sitemap.xml : ${sitemap.n} adresses (${sitemap.n - sitemap.vill
 // le HTML, dans leur version anglaise (preEn).
 const EN = {
   "/": ["Alberta’s Legislative Assembly in plain language — DossierAlberta", "Follow Alberta’s Legislative Assembly in plain language: bills and their stages, how each MLA voted on recorded divisions, and the Executive Council."],
-  "/ministres": ["Alberta’s Executive Council and MLAs — DossierAlberta", "Who sits on Alberta’s Executive Council: each minister and their portfolios, then the 49 MLAs of the Legislative Assembly, party by party."],
+  "/ministres": ["Alberta’s Executive Council and MLAs — DossierAlberta", "Who sits on Alberta’s Executive Council: each minister and their portfolios, then the 87 MLAs of the Legislative Assembly, party by party."],
   "/projets-de-loi": ["Alberta bills — DossierAlberta", "Bills before Alberta’s Legislative Assembly, with their actual stage, the date of each reading and a link to the official text on assembly.ab.ca."],
   "/votes": ["Recorded divisions in Alberta — DossierAlberta", "Recorded divisions of Alberta’s Legislative Assembly, read from its Votes and Proceedings: who voted for or against, MLA by MLA, without interpretation."],
   "/represente-ta-ville": ["Represent your city — DossierAlberta", "Put your city council’s decisions in plain language on DossierAlberta: how it works, what it costs, and the price for every Alberta city."],
