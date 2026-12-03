@@ -59,6 +59,7 @@ export function construireLlms() {
     '## Optional',
     '',
     '- [DossierQuébec](https://dossierquebec.ca): le site sœur, pour l\'Assemblée nationale du Québec.',
+    '- [Code source](https://github.com/GrandFFormat/dossieralberta): le dépôt public du site.',
     '',
     '## In English',
     '',
