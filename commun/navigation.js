@@ -90,7 +90,7 @@ export function menuVilles(details, villeActuelle) {
     <ul class="ab-villes-menu">
       ${Object.entries(VILLES).map(([v, nom]) => `<li><a href="/${v}/"${v === villeActuelle ? ' aria-current="true"' : ''}>${echapper(nom)}</a></li>`).join('')}
       <li class="ab-villes-rtv"><a href="https://dossierquebec.ca/represente-ta-ville?province=nb${EN ? '&lang=en' : ''}">${tr('+ Représentez votre ville', '+ Represent your city')}</a></li>
-      <li class="ab-villes-dq"><a href="/">DossierAlberta <span>(${tr('provincial', 'New Brunswick')})</span></a></li>
+      <li class="ab-villes-dq"><a href="/">DossierAlberta <span>(${tr('provincial', 'Alberta')})</span></a></li>
     </ul>`;
   document.addEventListener('click', (e) => {
     if (details.open && !details.contains(e.target)) details.open = false;

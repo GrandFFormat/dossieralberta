@@ -49,7 +49,7 @@ const END_MARKER = '/* VOTES_DATA_END */';
 
 // Les partis pris en compte pour juger qu'un vote « divise ». Même liste que
 // celle qui vivait dans commun/dq.js.
-const PARTIS = ['LIB', 'PC', 'VERT'];   // N.-B. : les partis de l'Assemblée législative
+const PARTIS = ['UCP', 'NPD', 'PTP'];   // Alberta : les partis de l'Assemblée législative
 
 // Un vote divise quand les partis ne penchent pas tous du même côté. Le camp
 // d'un parti est celui où il a le plus de voix ; à égalité, c'est l'ordre
@@ -71,7 +71,7 @@ function voteDivise(nominal) {
 // N.-B. : député·e·s arrivé·e·s en cours de législature, par élection partielle (numéro de fiche
 // legnb → jour de l'élection). Leur présence se compte à partir de là.
 //   209 Kevin Russell, Miramichi-Ouest : partielle du 6 oct. 2025 (rapport du directeur général
-//   des élections, déposé le 11 févr. 2026 : legnb.ca/content/house_business/61/2/tabled_documents/).
+//   des élections, déposé le 11 févr. 2026 : assembly.ab.ca/content/house_business/61/2/tabled_documents/).
 const ELU_LE = { 209: '2025-10-06' };
 
 // Taux de participation par député. L'Assemblée ne publie pas d'assiduité :

@@ -80,7 +80,7 @@ function omnibusToHtml(text, en) {
 
 function summaryToHtml(bill) {
   if (bill.omnibus && bill.summary) return omnibusToHtml(bill.summary, false);
-  return bulletsToHtml(bill.summary, '<p><em>Pas encore de résumé en langage clair pour ce projet : le texte officiel, sur legnb.ca, fait foi.</em></p>');   // N.-B.
+  return bulletsToHtml(bill.summary, '<p><em>Pas encore de résumé en langage clair pour ce projet : le texte officiel, sur assembly.ab.ca, fait foi.</em></p>');   // N.-B.
 }
 
 function main() {
@@ -100,7 +100,7 @@ function main() {
     urlEn: b.urlEn || null,
     titleEn: b.titleEn || null,
     noteEn: b.noteEn || null,
-    summaryEn: b.summaryEn ? (b.omnibus ? omnibusToHtml(b.summaryEn, true) : bulletsToHtml(b.summaryEn, null)) : '<p><em>No plain-language summary for this bill yet: the official text, on legnb.ca, is the reference.</em></p>',   // N.-B. : le message existe aussi en anglais
+    summaryEn: b.summaryEn ? (b.omnibus ? omnibusToHtml(b.summaryEn, true) : bulletsToHtml(b.summaryEn, null)) : '<p><em>No plain-language summary for this bill yet: the official text, on assembly.ab.ca, is the reference.</em></p>',   // N.-B. : le message existe aussi en anglais
     lastActivity: b.lastActivity,
     presentedOn: b.presentedOn || null,
     // La législature et la session de dépôt : l'adresse de la page du projet (/projets-de-loi/3-43-3,
@@ -186,7 +186,7 @@ function main() {
       const seg = (g) => (total ? (t[g] / total * 100).toFixed(1) : 0);
       const adopte = t.pour > t.contre;
       const etape = v.stage || (en ? 'Recorded division' : 'Vote nominal');
-      return `<div class="vote-card bill-vote-card"><div class="vc-head"><span class="result-badge ${adopte ? 'adopte' : 'rejete'}">${adopte ? (en ? 'Passed' : 'Adopté') : (en ? 'Rejected' : 'Rejeté')}</span><div class="vc-head-main"><h3>${echapper(etape)}</h3><div class="vc-meta">${echapper(v.date)} · ${en ? 'Recorded division' : 'Vote nominal'}</div></div><div class="vc-counts"><span class="vcc pour"><b>${t.pour}</b> ${en ? 'yea' : 'pour'}</span><span class="vcc contre"><b>${t.contre}</b> ${en ? 'nay' : 'contre'}</span></div></div><div class="bar"><div class="seg pour" style="width:${seg('pour')}%"></div><div class="seg contre" style="width:${seg('contre')}%"></div><div class="seg abst" style="width:${seg('abstentions')}%"></div></div><div class="vc-detail open" data-vote="${v.session}-${v.num}" data-leg="${v.legislature}"><div class="vc-pgrid"></div><div class="vc-ncols"></div><div class="vc-foot"><span class="vc-foot-note">${en ? 'Not on the list is not a « no » vote — mission, illness, scheduling.' : 'Ne pas figurer sur la liste n’est pas un vote « non » — mission, maladie, horaire.'}</span><a class="bill-more" href="${echapper(v.url)}" target="_blank" rel="noopener">${en ? 'The Journal → legnb.ca' : 'Le Journal → legnb.ca'}</a></div></div></div>`;
+      return `<div class="vote-card bill-vote-card"><div class="vc-head"><span class="result-badge ${adopte ? 'adopte' : 'rejete'}">${adopte ? (en ? 'Passed' : 'Adopté') : (en ? 'Rejected' : 'Rejeté')}</span><div class="vc-head-main"><h3>${echapper(etape)}</h3><div class="vc-meta">${echapper(v.date)} · ${en ? 'Recorded division' : 'Vote nominal'}</div></div><div class="vc-counts"><span class="vcc pour"><b>${t.pour}</b> ${en ? 'yea' : 'pour'}</span><span class="vcc contre"><b>${t.contre}</b> ${en ? 'nay' : 'contre'}</span></div></div><div class="bar"><div class="seg pour" style="width:${seg('pour')}%"></div><div class="seg contre" style="width:${seg('contre')}%"></div><div class="seg abst" style="width:${seg('abstentions')}%"></div></div><div class="vc-detail open" data-vote="${v.session}-${v.num}" data-leg="${v.legislature}"><div class="vc-pgrid"></div><div class="vc-ncols"></div><div class="vc-foot"><span class="vc-foot-note">${en ? 'Not on the list is not a « no » vote — mission, illness, scheduling.' : 'Ne pas figurer sur la liste n’est pas un vote « non » — mission, maladie, horaire.'}</span><a class="bill-more" href="${echapper(v.url)}" target="_blank" rel="noopener">${en ? 'The Journal → assembly.ab.ca' : 'Le Journal → assembly.ab.ca'}</a></div></div></div>`;
     };
     const n = liste.length;
     // Le décompte du dernier vote dans le titre de la case, « pour / contre / abst. » dans l'ordre du titre (Martin, 30 oct. 2026 : « les gens sont pas
@@ -226,7 +226,7 @@ function main() {
       const verbe = x.resultat === 'adopte' ? (en ? 'studied this bill and agreed to it' : 'a étudié ce projet et l’a accepté')
         : x.resultat === 'amende' ? (en ? 'studied this bill and agreed to it with amendments' : 'a étudié ce projet et l’a accepté avec des amendements')
         : (en ? 'studied this bill' : 'a étudié ce projet');
-      return `<p class="bill-comite"><b>${en ? 'In committee' : 'En comité'}</b> : ${en ? 'the' : 'le'} ${nom} ${verbe}${quand}. <a href="${echapper(url.startsWith('http') ? url : 'https://www.legnb.ca' + encodeURI(url))}" target="_blank" rel="noopener">${en ? 'The committee’s report (PDF, legnb.ca)' : 'Le rapport du comité (PDF, legnb.ca)'}</a></p>`;
+      return `<p class="bill-comite"><b>${en ? 'In committee' : 'En comité'}</b> : ${en ? 'the' : 'le'} ${nom} ${verbe}${quand}. <a href="${echapper(url.startsWith('http') ? url : 'https://www.assembly.ab.ca' + encodeURI(url))}" target="_blank" rel="noopener">${en ? 'The committee’s report (PDF, assembly.ab.ca)' : 'Le rapport du comité (PDF, assembly.ab.ca)'}</a></p>`;
     }).join('');
   };
   for (const b of bills) {

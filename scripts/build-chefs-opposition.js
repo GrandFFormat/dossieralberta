@@ -14,7 +14,7 @@ import { slugMinistre, esc, norm, lire, dateFr, dateEn, ICONES_RESEAUX, nomResea
 
 const SITE = 'https://dossiernbrunswick.ca';
 const DOSSIER = 'deputes';
-const NOMS_PARTIS = { PC: 'Parti progressiste-conservateur', VERT: 'Parti vert' };
+const NOMS_PARTIS = { NPD: 'Nouveau Parti démocratique', PTP: 'Parti tory progressiste' };
 
 // Promesses les plus parlantes : une par thème, à tour de rôle, 8 au plus.
 function choisirPromesses(liste, max = 8) {
@@ -85,12 +85,12 @@ export function construirePagesChefs() {
     // N.-B. : pas de promesses (section retirée, Martin, 7 nov. 2026).
     let desc = `${c.name} (${c.party}, ${riding}) : ${c.roles[0].charAt(0).toLowerCase() + c.roles[0].slice(1)}. Projets de loi, présence aux votes et biographie.`;
     if (desc.length > 165) desc = `${c.name} (${c.party}, ${riding}). Projets de loi parrainés, présence aux votes et biographie.`;
-    if (desc.length < 120) desc += ' Assemblée législative du Nouveau-Brunswick.';
+    if (desc.length < 120) desc += ' Assemblée législative de l'Alberta.';
     if (desc.length < 120) desc += ' Fiche à jour.';
 
     const base = `/${DOSSIER}/photos/${slug}`;
     const photo = existsSync(`${DOSSIER}/photos/${slug}.webp`)
-      ? `<figure class="min-photo"><img src="${base}.webp" srcset="${base}.webp 1x, ${base}@2x.webp 2x" width="200" height="200" alt="${esc(c.name)}"><figcaption>${deux('Photo :', 'Photo:')} <a href="https://www.legnb.ca/" rel="noopener">${deux('Assemblée législative du Nouveau-Brunswick', 'Legislative Assembly of New Brunswick')}</a></figcaption></figure>` : '';
+      ? `<figure class="min-photo"><img src="${base}.webp" srcset="${base}.webp 1x, ${base}@2x.webp 2x" width="200" height="200" alt="${esc(c.name)}"><figcaption>${deux('Photo :', 'Photo:')} <a href="https://www.assembly.ab.ca/" rel="noopener">${deux('Assemblée législative de l'Alberta', 'Legislative Assembly of Alberta')}</a></figcaption></figure>` : '';
     const reseaux = c.reseaux ?? [];
 
     const fiche = `<section class="view active" id="view-ministre" data-titre-en="${esc(`${c.name}, ${c.bandeau[1]} — DossierAlberta`.length <= 65 ? `${c.name}, ${c.bandeau[1]} — DossierAlberta` : `${c.name}, ${c.party} — DossierAlberta`)}">
@@ -126,7 +126,7 @@ export function construirePagesChefs() {
       ${bioFr.length ? `<h2>${deux('Biographie', 'Biography')}</h2><p>${deux(esc(bioFr.join(' ')), esc(bioEn.join(' ')))}</p>` : ''}
 
       <h2>${deux('Coordonnées officielles', 'Official contact')}</h2>
-      <p>${courriel ? `<a class="m-mail" href="mailto:${esc(courriel)}">✉ ${esc(courriel)}</a>` : `${deux('<a href="https://www.legnb.ca/fr/parlementaires/actuel" rel="noopener">Coordonnées sur legnb.ca</a>', '<a href="https://www.legnb.ca/en/members/current" rel="noopener">Contact details on legnb.ca</a>')}`}</p>
+      <p>${courriel ? `<a class="m-mail" href="mailto:${esc(courriel)}">✉ ${esc(courriel)}</a>` : `${deux('<a href="https://www.assembly.ab.ca/fr/parlementaires/actuel" rel="noopener">Coordonnées sur assembly.ab.ca</a>', '<a href="https://www.assembly.ab.ca//members/current" rel="noopener">Contact details on assembly.ab.ca</a>')}`}</p>
       ${w.url ? `<p class="min-source">${deux('Source :', 'Source:')} <a href="${esc(w.url)}" rel="noopener">Wikipédia</a></p>` : ''}
     </div></div>
   </section>`;
@@ -172,7 +172,7 @@ export function construirePagesChefs() {
     const longEn = `${c.name}, ${c.bandeau[1]} — DossierAlberta`;
     let descEn = `${c.name} (${c.party}, ${riding}): ${c.rolesEn[0]}. Bills sponsored, vote attendance and biography.`;
     if (descEn.length > 165) descEn = `${c.name} (${c.party}, ${riding}). Bills sponsored, vote attendance and biography.`;
-    if (descEn.length < 120) descEn += ' Legislative Assembly of New Brunswick.';
+    if (descEn.length < 120) descEn += ' Legislative Assembly of Alberta.';
     PAGES_EN.set(`${DOSSIER}/${slug}.html`, {
       title: longEn.length <= 65 ? longEn : `${c.name}, ${c.party} — DossierAlberta`,
       desc: descEn,

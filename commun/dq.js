@@ -71,7 +71,7 @@ async function chargerDonnees(){
     }
   }));
   deputes = deputesRaw.map(d => ({ name: d[0], riding: d[1], region: d[2], party: d[3], assnatId: d[4], mandats: d[5] ?? null, wiki: d[6] ?? null, role: d[7] ?? null }));
-  // N.-B. : la présidence vient des données (deputes.js la lit sur legnb.ca), pas d'une liste écrite à la main.
+  // N.-B. : la présidence vient des données (deputes.js la lit sur assembly.ab.ca), pas d'une liste écrite à la main.
   for(const d of deputes) if(d.role === 'speaker') presidingRoles[norm(d.name)] = { fr: "Présidence de l'Assemblée législative", en: 'Speaker of the Legislative Assembly' };
   deputeById = new Map(deputes.map(d => [d.assnatId, d]));
   voteById = new Map(votes.map(v => [v.id, v]));
@@ -212,14 +212,14 @@ const translations = {
     'ph.searchVotes':"Mot-clé : sujet, numéro de projet de loi…",
     'btn.follow':"+ Suivre",'btn.following':"✓ Suivi",
     'btn.viewSummary':"+ Voir le résumé",'btn.hideSummary':"− Masquer le résumé",
-    'btn.viewFull':"Voir la fiche officielle sur legnb.ca →",
-    'footer.left':"Site non officiel — données publiques de l'Assemblée législative du Nouveau-Brunswick ·",
+    'btn.viewFull':"Voir la fiche officielle sur assembly.ab.ca →",
+    'footer.left':"Site non officiel — données publiques de l'Assemblée législative de l'Alberta ·",
     'footer.right':"Une réalisation de",
     'footer.source':"Code source",
   },
   en: {
     'nav.close':"Close",'nav.villes':"Cities",'nav.rtv':"Represent your city",
-    'signales.avis':"<b>No online petitions in New Brunswick.</b> The Assembly only accepts paper petitions, tabled by an MLA. Flagging a bill here has no official value: it is a citizen counter that shows what worries people, and points you to how to act. Quebec’s <a href=\"https://www.assnat.qc.ca/fr/exprimez-votre-opinion/petition/index.html\" target=\"_blank\" rel=\"noopener\">National Assembly</a> has accepted online petitions since 2009, the <a href=\"https://www.ourcommons.ca/procedure/procedure-and-practice-3/ch_22_4-e.html\" target=\"_blank\" rel=\"noopener\">House of Commons</a> since 2015.",
+    'signales.avis':"<b>No online petitions in Alberta.</b> The Assembly only accepts paper petitions, tabled by an MLA. Flagging a bill here has no official value: it is a citizen counter that shows what worries people, and points you to how to act. Quebec’s <a href=\"https://www.assnat.qc.ca/fr/exprimez-votre-opinion/petition/index.html\" target=\"_blank\" rel=\"noopener\">National Assembly</a> has accepted online petitions since 2009, the <a href=\"https://www.ourcommons.ca/procedure/procedure-and-practice-3/ch_22_4-e.html\" target=\"_blank\" rel=\"noopener\">House of Commons</a> since 2015.",
     'signales.agir':"To act officially:",'signales.depute':"write to your MLA",'quoideneuf.fil':"The last 2 weeks, newest first. Click a motion to see its official source.",'nav.apercu':"Overview",'nav.ministres':"Ministers",'nav.projets':"Bills",
     'nav.votes':"Votes",'nav.archives':"Archives",'nav.quoideneuf':"What's new",'nav.compte':"Account & about",'nav.trouve':"Find your MLA",
     'nav.lexique':"Glossary",'nav.personnes':"Who's involved",'nav.petitions':"Petitions",'nav.apropos':"Where this data comes from",
@@ -229,7 +229,7 @@ const translations = {
     'h.ministres':"Ministers and MLAs",
     'h.ministres2':"The ministers",
     'min.merged.sub':"The Cabinet, then all 125 MNAs from every party — one search box for both",
-    'min.sub2b':" members of the Executive Council in office (legnb.ca)",
+    'min.sub2b':" members of the Executive Council in office (assembly.ab.ca)",
     'min.legende43':"Attendance and bills sponsored: the current legislature only. “n/a” and 0 for anyone who has not yet voted or sponsored a bill in it.",
     'min.restTitle':"The rest of the Assembly",
     'min.restNote':"Every party",
@@ -254,12 +254,12 @@ const translations = {
     'hero.l1':"Who sits,",
     'hero.l2':"who legislates,",
     'hero.l3':"who votes what.",
-    'hero.manifesto':"New Brunswick's Legislative Assembly, reorganized <b>by person</b> and translated into <b>plain language</b> — <b>no judgment, no verdict</b>. Independent citizen site, real public data.",   // N.-B. : passages surlignés comme en français
+    'hero.manifesto':"Alberta's Legislative Assembly, reorganized <b>by person</b> and translated into <b>plain language</b> — <b>no judgment, no verdict</b>. Independent citizen site, real public data.",   // N.-B. : passages surlignés comme en français
     'hero.cta':"Explore →",
     'hero.cta2':"The members",
     'projhero.l1':"Bills,",
     'projhero.l2':"translated plainly.",
-    'projhero.sub':"Every bill with its real stage and the date of each reading. The full text is always one click away on legnb.ca.",
+    'projhero.sub':"Every bill with its real stage and the date of each reading. The full text is always one click away on assembly.ab.ca.",
     'votehero.l1':"Who voted",
     'votehero.l2':"for, against, absent.",
     'votehero.sub':"The recorded-division registry, as is. We don't interpret — we show. An absence can be an official mission, an illness, a scheduling conflict.",
@@ -274,13 +274,13 @@ const translations = {
     'chexp.h':"✋ What is “challenging”?",
     'chexp.p1':"One click on “Ask for an explanation” = a citizen request for the bill's sponsor to explain it in plain language, and for us to keep an eye on it together.",
     'chexp.p2':"<b>An account (email) is required</b> — one request per person, no anonymous requests.",
-    'chexp.p3':"In New Brunswick, these requests lead to nothing official: the Assembly has no online petitions, unlike Quebec or the House of Commons. For now, it is a simple way to see which laws trouble people. Some day, an elected member may find a use for it.",
+    'chexp.p3':"In Alberta, these requests lead to nothing official: the Assembly has no online petitions, unlike Quebec or the House of Commons. For now, it is a simple way to see which laws trouble people. Some day, an elected member may find a use for it.",
     // Pendant la dissolution : même geste, promesse différente. Aucune Assemblée ne peut
     // recevoir une pétition avant la rentrée — on dit donc ce qui arrive vraiment aux demandes.
     'chexp.p2.dissous':"<b>An account (email) is required</b> — one request per person, no anonymous requests. The Assembly is dissolved: these bills died on the order paper. Requests are still recorded and counted — when it returns on 17 November, they will show what people wanted explained.",
     'lire.h':"How to read a vote",
     'lire.1.h':"Recorded division",
-    'lire.1.p':"Each MLA stands and their choice is recorded in the Journals of the Legislative Assembly. It's the only kind of vote that can be attributed to a person.",
+    'lire.1.p':"Each MLA stands and their choice is recorded in the Votes and Proceedings of the Legislative Assembly. It's the only kind of vote that can be attributed to a person.",
     'lire.2.h':"Passed ≠ law",
     'lire.2.p':"A winning vote moves the bill one stage forward. It only becomes law after assent by the Lieutenant-Governor.",
     'lire.3.h':"Party line",
@@ -298,8 +298,8 @@ const translations = {
     'ph.searchVotes':"Keyword: subject, bill number…",
     'btn.follow':"+ Follow",'btn.following':"✓ Following",
     'btn.viewSummary':"+ View summary",'btn.hideSummary':"− Hide summary",
-    'btn.viewFull':"See the official page on legnb.ca →",
-    'footer.left':"Unofficial site — public data from New Brunswick's Legislative Assembly ·",
+    'btn.viewFull':"See the official page on assembly.ab.ca →",
+    'footer.left':"Unofficial site — public data from Alberta's Legislative Assembly ·",
     'footer.right':"A project by",
     'footer.source':"Source code",
 
@@ -312,14 +312,14 @@ const translations = {
     // Bills
     'proj.sub':"43rd Legislature — real status as of June 12, 2026 (adjournment)",
     // Votes
-    'votes.sub':"The current legislature — counts and names read in the official Journals",
+    'votes.sub':"The current legislature — counts and names read in the official Votes and Proceedings",
     'votes.info.b':"On the \u201cwho voted what\u201d detail",
-    'votes.info.text':"— the Legislative Assembly keeps no register of votes: each MLA's name is only written in its daily Journals, during a recorded division. The by-member breakdown above comes from those Journals, not an estimate. A vote where even one name can't be matched to the list of MLAs is not published. The party shown is each MLA's current party.",
+    'votes.info.text':"— the Legislative Assembly keeps no register of votes: each MLA's name is only written in its daily Votes and Proceedings, during a recorded division. The by-member breakdown above comes from those Journals, not an estimate. A vote where even one name can't be matched to the list of MLAs is not published. The party shown is each MLA's current party.",
     // Find your MNA
     'trouve.sub':"125 ridings — full list, real National Assembly data",
-    'trouve.info':"These entries come directly from the official list of sitting MLAs at New Brunswick's Legislative Assembly. Some seats may change between updates (resignation, by-election) — this list is a snapshot taken at the last update, not an automatically updated feed.",
+    'trouve.info':"These entries come directly from the official list of sitting MLAs at Alberta's Legislative Assembly. Some seats may change between updates (resignation, by-election) — this list is a snapshot taken at the last update, not an automatically updated feed.",
     // What's new / calendar
-    'cal.status':"● Legislative Assembly of New Brunswick",
+    'cal.status':"● Legislative Assembly of Alberta",
     'cal.title':"Sitting calendar",
     // Dissolution de la 43e législature (2026-08-27) — à retirer le 17 nov. 2026.
     'diss.h':"📅 New bills arrive on November 17",
@@ -360,27 +360,27 @@ const translations = {
     'lex.2.t':"Second reading", 'lex.2.d':"The first big step: the Assembly debates the general idea of the bill and votes on whether it accepts it, before studying the details clause by clause.",
     'lex.3.t':"Committee stage", 'lex.3.d':"The step where the bill is gone over clause by clause, most often in Committee of the Whole (the entire Assembly sitting as a committee), sometimes by a standing committee. Amendments can be proposed there.",
     'lex.4.t':"Third reading", 'lex.4.d':"The Assembly's final vote on the bill as a whole, once the committee stage is over.",
-    'lex.5.t':"Royal Assent", 'lex.5.d':"The very last step: the Lieutenant-Governor gives official assent, and the bill formally becomes a law of New Brunswick.",
+    'lex.5.t':"Royal Assent", 'lex.5.d':"The very last step: the Lieutenant-Governor gives official assent, and the bill formally becomes a law of Alberta.",
     'lex.6.t':"Committee", 'lex.6.d':"A smaller group of MLAs who study a subject or a bill in depth, may hear from experts and citizens, then report back to the full Assembly.",
     'lex.14.t':"Brief (to a committee)", 'lex.14.d':"A document that an organization, a business or a citizen submits to an Assembly committee to say what they think of a bill or a subject under study: what they support, what should change, what worries them. Some are invited to present it in person to the MLAs.",
     'lex.15.t':"Brief or lobbying?", 'lex.15.d':"Both try to influence a decision, but not in the same way. A <b>brief</b> is a public position, within a committee's official process: you know who is speaking and on what subject. <b>Lobbying</b> happens in private: meetings, calls or emails with a minister, a minister's office or public servants. The law only requires that it be entered in the province's lobbyists' registry, which says who is lobbying, for whom and on what subject, never what was said.",
-    'lex.7.t':"Recorded vote", 'lex.7.d':"A vote where each MLA's name and choice (for or against) are written in the Assembly's Journals — as opposed to a voice vote, where only the result is noted. In New Brunswick, most bills pass by voice vote.",
-    'lex.8.t':"Journal of the Assembly", 'lex.8.d':"The official, summarized record of each sitting: decisions, votes, documents tabled. It is there, and only there, that names are written down during a recorded division.",
-    'lex.9.t':"Debates journal (Journal des débats)", 'lex.9.d':"The complete, word-for-word transcript of everything said in the House — unlike the Journal of the Assembly, which only summarizes the decisions.",
+    'lex.7.t':"Recorded vote", 'lex.7.d':"A vote where each MLA's name and choice (for or against) are written in the Assembly's Votes and Proceedings — as opposed to a voice vote, where only the result is noted. In Alberta, most bills pass by voice vote.",
+    'lex.8.t':"Votes and Proceedings", 'lex.8.d':"The official, summarized record of each sitting: decisions, votes, documents tabled. It is there, and only there, that names are written down during a recorded division.",
+    'lex.9.t':"Hansard", 'lex.9.d':"The complete, word-for-word transcript of everything said in the House — unlike the Votes and Proceedings, which only summarize the decisions.",
     'lex.10.t':"House leader", 'lex.10.d':"The MLA responsible for organizing their group's proceedings at the Assembly — a bit like the conductor of the calendar and debates for their party.",
     'lex.11.t':"Whip", 'lex.11.d':"The MLA in charge of making sure members of their parliamentary group are present for votes and follow the party line.",
     'lex.12.t':"Minister Delegate / Minister Responsible for", 'lex.12.d':"A minister who isn't the main head of a department, but who officially holds responsibility for a specific file within or alongside it.",
-    'lex.13.t':"Attendance (%)", 'lex.13.d':"The figure shown under each MLA: out of the recorded divisions written in the legislature's Journals, the share in which this person appears as for or against — meaning they were present to vote, whichever way they voted. The count starts with the legislature's first recorded division, or on the day of a by-election for a member elected later. The Assembly publishes no official attendance; this is an indicator of presence, not an official measure. Recorded divisions are rare in New Brunswick: the figure rests on few votes.",
+    'lex.13.t':"Attendance (%)", 'lex.13.d':"The figure shown under each MLA: out of the recorded divisions written in the legislature's Votes and Proceedings, the share in which this person appears as for or against — meaning they were present to vote, whichever way they voted. The count starts with the legislature's first recorded division, or on the day of a by-election for a member elected later. The Assembly publishes no official attendance; this is an indicator of presence, not an official measure. Recorded divisions are rare in Alberta: the figure rests on few votes.",
     // Who's involved
     'pers.sub':"The public roles we hadn't covered yet — real names, real current functions",
     'pers.g1':"Inside the Assembly",
     'pers.g2':"The Crown's representative",
     'pers.g3':"Independent watchdogs — appointed by the Assembly, not the government",
     'pers.1.role':"Speaker of the Legislative Assembly", 'pers.1.desc':"Elected by the House, she presides over its debates and keeps order. MLA for Madawaska Les Lacs-Edmundston (Liberal Party), but the role of Speaker requires neutrality.",
-    'pers.2.role':"Lieutenant Governor of New Brunswick", 'pers.2.desc':"33rd holder of the office, installed on January 22, 2025. She represents the King in New Brunswick, and she gives the Royal Assent noted on each bill page of this site.",
+    'pers.2.role':"Lieutenant Governor of Alberta", 'pers.2.desc':"33rd holder of the office, installed on January 22, 2025. She represents the King in Alberta, and she gives the Royal Assent noted on each bill page of this site.",
     'pers.2.badge':"Ceremonial + assent to laws",
-    'pers.3.role':"Auditor General of New Brunswick", 'pers.3.desc':"Reports to the Assembly and the public on how public funds and resources are managed. In office since January 2022.",
-    'pers.4.role':"Ombud New Brunswick", 'pers.4.desc':"Reviews complaints about the provincial public sector and also oversees access to information and privacy. In office since January 1, 2022.",
+    'pers.3.role':"Auditor General of Alberta", 'pers.3.desc':"Reports to the Assembly and the public on how public funds and resources are managed. In office since January 2022.",
+    'pers.4.role':"Ombud Alberta", 'pers.4.desc':"Reviews complaints about the provincial public sector and also oversees access to information and privacy. In office since January 1, 2022.",
     'pers.5.role':"Chief Electoral Officer", 'pers.5.desc':"Runs provincial elections impartially, as well as municipal elections, and supervises political financing. In office since March 2017.",
     'pers.6.role':"Integrity Commissioner", 'pers.6.desc':"Oversees conflict-of-interest rules for MLAs and senior officials, and keeps the Lobbyists' Registry. In office since January 1, 2020.",
     'pers.7.role':"Child, Youth and Senior Advocate", 'pers.7.desc':"Protects and defends the rights of children, youth, vulnerable adults and older adults. In office since February 7, 2022.",
@@ -395,11 +395,11 @@ const translations = {
     'lobby.link2':"Registry home ↗",
     'lobby.link3':"Integrity Commissioner ↗",
     // Petitions
-    'pet.sub':"In New Brunswick, on paper only",
+    'pet.sub':"In Alberta, on paper only",
     'pet.info':"Each petition above is reproduced as-is from the National Assembly's official list, with a link to the official page where you can find and sign it. The signature count shown is the one recorded at the last update — for the exact, current count, or to sign, use the \u201cFind and sign on assnat.qc.ca\u201d link on each card.",
     // Where this data comes from
     'apropos.sources.h':"Public sources used here",
-    'apropos.sources.p':"<b style=\"color:var(--ink)\">Bills</b> — legnb.ca, “Status of Legislation” for each session of the legislature, in French and English: stages, dates of each reading.<br><b style=\"color:var(--ink)\">Bill details</b> (type, sponsor, official text) — legnb.ca, each bill's page in both languages.<br><b style=\"color:var(--ink)\">Bill summaries</b> — generated by artificial intelligence (Claude API) from the official text as introduced, one pass per language; each summary is labelled as such on the site.<br><b style=\"color:var(--ink)\">Recorded divisions</b> — the Assembly's daily Journals (PDF, legnb.ca), the only place where names are recorded.<br><b style=\"color:var(--ink)\">Executive Council</b> — legnb.ca, Executive Council page, in French and English.<br><b style=\"color:var(--ink)\">MLAs</b> — legnb.ca, official list of sitting members. Their email addresses are not shown: legnb.ca masks them.<br><b style=\"color:var(--ink)\">Attendance (%)</b> — calculated from the recorded divisions above (see the definition in the glossary); no outside source.",
+    'apropos.sources.p':"<b style=\"color:var(--ink)\">Bills</b> — assembly.ab.ca, the Assembly Dashboard for each session of the legislature, in English only: stages, dates of each reading.<br><b style=\"color:var(--ink)\">Bill details</b> (type, sponsor, official text) — assembly.ab.ca, same dashboard; the official text is the bill PDF as introduced.<br><b style=\"color:var(--ink)\">Bill summaries</b> — generated by artificial intelligence (Claude API) from the official text as introduced (Alberta publishes its bills in English only); the French summary is written directly from that English text. Each summary is labelled as such on the site.<br><b style=\"color:var(--ink)\">Recorded divisions</b> — the Assembly's daily Votes and Proceedings (PDF, assembly.ab.ca), the only place where names are recorded.<br><b style=\"color:var(--ink)\">Executive Council</b> — assembly.ab.ca, current roles listed on each MLA's page.<br><b style=\"color:var(--ink)\">MLAs</b> — assembly.ab.ca, official list of sitting members, and each member's page for the constituency email.<br><b style=\"color:var(--ink)\">Attendance (%)</b> — calculated from the recorded divisions above (see the definition in the glossary); no outside source.",
     'apropos.missing.h':"What's missing for a real production site",
     'apropos.missing.p':"1. <b style=\"color:var(--ink)\">A backend that queries these sources automatically</b> (e.g. a scheduled task that re-reads the vote registry and the bill feed every day) and writes them to a real database.<br>2. <b style=\"color:var(--ink)\">Hosting</b> for this backend and database (e.g. Vercel + Supabase/Postgres, or a classic Node server).<br>3. <b style=\"color:var(--ink)\">The by-MNA vote detail</b>, to be extracted from the official registry — the single biggest missing piece for fully answering \u201cwho voted for what.\u201d<br>4. <b style=\"color:var(--ink)\">An attendance proxy</b>: the Assembly doesn't publish attendance as such; the best public indicator is an MNA's participation rate in recorded votes (the method used by media outlets such as Radio-Canada and The Canadian Press).",
     'apropos.claude.p':"I can write this backend and help you deploy it when you're ready — this is exactly the kind of project where <b style=\"color:var(--ink)\">Claude Code</b> is especially useful, because it can work directly inside a repository, run sync scripts, and iterate on deployment with you.",
@@ -407,9 +407,9 @@ const translations = {
     'apercu.composition.sub':"Seats by party",
     'apercu.recent.sub':"Click a bill to read its plain-language summary, its stage and the votes.",
     'maj.h':"Site updates",
-    'sujet.apercu':"New Brunswick's Legislative Assembly in plain language",
-    'sujet.ministres':"New Brunswick ministers and MLAs",
-    'sujet.projets':"New Brunswick bills",
+    'sujet.apercu':"Alberta's Legislative Assembly in plain language",
+    'sujet.ministres':"Alberta ministers and MLAs",
+    'sujet.projets':"Alberta bills",
     'sujet.votes':"Recorded divisions at the Legislative Assembly",
     'sujet.promesses':"2026 election promises",
     'sujet.lexique':"Legislative Assembly glossary",
@@ -438,7 +438,7 @@ const translations = {
     'lp.formule':"<b>88%</b>: out of 100 recorded divisions held since their first vote of the legislature, the person voted in 88 — yea or nay, whichever way.",
     'lp.debut':"The count starts at each person's first vote: someone elected mid-term is not counted absent from votes held before they arrived.",
     'lp.pres':"<b>—</b>: the Speaker of the Assembly*. To stay neutral, the Speaker only votes to break a tie: a low rate would not mean an absence.",
-    'lp.aster2':"** Updated every week: the site rereads the recorded divisions written in the Assembly's Journals and recalculates each person's rate, then the median, the colours and the numbers above. A vote shows up here once its Journal is published.",
+    'lp.aster2':"** Updated every week: the site rereads the recorded divisions written in the Assembly's Votes and Proceedings and recalculates each person's rate, then the median, the colours and the numbers above. A vote shows up here once its Journal is published.",
     'lp.aster':"* The Assembly's President is not the same as the Premier: the President runs the debates and stays neutral, while the Premier heads the government and votes like the other members. <a href=\"/lexique#role-presidence\">See the Assembly's presidency in the Glossary →</a>",
     'lp.nd':"<b>n/a</b>: no recorded vote for this person.",
     'lp.officiel':"This is not an official measure: the Assembly does not publish attendance, and a missed vote does not tell why.",
@@ -446,7 +446,7 @@ const translations = {
     'mdavenir.html':"<div class=\"md-carte-tete\"><h2>Coming soon</h2><span class=\"md-etiquette\">Soon</span></div><p>All the text on the site will stay free: bills and their summaries, ministers and MNAs, votes, promises. Extra tools are coming soon, for subscribers:</p><ul class=\"ab-outils\"><li><span class=\"ab-etat ab-dispo\">Available</span><div><b>Custom alerts</b> — an email when a bill touches a keyword you care about, when a member introduces a bill or votes, or when a bill moves to a new stage.</div></li><li><span class=\"ab-etat ab-dispo\">Available</span><div><b>Custom RSS feeds</b> — the feed of all the news, and a feed per keyword, per MNA or per ministry, in your RSS reader.</div></li><li><span class=\"ab-etat ab-bientot\">Soon</span><div><b>Consultation deadlines</b> — for groups and lobbies: the deadline to file a brief with a parliamentary committee, with a reminder before it closes.</div></li><li><span class=\"ab-etat ab-dispo\">Available</span><div><b>Topic watch</b> — every week, everything that moved in your field: bills, votes, consultations.</div></li><li><span class=\"ab-etat ab-dispo\">Available</span><div><b>Who filed a brief on what</b> — the groups that spoke up on each bill in committee.</div></li><li><span class=\"ab-etat ab-dispo\">Available</span><div><b>Data export</b> — votes, attendance and bills as Excel or CSV files, ready to analyze.</div></li><li><span class=\"ab-etat ab-dispo\">Available</span><div><b>Follow a company or an organization</b> — its briefs filed in committee at the National Assembly, in one place, and an alert for each new brief.</div></li><li><span class=\"ab-etat ab-dispo\">Available</span><div><b>No ad badges</b> — on DossierAlberta, the « ☕ Support us » buttons on bills disappear.</div></li><li><span class=\"ab-etat ab-bientot\">Soon</span><div><b>Monthly recap, subscriber edition</b> — the Québec City and Montréal council recap, with the “Where the money goes” section.</div></li></ul><p><a class=\"md-lien\" href=\"/abonnement\">See the optional subscription and the status of each tool →</a></p>",
     'promo.h':"Follow the bills that matter to you",
     'promo.p':"No password: a link arrives by email. Up to 3 bills followed in My file.",
-    'apercu.voirtout':"See all →",'apercu.source':'Official source: <a href="https://www.legnb.ca/en" target="_blank" rel="noopener">legnb.ca</a>',
+    'apercu.voirtout':"See all →",'apercu.source':'Official source: <a href="https://www.assembly.ab.ca/" target="_blank" rel="noopener">assembly.ab.ca</a>',
     'commandite.villes':"Edmundston, Miramichi, Campbellton… still without coverage",
     'commandite.sur':"Sponsorship",'commandite.h':"Sponsor your city",'commandite.p':"Open the follow-up of your city's council: agendas, votes and resolutions in plain language. A local sponsorship funds a city's coverage.",'commandite.cta':"Sponsor →",
     'promo.diss':"The bills of the 43rd legislature died when the Assembly was dissolved on August 27: following will resume with the first bills of the new legislature, convened on November 17, 2026.",
@@ -498,11 +498,11 @@ const translations = {
     'regles.1.h':"No invented data",
     'regles.1.p':"This is rule number one. If a piece of information is missing, the field stays empty or the site says so. We do not guess and we do not fill in.",
     'regles.2.h':"Primary sources only",
-    'regles.2.p':"We quote the institution itself, never someone talking about it: New Brunswick's <b>Legislative Assembly</b> (legnb.ca) for bills, their stages, the recorded divisions written in its Journals, the MLAs and the Executive Council.",
+    'regles.2.p':"We quote the institution itself, never someone talking about it: Alberta's <b>Legislative Assembly</b> (assembly.ab.ca) for bills, their stages, the recorded divisions written in its Votes and Proceedings, the MLAs and the Executive Council.",
     'regles.3.h':"No news media",
     'regles.3.p':"Nothing is taken from the Québec or Canadian press. News outlets have withdrawn their content from use by artificial intelligence, and our requests for permission went unanswered. A promise made at a press conference but never published by the party therefore does not appear on the site.",
     'regles.4.h':"We respect a website's refusal",
-    'regles.4.p':"If a website asks automated tools not to read it, we do not read it, even when it would be technically possible. We also respect the pace it asks for: legnb.ca asks for ten seconds between two reads, and the site waits for them. We never work around a CAPTCHA or an anti-bot protection: that is why the MLAs' email addresses, which legnb.ca masks, do not appear here. When access is blocked, we write to the organization to ask for permission.",
+    'regles.4.p':"If a website asks automated tools not to read it, we do not read it, even when it would be technically possible. We also keep a slow pace: ten seconds between two reads on assembly.ab.ca, even though the site asks for nothing. We never work around a CAPTCHA or an anti-bot protection. When access is blocked, we write to the organization to ask for permission.",
     'regles.5.h':"Promises are quoted word for word",
     'regles.5.p':"Every promise is an exact quote from the party's document. A quote that cannot be found as is in the source is rejected automatically, and so is a quote cut off mid-word. Every card carries a “See the source” link to the original document. This safeguard exists because, in the very first batch, two promises out of four were wrong.",
     'regles.6.h':"The same rule for every party",
@@ -574,7 +574,7 @@ const translations = {
     'mission.h':"Our mission — why this isn't just a copy of the National Assembly's website",
     'mission.intro':"<b>This is an independent citizen-run site built with real public data from the Assemblée nationale du Québec and Données Québec.</b>",
     'mission.p':"The National Assembly's official site is the most reliable source that exists, and this site never tries to replace it — only to make it easier to follow for someone who doesn't have time to dig through parliamentary procedure menus.",
-    'mission.assnat.tag':"What legnb.ca does",
+    'mission.assnat.tag':"What assembly.ab.ca does",
     'mission.assnat.1':"Organizes everything by official document",
     'mission.assnat.2':"The complete, legally authoritative source for everything",
     'mission.assnat.3':"Neutral — never compares or summarizes",
@@ -809,15 +809,15 @@ function poserSessionAffiche(){
     if(typeof renderTicker === 'function') renderTicker();
   }
   // N.-B. (maquette) : dans le bandeau de l'accueil, la prochaine séance lue au calendrier de
-  // legnb.ca (scrapers/calendrier.js). Une date passée ne s'affiche pas : le bandeau garde la session.
+  // assembly.ab.ca (scrapers/calendrier.js). Une date passée ne s'affiche pas : le bandeau garde la session.
   const etat = document.querySelector('.nb-etat .status');
   const s = stats && stats.prochaineSeance;
   if(etat && s && !ASSEMBLY.dissolved && s.date >= new Date().toLocaleDateString('en-CA')){
     const [a, m, j] = s.date.split('-').map(Number);
     const jour = new Date(a, m - 1, j).toLocaleDateString(currentLang === 'en' ? 'en-CA' : 'fr-CA', { day:'numeric', month:'long', year:'numeric' });
     etat.innerHTML = currentLang === 'en'
-      ? '<b>Next sitting: ' + jour + '.</b> New bills appear here as soon as they are tabled in Fredericton.'
-      : '<b>Prochaine séance le ' + jour + '.</b> Les nouveaux projets de loi apparaîtront ici dès leur dépôt à Fredericton.';
+      ? '<b>Next sitting: ' + jour + '.</b> New bills appear here as soon as they are tabled in Edmonton.'
+      : '<b>Prochaine séance le ' + jour + '.</b> Les nouveaux projets de loi apparaîtront ici dès leur dépôt à Edmonton.';
   }
 }
 function applyLanguage(){
@@ -962,18 +962,18 @@ document.getElementById('langToggle')?.addEventListener('click', ()=>{
 // Couleurs des partis — au plus proche des vraies identités visuelles, tout en
 // restant distinguables (CAQ cyan clair, PCQ bleu royal, PQ bleu foncé : trois
 // bleus séparés par la clarté, comme dans la vraie vie politique québécoise).
-const partyColors = { LIB:'#C0161D', PC:'#005DAC', VERT:'#3D9B35', IND:'#8B8578' };   // N.-B. : les couleurs que legnb.ca donne à chaque parti
+const partyColors = { UCP:'#1B3F8B', NPD:'#E8701A', PTP:'#2E7D6B', IND:'#8B8578' };   // Alberta (3 déc. 2026) : couleurs PROVISOIRES (UCP bleu, NPD orange, PTP vert-bleu), à confirmer par Martin
 // Refonte : badges de parti à fond PLEIN — couleur de texte lisible par parti
 // (noir sur cyan/orange clairs, blanc sur les foncés).
-const partyTextColors = { LIB:'#fff', PC:'#fff', VERT:'#fff', IND:'#fff' };
+const partyTextColors = { UCP:'#fff', NPD:'#fff', PTP:'#fff', IND:'#fff' };
 function partyText(p){ return partyTextColors[p] || '#fff'; }
 
 // N.-B. : les groupes de l'Assemblée législative. Le nombre de sièges n'est écrit nulle part : il se
-// compte sur la liste des député·e·s (deputesRaw), lue à chaque rafraîchissement sur legnb.ca.
+// compte sur la liste des député·e·s (deputesRaw), lue à chaque rafraîchissement sur assembly.ab.ca.
 const seats = [
-  {party:'LIB', label:'Parti libéral (gouvernement)', labelEn:'Liberal Party (government)'},
-  {party:'PC', label:'Parti progressiste-conservateur (opposition officielle)', labelEn:'Progressive Conservative Party (official opposition)'},
-  {party:'VERT', label:'Parti vert', labelEn:'Green Party'},
+  {party:'UCP', label:'Parti conservateur uni (gouvernement)', labelEn:'United Conservative Party (government)'},
+  {party:'NPD', label:'Nouveau Parti démocratique (opposition officielle)', labelEn:'New Democratic Party (official opposition)'},
+  {party:'PTP', label:'Parti tory progressiste', labelEn:'Progressive Tory Party'},
   {party:'IND', label:'Indépendant·e·s', labelEn:'Independents'},
 ].map((s) => Object.defineProperty(s, 'n', {
   get(){ return (typeof deputesRaw !== 'undefined' ? deputesRaw : []).filter((d) => d[3] === s.party).length; },
@@ -2896,13 +2896,13 @@ function abMessageCode(code, quoi, isEn){
   return {
     sujet: isEn ? 'A DossierAlberta subscription for you' : 'Un abonnement à DossierAlberta pour vous',  // N.-B.
     corps: isEn
-      ? `I am giving you ${quoi} of DossierAlberta: bills, votes and MLAs of the New Brunswick Legislative Assembly, with the subscriber tools.
+      ? `I am giving you ${quoi} of DossierAlberta: bills, votes and MLAs of the Legislative Assembly of Alberta, with the subscriber tools.
 
 Click to activate it (the code is already filled in):
 ${lien}
 
 Code: ${code}`
-      : `Je vous offre ${quoi} à DossierAlberta : projets de loi, votes et élu·e·s de l’Assemblée législative du Nouveau-Brunswick, avec les outils des abonné·e·s.
+      : `Je vous offre ${quoi} à DossierAlberta : projets de loi, votes et élu·e·s de l'Assemblée législative de l'Alberta, avec les outils des abonné·e·s.
 
 Cliquez pour l’activer (le code est déjà inscrit) :
 ${lien}
@@ -3397,7 +3397,7 @@ function renderPromises(){
 
 /* ---------------- RENDER ---------------- */
 const mailIconSvg = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>';
-const deputesDirectoryUrl = 'https://www.legnb.ca/fr/parlementaires/actuel';   // N.-B. : les courriels sont masqués sur legnb.ca, la fiche reste le chemin
+const deputesDirectoryUrl = 'https://www.assembly.ab.ca/members/members-of-the-legislative-assembly';   // N.-B. : les courriels sont masqués sur assembly.ab.ca, la fiche reste le chemin
 
 
 
@@ -3408,7 +3408,7 @@ function findDeputeEmail(name){
 }
 
 let partyFilter = '';
-const partyOrder = ['LIB','PC','VERT','IND'];   // N.-B.
+const partyOrder = ['UCP','NPD','PTP','IND'];   // Alberta
 
 function renderPartyFilters(){
   const el = document.getElementById('partyFilters');
@@ -3728,10 +3728,10 @@ function renderPetitions(targetId){
   }
   if(petitions.length === 0){
     // N.-B. : il n'existe pas de pétition en ligne. L'Assemblée n'accepte que les pétitions sur papier,
-    // signées à la main et déposées par un·e député·e ; ses Journaux n'en donnent que le numéro et l'objet.
+    // signées à la main et déposées par un·e député·e ; ses procès-verbaux n'en donnent que le numéro et l'objet.
     const emptyMsg = isEn
-      ? "There are no online petitions in New Brunswick. The Legislative Assembly only accepts paper petitions, signed by hand and tabled by an MLA. No button, here or elsewhere, has official value: the way in is through your MLA."
-      : "Il n'y a pas de pétition en ligne au Nouveau-Brunswick. L'Assemblée législative n'accepte que les pétitions sur papier, signées à la main et déposées par un·e député·e. Aucun bouton, ici ou ailleurs, n'a de valeur officielle : le chemin passe par votre député·e.";
+      ? "There are no online petitions in Alberta. The Legislative Assembly only accepts paper petitions, signed by hand and tabled by an MLA. No button, here or elsewhere, has official value: the way in is through your MLA."
+      : "Il n'y a pas de pétition en ligne en Alberta. L'Assemblée législative n'accepte que les pétitions sur papier, signées à la main et déposées par un·e député·e. Aucun bouton, ici ou ailleurs, n'a de valeur officielle : le chemin passe par votre député·e.";
     const emptyLinkText = isEn ? "Find your MLA →" : "Trouver votre député·e →";
     const emptyUrl = isEn ? "/ministres?lang=en" : "/ministres";
     el.innerHTML = `<div class="no-results">${emptyMsg}</div>
@@ -3838,7 +3838,7 @@ function renderDeputes(filter){
       ${g.members.map(d => {
         const email = findDeputeEmail(d.name);
         const mailHref = email ? 'mailto:'+email : deputesDirectoryUrl;
-        const mailText = email ? email : (isEn ? 'Contact details on legnb.ca' : 'Coordonnées sur legnb.ca');
+        const mailText = email ? email : (isEn ? 'Contact details on assembly.ab.ca' : 'Coordonnées sur assembly.ab.ca');
         const followKey = d.name + '|' + d.riding;
         const isFollowed = !!followedDeputes[followKey];
         const att = attendanceForAssnatId(d.assnatId);
@@ -3869,7 +3869,7 @@ function renderDeputes(filter){
 // réunie dans un seul type de carte puisque le classement mélange les deux
 // groupes plutôt que de garder la priorité "Conseil des ministres" en premier.
 // Chefs de l'opposition qui ont leur fiche /deputes/<slug> (data/site/chefsOpposition.json, scripts/build-chefs-opposition.js).
-// N.-B. : la cheffe de l'opposition officielle et le chef du tiers parti (fiches de legnb.ca, 7 nov. 2026).
+// N.-B. : la cheffe de l'opposition officielle et le chef du tiers parti (fiches de assembly.ab.ca, 7 nov. 2026).
 const CHEFS_OPPOSITION = ['Margaret Johnson', 'David Coon'];
 // Même slug que scripts/build-minister-pages.js (slugMinistre).
 function slugMinistre(nom){ return String(nom).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''); }
@@ -3887,7 +3887,7 @@ function personCard(p){
   const party = isMin ? p.m.party : p.d.party;
   const email = findDeputeEmail(name);
   const mailHref = email ? 'mailto:'+email : deputesDirectoryUrl;
-  const mailTitle = email ? email : (isEn ? 'Contact details on legnb.ca' : 'Coordonnées sur legnb.ca');
+  const mailTitle = email ? email : (isEn ? 'Contact details on assembly.ab.ca' : 'Coordonnées sur assembly.ab.ca');
   const followKey = isMin ? name : (p.d.name + '|' + p.d.riding);
   const isFollowed = isMin ? !!followed[name] : !!followedDeputes[followKey];
   const followOnclick = isMin
@@ -3900,8 +3900,8 @@ function personCard(p){
   const attTitle = presidingNote
     ? (isEn ? 'The Assembly\'s President and Vice-Presidents referee the debates (nothing to do with the Premier). To stay neutral, they vote little or not at all — so a low or absent vote count does not mean they were absent.' : 'La présidence et les vice-présidences de l\'Assemblée arbitrent les débats (rien à voir avec la ou le premier ministre). Par neutralité, elles votent peu ou pas du tout — un faible taux ou une absence de vote ne veut donc pas dire qu\'elles étaient absentes.')
     : isEn
-    ? 'Share of the recorded divisions of the 61st Legislature in which this MLA appears (for or against), counted from the start of the legislature, or from their by-election — an indicator of presence; the Assembly publishes no attendance.'
-    : "Part des votes par appel nominal de la 61e législature où cette personne apparaît (pour ou contre), comptée depuis le début de la législature, ou depuis son élection partielle — un indicateur de présence ; l'Assemblée ne publie pas d'assiduité.";
+    ? 'Share of the recorded divisions of the 31st Legislature in which this MLA appears (for or against), counted from the start of the legislature, or from their by-election — an indicator of presence; the Assembly publishes no attendance.'
+    : "Part des votes par appel nominal de la 31e législature où cette personne apparaît (pour ou contre), comptée depuis le début de la législature, ou depuis son élection partielle — un indicateur de présence ; l'Assemblée ne publie pas d'assiduité.";
   // Carte au format de la maquette (Ministres.dc.html) : badge parti + Suivre
   // en tête, nom 800 uppercase, portefeuille bleu, puis les faits en rangées
   // étiquette/valeur (circonscription, présence, PL parrainés) et le courriel.
@@ -3927,7 +3927,7 @@ function personCard(p){
         <div class="m-row"><span class="m-label">${labels.riding}</span><span class="m-val">${riding}</span></div>
         ${dep?.mandats ? `<div class="m-row"><span class="m-label">${isEn ? 'Term' : 'Mandat'}</span><span class="m-val">${isEn ? ordinalLeg(dep.mandats, true) : (dep.mandats === 1 ? '1er' : dep.mandats + 'e')}</span></div>` : ''}
         <div title="${presidingNote ? attTitle : (isEn ? 'Attendance: share of recorded votes taken part in. PL: bills sponsored.' : 'Présence : part des votes nominaux où la personne a voté. PL : projets de loi parrainés.')}">${pastillesLegislatures(name, dep, p.att, presidingShort, isEn)}</div>
-        <a class="m-mail" href="${mailHref}" ${email ? '' : 'target="_blank" rel="noopener"'} onclick="event.stopPropagation()" title="${mailTitle}">✉ ${email ? email : (isEn ? 'Contact details on legnb.ca' : 'Coordonnées sur legnb.ca')}</a>
+        <a class="m-mail" href="${mailHref}" ${email ? '' : 'target="_blank" rel="noopener"'} onclick="event.stopPropagation()" title="${mailTitle}">✉ ${email ? email : (isEn ? 'Contact details on assembly.ab.ca' : 'Coordonnées sur assembly.ab.ca')}</a>
       </div>
     </div>
   `;
@@ -4057,8 +4057,8 @@ function renderMinistres(filter){
     combinedTitle.innerHTML = `<span>${isEn
       ? `All elected members — ${ministresSortMode === 'desc' ? 'most present at votes first' : 'least present at votes first'} (${combined.length} shown)`
       : `Tou·te·s les élu·e·s — ${ministresSortMode === 'desc' ? 'les plus présents aux votes d’abord' : 'les moins présents aux votes d’abord'} (${combined.length} affiché·e·s)`}</span><span class="tri-vote">${triVoteHtml()}</span><span class="tri-vote-avis">${isEn
-      ? '<b>A low rank does not always mean absent by choice.</b> A missed vote can be an official mission, an illness or a scheduling conflict: the Assembly’s register does not give the reason. Distance can also play a part: some ridings are very far from Fredericton. The Speaker and Deputy Speakers vote little or not at all, out of neutrality.'
-      : '<b>Un bas de classement ne veut pas toujours dire absent par choix.</b> Un vote manqué peut être une mission officielle, une maladie ou un conflit d’horaire : le registre de l’Assemblée n’en donne pas la raison. La distance peut entrer en compte aussi : certaines circonscriptions sont très loin de Fredericton. La présidence et les vice-présidences votent peu ou pas du tout, par neutralité.'}</span>`;
+      ? '<b>A low rank does not always mean absent by choice.</b> A missed vote can be an official mission, an illness or a scheduling conflict: the Assembly’s register does not give the reason. Distance can also play a part: some ridings are very far from Edmonton. The Speaker and Deputy Speakers vote little or not at all, out of neutrality.'
+      : '<b>Un bas de classement ne veut pas toujours dire absent par choix.</b> Un vote manqué peut être une mission officielle, une maladie ou un conflit d’horaire : le registre de l’Assemblée n’en donne pas la raison. La distance peut entrer en compte aussi : certaines circonscriptions sont très loin d'Edmonton. La présidence et les vice-présidences votent peu ou pas du tout, par neutralité.'}</span>`;
     grid.innerHTML = combined.length
       ? combined.map(personCard).join('')
       : `<div class="no-results">${isEn ? 'No results for this search.' : 'Aucun résultat pour cette recherche.'}</div>`;
@@ -4187,7 +4187,7 @@ const ASSEMBLY = {
   gagnant: '',
   gagnantNote: '',
   gagnantNoteEn: '',
-  ordrePartis: ['LIB', 'PC', 'VERT'],
+  ordrePartis: ['UCP', 'NPD', 'PTP'],
   sieges: {},
 };
 // Phase déduite de la DATE LOCALE du visiteur, pour que le site ne dise pas
@@ -4469,7 +4469,7 @@ async function remplirResume(el){
   let texte = m ? m[el.dataset.bill] : null;
   if(!texte && isEn) texte = (await chargerResumes('fr'))?.[el.dataset.bill] || null;
   corps.innerHTML = texte
-    || `<p><em>${isEn ? 'No plain-language summary for this bill yet: the official text, on legnb.ca, is the reference.' : 'Pas encore de résumé en langage clair pour ce projet : le texte officiel, sur legnb.ca, fait foi.'}</em></p>`;   // N.-B. : les résumés viendront plus tard (guide, étape 8)
+    || `<p><em>${isEn ? 'No plain-language summary for this bill yet: the official text, on assembly.ab.ca, is the reference.' : 'Pas encore de résumé en langage clair pour ce projet : le texte officiel, sur assembly.ab.ca, fait foi.'}</em></p>`;   // N.-B. : les résumés viendront plus tard (guide, étape 8)
   if(texte) el.dataset.rempli = '1';
   remplirMemoires(corps);
   remplirVotesProjet(corps);
@@ -4943,7 +4943,7 @@ function ligneProjetAccueil(b, ouvert){
   return `<details class="nb-ligne"${ouvert ? ' open' : ''}>
     <summary><span class="nb-ligne-num">${isEn ? 'No.' : 'N°'} ${esc(String(b.num))}</span><span class="nb-ligne-titre">${esc(isEn ? (b.titleEn || b.title) : b.title)}</span><span class="nb-ligne-etape nb-ligne-${genre}">${etiquette}</span><svg class="nb-ligne-fleche" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
     <div class="nb-ligne-corps">
-      <div><div class="nb-ligne-sur">${isEn ? 'Plain language' : 'En clair'}</div><p>${resume ? esc(resume) : (isEn ? 'No plain-language summary yet: the official text, on legnb.ca, is the reference.' : 'Pas encore de résumé en langage clair : le texte officiel, sur legnb.ca, fait foi.')}</p></div>
+      <div><div class="nb-ligne-sur">${isEn ? 'Plain language' : 'En clair'}</div><p>${resume ? esc(resume) : (isEn ? 'No plain-language summary yet: the official text, on assembly.ab.ca, is the reference.' : 'Pas encore de résumé en langage clair : le texte officiel, sur assembly.ab.ca, fait foi.')}</p></div>
       <div class="nb-ligne-meta">${b.presentedOn ? `<div>${isEn ? 'Introduced' : 'Dépôt'} · ${jour(b.presentedOn)}</div>` : ''}${v ? `<div>${isEn ? 'Last vote' : 'Dernier vote'} · <b>${v.pour} ${isEn ? 'yea' : 'pour'} · ${v.contre} ${isEn ? 'nay' : 'contre'}</b></div>` : ''}<a href="${fiche}">${isEn ? 'Open the bill →' : 'Ouvrir la fiche →'}</a></div>
     </div>
   </details>`;
@@ -5637,7 +5637,7 @@ function renderVotes(keyword){
           <div class="vc-ncols"></div>
           <div class="vc-foot">
             <span class="vc-foot-note">${isEn ? 'An abstention is not a « no » vote — mission, illness, scheduling.' : 'Une abstention n\'est pas un vote « non » — mission, maladie, horaire.'}</span>
-            <a class="bill-more" href="${v.url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${isEn ? 'The Journal → legnb.ca' : 'Le Journal → legnb.ca'}</a>
+            <a class="bill-more" href="${v.url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${isEn ? 'Votes and Proceedings → assembly.ab.ca' : 'Le procès-verbal → assembly.ab.ca'}</a>
           </div>
         </div>
       </div>
@@ -5794,14 +5794,14 @@ const SLUG_VIEWS = { '':'apercu', 'ministres':'ministres', 'ministres/':'ministr
 // Titres ANGLAIS seulement : le français vient du <title> de la page (voir syncTitle).
 const PAGE_META = {
   bd:        { en:"Site updates — DossierAlberta" },
-  apercu:    { en:"New Brunswick's Legislative Assembly in plain language — DossierAlberta" },
-  ministres: { en:"New Brunswick's Executive Council and MLAs — DossierAlberta" },
+  apercu:    { en:"Alberta's Legislative Assembly in plain language — DossierAlberta" },
+  ministres: { en:"Alberta's Executive Council and MLAs — DossierAlberta" },
   // Page d'un ministre (/ministres/nicolas-marceau, scripts/build-minister-pages.js) : son titre anglais est dans la page.
-  ministre:  { get en(){ return document.getElementById('view-ministre')?.dataset.titreEn || 'New Brunswick minister — DossierAlberta'; } },
+  ministre:  { get en(){ return document.getElementById('view-ministre')?.dataset.titreEn || 'Alberta minister — DossierAlberta'; } },
   // Anciens ministres (/archives/43/ministres…, scripts/build-anciens-ministres.js) : titre anglais dans la page.
   ancien:    { get en(){ return document.getElementById('view-ancien')?.dataset.titreEn || 'Former minister — DossierAlberta'; } },
-  projets:   { en:"New Brunswick bills — DossierAlberta" },
-  votes:     { en:"Recorded divisions in New Brunswick — DossierAlberta" },
+  projets:   { en:"Alberta bills — DossierAlberta" },
+  votes:     { en:"Recorded divisions in Alberta — DossierAlberta" },
   lexique:   { en:"Legislative Assembly glossary — DossierAlberta" },
   represente:{ en:"Represent your city — DossierAlberta" },
   archives:  { en:"Legislative Assembly archives — DossierAlberta" },   // N.-B.

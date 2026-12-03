@@ -64,7 +64,7 @@ function main() {
   const sujet = (t, langue) => {
     const debut = langue === 'fr'
       ? /^que (?:(?:l’Assemblée législative|la Chambre)\s+exhorte le gouvernement(?: du Nouveau[- ]Brunswick)?\s+(?:à|d’|de)\s*:?\s*)?/i
-      : /^that (?:(?:the Legislative Assembly|this House)\s+urges? the Government(?: of New Brunswick)?\s+to\s*:?\s*)?/i;
+      : /^that (?:(?:the Legislative Assembly|this House)\s+urges? the Government(?: of Alberta)?\s+to\s*:?\s*)?/i;
     const mots = String(t || '').replace(debut, '').replace(/^[•\s:]+/, '').split(/\s+/).filter(Boolean);
     if (!mots.length) return '';
     return mots.join(' ').replace(/[,;:.]+$/, '');
@@ -81,7 +81,7 @@ function main() {
       date,
       text: `Motion ${m.num} (${typeFr}), ${st[0]}${sFr ? ` : ${sFr}` : ''}`,
       textEn: `Motion ${m.num} (${typeEn}), ${st[1]}${sEn ? `: ${sEn}` : ''}`,
-      link: m.sourceFr || m.sourceEn || 'https://www.legnb.ca/fr/travaux/feuilleton',
+      link: m.sourceFr || m.sourceEn || 'https://www.assembly.ab.ca/fr/travaux/feuilleton',
       guid: `motion-${m.num}-${m.statut}-${date}`,
       motion: { sourceFr: m.sourceFr || m.sourceEn || '', sourceEn: m.sourceEn || m.sourceFr || '' },
     });
@@ -156,7 +156,7 @@ function rss(items) {
     <title>DossierAlberta — Quoi de neuf</title>
     <link>${SITE}/</link>
     <atom:link href="${SITE}/${FEED_PATH}" rel="self" type="application/rss+xml"/>
-    <description>Les motions de l'Assemblée législative du Nouveau-Brunswick : inscrites au Feuilleton, adoptées, rejetées ou retirées. Site citoyen indépendant, données publiques officielles.</description>
+    <description>Les motions de l'Assemblée législative de l'Alberta : inscrites au Feuilleton, adoptées, rejetées ou retirées. Site citoyen indépendant, données publiques officielles.</description>
     <language>fr-CA</language>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
 ${entries}

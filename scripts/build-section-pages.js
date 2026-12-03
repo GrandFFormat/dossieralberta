@@ -192,22 +192,22 @@ const PAGES = [
   {
     fichier: 'index.html', vue: 'apercu', onglet: 'apercu', url: '/',
     donnees: ['newsItems', 'petitions', 'apercuBills', 'deputesRaw', 'stats'],
-    title: "L'Assemblée du Nouveau-Brunswick en clair — DossierAlberta",
-    desc: "Suivez l'Assemblée législative du Nouveau-Brunswick en langage clair : projets de loi et leurs étapes, votes nominatifs de chaque député·e, Conseil exécutif.",
+    title: "L'Assemblée de l'Alberta en clair — DossierAlberta",
+    desc: "Suivez l'Assemblée législative de l'Alberta en langage clair : projets de loi et leurs étapes, votes nominatifs de chaque député·e, Conseil exécutif.",
     frequence: 'daily', priorite: '1.0',
   },
   {
     fichier: 'ministres.html', vue: 'ministres', onglet: 'ministres', url: '/ministres',
     donnees: ['ministers', 'deputesRaw', 'deputeEmails', 'presences', 'historiqueLeg', 'billsParrains'],
-    title: 'Le Conseil exécutif du Nouveau-Brunswick — DossierAlberta',
-    desc: "Qui siège au Conseil exécutif du Nouveau-Brunswick : chaque ministre et ses portefeuilles, puis les 49 député·e·s de l'Assemblée législative, parti par parti.",
+    title: 'Le Conseil exécutif de l'Alberta — DossierAlberta',
+    desc: "Qui siège au Conseil exécutif de l'Alberta : chaque ministre et ses portefeuilles, puis les 49 député·e·s de l'Assemblée législative, parti par parti.",
     fil: 'Ministres et député·e·s', cle: 'fil.ministres', frequence: 'weekly', priorite: '0.8',
   },
   {
     fichier: 'projets-de-loi.html', vue: 'projets', onglet: 'projets', url: '/projets-de-loi',
     donnees: ['bills', 'deputesRaw'],
-    title: 'Projets de loi du Nouveau-Brunswick — DossierAlberta',
-    desc: "Les projets de loi de l'Assemblée législative du Nouveau-Brunswick, avec leur étape réelle et la date de chaque lecture, et le lien vers le texte officiel.",
+    title: 'Projets de loi de l'Alberta — DossierAlberta',
+    desc: "Les projets de loi de l'Assemblée législative de l'Alberta, avec leur étape réelle et la date de chaque lecture, et le lien vers le texte officiel.",
     fil: 'Projets de loi', cle: 'fil.projets', frequence: 'daily', priorite: '0.9',
   },
   {
@@ -215,8 +215,8 @@ const PAGES = [
     // La page reste en ligne et indexée, liée du pied de page et de /projets-de-loi.
     fichier: 'votes.html', vue: 'votes', onglet: null, url: '/votes',
     donnees: ['votes', 'deputesRaw', 'billsTitres'],
-    title: "Votes nominatifs au Nouveau-Brunswick — DossierAlberta",
-    desc: "Les votes nominatifs de l'Assemblée législative du Nouveau-Brunswick, lus dans ses Journaux : qui a voté pour ou contre, député·e par député·e, sans interprétation.",
+    title: "Votes nominatifs en Alberta — DossierAlberta",
+    desc: "Les votes nominatifs de l'Assemblée législative de l'Alberta, lus dans ses procès-verbaux : qui a voté pour ou contre, député·e par député·e, sans interprétation.",
     fil: 'Votes', cle: 'fil.votes', frequence: 'daily', priorite: '0.9',
   },
   {
@@ -235,14 +235,14 @@ const PAGES = [
     fichier: 'archives.html', vue: 'archives', onglet: 'archives', url: '/archives',
     donnees: [],
     title: "Archives de l'Assemblée législative — DossierAlberta",
-    desc: "Les législatures terminées de l'Assemblée législative du Nouveau-Brunswick : leurs projets de loi et leurs votes nominaux, tels qu'ils étaient à la dernière séance.",
+    desc: "Les législatures terminées de l'Assemblée législative de l'Alberta : leurs projets de loi et leurs votes nominaux, tels qu'ils étaient à la dernière séance.",
     fil: 'Archives', cle: 'fil.archives', frequence: 'monthly', priorite: '0.5',
   },
   {
     fichier: 'lexique.html', vue: 'lexique', onglet: 'lexique', url: '/lexique',
     donnees: [],
     title: "Lexique de l'Assemblée législative — DossierAlberta",
-    desc: "Première lecture, sanction royale, vote par appel nominal : le vocabulaire de l'Assemblée législative du Nouveau-Brunswick expliqué simplement, sources à l'appui.",
+    desc: "Première lecture, sanction royale, vote par appel nominal : le vocabulaire de l'Assemblée législative de l'Alberta expliqué simplement, sources à l'appui.",
     fil: 'Lexique', cle: 'fil.lexique', frequence: 'monthly', priorite: '0.6',
   },
   {
@@ -279,7 +279,7 @@ const PAGES = [
     fichier: 'benevoles.html', vue: 'benevoles', onglet: null, url: '/benevoles',
     donnees: [],
     title: 'Bénévoles : résumés de projets de loi — DossierAlberta',
-    desc: "Aidez à remplacer les résumés IA des projets de loi du Nouveau-Brunswick par des résumés écrits et relus par des personnes, sur r/DossierCanada.",
+    desc: "Aidez à remplacer les résumés IA des projets de loi de l'Alberta par des résumés écrits et relus par des personnes, sur r/DossierCanada.",
     fil: 'Bénévoles', cle: 'fil.benevoles', frequence: 'monthly', priorite: '0.4',
   },
   // N.-B. (Martin, 7 nov. 2026) : pas de page /abonnement pour l'instant.
@@ -287,7 +287,7 @@ const PAGES = [
     fichier: 'sources.html', vue: 'bd', onglet: null, url: '/sources',
     donnees: ['journal'],
     title: 'Mises à jour du site — DossierAlberta',
-    desc: "Ce qui change sur DossierAlberta, site citoyen indépendant qui rend lisible l'Assemblée législative du Nouveau-Brunswick, et qui est derrière le projet.",
+    desc: "Ce qui change sur DossierAlberta, site citoyen indépendant qui rend lisible l'Assemblée législative de l'Alberta, et qui est derrière le projet.",
     fil: 'Mises à jour du site', cle: 'fil.bd', frequence: 'weekly', priorite: '0.4',
   },
 ];
@@ -344,8 +344,8 @@ function jsonLd(page) {
 //
 // Même source que les cartes (les JSON de data/site/) : rien ici n'est rédigé à la main.
 // N.-B. : une seule source, l'Assemblée législative (le nom ASSNAT est gardé pour suivre DQ).
-const ASSNAT = '<a href="https://www.legnb.ca/" rel="noopener">legnb.ca</a>';
-const QUEBEC_CA = '<a href="https://www.legnb.ca/fr/parlementaires/conseil-executif" rel="noopener">legnb.ca</a>';
+const ASSNAT = '<a href="https://www.assembly.ab.ca/" rel="noopener">assembly.ab.ca</a>';
+const QUEBEC_CA = '<a href="https://www.assembly.ab.ca/fr/parlementaires/conseil-executif" rel="noopener">assembly.ab.ca</a>';
 // Le mot sur JavaScript n'a sa place que là où il y a des filtres ou une recherche.
 const SANS_JS = '<noscript> Les filtres, la recherche et le détail de chaque fiche demandent JavaScript.</noscript>';
 // `jeu` : le fichier de data/site/ dont dépend la liste. commun/dq.js ne retire une liste que si
@@ -406,8 +406,8 @@ function prerendus(valeurs, en = false) {
     ministresGrid: bloc('ministers', en ? 'Executive Council' : 'Conseil exécutif',
       valeurs.ministers.map((m) => `<b><a href="${prefixe}/ministres/${slugMinistre(m.name)}">${ht(m.name)}</a></b> — ${ht(en ? (m.roleEn || m.role) : m.role)} <span class="pr-meta">(${ht(m.party)})</span>`),
       en
-        ? `New Brunswick’s Executive Council has ${valeurs.ministers.length} members, including ${ht(valeurs.ministers[0].name)}, ${ht(String(valeurs.ministers[0].roleEn || valeurs.ministers[0].role || '').split(' · ')[0])} (as of ${dateEn(new Date().toISOString().slice(0, 10))}). Official source: ${QUEBEC_CA}.`
-        : `Le Conseil exécutif du Nouveau-Brunswick compte ${valeurs.ministers.length} membres, dont ${ht(valeurs.ministers[0].name)}, ${ht(String(valeurs.ministers[0].role || '').split(' · ')[0].toLowerCase())} (au ${dateFr(new Date().toISOString().slice(0, 10))}). Source officielle : ${QUEBEC_CA}.`, !en),
+        ? `Alberta’s Executive Council has ${valeurs.ministers.length} members, including ${ht(valeurs.ministers[0].name)}, ${ht(String(valeurs.ministers[0].roleEn || valeurs.ministers[0].role || '').split(' · ')[0])} (as of ${dateEn(new Date().toISOString().slice(0, 10))}). Official source: ${QUEBEC_CA}.`
+        : `Le Conseil exécutif de l'Alberta compte ${valeurs.ministers.length} membres, dont ${ht(valeurs.ministers[0].name)}, ${ht(String(valeurs.ministers[0].role || '').split(' · ')[0].toLowerCase())} (au ${dateFr(new Date().toISOString().slice(0, 10))}). Source officielle : ${QUEBEC_CA}.`, !en),
     deputesList: bloc('deputesRaw', en ? 'The rest of the Assembly' : 'Le reste de l’Assemblée',
       deputes.map((x) => `${ht(x[0])} — ${ht(x[1])} <span class="pr-meta">(${ht(x[3])})</span>`),
       en ? `The other ${deputes.length} MLAs. Official source: ${ASSNAT}.` : `Les ${deputes.length} autres député·e·s. Source officielle : ${ASSNAT}.`, !en),
@@ -415,7 +415,7 @@ function prerendus(valeurs, en = false) {
       en ? `The ${bills.length} bills, most recently active first. Full text of each: ${ASSNAT}.` : `Les ${bills.length} projets de loi, du plus récemment actif au plus ancien. Texte intégral de chacun : ${ASSNAT}.`, !en),
     votesList: bloc('votes', en ? 'Recent recorded divisions' : 'Votes nominatifs récents', votesRecents.map((v) =>
       `<span class="pr-meta">${ht(d(v.date))} —</span> ${sujetVote(v)} <span class="pr-meta">· ${en ? 'yeas' : 'pour'} ${ht(v.totals?.pour)}, ${en ? 'nays' : 'contre'} ${ht(v.totals?.contre)}, ${en ? 'abstentions' : 'abstentions'} ${ht(v.totals?.abstentions)}</span>`),
-      en ? `The ${votesRecents.length} most recent divisions, out of ${valeurs.votes.length}. Official source: the Journals of the Assembly, ${ASSNAT}.` : `Les ${votesRecents.length} votes les plus récents, sur ${valeurs.votes.length}. Source officielle : les Journaux de l’Assemblée, ${ASSNAT}.`, !en),
+      en ? `The ${votesRecents.length} most recent divisions, out of ${valeurs.votes.length}. Official source: the Votes and Proceedings of the Assembly, ${ASSNAT}.` : `Les ${votesRecents.length} votes les plus récents, sur ${valeurs.votes.length}. Source officielle : les Journaux de l’Assemblée, ${ASSNAT}.`, !en),
     // Les 20 plus récentes seulement, comme la page vivante : sans plafond, le journal ferait
     // grossir /sources sans fin.
     journal: bloc('journal', en ? 'Site updates' : 'Mises à jour du site', journalTrie.slice(0, JOURNAL_PREMIERES).map((e) =>
@@ -819,16 +819,16 @@ console.log(`✓ sitemap.xml : ${sitemap.n} adresses (${sitemap.n - sitemap.vill
 // scripts/build-en.js à la fin du build. Titre et description anglais ici ; les listes écrites dans
 // le HTML, dans leur version anglaise (preEn).
 const EN = {
-  "/": ["New Brunswick’s Legislative Assembly in plain language — DossierAlberta", "Follow New Brunswick’s Legislative Assembly in plain language: bills and their stages, how each MLA voted on recorded divisions, and the Executive Council."],
-  "/ministres": ["New Brunswick’s Executive Council and MLAs — DossierAlberta", "Who sits on New Brunswick’s Executive Council: each minister and their portfolios, then the 49 MLAs of the Legislative Assembly, party by party."],
-  "/projets-de-loi": ["New Brunswick bills — DossierAlberta", "Bills before New Brunswick’s Legislative Assembly, with their actual stage, the date of each reading and a link to the official text on legnb.ca."],
-  "/votes": ["Recorded divisions in New Brunswick — DossierAlberta", "Recorded divisions of New Brunswick’s Legislative Assembly, read from its Journals: who voted for or against, MLA by MLA, without interpretation."],
-  "/represente-ta-ville": ["Represent your city — DossierAlberta", "Put your city council’s decisions in plain language on DossierAlberta: how it works, what it costs, and the price for every New Brunswick city."],
-  "/archives": ["Legislative Assembly archives — DossierAlberta", "Past legislatures of New Brunswick’s Legislative Assembly: their bills and recorded divisions, as they stood at the last sitting."],
-  "/lexique": ["Legislative Assembly glossary — DossierAlberta", "First reading, royal assent, recorded division: the vocabulary of New Brunswick’s Legislative Assembly explained simply, with sources."],
-  "/benevoles": ["Volunteers: bill summaries — DossierAlberta", "Help replace AI summaries of New Brunswick bills with summaries written and reviewed by people, on r/DossierCanada."],
+  "/": ["Alberta’s Legislative Assembly in plain language — DossierAlberta", "Follow Alberta’s Legislative Assembly in plain language: bills and their stages, how each MLA voted on recorded divisions, and the Executive Council."],
+  "/ministres": ["Alberta’s Executive Council and MLAs — DossierAlberta", "Who sits on Alberta’s Executive Council: each minister and their portfolios, then the 49 MLAs of the Legislative Assembly, party by party."],
+  "/projets-de-loi": ["Alberta bills — DossierAlberta", "Bills before Alberta’s Legislative Assembly, with their actual stage, the date of each reading and a link to the official text on assembly.ab.ca."],
+  "/votes": ["Recorded divisions in Alberta — DossierAlberta", "Recorded divisions of Alberta’s Legislative Assembly, read from its Votes and Proceedings: who voted for or against, MLA by MLA, without interpretation."],
+  "/represente-ta-ville": ["Represent your city — DossierAlberta", "Put your city council’s decisions in plain language on DossierAlberta: how it works, what it costs, and the price for every Alberta city."],
+  "/archives": ["Legislative Assembly archives — DossierAlberta", "Past legislatures of Alberta’s Legislative Assembly: their bills and recorded divisions, as they stood at the last sitting."],
+  "/lexique": ["Legislative Assembly glossary — DossierAlberta", "First reading, royal assent, recorded division: the vocabulary of Alberta’s Legislative Assembly explained simply, with sources."],
+  "/benevoles": ["Volunteers: bill summaries — DossierAlberta", "Help replace AI summaries of Alberta bills with summaries written and reviewed by people, on r/DossierCanada."],
   "/regles": ["DossierAlberta’s sourcing rules — DossierAlberta", "DossierAlberta’s nine sourcing rules: never invented data, primary sources only, no media, word-for-word quotes, no verdict."],
-  "/sources": ["Site updates — DossierAlberta", "What changes on DossierAlberta, an independent citizen site that makes New Brunswick’s Legislative Assembly readable, and who is behind it."],
+  "/sources": ["Site updates — DossierAlberta", "What changes on DossierAlberta, an independent citizen site that makes Alberta’s Legislative Assembly readable, and who is behind it."],
 };
 const JEU_DE = { apercuBills: "apercuBills", newsList: "newsItems", ministresGrid: "ministers", deputesList: "deputesRaw", billsList: "bills", votesList: "votes", journal: "journal" };
 for (const { page, html } of produites) {

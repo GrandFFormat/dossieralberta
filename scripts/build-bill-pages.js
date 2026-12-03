@@ -125,8 +125,8 @@ export function construirePagesProjets() {
     const parrain = nomDuParrain(b.sponsor);
     const etapeFr = (b.note || '').replace(/ le (\d{4}-\d{2}-\d{2})/g, (_, d) => ` le ${dateFr(d)}`);
     const etapeEn = (b.noteEn || '').replace(/ on (\d{4}-\d{2}-\d{2})/g, (_, d) => ` on ${dateEn(d)}`);
-    const baseFr = resume || [`${b.title}.`, etapeFr ? `${etapeFr}.` : '', parrain ? `Parrain : ${parrain}.` : '', 'Assemblée législative du Nouveau-Brunswick.'].filter(Boolean).join(' ');
-    const baseEn = resumeEn || [`${titreEn}.`, etapeEn ? `${etapeEn}.` : '', parrain ? `Sponsor: ${parrain}.` : '', 'Legislative Assembly of New Brunswick.'].filter(Boolean).join(' ');
+    const baseFr = resume || [`${b.title}.`, etapeFr ? `${etapeFr}.` : '', parrain ? `Parrain : ${parrain}.` : '', 'Assemblée législative de l'Alberta.'].filter(Boolean).join(' ');
+    const baseEn = resumeEn || [`${titreEn}.`, etapeEn ? `${etapeEn}.` : '', parrain ? `Sponsor: ${parrain}.` : '', 'Legislative Assembly of Alberta.'].filter(Boolean).join(' ');
     const desc = couper(`${nomFr} : ${baseFr}`, 160);
     const descEn = couper(`${nomEn}: ${baseEn}`, 160);
     const lienParrain = ficheDuParrain(b.sponsor);
@@ -136,7 +136,7 @@ export function construirePagesProjets() {
       name: en ? titreEn : b.title,
       alternateName: en ? nomEn : nomFr,
       legislationIdentifier: `${b.legislature}-${b.introSession}-${b.num}`,
-      legislationJurisdiction: en ? 'New Brunswick' : 'Nouveau-Brunswick',
+      legislationJurisdiction: en ? 'Alberta' : 'Alberta',
       legislationType: en ? (b.typeEn || 'Bill') : (b.type || 'Projet de loi'),
       inLanguage: en ? 'en-CA' : 'fr-CA',
       ...(b.presentedOn ? { legislationDate: b.presentedOn } : {}),
@@ -188,7 +188,7 @@ export function construirePagesProjets() {
 <h2>${echapper(en ? `${nomEn}: ${titreEn}` : `${nomFr} : ${b.title}`)}</h2>
 <p>${etape}${ligneParrain}</p>
 ${en ? resumePageEn : resumePage}
-<p><a href="${echapper(en ? (b.urlEn || b.url) : b.url)}" rel="noopener">${en ? 'The bill on the Legislative Assembly website (legnb.ca)' : 'Le projet de loi sur le site de l’Assemblée législative (legnb.ca)'}</a></p>
+<p><a href="${echapper(en ? (b.urlEn || b.url) : b.url)}" rel="noopener">${en ? 'The bill on the Legislative Assembly website (assembly.ab.ca)' : 'Le projet de loi sur le site de l’Assemblée législative (assembly.ab.ca)'}</a></p>
 </article></div>`;
     };
     remplacer(/<div id="billsList"><\/div>/, fiche(false));

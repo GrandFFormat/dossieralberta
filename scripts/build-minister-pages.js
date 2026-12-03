@@ -59,7 +59,7 @@ export const citeSource = (p) => {
 export const LEG = Math.max(0, ...(() => { try { return JSON.parse(readFileSync('data/site/bills.json', 'utf8')); } catch { return []; } })().map((b) => Number(b.legislature) || 0));
 export const LEG_EN = LEG + ({ 1: 'st', 2: 'nd', 3: 'rd' }[(LEG % 100 >= 11 && LEG % 100 <= 13) ? 0 : LEG % 10] || 'th');
 export const deux = (fr, en) => `<span class="fr-txt">${fr}</span><span class="en-txt">${en}</span>`;
-export const PARTIS = { LIB: ['Parti libéral', 'Liberal Party'], PC: ['Parti progressiste-conservateur', 'Progressive Conservative Party'], VERT: ['Parti vert', 'Green Party'], IND: ['Indépendant·e', 'Independent'] };
+export const PARTIS = { UCP: ['Parti conservateur uni', 'United Conservative Party'], NPD: ['Nouveau Parti démocratique', 'New Democratic Party'], PTP: ['Parti tory progressiste', 'Progressive Tory Party'], IND: ['Indépendant·e', 'Independent'] };
 
 // Ministère → thèmes de promesses. Prudent : seulement des correspondances franches, sur le titre
 // du ministère (pas sur « responsable de la région de… »).
@@ -159,14 +159,14 @@ export function construirePagesMinistres() {
     const titre = `${titreCourt} — DossierAlberta`;
     let desc = `${m.name} (${m.party}${riding ? `, ${riding}` : ''}) : ${roles[0]}. Ses fonctions, ses projets de loi, sa présence aux votes et sa biographie.`;
     if (desc.length > 165) desc = `${m.name} : ${roles[0]}`.slice(0, 100).replace(/\s+\S*$/, '') + '. Fonctions, projets de loi, votes, biographie.';
-    if (desc.length < 120) desc += ' Gouvernement du Nouveau-Brunswick.';
+    if (desc.length < 120) desc += ' Gouvernement de l'Alberta.';
     if (desc.length < 120) desc += ' Fiche à jour sur DossierAlberta.';
 
-    // N.-B. : le portrait officiel de l'Assemblée législative (legnb.ca), en WebP à 200 et 400 px
+    // N.-B. : le portrait officiel de l'Assemblée législative (assembly.ab.ca), en WebP à 200 et 400 px
     // (ministres/photos/<slug>.webp, repris de la version du 7 nov. 2026), sinon Wikimedia Commons.
     const photoParti = existsSync(`${DOSSIER}/photos/${slug}.webp`) ? `/${DOSSIER}/photos/${slug}.jpg` : null;
     if (photoParti) w.photo = null;
-    const photo = photoParti ? `<figure class="min-photo"><img src="${photoParti.replace(/.jpg$/, '.webp')}" srcset="${photoParti.replace(/.jpg$/, '.webp')} 1x, ${photoParti.replace(/.jpg$/, '@2x.webp')} 2x" width="200" height="200" alt="${esc(m.name)}"><figcaption>${deux('Photo :', 'Photo:')} <a href="https://www.legnb.ca/" rel="noopener">${deux('Assemblée législative du Nouveau-Brunswick', 'Legislative Assembly of New Brunswick')}</a></figcaption></figure>`
+    const photo = photoParti ? `<figure class="min-photo"><img src="${photoParti.replace(/.jpg$/, '.webp')}" srcset="${photoParti.replace(/.jpg$/, '.webp')} 1x, ${photoParti.replace(/.jpg$/, '@2x.webp')} 2x" width="200" height="200" alt="${esc(m.name)}"><figcaption>${deux('Photo :', 'Photo:')} <a href="https://www.assembly.ab.ca/" rel="noopener">${deux('Assemblée législative de l'Alberta', 'Legislative Assembly of Alberta')}</a></figcaption></figure>`
       : w.photo ?`<figure class="min-photo"><img src="${esc(w.photo.src)}" width="${w.photo.largeur}" height="${w.photo.hauteur}" alt="${esc(m.name)}"><figcaption>${esc(w.photo.auteur)}, ${w.photo.licenceUrl ? `<a href="${esc(w.photo.licenceUrl)}" rel="noopener license">${esc(w.photo.licence)}</a>` : esc(w.photo.licence)} · <a href="${esc(w.photo.fiche)}" rel="noopener">Wikimedia Commons</a></figcaption></figure>` : '';
 
     const fiche = `<section class="view active" id="view-ministre" data-titre-en="${esc(`${m.name}, minister — DossierAlberta`)}">
@@ -174,7 +174,7 @@ export function construirePagesMinistres() {
     <div class="view-hero min-hero">
       <div class="min-colphoto">${photo}${(reseaux[slug] || []).length ? `<p class="min-reseaux">${reseaux[slug].map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener" title="${nomReseau(u)}" aria-label="${nomReseau(u)}">${ICONES_RESEAUX[nomReseau(u)] || nomReseau(u)}</a>`).join('')}</p>` : ''}</div>
       <div class="min-tete">
-        <h1 class="hero-h1 hero-h1-md"><span class="hero-sujet">${chefsGouv[slug] ? deux(esc(chefsGouv[slug].fr), esc(chefsGouv[slug].en)) : deux('Ministre du Nouveau-Brunswick', 'New Brunswick minister')}</span><span>${esc(m.name)}</span></h1>
+        <h1 class="hero-h1 hero-h1-md"><span class="hero-sujet">${chefsGouv[slug] ? deux(esc(chefsGouv[slug].fr), esc(chefsGouv[slug].en)) : deux('Ministre de l'Alberta', 'Alberta minister')}</span><span>${esc(m.name)}</span></h1>
         <p class="view-hero-sub">${deux(`${esc(m.name)} est ${esc(joint)} dans le gouvernement Holt (au ${dateFr(auj)}).`, `${esc(m.name)} is a member of the Holt government’s Executive Council (as of ${dateEn(auj)}).`)}</p>
         <button class="follow-btn" onclick="toggleFollow('${esc(m.name.replace(/'/g, "\\'"))}')" data-i18n="btn.follow">Suivre</button>
       </div>
@@ -202,7 +202,7 @@ export function construirePagesMinistres() {
       ${bioFr.length ? `<h2>${deux('Biographie', 'Biography')}</h2><p>${deux(esc(bioFr.join(' ')), esc(bioEn.join(' ')))}</p>` : ''}
 
       <h2>${deux('Coordonnées officielles', 'Official contact')}</h2>
-      <p>${courriel ? `<a class="m-mail" href="mailto:${esc(courriel)}">✉ ${esc(courriel)}</a>` : `${deux('<a href="https://www.legnb.ca/fr/parlementaires/actuel" rel="noopener">Coordonnées sur legnb.ca</a>', '<a href="https://www.legnb.ca/en/members/current" rel="noopener">Contact details on legnb.ca</a>')}`}</p>
+      <p>${courriel ? `<a class="m-mail" href="mailto:${esc(courriel)}">✉ ${esc(courriel)}</a>` : `${deux('<a href="https://www.assembly.ab.ca/fr/parlementaires/actuel" rel="noopener">Coordonnées sur assembly.ab.ca</a>', '<a href="https://www.assembly.ab.ca//members/current" rel="noopener">Contact details on assembly.ab.ca</a>')}`}</p>
       ${w.url ? `<p class="min-source">${deux('Source :', 'Source:')} <a href="${esc(w.url)}" rel="noopener">Wikipédia</a></p>` : ''}
     </div></div>
   </section>`;
@@ -215,7 +215,7 @@ export function construirePagesMinistres() {
           { '@type': 'ListItem', position: 2, name: 'Ministres et député·e·s', item: `${SITE}/ministres` },
           { '@type': 'ListItem', position: 3, name: m.name, item: url },
         ] },
-        { '@type': 'Person', name: m.name, url, jobTitle: roles, memberOf: [{ '@type': 'PoliticalParty', name: partiFr }, { '@type': 'GovernmentOrganization', name: 'Conseil exécutif du Nouveau-Brunswick' }],
+        { '@type': 'Person', name: m.name, url, jobTitle: roles, memberOf: [{ '@type': 'PoliticalParty', name: partiFr }, { '@type': 'GovernmentOrganization', name: 'Conseil exécutif de l'Alberta' }],
           ...(photoParti || w.photo ? { image: SITE + (photoParti ? photoParti.replace(/.jpg$/, '.webp') : w.photo.src) } : {}), ...((w.url || reseaux[slug]) ? { sameAs: [...(w.url ? [w.url] : []), ...(w.wikidata ? [`https://www.wikidata.org/wiki/${w.wikidata}`] : []), ...(reseaux[slug] || [])] } : {}) },
       ],
     }, null, 1).replace(/</g, '\\u003c');
@@ -247,7 +247,7 @@ export function construirePagesMinistres() {
     const roleEn = rolesEn[0] || 'minister';
     let descEn = `${m.name} (${m.party}${riding ? `, ${riding}` : ''}): ${roleEn}. Roles, bills sponsored, vote attendance and biography.`;
     if (descEn.length > 165) descEn = `${m.name}: ${roleEn}`.slice(0, 100).replace(/\s+\S*$/, '') + '. Roles, bills, votes, biography.';
-    if (descEn.length < 120) descEn += ' Government of New Brunswick.';
+    if (descEn.length < 120) descEn += ' Government of Alberta.';
     const urlEn = `${SITE}/en/${DOSSIER}/${slug}`;
     PAGES_EN.set(`${DOSSIER}/${slug}.html`, {
       title: `${m.name}, ${roleEn}`.length <= 46 ? `${m.name}, ${roleEn} — DossierAlberta` : `${m.name}, minister — DossierAlberta`,
@@ -259,7 +259,7 @@ export function construirePagesMinistres() {
           { '@type': 'ListItem', position: 3, name: m.name, item: urlEn },
         ] },
         { '@type': 'Person', name: m.name, url: urlEn, jobTitle: rolesEn.length ? rolesEn : roles,
-          memberOf: [{ '@type': 'PoliticalParty', name: partiEn }, { '@type': 'GovernmentOrganization', name: 'Executive Council of New Brunswick' }] },
+          memberOf: [{ '@type': 'PoliticalParty', name: partiEn }, { '@type': 'GovernmentOrganization', name: 'Executive Council of Alberta' }] },
       ] }, null, 1).replace(/</g, '\\u003c'),
     });
   }

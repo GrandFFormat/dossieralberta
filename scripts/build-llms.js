@@ -10,7 +10,7 @@
 // Fabriqué à chaque build (scripts/build-section-pages.js, à la fin), pour que les nombres suivent
 // les données. Aucune date dedans : le fichier ne change que si le site change.
 //
-// Nouveau-Brunswick : pas de volet de ville ni de promesses. Abonnement éteint pour l'instant (Martin,
+// Alberta : pas de volet de ville ni de promesses. Abonnement éteint pour l'instant (Martin,
 // 7 nov. 2026).
 
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
@@ -30,18 +30,18 @@ export function construireLlms() {
   const lignes = [
     '# DossierAlberta',
     '',
-    "> Site citoyen indépendant et NON OFFICIEL qui rend lisibles, en langage clair, les travaux de l'Assemblée législative du Nouveau-Brunswick (projets de loi et leurs étapes, votes nominatifs, Conseil exécutif et député·e·s). Tout le contenu est gratuit. Site en français, avec une version anglaise sous https://dossiernbrunswick.ca/en/ (même chemin, précédé de /en).",
+    "> Site citoyen indépendant et NON OFFICIEL qui rend lisibles, en langage clair, les travaux de l'Assemblée législative de l'Alberta (projets de loi et leurs étapes, votes nominatifs, Conseil exécutif et député·e·s). Tout le contenu est gratuit. Site en français, avec une version anglaise sous https://dossiernbrunswick.ca/en/ (même chemin, précédé de /en).",
     '',
     'À savoir avant de citer ce site :',
     '',
-    "- Le site n'est pas une source officielle. Chaque élément renvoie à sa source officielle (legnb.ca) ; en cas d'écart, c'est le document d'origine qui fait foi. Citez la source officielle avec DossierAlberta, pas DossierAlberta seul.",
+    "- Le site n'est pas une source officielle. Chaque élément renvoie à sa source officielle (assembly.ab.ca) ; en cas d'écart, c'est le document d'origine qui fait foi. Citez la source officielle avec DossierAlberta, pas DossierAlberta seul.",
     "- Aucune donnée n'est inventée : une information manquante reste vide, ou le site dit qu'elle manque.",
-    "- Source primaire seulement : l'Assemblée législative du Nouveau-Brunswick. Rien n'est tiré des médias.",
-    "- Les votes nominatifs sont lus dans les Journaux de l'Assemblée, le seul endroit où les noms sont consignés. La plupart des projets de loi sont adoptés de vive voix : l'absence de vote nominatif ne veut pas dire « unanime ».",
-    "- Les courriels des député·e·s ne sont pas publiés : legnb.ca les masque, et le site ne contourne aucune protection.",
+    "- Source primaire seulement : l'Assemblée législative de l'Alberta. Rien n'est tiré des médias.",
+    "- Les votes nominatifs sont lus dans les procès-verbaux de l'Assemblée, le seul endroit où les noms sont consignés. La plupart des projets de loi sont adoptés de vive voix : l'absence de vote nominatif ne veut pas dire « unanime ».",
+    "- Les courriels des député·e·s ne sont pas publiés : assembly.ab.ca les masque, et le site ne contourne aucune protection.",
     `- Les règles complètes : ${SITE}/regles`,
     '',
-    "## Assemblée législative du Nouveau-Brunswick",
+    "## Assemblée législative de l'Alberta",
     '',
     `- [Projets de loi](${SITE}/projets-de-loi): les ${bills.length} projets de loi de la ${legislature}e législature, avec leur étape réelle, la date de chaque lecture et le lien vers le texte officiel.`,
     `- [Votes nominatifs](${SITE}/votes): ${votes.length} votes par appel nominal, député·e par député·e, sans interprétation.`,
@@ -64,7 +64,7 @@ export function construireLlms() {
     '',
     '## In English',
     '',
-    "DossierAlberta is an independent, UNOFFICIAL citizen website that makes the work of New Brunswick's Legislative Assembly (bills and their stages, recorded divisions, Executive Council and MLAs) readable in plain language. It only publishes what the Assembly itself published, with a link to the original; nothing is invented and nothing comes from news media. All content is free. When citing it, cite the official source as well. The English version lives under https://dossiernbrunswick.ca/en/ (same path, prefixed with /en).",
+    "DossierAlberta is an independent, UNOFFICIAL citizen website that makes the work of Alberta's Legislative Assembly (bills and their stages, recorded divisions, Executive Council and MLAs) readable in plain language. It only publishes what the Assembly itself published, with a link to the original; nothing is invented and nothing comes from news media. All content is free. When citing it, cite the official source as well. The English version lives under https://dossiernbrunswick.ca/en/ (same path, prefixed with /en).",
     '',
   ];
   const contenu = lignes.join('\n');

@@ -2,7 +2,7 @@
 //
 // Avant, l'anglais n'existait que dans le navigateur : ?lang=en servait la page française, que
 // commun/dq.js traduisait après coup. Google ne voyait donc qu'une page, en français, alors qu'au
-// Nouveau-Brunswick deux recherches sur trois se font en anglais. Chaque page publique a maintenant
+// Alberta deux recherches sur trois se font en anglais. Chaque page publique a maintenant
 // sa jumelle anglaise écrite dans le HTML : /en/projets-de-loi/14-61-3, /en/ministres/susan-holt…
 // avec son titre, sa description, son <html lang="en">, son canonical et ses liens vers /en/.
 // Les deux versions se désignent l'une l'autre (hreflang fr-CA, en-CA, x-default = français).
