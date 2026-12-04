@@ -23,7 +23,7 @@
 
 Chaque projet de loi a sa propre adresse : `/projets-de-loi/NUMÉRO-LÉGISLATURE-SESSION`. Le numéro seul ne suffit pas : il recommence à 1 à chaque session.
 
-- [Exemple : projet de loi n° 44](https://dossieralberta.ca/projets-de-loi/44-31-2): Loi de 2026 modifiant diverses lois en matière de justice, de sécurité publique et d'information
+- [Exemple : projet de loi n° 213](https://dossieralberta.ca/projets-de-loi/213-31-2): Loi de 2026 modifiant la Loi de l'impôt sur le revenu des particuliers de l'Alberta (crédits d'impôt pour bénévoles des services d'urgence)
 - [Plan du site](https://dossieralberta.ca/sitemap.xml): la liste de toutes les pages, dont celle de chaque projet de loi.
 
 ## Optional

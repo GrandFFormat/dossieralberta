@@ -1,10 +1,156 @@
 {
   "source": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
   "legislature": 31,
-  "scrapedAt": "2026-12-03T12:49:03.272Z",
+  "scrapedAt": "2026-12-04T08:32:52.289Z",
   "avis": "Seuls les documents publiés par l'Assemblée législative de l’Alberta font foi. L'Assemblée publie en anglais ; les titres français sont des traductions non officielles.",
   "count": 141,
   "bills": [
+    {
+      "id": 3102213,
+      "num": 213,
+      "legislature": 31,
+      "introSession": 2,
+      "type": "Projet de loi d'intérêt public émanant d'un député",
+      "typeEn": "Private Member's Public Bill",
+      "title": "Loi de 2026 modifiant la Loi de l'impôt sur le revenu des particuliers de l'Alberta (crédits d'impôt pour bénévoles des services d'urgence)",
+      "titleEn": "Alberta Personal Income Tax (Emergency Services Volunteer Tax Credits) Amendment Act, 2026",
+      "titleFrOfficiel": false,
+      "titleFrTraduit": true,
+      "status": "sanctionne",
+      "step": 5,
+      "note": "Sanctionné le 2026-12-03 (SA 2026, c15)",
+      "noteEn": "Received Royal Assent on 2026-12-03 (SA 2026, c15)",
+      "presentedOn": "2026-05-13",
+      "lastActivity": "2026-12-03",
+      "dates": {
+        "premiere": "2026-05-13",
+        "deuxieme": "2026-11-16",
+        "comite": "2026-11-23",
+        "troisieme": "2026-11-30",
+        "sanction": "2026-12-03"
+      },
+      "loi": "SA 2026, c15",
+      "amende": true,
+      "projetArgent": false,
+      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "sponsor": "Lunty, Brandon",
+      "sponsorId": 977,
+      "sponsorMid": "0977",
+      "texteHtmlFr": null,
+      "texteHtmlEn": null,
+      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-213.pdf",
+      "passages": [
+        {
+          "lecture": "1R",
+          "date": "2026-05-13",
+          "issue": "passed"
+        },
+        {
+          "lecture": "2R",
+          "date": "2026-11-16",
+          "issue": "passed"
+        },
+        {
+          "lecture": "CW",
+          "date": "2026-11-23",
+          "issue": "passed with amendments"
+        },
+        {
+          "lecture": "3R",
+          "date": "2026-11-30",
+          "issue": "passed"
+        },
+        {
+          "lecture": "RA",
+          "date": "2026-12-03",
+          "issue": "outside of House sitting"
+        },
+        {
+          "lecture": "CF",
+          "date": null,
+          "issue": "SA 2026, c15"
+        }
+      ],
+      "summary": "- Crée un nouveau crédit d'impôt pour les pompiers volontaires en vertu de la Loi de l'impôt sur le revenu des particuliers de l'Alberta\n- Crée un crédit d'impôt semblable pour les bénévoles d'organismes de recherche et sauvetage admissibles\n- Pour réclamer l'un ou l'autre crédit, la personne doit effectuer au moins 200 heures de service bénévole admissible dans l'année\n- Le crédit se calcule en multipliant le pourcentage déterminé pour l'année par 3000 $\n- Une personne ne peut réclamer à la fois le crédit de pompier et celui de recherche et sauvetage pour la même année\n- Les demandeurs doivent fournir un certificat du service d'incendie ou de l'organisme de recherche et sauvetage si le ministre le demande\n- Apporte des modifications techniques connexes à d'autres articles de la loi pour intégrer ces nouveaux crédits",
+      "summaryEn": "- Creates a new tax credit for volunteer firefighters under the Alberta Personal Income Tax Act\n- Creates a similar tax credit for volunteers with eligible search and rescue organizations\n- To claim either credit, an individual must perform at least 200 hours of eligible volunteer service in the year\n- The credit is calculated as the specified percentage for the year multiplied by $3000\n- An individual cannot claim both the firefighter and search and rescue credits for the same year\n- Claimants must provide a certificate from the fire department or search and rescue organization if the Minister requests it\n- Makes related technical changes to other sections of the Act to incorporate these new credits",
+      "summaryAiGenerated": true,
+      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
+      "summaryGeneratedAt": "2026-12-03T12:38:17.867Z"
+    },
+    {
+      "id": 3102045,
+      "num": 45,
+      "legislature": 31,
+      "introSession": 2,
+      "type": "Projet de loi du gouvernement",
+      "typeEn": "Government Bill",
+      "title": "Loi sur les infrastructures de gaz naturel",
+      "titleEn": "Natural Gas Infrastructure Act",
+      "titleFrOfficiel": false,
+      "titleFrTraduit": true,
+      "status": "sanctionne",
+      "step": 5,
+      "note": "Sanctionné le 2026-12-03 (SA 2026, cN-0.5)",
+      "noteEn": "Received Royal Assent on 2026-12-03 (SA 2026, cN-0.5)",
+      "presentedOn": "2026-11-23",
+      "lastActivity": "2026-12-03",
+      "dates": {
+        "premiere": "2026-11-23",
+        "deuxieme": "2026-11-30",
+        "comite": "2026-12-01",
+        "troisieme": "2026-12-01",
+        "sanction": "2026-12-03"
+      },
+      "loi": "SA 2026, cN-0.5",
+      "amende": true,
+      "projetArgent": false,
+      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "sponsor": "Jean, Brian M.",
+      "sponsorId": 882,
+      "sponsorMid": "0882",
+      "texteHtmlFr": null,
+      "texteHtmlEn": null,
+      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-045.pdf",
+      "passages": [
+        {
+          "lecture": "1R",
+          "date": "2026-11-23",
+          "issue": "passed"
+        },
+        {
+          "lecture": "2R",
+          "date": "2026-11-30",
+          "issue": "passed"
+        },
+        {
+          "lecture": "CW",
+          "date": "2026-12-01",
+          "issue": "passed on division with amendments"
+        },
+        {
+          "lecture": "3R",
+          "date": "2026-12-01",
+          "issue": "passed on division"
+        },
+        {
+          "lecture": "RA",
+          "date": "2026-12-03",
+          "issue": "outside of House sitting"
+        },
+        {
+          "lecture": "CF",
+          "date": null,
+          "issue": "SA 2026, cN-0.5"
+        }
+      ],
+      "summary": "- Crée une Autorité de planification du réseau de gaz naturel pour planifier les infrastructures gazières en Alberta selon les besoins actuels et futurs\n- Permet au Cabinet de désigner des infrastructures de gaz naturel, y compris des projets futurs, comme système d'infrastructure de gaz naturel\n- Permet à l'autorité de planification d'établir des plans et règles obligatoires pour les infrastructures de la Couronne, les autres propriétaires devant en tenir compte ou y adhérer\n- Permet au gouvernement et aux propriétaires de la Couronne de construire, acquérir et exploiter des infrastructures gazières désignées, avec l'approbation du Cabinet\n- Permet au gouvernement d'accorder des prêts, garanties, subventions ou de conclure des coentreprises pour soutenir le développement des infrastructures gazières\n- Instaure un nouveau processus d'approbation des ententes de planification de réseaux de pipelines, incluant l'approbation et la possible annulation par le Cabinet\n- Permet au Cabinet de désigner certains gazoducs de transmission comme infrastructures critiques nécessitant une licence réglementaire",
+      "summaryEn": "- Creates a Natural Gas System Planning Authority to plan natural gas infrastructure across Alberta for current and future gas needs\n- Allows Cabinet to designate natural gas infrastructure, including proposed infrastructure, as a Natural Gas Infrastructure System\n- Lets the planning authority make binding plans and rules that Crown-owned infrastructure must follow, with other owners having due regard or opting in\n- Allows government and Crown owners to build, acquire, own and operate designated natural gas infrastructure, with Cabinet approval\n- Permits the government to give loans, guarantees, grants or enter joint ventures to support natural gas infrastructure development\n- Sets up a new approval process for pipeline system planning agreements, including Cabinet approval and possible rescission\n- Allows Cabinet to designate certain gas transmission pipelines as critical infrastructure requiring regulatory licensing",
+      "summaryAiGenerated": true,
+      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
+      "summaryGeneratedAt": "2026-12-03T12:36:48.948Z"
+    },
     {
       "id": 3102044,
       "num": 44,
@@ -16,19 +162,20 @@
       "titleEn": "Justice, Public Safety and Information Statutes Amendment Act, 2026",
       "titleFrOfficiel": false,
       "titleFrTraduit": true,
-      "status": "encours",
+      "status": "sanctionne",
       "step": 5,
-      "note": "Adopté en troisième lecture le 2026-12-02, en attente de la sanction royale",
-      "noteEn": "Passed third reading on 2026-12-02, awaiting Royal Assent",
+      "note": "Sanctionné le 2026-12-03 (SA 2026, c21)",
+      "noteEn": "Received Royal Assent on 2026-12-03 (SA 2026, c21)",
       "presentedOn": "2026-11-23",
-      "lastActivity": "2026-12-02",
+      "lastActivity": "2026-12-03",
       "dates": {
         "premiere": "2026-11-23",
         "deuxieme": "2026-12-01",
         "comite": "2026-12-01",
-        "troisieme": "2026-12-02"
+        "troisieme": "2026-12-02",
+        "sanction": "2026-12-03"
       },
-      "loi": null,
+      "loi": "SA 2026, c21",
       "amende": false,
       "projetArgent": false,
       "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
@@ -64,6 +211,16 @@
           "lecture": "3R",
           "date": "2026-12-02",
           "issue": "passed on division"
+        },
+        {
+          "lecture": "RA",
+          "date": "2026-12-03",
+          "issue": "outside of House sitting"
+        },
+        {
+          "lecture": "CF",
+          "date": null,
+          "issue": "SA 2026, c21"
         }
       ],
       "summary": "- Restreint l'accès gratuit aux listes électorales aux partis « admissibles » selon certains seuils de sièges ou candidats\n- Exige le paiement de dépôts (100 000 $ pour les partis, 2 000 $ pour candidats/députés) avant de recevoir les listes électorales\n- Crée des règles permettant au commissaire aux élections de déclarer des partis « associés » et de les traiter comme un seul parti\n- Interdit de conserver ou de sortir de l'Alberta les listes ou registres d'électeurs, y compris sur des serveurs étrangers\n- Crée de nouvelles infractions et pénalités, dont des amendes pouvant atteindre 1 000 000 $ pour usage abusif des listes électorales\n- Met à jour le processus de désignation des shérifs et les mentions du médecin légiste dans les lois sur la santé et les enquêtes de décès\n- Ajoute des règles sur l'annulation de l'enregistrement de tiers ou de partis affiliés à des personnes interdites\n- (Résumé tiré du début du texte officiel seulement : le projet est trop long pour être lu en entier.)",
@@ -71,6 +228,328 @@
       "summaryAiGenerated": true,
       "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
       "summaryGeneratedAt": "2026-12-03T12:36:41.228Z"
+    },
+    {
+      "id": 3102043,
+      "num": 43,
+      "legislature": 31,
+      "introSession": 2,
+      "type": "Projet de loi du gouvernement",
+      "typeEn": "Government Bill",
+      "title": "Loi de 2026 modifiant diverses lois sur le transport (routes sûres et sensées)",
+      "titleEn": "Transportation (Safe and Sensible Roads) Statutes Amendment Act, 2026",
+      "titleFrOfficiel": false,
+      "titleFrTraduit": true,
+      "status": "sanctionne",
+      "step": 5,
+      "note": "Sanctionné le 2026-12-03 (SA 2026, c25)",
+      "noteEn": "Received Royal Assent on 2026-12-03 (SA 2026, c25)",
+      "presentedOn": "2026-11-19",
+      "lastActivity": "2026-12-03",
+      "dates": {
+        "premiere": "2026-11-19",
+        "deuxieme": "2026-11-26",
+        "comite": "2026-12-01",
+        "troisieme": "2026-12-01",
+        "sanction": "2026-12-03"
+      },
+      "loi": "SA 2026, c25",
+      "amende": true,
+      "projetArgent": false,
+      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "sponsor": "Dreeshen, Devin",
+      "sponsorId": 908,
+      "sponsorMid": "0908",
+      "texteHtmlFr": null,
+      "texteHtmlEn": null,
+      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-043.pdf",
+      "passages": [
+        {
+          "lecture": "1R",
+          "date": "2026-11-19",
+          "issue": "passed"
+        },
+        {
+          "lecture": "2R",
+          "date": "2026-11-24",
+          "issue": "adjourned"
+        },
+        {
+          "lecture": "2R",
+          "date": "2026-11-26",
+          "issue": "passed"
+        },
+        {
+          "lecture": "CW",
+          "date": "2026-12-01",
+          "issue": "adjourned"
+        },
+        {
+          "lecture": "CW",
+          "date": "2026-12-01",
+          "issue": "passed with amendments"
+        },
+        {
+          "lecture": "3R",
+          "date": "2026-12-01",
+          "issue": "passed"
+        },
+        {
+          "lecture": "RA",
+          "date": "2026-12-03",
+          "issue": "outside of House sitting"
+        },
+        {
+          "lecture": "CF",
+          "date": null,
+          "issue": "SA 2026, c25"
+        }
+      ],
+      "summary": "- Renomme la Loi sur le transport en commun et les infrastructures vertes en Loi sur le transport ferroviaire urbain, avec de nouvelles règles pour les municipalités\n- Les municipalités doivent soumettre au ministre des plans de réseau de transport ferroviaire urbain et obtenir son approbation pour tout changement\n- Le ministre peut ordonner aux municipalités de modifier la planification, la conception ou les infrastructures de sécurité ferroviaire, aux frais de la municipalité\n- Le Cabinet peut désormais modifier par règlement les ententes de financement du transport en commun de Calgary et d'Edmonton, incluant les dépenses admissibles et les rapports\n- Interdit les poursuites contre la Couronne liées aux modifications des ententes de financement du transport en commun et supprime tout droit à compensation\n- Nouvelle règle interdisant aux municipalités de créer ou de conserver des voies cyclables sur des routes existantes sans le consentement écrit du ministre des Transports\n- Crée la catégorie des « dispositifs personnels de micromobilité » et met à jour plusieurs définitions de la Loi sur la sécurité routière\n- (Résumé tiré du début du texte officiel seulement : le projet est trop long pour être lu en entier.)",
+      "summaryEn": "- Renames the Public Transit and Green Infrastructure Project Act as the Urban Rail Transit Act, with new rules for municipalities\n- Municipalities must submit urban rail transit network plans to the Minister and get approval for changes to planned lines\n- Minister can direct municipalities to change or modify rail transit planning, design or safety infrastructure, at municipal cost\n- Cabinet gains power to amend by regulation the terms of Calgary and Edmonton transit funding agreements, including eligible expenses and reporting\n- Bars lawsuits against the Crown over transit funding agreement changes and removes compensation rights for affected parties\n- New rule bars municipalities from creating or keeping bicycle lanes on existing roads without the Transportation Minister's written consent\n- Introduces 'personal micromobility devices' as a new regulated vehicle category and updates several Traffic Safety Act definitions\n- (Summary based on the start of the official text only: the bill is too long to be read in full.)",
+      "summaryAiGenerated": true,
+      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
+      "summaryGeneratedAt": "2026-12-03T12:36:33.746Z"
+    },
+    {
+      "id": 3102042,
+      "num": 42,
+      "legislature": 31,
+      "introSession": 2,
+      "type": "Projet de loi du gouvernement",
+      "typeEn": "Government Bill",
+      "title": "Loi de 2026 modifiant diverses lois sur l'énergie, l'environnement et les services publics",
+      "titleEn": "Energy, Environment and Utilities Statutes Amendment Act, 2026",
+      "titleFrOfficiel": false,
+      "titleFrTraduit": true,
+      "status": "sanctionne",
+      "step": 5,
+      "note": "Sanctionné le 2026-12-03 (SA 2026, c18)",
+      "noteEn": "Received Royal Assent on 2026-12-03 (SA 2026, c18)",
+      "presentedOn": "2026-11-18",
+      "lastActivity": "2026-12-03",
+      "dates": {
+        "premiere": "2026-11-18",
+        "deuxieme": "2026-11-25",
+        "comite": "2026-11-30",
+        "troisieme": "2026-12-01",
+        "sanction": "2026-12-03"
+      },
+      "loi": "SA 2026, c18",
+      "amende": true,
+      "projetArgent": false,
+      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "sponsor": "Glubish, Nate",
+      "sponsorId": 919,
+      "sponsorMid": "0919",
+      "texteHtmlFr": null,
+      "texteHtmlEn": null,
+      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-042.pdf",
+      "passages": [
+        {
+          "lecture": "1R",
+          "date": "2026-11-18",
+          "issue": "passed"
+        },
+        {
+          "lecture": "2R",
+          "date": "2026-11-25",
+          "issue": "passed"
+        },
+        {
+          "lecture": "CW",
+          "date": "2026-11-30",
+          "issue": "passed with amendments"
+        },
+        {
+          "lecture": "3R",
+          "date": "2026-12-01",
+          "issue": "passed on division"
+        },
+        {
+          "lecture": "RA",
+          "date": "2026-12-03",
+          "issue": "outside of House sitting"
+        },
+        {
+          "lecture": "CF",
+          "date": null,
+          "issue": "SA 2026, c18"
+        }
+      ],
+      "summary": "- Ajoute les centres de données aux types de projets examinés par la Commission des services publics de l'Alberta dans ses règles d'audience, d'intérêt public et d'intervenants locaux\n- Renomme la « Balancing Pool » en « Alberta Utilities Trust », en maintenant ses droits, contrats et procédures sous le nouveau nom\n- Crée des règles pour les « systèmes de centre de données désignés », incluant des tarifs de transport distincts, des conditions d'accès et l'exclusion de leurs coûts des tarifs électriques généraux\n- Remplace l'ancienne définition ministérielle de centre de données par une nouvelle définition légale et de nouveaux pouvoirs réglementaires propres au service électrique des centres de données\n- Augmente les amendes maximales imposées aux entreprises en vertu de la loi sur la protection et l'amélioration de l'environnement, notamment de 1 000 000 $ à 6 000 000 $ et de 500 000 $ à 3 000 000 $ selon les infractions et fixe de nouvelles amendes et peines minimales pour certaines infractions\n- Modifie la loi sur les forêts pour encadrer le changement de contrôle des sociétés titulaires de permis forestiers, accorder de nouveaux pouvoirs ministériels sur la planification forestière et la divulgation d'information et soutenir l'usage du bois et la pérennité de l'industrie forestière\n- Ajoute de nouvelles définitions sur les centres de données, leurs systèmes et leur demande électrique dans la loi sur l'énergie hydroélectrique pour appuyer ces nouvelles règles\n- (Résumé tiré du début du texte officiel seulement : le projet est trop long pour être lu en entier.)",
+      "summaryEn": "- Adds data centres to the types of projects the Alberta Utilities Commission considers under its hearing, public-interest and local-intervener rules\n- Renames the Balancing Pool as the Alberta Utilities Trust, with existing rights, contracts and proceedings carried over under the new name\n- Creates rules for \"designated data centre systems\", including separate transmission tariffs, access conditions and exclusion of their costs from general electricity rates\n- Replaces the old ministerial definition of data centre with a new legal definition and new regulation-making powers specific to data centre electricity service\n- Raises maximum corporate fines under the Environmental Protection and Enhancement Act, including from $1,000,000 to $6,000,000 and from $500,000 to $3,000,000 for various offences, and sets new minimum fines and jail terms for certain offences\n- Updates the Forests Act to add rules on change of corporate control of forest licence holders, new ministerial powers on forest planning standards and disclosure of forest information, and new policy powers to support wood use and forest industry sustainability\n- Adds new definitions for data centres, data centre systems and demand under the Hydro and Electric Energy Act to support the new data centre rules\n- (Summary based on the start of the official text only: the bill is too long to be read in full.)",
+      "summaryAiGenerated": true,
+      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
+      "summaryGeneratedAt": "2026-12-03T12:36:24.992Z"
+    },
+    {
+      "id": 3102041,
+      "num": 41,
+      "legislature": 31,
+      "introSession": 2,
+      "type": "Projet de loi du gouvernement",
+      "typeEn": "Government Bill",
+      "title": "Loi de 2026 modifiant diverses lois en matière financière (n° 2)",
+      "titleEn": "Financial Statutes Amendment Act, 2026 (No. 2) ($)",
+      "titleFrOfficiel": false,
+      "titleFrTraduit": true,
+      "status": "sanctionne",
+      "step": 5,
+      "note": "Sanctionné le 2026-12-03 (SA 2026, c19)",
+      "noteEn": "Received Royal Assent on 2026-12-03 (SA 2026, c19)",
+      "presentedOn": "2026-11-17",
+      "lastActivity": "2026-12-03",
+      "dates": {
+        "premiere": "2026-11-17",
+        "deuxieme": "2026-11-23",
+        "comite": "2026-11-24",
+        "troisieme": "2026-11-25",
+        "sanction": "2026-12-03"
+      },
+      "loi": "SA 2026, c19",
+      "amende": false,
+      "projetArgent": true,
+      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "sponsor": "Nixon, Jason",
+      "sponsorId": 892,
+      "sponsorMid": "0892",
+      "texteHtmlFr": null,
+      "texteHtmlEn": null,
+      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-041.pdf",
+      "passages": [
+        {
+          "lecture": "1R",
+          "date": "2026-11-17",
+          "issue": "passed"
+        },
+        {
+          "lecture": "2R",
+          "date": "2026-11-23",
+          "issue": "passed"
+        },
+        {
+          "lecture": "CW",
+          "date": "2026-11-24",
+          "issue": "passed"
+        },
+        {
+          "lecture": "3R",
+          "date": "2026-11-25",
+          "issue": "passed"
+        },
+        {
+          "lecture": "RA",
+          "date": "2026-12-03",
+          "issue": "outside of House sitting"
+        },
+        {
+          "lecture": "CF",
+          "date": null,
+          "issue": "SA 2026, c19"
+        }
+      ],
+      "summary": "- Crée un nouveau crédit d'impôt remboursable en vertu de la Loi de l'impôt sur le revenu des particuliers de l'Alberta, versé comme paiement en trop présumé aux résidents admissibles\n- L'admissibilité et le montant du crédit dépendent de seuils de revenu et de montants à fixer par règlement\n- Les paiements de ce crédit ne peuvent être saisis, cédés, donnés en garantie ni compensés, sauf exceptions prévues par règlement\n- Réécrit en grande partie les définitions de la Loi sur l'assurance automobile, dont accident, automobile, personne à charge, assuré et personne assurée\n- Fixe la couverture minimale de responsabilité automobile à 200 000 $ par accident, avec options d'augmentation à 500 000 $, 1 000 000 $ ou 2 000 000 $\n- Limite le nombre de témoins experts et de rapports permis dans les poursuites pour blessures automobiles, selon que la réclamation dépasse ou non 100 000 $\n- Met à jour les règles sur les formulaires d'assurance, la résiliation, les préavis et les obligations des assureurs pour les contrats d'assurance automobile\n- (Résumé tiré du début du texte officiel seulement : le projet est trop long pour être lu en entier.)",
+      "summaryEn": "- Adds a new refundable tax credit under the Alberta Personal Income Tax Act, paid as a deemed overpayment to eligible Alberta residents\n- Eligibility and credit amounts for the new tax credit depend on income thresholds and amounts to be set by regulation\n- Credit payments cannot be seized, assigned, used as security, or garnisheed, except in limited prescribed cases\n- Largely rewrites the Automobile Insurance Act's definitions, including accident, automobile, dependant, insured and insured person\n- Sets minimum automobile liability coverage at $200,000 per accident, with options to increase to $500,000, $1,000,000 or $2,000,000\n- Limits the number of expert witnesses and reports allowed in motor vehicle injury court cases over or under $100,000\n- Updates rules on insurance policy forms, cancellation, notice periods and insurer obligations for automobile contracts\n- (Summary based on the start of the official text only: the bill is too long to be read in full.)",
+      "summaryAiGenerated": true,
+      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
+      "summaryGeneratedAt": "2026-12-03T12:36:14.215Z"
+    },
+    {
+      "id": 3102040,
+      "num": 40,
+      "legislature": 31,
+      "introSession": 2,
+      "type": "Projet de loi du gouvernement",
+      "typeEn": "Government Bill",
+      "title": "Loi sur les circonscriptions électorales",
+      "titleEn": "Electoral Divisions Act",
+      "titleFrOfficiel": false,
+      "titleFrTraduit": true,
+      "status": "sanctionne",
+      "step": 5,
+      "note": "Sanctionné le 2026-12-03 (SA 2026, cE-4.4)",
+      "noteEn": "Received Royal Assent on 2026-12-03 (SA 2026, cE-4.4)",
+      "presentedOn": "2026-11-16",
+      "lastActivity": "2026-12-03",
+      "dates": {
+        "premiere": "2026-11-16",
+        "deuxieme": "2026-11-24",
+        "comite": "2026-11-24",
+        "troisieme": "2026-11-25",
+        "sanction": "2026-12-03"
+      },
+      "loi": "SA 2026, cE-4.4",
+      "amende": false,
+      "projetArgent": false,
+      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "sponsor": "Amery, Mickey",
+      "sponsorId": 913,
+      "sponsorMid": "0913",
+      "texteHtmlFr": null,
+      "texteHtmlEn": null,
+      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-040.pdf",
+      "passages": [
+        {
+          "lecture": "1R",
+          "date": "2026-11-16",
+          "issue": "passed"
+        },
+        {
+          "lecture": "2R",
+          "date": "2026-11-19",
+          "issue": "adjourned"
+        },
+        {
+          "lecture": "2R",
+          "date": "2026-11-23",
+          "issue": "adjourned"
+        },
+        {
+          "lecture": "2R",
+          "date": "2026-11-24",
+          "issue": "passed on division"
+        },
+        {
+          "lecture": "CW",
+          "date": "2026-11-24",
+          "issue": ""
+        },
+        {
+          "lecture": "CW",
+          "date": "2026-11-24",
+          "issue": "adjourned"
+        },
+        {
+          "lecture": "CW",
+          "date": "2026-11-24",
+          "issue": "passed on division"
+        },
+        {
+          "lecture": "3R",
+          "date": "2026-11-25",
+          "issue": "passed on division"
+        },
+        {
+          "lecture": "RA",
+          "date": "2026-12-03",
+          "issue": "outside of House sitting"
+        },
+        {
+          "lecture": "CF",
+          "date": null,
+          "issue": "SA 2026, cE-4.4"
+        }
+      ],
+      "summary": "- Établit 91 circonscriptions électorales pour les élections albertaines\n- Fixe les noms officiels des 91 circonscriptions, énumérés à l'annexe\n- Définit les limites des circonscriptions à partir d'une clé USB déposée par le directeur général des élections comme document sessionnel 638/2025-26\n- Permet au directeur général des élections de déterminer par règlement la circonscription d'un bâtiment coupé par une limite\n- Applique les nouvelles circonscriptions aux activités préélectorales prévues par les lois électorales avant la prochaine élection générale\n- Abroge l'ancienne loi sur les circonscriptions électorales de 2017\n- Entre en vigueur au moment de l'émission du bref pour la prochaine élection générale",
+      "summaryEn": "- Establishes 91 electoral divisions for Alberta elections\n- Sets the official names of all 91 electoral divisions, listed in the Schedule\n- Defines division boundaries using a USB hard drive filed by the Chief Electoral Officer as Sessional Paper 638/2025-26\n- Allows the Chief Electoral Officer to decide by regulation which division a building belongs to if a boundary splits it\n- Applies the new divisions to pre-writ activities under election laws before the next general election\n- Repeals the previous Electoral Divisions Act from 2017\n- Takes effect when the writ is issued for the next general election",
+      "summaryAiGenerated": true,
+      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
+      "summaryGeneratedAt": "2026-12-03T12:36:04.875Z"
     },
     {
       "id": 3102039,
@@ -83,19 +562,20 @@
       "titleEn": "Health Statutes Amendment Act, 2026 (No. 2)",
       "titleFrOfficiel": false,
       "titleFrTraduit": true,
-      "status": "encours",
+      "status": "sanctionne",
       "step": 5,
-      "note": "Adopté en troisième lecture le 2026-12-02, en attente de la sanction royale",
-      "noteEn": "Passed third reading on 2026-12-02, awaiting Royal Assent",
+      "note": "Sanctionné le 2026-12-03 (SA 2026, c20)",
+      "noteEn": "Received Royal Assent on 2026-12-03 (SA 2026, c20)",
       "presentedOn": "2026-11-04",
-      "lastActivity": "2026-12-02",
+      "lastActivity": "2026-12-03",
       "dates": {
         "premiere": "2026-11-04",
         "deuxieme": "2026-11-26",
         "comite": "2026-12-01",
-        "troisieme": "2026-12-02"
+        "troisieme": "2026-12-02",
+        "sanction": "2026-12-03"
       },
-      "loi": null,
+      "loi": "SA 2026, c20",
       "amende": false,
       "projetArgent": false,
       "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
@@ -141,6 +621,16 @@
           "lecture": "3R",
           "date": "2026-12-02",
           "issue": "passed on division"
+        },
+        {
+          "lecture": "RA",
+          "date": "2026-12-03",
+          "issue": "outside of House sitting"
+        },
+        {
+          "lecture": "CF",
+          "date": null,
+          "issue": "SA 2026, c20"
         }
       ],
       "summary": "- Crée des règles pour les régimes d'auto-assurance santé, avec de nouvelles obligations de déclaration pour médecins et assureurs\n- Restreint le financement public des services de laboratoire communautaires liés à des soins non assurés dans des cliniques payantes\n- Ajoute un processus pour retirer, annuler ou réviser les ordonnances d'appréhension et d'évaluation en intervention compatissante\n- Permet au ministre de désigner par arrêté, plutôt que par règlement, les établissements et fournisseurs de services d'intervention compatissante\n- Autorise les directeurs médicaux et superviseurs désignés à délivrer des laissez-passer thérapeutiques pour sorties temporaires\n- Fixe de nouveaux délais de déclaration des incidents critiques, dont 48 heures pour les fournisseurs non résidentiels\n- Élargit l'admissibilité à la Commission d'intervention compatissante, incluant des membres avocats et médecins\n- (Résumé tiré du début du texte officiel seulement : le projet est trop long pour être lu en entier.)",
@@ -148,6 +638,464 @@
       "summaryAiGenerated": true,
       "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
       "summaryGeneratedAt": "2026-12-03T12:35:59.238Z"
+    },
+    {
+      "id": 3102038,
+      "num": 38,
+      "legislature": 31,
+      "introSession": 2,
+      "type": "Projet de loi du gouvernement",
+      "typeEn": "Government Bill",
+      "title": "Advanced Education Statutes Amendment Act, 2026",
+      "titleEn": "Advanced Education Statutes Amendment Act, 2026",
+      "titleFrOfficiel": false,
+      "titleFrTraduit": false,
+      "status": "sanctionne",
+      "step": 5,
+      "note": "Sanctionné le 2026-12-03 (SA 2026, c14)",
+      "noteEn": "Received Royal Assent on 2026-12-03 (SA 2026, c14)",
+      "presentedOn": "2026-11-03",
+      "lastActivity": "2026-12-03",
+      "dates": {
+        "premiere": "2026-11-03",
+        "deuxieme": "2026-11-17",
+        "comite": "2026-11-18",
+        "troisieme": "2026-11-19",
+        "sanction": "2026-12-03",
+        "vigueur": "2026-12-03"
+      },
+      "loi": "SA 2026, c14",
+      "amende": true,
+      "projetArgent": false,
+      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "sponsor": "McDougall, Myles",
+      "sponsorId": 978,
+      "sponsorMid": "0978",
+      "texteHtmlFr": null,
+      "texteHtmlEn": null,
+      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-038.pdf",
+      "passages": [
+        {
+          "lecture": "1R",
+          "date": "2026-11-03",
+          "issue": "passed"
+        },
+        {
+          "lecture": "2R",
+          "date": "2026-11-05",
+          "issue": "adjourned"
+        },
+        {
+          "lecture": "2R",
+          "date": "2026-11-17",
+          "issue": "passed"
+        },
+        {
+          "lecture": "CW",
+          "date": "2026-11-18",
+          "issue": "passed with amendments"
+        },
+        {
+          "lecture": "3R",
+          "date": "2026-11-19",
+          "issue": "passed on division"
+        },
+        {
+          "lecture": "RA",
+          "date": "2026-12-03",
+          "issue": "outside of House sitting"
+        },
+        {
+          "lecture": "CF",
+          "date": "2026-12-03",
+          "issue": "SA 2026, c14"
+        }
+      ],
+      "summary": null,
+      "summaryEn": null
+    },
+    {
+      "id": 3102037,
+      "num": 37,
+      "legislature": 31,
+      "introSession": 2,
+      "type": "Projet de loi du gouvernement",
+      "typeEn": "Government Bill",
+      "title": "Loi de 2026 modifiant diverses lois",
+      "titleEn": "Miscellaneous Statutes Amendment Act, 2026",
+      "titleFrOfficiel": false,
+      "titleFrTraduit": true,
+      "status": "sanctionne",
+      "step": 5,
+      "note": "Sanctionné le 2026-12-03 (SA 2026, c23)",
+      "noteEn": "Received Royal Assent on 2026-12-03 (SA 2026, c23)",
+      "presentedOn": "2026-10-29",
+      "lastActivity": "2026-12-03",
+      "dates": {
+        "premiere": "2026-10-29",
+        "deuxieme": "2026-11-18",
+        "comite": "2026-11-23",
+        "troisieme": "2026-11-23",
+        "sanction": "2026-12-03",
+        "vigueur": "2026-12-03"
+      },
+      "loi": "SA 2026, c23",
+      "amende": false,
+      "projetArgent": false,
+      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "sponsor": "Schow, Joseph",
+      "sponsorId": 941,
+      "sponsorMid": "0941",
+      "texteHtmlFr": null,
+      "texteHtmlEn": null,
+      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-037.pdf",
+      "passages": [
+        {
+          "lecture": "1R",
+          "date": "2026-10-29",
+          "issue": "passed"
+        },
+        {
+          "lecture": "2R",
+          "date": "2026-11-18",
+          "issue": "passed"
+        },
+        {
+          "lecture": "CW",
+          "date": "2026-11-23",
+          "issue": "passed"
+        },
+        {
+          "lecture": "3R",
+          "date": "2026-11-23",
+          "issue": "passed"
+        },
+        {
+          "lecture": "RA",
+          "date": "2026-12-03",
+          "issue": "outside of House sitting"
+        },
+        {
+          "lecture": "CF",
+          "date": "2026-12-03",
+          "issue": "SA 2026, c23"
+        }
+      ],
+      "summary": "- Abroge complètement la Loi sur la restructuration de la Bourse de l'Alberta et la Loi sur le report de l'arbitrage salarial du secteur public\n- Remplace le terme « école privée » par « école indépendante » dans toute la Loi sur l'équité et la sécurité dans le sport\n- Retire le pouvoir de prêt aux administrations aéroportuaires régionales lié à la COVID-19 dans la Loi sur le financement des immobilisations des autorités locales, ne conservant que les prêts aux autorités locales\n- Change la nomination du président du Conseil en vertu de la Loi sur le Conseil du premier ministre sur le statut des personnes handicapées, de « nommer » à « désigner »\n- Corrige de petites erreurs de formulation, de ponctuation et de numérotation dans plusieurs lois, dont la Loi sur l'eau, la Loi sur les statistiques de l'état civil et la Loi sur les privilèges du possesseur\n- Ajuste le libellé sur les articles financés des prestations aux aînés dans la Loi sur les prestations aux personnes âgées, sans changer les montants\n- Apporte de petites corrections techniques aux définitions dans la Loi sur la tutelle et la curatelle des adultes et la Loi sur les régimes de retraite des enseignants",
+      "summaryEn": "- Repeals the Alberta Stock Exchange Restructuring Act and the Public Sector Wage Arbitration Deferral Act entirely\n- Replaces the term \"private school\" with \"independent school\" throughout the Fairness and Safety in Sport Act\n- Removes the regional airports authority COVID-19 loan power from the Local Authorities Capital Financing Act, keeping only local authority loans\n- Changes Council chair appointment under the Premier's Council on the Status of Persons with Disabilities Act from \"appoint\" to \"designate\"\n- Fixes minor wording, punctuation and numbering errors in several acts including the Water Act, Vital Statistics Act and Possessory Liens Act\n- Adjusts wording on seniors' benefit funded items in the Seniors Benefit Act without changing amounts\n- Makes small technical corrections to definitions in the Adult Guardianship and Trusteeship Act and Teachers' Pension Plans Act",
+      "summaryAiGenerated": true,
+      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
+      "summaryGeneratedAt": "2026-12-03T12:35:41.622Z"
+    },
+    {
+      "id": 3102036,
+      "num": 36,
+      "legislature": 31,
+      "introSession": 2,
+      "type": "Projet de loi du gouvernement",
+      "typeEn": "Government Bill",
+      "title": "Loi de 2026 modifiant diverses lois en matière de services à l'enfance et à la famille (soutien aux familles albertaines)",
+      "titleEn": "Children and Family Services (Supporting Alberta Families) Statutes Amendment Act, 2026",
+      "titleFrOfficiel": false,
+      "titleFrTraduit": true,
+      "status": "sanctionne",
+      "step": 5,
+      "note": "Sanctionné le 2026-12-03 (SA 2026, c16)",
+      "noteEn": "Received Royal Assent on 2026-12-03 (SA 2026, c16)",
+      "presentedOn": "2026-10-29",
+      "lastActivity": "2026-12-03",
+      "dates": {
+        "premiere": "2026-10-29",
+        "deuxieme": "2026-11-05",
+        "comite": "2026-11-17",
+        "troisieme": "2026-11-19",
+        "sanction": "2026-12-03",
+        "vigueur": "2026-12-03"
+      },
+      "loi": "SA 2026, c16",
+      "amende": false,
+      "projetArgent": false,
+      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "sponsor": "Turton, Searle",
+      "sponsorId": 950,
+      "sponsorMid": "0950",
+      "texteHtmlFr": null,
+      "texteHtmlEn": null,
+      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-036.pdf",
+      "passages": [
+        {
+          "lecture": "1R",
+          "date": "2026-10-29",
+          "issue": "passed"
+        },
+        {
+          "lecture": "2R",
+          "date": "2026-11-05",
+          "issue": "passed"
+        },
+        {
+          "lecture": "CW",
+          "date": "2026-11-17",
+          "issue": "passed"
+        },
+        {
+          "lecture": "3R",
+          "date": "2026-11-19",
+          "issue": "passed"
+        },
+        {
+          "lecture": "RA",
+          "date": "2026-12-03",
+          "issue": "outside of House sitting"
+        },
+        {
+          "lecture": "CF",
+          "date": "2026-12-03",
+          "issue": "SA 2026, c16"
+        }
+      ],
+      "summary": "- Remplace « parent de famille d'accueil » par « fournisseur de soins en famille d'accueil » et crée une catégorie de « fournisseur de soins apparenté » approuvé par un directeur\n- Exige que les décisions de placement privilégient les fournisseurs de soins apparentés et impliquent les familles d'accueil ou apparentées dans la planification des soins\n- Remplace les références à la « prostitution » par « exploitation sexuelle » dans les lois sur la protection de l'enfance, élargissant la définition\n- Permet au ministre d'établir un cadre de planification de la prise en charge permanente des enfants\n- Crée des ententes d'ouverture permettant aux parents adoptifs de maintenir le contact avec les parents biologiques, les fournisseurs de soins ou d'autres personnes après l'adoption\n- Permet à certaines personnes adoptées, à leurs parents ou à leurs frères et sœurs de demander au ministre la communication de renseignements sur l'adoption, sauf exceptions pour les dossiers scellés\n- Abroge la partie de la Loi sur la protection contre la violence familiale créant le Comité d'examen des décès liés à la violence familiale",
+      "summaryEn": "- Replaces \"foster parent\" with \"foster caregiver\" and creates a new \"kinship caregiver\" category approved by a director\n- Requires placement decisions to give priority to kinship caregivers and to involve foster or kinship caregivers in care planning\n- Replaces references to \"prostitution\" with \"sexual exploitation\" across child protection and sexually exploited children laws, broadening the definition\n- Allows the Minister to establish a framework for permanency planning for children in care\n- Creates openness agreements letting adoptive parents maintain contact with birth parents, caregivers or others after adoption\n- Lets certain adopted persons, parents or siblings request release of adoption information from the Minister, with exceptions for sealed records\n- Repeals the Family Violence Death Review Committee part of the Protection Against Family Violence Act",
+      "summaryAiGenerated": true,
+      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
+      "summaryGeneratedAt": "2026-12-03T12:35:33.566Z"
+    },
+    {
+      "id": 3102035,
+      "num": 35,
+      "legislature": 31,
+      "introSession": 2,
+      "type": "Projet de loi du gouvernement",
+      "typeEn": "Government Bill",
+      "title": "Loi de 2026 modifiant diverses lois en matière d'éducation et de garde d'enfants (pour assurer la participation des parents)",
+      "titleEn": "Education and Childcare (Securing Parental Involvement) Statutes Amendment Act, 2026",
+      "titleFrOfficiel": false,
+      "titleFrTraduit": true,
+      "status": "sanctionne",
+      "step": 5,
+      "note": "Sanctionné le 2026-12-03 (SA 2026, c17)",
+      "noteEn": "Received Royal Assent on 2026-12-03 (SA 2026, c17)",
+      "presentedOn": "2026-10-29",
+      "lastActivity": "2026-12-03",
+      "dates": {
+        "premiere": "2026-10-29",
+        "deuxieme": "2026-11-17",
+        "comite": "2026-11-24",
+        "troisieme": "2026-11-24",
+        "sanction": "2026-12-03"
+      },
+      "loi": "SA 2026, c17",
+      "amende": true,
+      "projetArgent": false,
+      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "sponsor": "Nicolaides, Demetrios",
+      "sponsorId": 931,
+      "sponsorMid": "0931",
+      "texteHtmlFr": null,
+      "texteHtmlEn": null,
+      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-035.pdf",
+      "passages": [
+        {
+          "lecture": "1R",
+          "date": "2026-10-29",
+          "issue": "passed"
+        },
+        {
+          "lecture": "2R",
+          "date": "2026-11-03",
+          "issue": "adjourned"
+        },
+        {
+          "lecture": "2R",
+          "date": "2026-11-17",
+          "issue": "passed"
+        },
+        {
+          "lecture": "CW",
+          "date": "2026-11-24",
+          "issue": "passed with amendments"
+        },
+        {
+          "lecture": "3R",
+          "date": "2026-11-24",
+          "issue": "passed"
+        },
+        {
+          "lecture": "RA",
+          "date": "2026-12-03",
+          "issue": "outside of House sitting"
+        },
+        {
+          "lecture": "CF",
+          "date": null,
+          "issue": "SA 2026, c17"
+        }
+      ],
+      "summary": "- Les titulaires de permis de garde d'enfants doivent signaler immédiatement tout incident grave (décès, disparition, abus, blessure grave, intervention policière) et en informer rapidement les parents concernés\n- Les titulaires de permis doivent élaborer et appliquer des plans de sécurité exigés par le directeur et afficher visiblement permis, conditions, ordonnances et avis de pénalités pour les parents\n- Le directeur statutaire peut refuser une demande de permis pour antécédents financiers problématiques, qualifications insuffisantes ou absence de besoin dans la zone de service et peut même refuser d'examiner certaines demandes\n- Le gouvernement peut surveiller électroniquement les lieux de garde d'enfants, recueillir et utiliser des renseignements personnels sur les enfants et les familles et publier en ligne des informations d'inspection et de pénalités\n- Le directeur statutaire peut aviser directement les parents, notamment par téléphone ou courriel, si un titulaire de permis omet de fournir les renseignements de sécurité requis\n- Les conseils scolaires doivent créer un processus pour traiter les plaintes parentales non résolues et divulguer publiquement les journées pédagogiques sans élèves dans les 60 jours\n- Les conseils scolaires doivent obtenir l'approbation du ministre avant même d'entamer tout processus de nommer ou renommer un bâtiment scolaire, pas seulement avant de finaliser le nom",
+      "summaryEn": "- Child care licence holders must report serious incidents immediately and critical incidents (deaths, missing children, abuse, serious injury, police involvement) to the government, and inform affected parents promptly\n- Licence holders must develop and follow safety plans when required by the statutory director, and post licences, conditions, orders and penalty notices visibly for parents\n- The statutory director gains power to refuse licence applications over financial history, insufficient qualifications, or lack of demand in the service area, and can decline to even consider some applications\n- Government can electronically monitor child care premises, collect and use personal information about children and families, and post inspection and penalty information online\n- Parents can be notified directly by the statutory director, including by phone or email, if a licence holder fails to provide required safety information\n- School boards must create a process to handle unresolved parent complaints and must publicly disclose non-instructional school days within 60 days\n- School boards need the Minister's approval before starting any process to name or rename a school building, not just before finalizing the name",
+      "summaryAiGenerated": true,
+      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
+      "summaryGeneratedAt": "2026-12-03T12:35:25.255Z"
+    },
+    {
+      "id": 3102034,
+      "num": 34,
+      "legislature": 31,
+      "introSession": 2,
+      "type": "Projet de loi du gouvernement",
+      "typeEn": "Government Bill",
+      "title": "Loi de 2026 modifiant diverses lois relevant de Service Alberta et de la réduction de la paperasserie",
+      "titleEn": "Service Alberta and Red Tape Reduction Statutes Amendment Act, 2026",
+      "titleFrOfficiel": false,
+      "titleFrTraduit": true,
+      "status": "sanctionne",
+      "step": 5,
+      "note": "Sanctionné le 2026-12-03 (SA 2026, c24)",
+      "noteEn": "Received Royal Assent on 2026-12-03 (SA 2026, c24)",
+      "presentedOn": "2026-10-28",
+      "lastActivity": "2026-12-03",
+      "dates": {
+        "premiere": "2026-10-28",
+        "deuxieme": "2026-11-03",
+        "comite": "2026-11-17",
+        "troisieme": "2026-11-18",
+        "sanction": "2026-12-03"
+      },
+      "loi": "SA 2026, c24",
+      "amende": false,
+      "projetArgent": false,
+      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "sponsor": "Nally, Dale",
+      "sponsorId": 929,
+      "sponsorMid": "0929",
+      "texteHtmlFr": null,
+      "texteHtmlEn": null,
+      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-034.pdf",
+      "passages": [
+        {
+          "lecture": "1R",
+          "date": "2026-10-28",
+          "issue": "passed"
+        },
+        {
+          "lecture": "2R",
+          "date": "2026-10-29",
+          "issue": "adjourned"
+        },
+        {
+          "lecture": "2R",
+          "date": "2026-11-03",
+          "issue": "passed"
+        },
+        {
+          "lecture": "CW",
+          "date": "2026-11-17",
+          "issue": "passed"
+        },
+        {
+          "lecture": "3R",
+          "date": "2026-11-18",
+          "issue": "passed"
+        },
+        {
+          "lecture": "RA",
+          "date": "2026-12-03",
+          "issue": "outside of House sitting"
+        },
+        {
+          "lecture": "CF",
+          "date": null,
+          "issue": "SA 2026, c24"
+        }
+      ],
+      "summary": "- Rétablit une Commission des droits de surface distincte, séparant ses fonctions de celles du Tribunal des droits fonciers et immobiliers\n- Crée de nouvelles protections pour les acheteurs de véhicules, permettant aux propriétaires de demander à un tribunal de déclarer un véhicule irréparable après des réparations sous garantie répétées et infructueuses\n- Crée un nouveau droit à la réparation obligeant les fabricants à fournir pièces, outils et information de réparation aux clients, avec des limites sur les frais exigibles\n- Établit de nouvelles règles pour les revendeurs de billets, exigeant la divulgation du prix total incluant frais et taxes\n- Ajoute de nouvelles règles sur les dossiers de crédit permettant aux personnes de demander, retirer ou suspendre une restriction d'accès à leur dossier\n- Permet au ministre de créer des projets pilotes temporaires pour la vente de billets de loterie dans les établissements titulaires de permis d'alcool\n- Met à jour plusieurs lois (pétrole et gaz, pipelines, chemins de fer, terres publiques, expropriation) pour remplacer les renvois à l'ancien Tribunal par la nouvelle Commission des droits de surface",
+      "summaryEn": "- Re-establishes a separate Surface Rights Board, splitting its functions away from the Land and Property Rights Tribunal\n- Creates new consumer protections for vehicle buyers, letting owners ask courts to declare a vehicle unrepairable after repeated failed warranty repairs\n- Creates a new right-to-repair rule requiring manufacturers to provide repair parts, tools and information to customers, with limits on what they can charge\n- Sets new rules for ticket resellers, requiring disclosure of total ticket price including fees and taxes\n- Adds new consumer credit report rules allowing people to place, remove or suspend access restrictions on their credit file\n- Allows the Minister to create temporary pilot projects for selling lottery tickets at licensed liquor premises\n- Updates several laws (oil and gas, pipelines, railways, public lands, expropriation) to replace references to the old Tribunal with the new Surface Rights Board",
+      "summaryAiGenerated": true,
+      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
+      "summaryGeneratedAt": "2026-12-03T12:35:15.282Z"
+    },
+    {
+      "id": 3102033,
+      "num": 33,
+      "legislature": 31,
+      "introSession": 2,
+      "type": "Projet de loi du gouvernement",
+      "typeEn": "Government Bill",
+      "title": "Loi de 2026 modifiant diverses lois en matière de justice (no 2)",
+      "titleEn": "Justice Statutes Amendment Act, 2026 (No. 2)",
+      "titleFrOfficiel": false,
+      "titleFrTraduit": true,
+      "status": "sanctionne",
+      "step": 5,
+      "note": "Sanctionné le 2026-12-03 (SA 2026, c22)",
+      "noteEn": "Received Royal Assent on 2026-12-03 (SA 2026, c22)",
+      "presentedOn": "2026-10-27",
+      "lastActivity": "2026-12-03",
+      "dates": {
+        "premiere": "2026-10-27",
+        "deuxieme": "2026-10-28",
+        "comite": "2026-11-03",
+        "troisieme": "2026-11-05",
+        "sanction": "2026-12-03"
+      },
+      "loi": "SA 2026, c22",
+      "amende": false,
+      "projetArgent": false,
+      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
+      "sponsor": "Amery, Mickey",
+      "sponsorId": 913,
+      "sponsorMid": "0913",
+      "texteHtmlFr": null,
+      "texteHtmlEn": null,
+      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-033.pdf",
+      "passages": [
+        {
+          "lecture": "1R",
+          "date": "2026-10-27",
+          "issue": "passed"
+        },
+        {
+          "lecture": "2R",
+          "date": "2026-10-28",
+          "issue": "passed"
+        },
+        {
+          "lecture": "CW",
+          "date": "2026-10-29",
+          "issue": "adjourned"
+        },
+        {
+          "lecture": "CW",
+          "date": "2026-11-03",
+          "issue": "passed"
+        },
+        {
+          "lecture": "3R",
+          "date": "2026-11-05",
+          "issue": "passed"
+        },
+        {
+          "lecture": "RA",
+          "date": "2026-12-03",
+          "issue": "outside of House sitting"
+        },
+        {
+          "lecture": "CF",
+          "date": null,
+          "issue": "SA 2026, c22"
+        }
+      ],
+      "summary": "- Interdit aux organismes provinciaux (gouvernement, organismes publics, autorités de santé, écoles, municipalités, services policiers) les programmes d'embauche ou de promotion fondés sur des caractéristiques personnelles comme la race ou le genre, sauf exemption réglementaire\n- Interdit d'exiger des employés qu'ils suivent une formation sur les préjugés inconscients, la diversité, l'équité ou l'inclusion, ou qui attribue une valeur morale selon des caractéristiques personnelles\n- Élargit la définition de « contenu intime » dans la Loi sur la protection du contenu intime pour inclure les images modifiées par l'IA, avec de nouveaux recours civils et une infraction passible d'une amende maximale de 10 000 $ et de 2 ans de prison\n- Permet de révoquer un consentement antérieur à la diffusion de son contenu intime et exige des efforts raisonnables pour le retirer une fois révoqué\n- Met à jour la définition de l'intimidation scolaire pour inclure la diffusion ou la menace de diffusion de contenu intime\n- Modifie l'admissibilité au titre de conseiller du Roi, exigeant 5 ans comme membre du Barreau de l'Alberta plus 5 ans supplémentaires de pratique du droit combinée\n- Retire l'obligation d'approbation ministérielle pour les règlements administratifs de la Fondation du droit de l'Alberta et certaines décisions de financement et abolit le pouvoir du ministre d'adopter des règlements pour la Fondation",
+      "summaryEn": "- Bans provincial bodies (government, agencies, health authorities, schools, municipalities, police) from hiring or promotion programs based on personal characteristics like race or gender, unless exempted under regulations\n- Prohibits requiring employees to take training on unconscious bias, diversity, equity or inclusion, or that assigns moral worth based on personal characteristics\n- Expands the definition of 'intimate content' in the Intimate Content Protection Act to include AI-altered or manipulated images, not just unaltered ones, with new civil remedies and an offence punishable by up to $10,000 fine and 2 years in prison\n- Lets people revoke earlier consent to distribution of their intimate content and requires reasonable efforts to remove it once revoked\n- Updates school bullying definitions to include distribution or threatened distribution of intimate content\n- Changes King's Counsel eligibility to require 5 years as a member of the Alberta Bar plus 5 more years of combined legal practice\n- Removes Minister's approval requirement for Alberta Law Foundation bylaws and certain funding decisions, and repeals Minister's bylaw-making powers over the Foundation",
+      "summaryAiGenerated": true,
+      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
+      "summaryGeneratedAt": "2026-12-03T12:35:06.806Z"
     },
     {
       "id": 3102219,
@@ -238,202 +1186,6 @@
       "summaryGeneratedAt": "2026-12-03T12:38:43.938Z"
     },
     {
-      "id": 3102045,
-      "num": 45,
-      "legislature": 31,
-      "introSession": 2,
-      "type": "Projet de loi du gouvernement",
-      "typeEn": "Government Bill",
-      "title": "Loi sur les infrastructures de gaz naturel",
-      "titleEn": "Natural Gas Infrastructure Act",
-      "titleFrOfficiel": false,
-      "titleFrTraduit": true,
-      "status": "encours",
-      "step": 5,
-      "note": "Adopté en troisième lecture le 2026-12-01, en attente de la sanction royale",
-      "noteEn": "Passed third reading on 2026-12-01, awaiting Royal Assent",
-      "presentedOn": "2026-11-23",
-      "lastActivity": "2026-12-01",
-      "dates": {
-        "premiere": "2026-11-23",
-        "deuxieme": "2026-11-30",
-        "comite": "2026-12-01",
-        "troisieme": "2026-12-01"
-      },
-      "loi": null,
-      "amende": true,
-      "projetArgent": false,
-      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "sponsor": "Jean, Brian M.",
-      "sponsorId": 882,
-      "sponsorMid": "0882",
-      "texteHtmlFr": null,
-      "texteHtmlEn": null,
-      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-045.pdf",
-      "passages": [
-        {
-          "lecture": "1R",
-          "date": "2026-11-23",
-          "issue": "passed"
-        },
-        {
-          "lecture": "2R",
-          "date": "2026-11-30",
-          "issue": "passed"
-        },
-        {
-          "lecture": "CW",
-          "date": "2026-12-01",
-          "issue": "passed on division with amendments"
-        },
-        {
-          "lecture": "3R",
-          "date": "2026-12-01",
-          "issue": "passed on division"
-        }
-      ],
-      "summary": "- Crée une Autorité de planification du réseau de gaz naturel pour planifier les infrastructures gazières en Alberta selon les besoins actuels et futurs\n- Permet au Cabinet de désigner des infrastructures de gaz naturel, y compris des projets futurs, comme système d'infrastructure de gaz naturel\n- Permet à l'autorité de planification d'établir des plans et règles obligatoires pour les infrastructures de la Couronne, les autres propriétaires devant en tenir compte ou y adhérer\n- Permet au gouvernement et aux propriétaires de la Couronne de construire, acquérir et exploiter des infrastructures gazières désignées, avec l'approbation du Cabinet\n- Permet au gouvernement d'accorder des prêts, garanties, subventions ou de conclure des coentreprises pour soutenir le développement des infrastructures gazières\n- Instaure un nouveau processus d'approbation des ententes de planification de réseaux de pipelines, incluant l'approbation et la possible annulation par le Cabinet\n- Permet au Cabinet de désigner certains gazoducs de transmission comme infrastructures critiques nécessitant une licence réglementaire",
-      "summaryEn": "- Creates a Natural Gas System Planning Authority to plan natural gas infrastructure across Alberta for current and future gas needs\n- Allows Cabinet to designate natural gas infrastructure, including proposed infrastructure, as a Natural Gas Infrastructure System\n- Lets the planning authority make binding plans and rules that Crown-owned infrastructure must follow, with other owners having due regard or opting in\n- Allows government and Crown owners to build, acquire, own and operate designated natural gas infrastructure, with Cabinet approval\n- Permits the government to give loans, guarantees, grants or enter joint ventures to support natural gas infrastructure development\n- Sets up a new approval process for pipeline system planning agreements, including Cabinet approval and possible rescission\n- Allows Cabinet to designate certain gas transmission pipelines as critical infrastructure requiring regulatory licensing",
-      "summaryAiGenerated": true,
-      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
-      "summaryGeneratedAt": "2026-12-03T12:36:48.948Z"
-    },
-    {
-      "id": 3102043,
-      "num": 43,
-      "legislature": 31,
-      "introSession": 2,
-      "type": "Projet de loi du gouvernement",
-      "typeEn": "Government Bill",
-      "title": "Loi de 2026 modifiant diverses lois sur le transport (routes sûres et sensées)",
-      "titleEn": "Transportation (Safe and Sensible Roads) Statutes Amendment Act, 2026",
-      "titleFrOfficiel": false,
-      "titleFrTraduit": true,
-      "status": "encours",
-      "step": 5,
-      "note": "Adopté en troisième lecture le 2026-12-01, en attente de la sanction royale",
-      "noteEn": "Passed third reading on 2026-12-01, awaiting Royal Assent",
-      "presentedOn": "2026-11-19",
-      "lastActivity": "2026-12-01",
-      "dates": {
-        "premiere": "2026-11-19",
-        "deuxieme": "2026-11-26",
-        "comite": "2026-12-01",
-        "troisieme": "2026-12-01"
-      },
-      "loi": null,
-      "amende": true,
-      "projetArgent": false,
-      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "sponsor": "Dreeshen, Devin",
-      "sponsorId": 908,
-      "sponsorMid": "0908",
-      "texteHtmlFr": null,
-      "texteHtmlEn": null,
-      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-043.pdf",
-      "passages": [
-        {
-          "lecture": "1R",
-          "date": "2026-11-19",
-          "issue": "passed"
-        },
-        {
-          "lecture": "2R",
-          "date": "2026-11-24",
-          "issue": "adjourned"
-        },
-        {
-          "lecture": "2R",
-          "date": "2026-11-26",
-          "issue": "passed"
-        },
-        {
-          "lecture": "CW",
-          "date": "2026-12-01",
-          "issue": ""
-        },
-        {
-          "lecture": "CW",
-          "date": "2026-12-01",
-          "issue": "passed with amendments"
-        },
-        {
-          "lecture": "3R",
-          "date": "2026-12-01",
-          "issue": "passed"
-        }
-      ],
-      "summary": "- Renomme la Loi sur le transport en commun et les infrastructures vertes en Loi sur le transport ferroviaire urbain, avec de nouvelles règles pour les municipalités\n- Les municipalités doivent soumettre au ministre des plans de réseau de transport ferroviaire urbain et obtenir son approbation pour tout changement\n- Le ministre peut ordonner aux municipalités de modifier la planification, la conception ou les infrastructures de sécurité ferroviaire, aux frais de la municipalité\n- Le Cabinet peut désormais modifier par règlement les ententes de financement du transport en commun de Calgary et d'Edmonton, incluant les dépenses admissibles et les rapports\n- Interdit les poursuites contre la Couronne liées aux modifications des ententes de financement du transport en commun et supprime tout droit à compensation\n- Nouvelle règle interdisant aux municipalités de créer ou de conserver des voies cyclables sur des routes existantes sans le consentement écrit du ministre des Transports\n- Crée la catégorie des « dispositifs personnels de micromobilité » et met à jour plusieurs définitions de la Loi sur la sécurité routière\n- (Résumé tiré du début du texte officiel seulement : le projet est trop long pour être lu en entier.)",
-      "summaryEn": "- Renames the Public Transit and Green Infrastructure Project Act as the Urban Rail Transit Act, with new rules for municipalities\n- Municipalities must submit urban rail transit network plans to the Minister and get approval for changes to planned lines\n- Minister can direct municipalities to change or modify rail transit planning, design or safety infrastructure, at municipal cost\n- Cabinet gains power to amend by regulation the terms of Calgary and Edmonton transit funding agreements, including eligible expenses and reporting\n- Bars lawsuits against the Crown over transit funding agreement changes and removes compensation rights for affected parties\n- New rule bars municipalities from creating or keeping bicycle lanes on existing roads without the Transportation Minister's written consent\n- Introduces 'personal micromobility devices' as a new regulated vehicle category and updates several Traffic Safety Act definitions\n- (Summary based on the start of the official text only: the bill is too long to be read in full.)",
-      "summaryAiGenerated": true,
-      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
-      "summaryGeneratedAt": "2026-12-03T12:36:33.746Z"
-    },
-    {
-      "id": 3102042,
-      "num": 42,
-      "legislature": 31,
-      "introSession": 2,
-      "type": "Projet de loi du gouvernement",
-      "typeEn": "Government Bill",
-      "title": "Loi de 2026 modifiant diverses lois sur l'énergie, l'environnement et les services publics",
-      "titleEn": "Energy, Environment and Utilities Statutes Amendment Act, 2026",
-      "titleFrOfficiel": false,
-      "titleFrTraduit": true,
-      "status": "encours",
-      "step": 5,
-      "note": "Adopté en troisième lecture le 2026-12-01, en attente de la sanction royale",
-      "noteEn": "Passed third reading on 2026-12-01, awaiting Royal Assent",
-      "presentedOn": "2026-11-18",
-      "lastActivity": "2026-12-01",
-      "dates": {
-        "premiere": "2026-11-18",
-        "deuxieme": "2026-11-25",
-        "comite": "2026-11-30",
-        "troisieme": "2026-12-01"
-      },
-      "loi": null,
-      "amende": true,
-      "projetArgent": false,
-      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "sponsor": "Glubish, Nate",
-      "sponsorId": 919,
-      "sponsorMid": "0919",
-      "texteHtmlFr": null,
-      "texteHtmlEn": null,
-      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-042.pdf",
-      "passages": [
-        {
-          "lecture": "1R",
-          "date": "2026-11-18",
-          "issue": "passed"
-        },
-        {
-          "lecture": "2R",
-          "date": "2026-11-25",
-          "issue": "passed"
-        },
-        {
-          "lecture": "CW",
-          "date": "2026-11-30",
-          "issue": "passed with amendments"
-        },
-        {
-          "lecture": "3R",
-          "date": "2026-12-01",
-          "issue": "passed on division"
-        }
-      ],
-      "summary": "- Ajoute les centres de données aux types de projets examinés par la Commission des services publics de l'Alberta dans ses règles d'audience, d'intérêt public et d'intervenants locaux\n- Renomme la « Balancing Pool » en « Alberta Utilities Trust », en maintenant ses droits, contrats et procédures sous le nouveau nom\n- Crée des règles pour les « systèmes de centre de données désignés », incluant des tarifs de transport distincts, des conditions d'accès et l'exclusion de leurs coûts des tarifs électriques généraux\n- Remplace l'ancienne définition ministérielle de centre de données par une nouvelle définition légale et de nouveaux pouvoirs réglementaires propres au service électrique des centres de données\n- Augmente les amendes maximales imposées aux entreprises en vertu de la loi sur la protection et l'amélioration de l'environnement, notamment de 1 000 000 $ à 6 000 000 $ et de 500 000 $ à 3 000 000 $ selon les infractions et fixe de nouvelles amendes et peines minimales pour certaines infractions\n- Modifie la loi sur les forêts pour encadrer le changement de contrôle des sociétés titulaires de permis forestiers, accorder de nouveaux pouvoirs ministériels sur la planification forestière et la divulgation d'information et soutenir l'usage du bois et la pérennité de l'industrie forestière\n- Ajoute de nouvelles définitions sur les centres de données, leurs systèmes et leur demande électrique dans la loi sur l'énergie hydroélectrique pour appuyer ces nouvelles règles\n- (Résumé tiré du début du texte officiel seulement : le projet est trop long pour être lu en entier.)",
-      "summaryEn": "- Adds data centres to the types of projects the Alberta Utilities Commission considers under its hearing, public-interest and local-intervener rules\n- Renames the Balancing Pool as the Alberta Utilities Trust, with existing rights, contracts and proceedings carried over under the new name\n- Creates rules for \"designated data centre systems\", including separate transmission tariffs, access conditions and exclusion of their costs from general electricity rates\n- Replaces the old ministerial definition of data centre with a new legal definition and new regulation-making powers specific to data centre electricity service\n- Raises maximum corporate fines under the Environmental Protection and Enhancement Act, including from $1,000,000 to $6,000,000 and from $500,000 to $3,000,000 for various offences, and sets new minimum fines and jail terms for certain offences\n- Updates the Forests Act to add rules on change of corporate control of forest licence holders, new ministerial powers on forest planning standards and disclosure of forest information, and new policy powers to support wood use and forest industry sustainability\n- Adds new definitions for data centres, data centre systems and demand under the Hydro and Electric Energy Act to support the new data centre rules\n- (Summary based on the start of the official text only: the bill is too long to be read in full.)",
-      "summaryAiGenerated": true,
-      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
-      "summaryGeneratedAt": "2026-12-03T12:36:24.992Z"
-    },
-    {
       "id": 3102218,
       "num": 218,
       "legislature": 31,
@@ -476,279 +1228,6 @@
       "summaryAiGenerated": true,
       "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
       "summaryGeneratedAt": "2026-12-03T12:38:47.698Z"
-    },
-    {
-      "id": 3102213,
-      "num": 213,
-      "legislature": 31,
-      "introSession": 2,
-      "type": "Projet de loi d'intérêt public émanant d'un député",
-      "typeEn": "Private Member's Public Bill",
-      "title": "Loi de 2026 modifiant la Loi de l'impôt sur le revenu des particuliers de l'Alberta (crédits d'impôt pour bénévoles des services d'urgence)",
-      "titleEn": "Alberta Personal Income Tax (Emergency Services Volunteer Tax Credits) Amendment Act, 2026",
-      "titleFrOfficiel": false,
-      "titleFrTraduit": true,
-      "status": "encours",
-      "step": 5,
-      "note": "Adopté en troisième lecture le 2026-11-30, en attente de la sanction royale",
-      "noteEn": "Passed third reading on 2026-11-30, awaiting Royal Assent",
-      "presentedOn": "2026-05-13",
-      "lastActivity": "2026-11-30",
-      "dates": {
-        "premiere": "2026-05-13",
-        "deuxieme": "2026-11-16",
-        "comite": "2026-11-23",
-        "troisieme": "2026-11-30"
-      },
-      "loi": null,
-      "amende": true,
-      "projetArgent": false,
-      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "sponsor": "Lunty, Brandon",
-      "sponsorId": 977,
-      "sponsorMid": "0977",
-      "texteHtmlFr": null,
-      "texteHtmlEn": null,
-      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-213.pdf",
-      "passages": [
-        {
-          "lecture": "1R",
-          "date": "2026-05-13",
-          "issue": "passed"
-        },
-        {
-          "lecture": "2R",
-          "date": "2026-11-16",
-          "issue": "passed"
-        },
-        {
-          "lecture": "CW",
-          "date": "2026-11-23",
-          "issue": "passed with amendments"
-        },
-        {
-          "lecture": "3R",
-          "date": "2026-11-30",
-          "issue": "passed"
-        }
-      ],
-      "summary": "- Crée un nouveau crédit d'impôt pour les pompiers volontaires en vertu de la Loi de l'impôt sur le revenu des particuliers de l'Alberta\n- Crée un crédit d'impôt semblable pour les bénévoles d'organismes de recherche et sauvetage admissibles\n- Pour réclamer l'un ou l'autre crédit, la personne doit effectuer au moins 200 heures de service bénévole admissible dans l'année\n- Le crédit se calcule en multipliant le pourcentage déterminé pour l'année par 3000 $\n- Une personne ne peut réclamer à la fois le crédit de pompier et celui de recherche et sauvetage pour la même année\n- Les demandeurs doivent fournir un certificat du service d'incendie ou de l'organisme de recherche et sauvetage si le ministre le demande\n- Apporte des modifications techniques connexes à d'autres articles de la loi pour intégrer ces nouveaux crédits",
-      "summaryEn": "- Creates a new tax credit for volunteer firefighters under the Alberta Personal Income Tax Act\n- Creates a similar tax credit for volunteers with eligible search and rescue organizations\n- To claim either credit, an individual must perform at least 200 hours of eligible volunteer service in the year\n- The credit is calculated as the specified percentage for the year multiplied by $3000\n- An individual cannot claim both the firefighter and search and rescue credits for the same year\n- Claimants must provide a certificate from the fire department or search and rescue organization if the Minister requests it\n- Makes related technical changes to other sections of the Act to incorporate these new credits",
-      "summaryAiGenerated": true,
-      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
-      "summaryGeneratedAt": "2026-12-03T12:38:17.867Z"
-    },
-    {
-      "id": 3102041,
-      "num": 41,
-      "legislature": 31,
-      "introSession": 2,
-      "type": "Projet de loi du gouvernement",
-      "typeEn": "Government Bill",
-      "title": "Loi de 2026 modifiant diverses lois en matière financière (n° 2)",
-      "titleEn": "Financial Statutes Amendment Act, 2026 (No. 2) ($)",
-      "titleFrOfficiel": false,
-      "titleFrTraduit": true,
-      "status": "encours",
-      "step": 5,
-      "note": "Adopté en troisième lecture le 2026-11-25, en attente de la sanction royale",
-      "noteEn": "Passed third reading on 2026-11-25, awaiting Royal Assent",
-      "presentedOn": "2026-11-17",
-      "lastActivity": "2026-11-25",
-      "dates": {
-        "premiere": "2026-11-17",
-        "deuxieme": "2026-11-23",
-        "comite": "2026-11-24",
-        "troisieme": "2026-11-25"
-      },
-      "loi": null,
-      "amende": false,
-      "projetArgent": true,
-      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "sponsor": "Nixon, Jason",
-      "sponsorId": 892,
-      "sponsorMid": "0892",
-      "texteHtmlFr": null,
-      "texteHtmlEn": null,
-      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-041.pdf",
-      "passages": [
-        {
-          "lecture": "1R",
-          "date": "2026-11-17",
-          "issue": "passed"
-        },
-        {
-          "lecture": "2R",
-          "date": "2026-11-23",
-          "issue": "passed"
-        },
-        {
-          "lecture": "CW",
-          "date": "2026-11-24",
-          "issue": "passed"
-        },
-        {
-          "lecture": "3R",
-          "date": "2026-11-25",
-          "issue": "passed"
-        }
-      ],
-      "summary": "- Crée un nouveau crédit d'impôt remboursable en vertu de la Loi de l'impôt sur le revenu des particuliers de l'Alberta, versé comme paiement en trop présumé aux résidents admissibles\n- L'admissibilité et le montant du crédit dépendent de seuils de revenu et de montants à fixer par règlement\n- Les paiements de ce crédit ne peuvent être saisis, cédés, donnés en garantie ni compensés, sauf exceptions prévues par règlement\n- Réécrit en grande partie les définitions de la Loi sur l'assurance automobile, dont accident, automobile, personne à charge, assuré et personne assurée\n- Fixe la couverture minimale de responsabilité automobile à 200 000 $ par accident, avec options d'augmentation à 500 000 $, 1 000 000 $ ou 2 000 000 $\n- Limite le nombre de témoins experts et de rapports permis dans les poursuites pour blessures automobiles, selon que la réclamation dépasse ou non 100 000 $\n- Met à jour les règles sur les formulaires d'assurance, la résiliation, les préavis et les obligations des assureurs pour les contrats d'assurance automobile\n- (Résumé tiré du début du texte officiel seulement : le projet est trop long pour être lu en entier.)",
-      "summaryEn": "- Adds a new refundable tax credit under the Alberta Personal Income Tax Act, paid as a deemed overpayment to eligible Alberta residents\n- Eligibility and credit amounts for the new tax credit depend on income thresholds and amounts to be set by regulation\n- Credit payments cannot be seized, assigned, used as security, or garnisheed, except in limited prescribed cases\n- Largely rewrites the Automobile Insurance Act's definitions, including accident, automobile, dependant, insured and insured person\n- Sets minimum automobile liability coverage at $200,000 per accident, with options to increase to $500,000, $1,000,000 or $2,000,000\n- Limits the number of expert witnesses and reports allowed in motor vehicle injury court cases over or under $100,000\n- Updates rules on insurance policy forms, cancellation, notice periods and insurer obligations for automobile contracts\n- (Summary based on the start of the official text only: the bill is too long to be read in full.)",
-      "summaryAiGenerated": true,
-      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
-      "summaryGeneratedAt": "2026-12-03T12:36:14.215Z"
-    },
-    {
-      "id": 3102040,
-      "num": 40,
-      "legislature": 31,
-      "introSession": 2,
-      "type": "Projet de loi du gouvernement",
-      "typeEn": "Government Bill",
-      "title": "Loi sur les circonscriptions électorales",
-      "titleEn": "Electoral Divisions Act",
-      "titleFrOfficiel": false,
-      "titleFrTraduit": true,
-      "status": "encours",
-      "step": 5,
-      "note": "Adopté en troisième lecture le 2026-11-25, en attente de la sanction royale",
-      "noteEn": "Passed third reading on 2026-11-25, awaiting Royal Assent",
-      "presentedOn": "2026-11-16",
-      "lastActivity": "2026-11-25",
-      "dates": {
-        "premiere": "2026-11-16",
-        "deuxieme": "2026-11-24",
-        "comite": "2026-11-24",
-        "troisieme": "2026-11-25"
-      },
-      "loi": null,
-      "amende": false,
-      "projetArgent": false,
-      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "sponsor": "Amery, Mickey",
-      "sponsorId": 913,
-      "sponsorMid": "0913",
-      "texteHtmlFr": null,
-      "texteHtmlEn": null,
-      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-040.pdf",
-      "passages": [
-        {
-          "lecture": "1R",
-          "date": "2026-11-16",
-          "issue": "passed"
-        },
-        {
-          "lecture": "2R",
-          "date": "2026-11-19",
-          "issue": "adjourned"
-        },
-        {
-          "lecture": "2R",
-          "date": "2026-11-23",
-          "issue": "adjourned"
-        },
-        {
-          "lecture": "2R",
-          "date": "2026-11-24",
-          "issue": "passed on division"
-        },
-        {
-          "lecture": "CW",
-          "date": "2026-11-24",
-          "issue": ""
-        },
-        {
-          "lecture": "CW",
-          "date": "2026-11-24",
-          "issue": "adjourned"
-        },
-        {
-          "lecture": "CW",
-          "date": "2026-11-24",
-          "issue": "passed on division"
-        },
-        {
-          "lecture": "3R",
-          "date": "2026-11-25",
-          "issue": "passed on division"
-        }
-      ],
-      "summary": "- Établit 91 circonscriptions électorales pour les élections albertaines\n- Fixe les noms officiels des 91 circonscriptions, énumérés à l'annexe\n- Définit les limites des circonscriptions à partir d'une clé USB déposée par le directeur général des élections comme document sessionnel 638/2025-26\n- Permet au directeur général des élections de déterminer par règlement la circonscription d'un bâtiment coupé par une limite\n- Applique les nouvelles circonscriptions aux activités préélectorales prévues par les lois électorales avant la prochaine élection générale\n- Abroge l'ancienne loi sur les circonscriptions électorales de 2017\n- Entre en vigueur au moment de l'émission du bref pour la prochaine élection générale",
-      "summaryEn": "- Establishes 91 electoral divisions for Alberta elections\n- Sets the official names of all 91 electoral divisions, listed in the Schedule\n- Defines division boundaries using a USB hard drive filed by the Chief Electoral Officer as Sessional Paper 638/2025-26\n- Allows the Chief Electoral Officer to decide by regulation which division a building belongs to if a boundary splits it\n- Applies the new divisions to pre-writ activities under election laws before the next general election\n- Repeals the previous Electoral Divisions Act from 2017\n- Takes effect when the writ is issued for the next general election",
-      "summaryAiGenerated": true,
-      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
-      "summaryGeneratedAt": "2026-12-03T12:36:04.875Z"
-    },
-    {
-      "id": 3102035,
-      "num": 35,
-      "legislature": 31,
-      "introSession": 2,
-      "type": "Projet de loi du gouvernement",
-      "typeEn": "Government Bill",
-      "title": "Loi de 2026 modifiant diverses lois en matière d'éducation et de garde d'enfants (pour assurer la participation des parents)",
-      "titleEn": "Education and Childcare (Securing Parental Involvement) Statutes Amendment Act, 2026",
-      "titleFrOfficiel": false,
-      "titleFrTraduit": true,
-      "status": "encours",
-      "step": 5,
-      "note": "Adopté en troisième lecture le 2026-11-24, en attente de la sanction royale",
-      "noteEn": "Passed third reading on 2026-11-24, awaiting Royal Assent",
-      "presentedOn": "2026-10-29",
-      "lastActivity": "2026-11-24",
-      "dates": {
-        "premiere": "2026-10-29",
-        "deuxieme": "2026-11-17",
-        "comite": "2026-11-24",
-        "troisieme": "2026-11-24"
-      },
-      "loi": null,
-      "amende": true,
-      "projetArgent": false,
-      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "sponsor": "Nicolaides, Demetrios",
-      "sponsorId": 931,
-      "sponsorMid": "0931",
-      "texteHtmlFr": null,
-      "texteHtmlEn": null,
-      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-035.pdf",
-      "passages": [
-        {
-          "lecture": "1R",
-          "date": "2026-10-29",
-          "issue": "passed"
-        },
-        {
-          "lecture": "2R",
-          "date": "2026-11-03",
-          "issue": "adjourned"
-        },
-        {
-          "lecture": "2R",
-          "date": "2026-11-17",
-          "issue": "passed"
-        },
-        {
-          "lecture": "CW",
-          "date": "2026-11-24",
-          "issue": "passed with amendments"
-        },
-        {
-          "lecture": "3R",
-          "date": "2026-11-24",
-          "issue": "passed"
-        }
-      ],
-      "summary": "- Les titulaires de permis de garde d'enfants doivent signaler immédiatement tout incident grave (décès, disparition, abus, blessure grave, intervention policière) et en informer rapidement les parents concernés\n- Les titulaires de permis doivent élaborer et appliquer des plans de sécurité exigés par le directeur et afficher visiblement permis, conditions, ordonnances et avis de pénalités pour les parents\n- Le directeur statutaire peut refuser une demande de permis pour antécédents financiers problématiques, qualifications insuffisantes ou absence de besoin dans la zone de service et peut même refuser d'examiner certaines demandes\n- Le gouvernement peut surveiller électroniquement les lieux de garde d'enfants, recueillir et utiliser des renseignements personnels sur les enfants et les familles et publier en ligne des informations d'inspection et de pénalités\n- Le directeur statutaire peut aviser directement les parents, notamment par téléphone ou courriel, si un titulaire de permis omet de fournir les renseignements de sécurité requis\n- Les conseils scolaires doivent créer un processus pour traiter les plaintes parentales non résolues et divulguer publiquement les journées pédagogiques sans élèves dans les 60 jours\n- Les conseils scolaires doivent obtenir l'approbation du ministre avant même d'entamer tout processus de nommer ou renommer un bâtiment scolaire, pas seulement avant de finaliser le nom",
-      "summaryEn": "- Child care licence holders must report serious incidents immediately and critical incidents (deaths, missing children, abuse, serious injury, police involvement) to the government, and inform affected parents promptly\n- Licence holders must develop and follow safety plans when required by the statutory director, and post licences, conditions, orders and penalty notices visibly for parents\n- The statutory director gains power to refuse licence applications over financial history, insufficient qualifications, or lack of demand in the service area, and can decline to even consider some applications\n- Government can electronically monitor child care premises, collect and use personal information about children and families, and post inspection and penalty information online\n- Parents can be notified directly by the statutory director, including by phone or email, if a licence holder fails to provide required safety information\n- School boards must create a process to handle unresolved parent complaints and must publicly disclose non-instructional school days within 60 days\n- School boards need the Minister's approval before starting any process to name or rename a school building, not just before finalizing the name",
-      "summaryAiGenerated": true,
-      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
-      "summaryGeneratedAt": "2026-12-03T12:35:25.255Z"
     },
     {
       "id": 3102216,
@@ -795,194 +1274,6 @@
       "summaryGeneratedAt": "2026-12-03T12:38:36.033Z"
     },
     {
-      "id": 3102037,
-      "num": 37,
-      "legislature": 31,
-      "introSession": 2,
-      "type": "Projet de loi du gouvernement",
-      "typeEn": "Government Bill",
-      "title": "Loi de 2026 modifiant diverses lois",
-      "titleEn": "Miscellaneous Statutes Amendment Act, 2026",
-      "titleFrOfficiel": false,
-      "titleFrTraduit": true,
-      "status": "encours",
-      "step": 5,
-      "note": "Adopté en troisième lecture le 2026-11-23, en attente de la sanction royale",
-      "noteEn": "Passed third reading on 2026-11-23, awaiting Royal Assent",
-      "presentedOn": "2026-10-29",
-      "lastActivity": "2026-11-23",
-      "dates": {
-        "premiere": "2026-10-29",
-        "deuxieme": "2026-11-18",
-        "comite": "2026-11-23",
-        "troisieme": "2026-11-23"
-      },
-      "loi": null,
-      "amende": false,
-      "projetArgent": false,
-      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "sponsor": "Schow, Joseph",
-      "sponsorId": 941,
-      "sponsorMid": "0941",
-      "texteHtmlFr": null,
-      "texteHtmlEn": null,
-      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-037.pdf",
-      "passages": [
-        {
-          "lecture": "1R",
-          "date": "2026-10-29",
-          "issue": "passed"
-        },
-        {
-          "lecture": "2R",
-          "date": "2026-11-18",
-          "issue": "passed"
-        },
-        {
-          "lecture": "CW",
-          "date": "2026-11-23",
-          "issue": "passed"
-        },
-        {
-          "lecture": "3R",
-          "date": "2026-11-23",
-          "issue": "passed"
-        }
-      ],
-      "summary": "- Abroge complètement la Loi sur la restructuration de la Bourse de l'Alberta et la Loi sur le report de l'arbitrage salarial du secteur public\n- Remplace le terme « école privée » par « école indépendante » dans toute la Loi sur l'équité et la sécurité dans le sport\n- Retire le pouvoir de prêt aux administrations aéroportuaires régionales lié à la COVID-19 dans la Loi sur le financement des immobilisations des autorités locales, ne conservant que les prêts aux autorités locales\n- Change la nomination du président du Conseil en vertu de la Loi sur le Conseil du premier ministre sur le statut des personnes handicapées, de « nommer » à « désigner »\n- Corrige de petites erreurs de formulation, de ponctuation et de numérotation dans plusieurs lois, dont la Loi sur l'eau, la Loi sur les statistiques de l'état civil et la Loi sur les privilèges du possesseur\n- Ajuste le libellé sur les articles financés des prestations aux aînés dans la Loi sur les prestations aux personnes âgées, sans changer les montants\n- Apporte de petites corrections techniques aux définitions dans la Loi sur la tutelle et la curatelle des adultes et la Loi sur les régimes de retraite des enseignants",
-      "summaryEn": "- Repeals the Alberta Stock Exchange Restructuring Act and the Public Sector Wage Arbitration Deferral Act entirely\n- Replaces the term \"private school\" with \"independent school\" throughout the Fairness and Safety in Sport Act\n- Removes the regional airports authority COVID-19 loan power from the Local Authorities Capital Financing Act, keeping only local authority loans\n- Changes Council chair appointment under the Premier's Council on the Status of Persons with Disabilities Act from \"appoint\" to \"designate\"\n- Fixes minor wording, punctuation and numbering errors in several acts including the Water Act, Vital Statistics Act and Possessory Liens Act\n- Adjusts wording on seniors' benefit funded items in the Seniors Benefit Act without changing amounts\n- Makes small technical corrections to definitions in the Adult Guardianship and Trusteeship Act and Teachers' Pension Plans Act",
-      "summaryAiGenerated": true,
-      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
-      "summaryGeneratedAt": "2026-12-03T12:35:41.622Z"
-    },
-    {
-      "id": 3102038,
-      "num": 38,
-      "legislature": 31,
-      "introSession": 2,
-      "type": "Projet de loi du gouvernement",
-      "typeEn": "Government Bill",
-      "title": "Advanced Education Statutes Amendment Act, 2026",
-      "titleEn": "Advanced Education Statutes Amendment Act, 2026",
-      "titleFrOfficiel": false,
-      "titleFrTraduit": false,
-      "status": "encours",
-      "step": 5,
-      "note": "Adopté en troisième lecture le 2026-11-19, en attente de la sanction royale",
-      "noteEn": "Passed third reading on 2026-11-19, awaiting Royal Assent",
-      "presentedOn": "2026-11-03",
-      "lastActivity": "2026-11-19",
-      "dates": {
-        "premiere": "2026-11-03",
-        "deuxieme": "2026-11-17",
-        "comite": "2026-11-18",
-        "troisieme": "2026-11-19"
-      },
-      "loi": null,
-      "amende": true,
-      "projetArgent": false,
-      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "sponsor": "McDougall, Myles",
-      "sponsorId": 978,
-      "sponsorMid": "0978",
-      "texteHtmlFr": null,
-      "texteHtmlEn": null,
-      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-038.pdf",
-      "passages": [
-        {
-          "lecture": "1R",
-          "date": "2026-11-03",
-          "issue": "passed"
-        },
-        {
-          "lecture": "2R",
-          "date": "2026-11-05",
-          "issue": "adjourned"
-        },
-        {
-          "lecture": "2R",
-          "date": "2026-11-17",
-          "issue": "passed"
-        },
-        {
-          "lecture": "CW",
-          "date": "2026-11-18",
-          "issue": "passed with amendments"
-        },
-        {
-          "lecture": "3R",
-          "date": "2026-11-19",
-          "issue": "passed on division"
-        }
-      ],
-      "summary": null,
-      "summaryEn": null
-    },
-    {
-      "id": 3102036,
-      "num": 36,
-      "legislature": 31,
-      "introSession": 2,
-      "type": "Projet de loi du gouvernement",
-      "typeEn": "Government Bill",
-      "title": "Loi de 2026 modifiant diverses lois en matière de services à l'enfance et à la famille (soutien aux familles albertaines)",
-      "titleEn": "Children and Family Services (Supporting Alberta Families) Statutes Amendment Act, 2026",
-      "titleFrOfficiel": false,
-      "titleFrTraduit": true,
-      "status": "encours",
-      "step": 5,
-      "note": "Adopté en troisième lecture le 2026-11-19, en attente de la sanction royale",
-      "noteEn": "Passed third reading on 2026-11-19, awaiting Royal Assent",
-      "presentedOn": "2026-10-29",
-      "lastActivity": "2026-11-19",
-      "dates": {
-        "premiere": "2026-10-29",
-        "deuxieme": "2026-11-05",
-        "comite": "2026-11-17",
-        "troisieme": "2026-11-19"
-      },
-      "loi": null,
-      "amende": false,
-      "projetArgent": false,
-      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "sponsor": "Turton, Searle",
-      "sponsorId": 950,
-      "sponsorMid": "0950",
-      "texteHtmlFr": null,
-      "texteHtmlEn": null,
-      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-036.pdf",
-      "passages": [
-        {
-          "lecture": "1R",
-          "date": "2026-10-29",
-          "issue": "passed"
-        },
-        {
-          "lecture": "2R",
-          "date": "2026-11-05",
-          "issue": "passed"
-        },
-        {
-          "lecture": "CW",
-          "date": "2026-11-17",
-          "issue": "passed"
-        },
-        {
-          "lecture": "3R",
-          "date": "2026-11-19",
-          "issue": "passed"
-        }
-      ],
-      "summary": "- Remplace « parent de famille d'accueil » par « fournisseur de soins en famille d'accueil » et crée une catégorie de « fournisseur de soins apparenté » approuvé par un directeur\n- Exige que les décisions de placement privilégient les fournisseurs de soins apparentés et impliquent les familles d'accueil ou apparentées dans la planification des soins\n- Remplace les références à la « prostitution » par « exploitation sexuelle » dans les lois sur la protection de l'enfance, élargissant la définition\n- Permet au ministre d'établir un cadre de planification de la prise en charge permanente des enfants\n- Crée des ententes d'ouverture permettant aux parents adoptifs de maintenir le contact avec les parents biologiques, les fournisseurs de soins ou d'autres personnes après l'adoption\n- Permet à certaines personnes adoptées, à leurs parents ou à leurs frères et sœurs de demander au ministre la communication de renseignements sur l'adoption, sauf exceptions pour les dossiers scellés\n- Abroge la partie de la Loi sur la protection contre la violence familiale créant le Comité d'examen des décès liés à la violence familiale",
-      "summaryEn": "- Replaces \"foster parent\" with \"foster caregiver\" and creates a new \"kinship caregiver\" category approved by a director\n- Requires placement decisions to give priority to kinship caregivers and to involve foster or kinship caregivers in care planning\n- Replaces references to \"prostitution\" with \"sexual exploitation\" across child protection and sexually exploited children laws, broadening the definition\n- Allows the Minister to establish a framework for permanency planning for children in care\n- Creates openness agreements letting adoptive parents maintain contact with birth parents, caregivers or others after adoption\n- Lets certain adopted persons, parents or siblings request release of adoption information from the Minister, with exceptions for sealed records\n- Repeals the Family Violence Death Review Committee part of the Protection Against Family Violence Act",
-      "summaryAiGenerated": true,
-      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
-      "summaryGeneratedAt": "2026-12-03T12:35:33.566Z"
-    },
-    {
       "id": 3102215,
       "num": 215,
       "legislature": 31,
@@ -1025,73 +1316,6 @@
       "summaryAiGenerated": true,
       "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
       "summaryGeneratedAt": "2026-12-03T12:38:28.573Z"
-    },
-    {
-      "id": 3102034,
-      "num": 34,
-      "legislature": 31,
-      "introSession": 2,
-      "type": "Projet de loi du gouvernement",
-      "typeEn": "Government Bill",
-      "title": "Loi de 2026 modifiant diverses lois relevant de Service Alberta et de la réduction de la paperasserie",
-      "titleEn": "Service Alberta and Red Tape Reduction Statutes Amendment Act, 2026",
-      "titleFrOfficiel": false,
-      "titleFrTraduit": true,
-      "status": "encours",
-      "step": 5,
-      "note": "Adopté en troisième lecture le 2026-11-18, en attente de la sanction royale",
-      "noteEn": "Passed third reading on 2026-11-18, awaiting Royal Assent",
-      "presentedOn": "2026-10-28",
-      "lastActivity": "2026-11-18",
-      "dates": {
-        "premiere": "2026-10-28",
-        "deuxieme": "2026-11-03",
-        "comite": "2026-11-17",
-        "troisieme": "2026-11-18"
-      },
-      "loi": null,
-      "amende": false,
-      "projetArgent": false,
-      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "sponsor": "Nally, Dale",
-      "sponsorId": 929,
-      "sponsorMid": "0929",
-      "texteHtmlFr": null,
-      "texteHtmlEn": null,
-      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-034.pdf",
-      "passages": [
-        {
-          "lecture": "1R",
-          "date": "2026-10-28",
-          "issue": "passed"
-        },
-        {
-          "lecture": "2R",
-          "date": "2026-10-29",
-          "issue": "adjourned"
-        },
-        {
-          "lecture": "2R",
-          "date": "2026-11-03",
-          "issue": "passed"
-        },
-        {
-          "lecture": "CW",
-          "date": "2026-11-17",
-          "issue": "passed"
-        },
-        {
-          "lecture": "3R",
-          "date": "2026-11-18",
-          "issue": "passed"
-        }
-      ],
-      "summary": "- Rétablit une Commission des droits de surface distincte, séparant ses fonctions de celles du Tribunal des droits fonciers et immobiliers\n- Crée de nouvelles protections pour les acheteurs de véhicules, permettant aux propriétaires de demander à un tribunal de déclarer un véhicule irréparable après des réparations sous garantie répétées et infructueuses\n- Crée un nouveau droit à la réparation obligeant les fabricants à fournir pièces, outils et information de réparation aux clients, avec des limites sur les frais exigibles\n- Établit de nouvelles règles pour les revendeurs de billets, exigeant la divulgation du prix total incluant frais et taxes\n- Ajoute de nouvelles règles sur les dossiers de crédit permettant aux personnes de demander, retirer ou suspendre une restriction d'accès à leur dossier\n- Permet au ministre de créer des projets pilotes temporaires pour la vente de billets de loterie dans les établissements titulaires de permis d'alcool\n- Met à jour plusieurs lois (pétrole et gaz, pipelines, chemins de fer, terres publiques, expropriation) pour remplacer les renvois à l'ancien Tribunal par la nouvelle Commission des droits de surface",
-      "summaryEn": "- Re-establishes a separate Surface Rights Board, splitting its functions away from the Land and Property Rights Tribunal\n- Creates new consumer protections for vehicle buyers, letting owners ask courts to declare a vehicle unrepairable after repeated failed warranty repairs\n- Creates a new right-to-repair rule requiring manufacturers to provide repair parts, tools and information to customers, with limits on what they can charge\n- Sets new rules for ticket resellers, requiring disclosure of total ticket price including fees and taxes\n- Adds new consumer credit report rules allowing people to place, remove or suspend access restrictions on their credit file\n- Allows the Minister to create temporary pilot projects for selling lottery tickets at licensed liquor premises\n- Updates several laws (oil and gas, pipelines, railways, public lands, expropriation) to replace references to the old Tribunal with the new Surface Rights Board",
-      "summaryAiGenerated": true,
-      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
-      "summaryGeneratedAt": "2026-12-03T12:35:15.282Z"
     },
     {
       "id": 3102214,
@@ -1151,73 +1375,6 @@
       "summaryAiGenerated": true,
       "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
       "summaryGeneratedAt": "2026-12-03T12:38:24.210Z"
-    },
-    {
-      "id": 3102033,
-      "num": 33,
-      "legislature": 31,
-      "introSession": 2,
-      "type": "Projet de loi du gouvernement",
-      "typeEn": "Government Bill",
-      "title": "Loi de 2026 modifiant diverses lois en matière de justice (no 2)",
-      "titleEn": "Justice Statutes Amendment Act, 2026 (No. 2)",
-      "titleFrOfficiel": false,
-      "titleFrTraduit": true,
-      "status": "encours",
-      "step": 5,
-      "note": "Adopté en troisième lecture le 2026-11-05, en attente de la sanction royale",
-      "noteEn": "Passed third reading on 2026-11-05, awaiting Royal Assent",
-      "presentedOn": "2026-10-27",
-      "lastActivity": "2026-11-05",
-      "dates": {
-        "premiere": "2026-10-27",
-        "deuxieme": "2026-10-28",
-        "comite": "2026-11-03",
-        "troisieme": "2026-11-05"
-      },
-      "loi": null,
-      "amende": false,
-      "projetArgent": false,
-      "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "urlEn": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
-      "sponsor": "Amery, Mickey",
-      "sponsorId": 913,
-      "sponsorMid": "0913",
-      "texteHtmlFr": null,
-      "texteHtmlEn": null,
-      "presentationPdfUrl": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-033.pdf",
-      "passages": [
-        {
-          "lecture": "1R",
-          "date": "2026-10-27",
-          "issue": "passed"
-        },
-        {
-          "lecture": "2R",
-          "date": "2026-10-28",
-          "issue": "passed"
-        },
-        {
-          "lecture": "CW",
-          "date": "2026-10-29",
-          "issue": "adjourned"
-        },
-        {
-          "lecture": "CW",
-          "date": "2026-11-03",
-          "issue": "passed"
-        },
-        {
-          "lecture": "3R",
-          "date": "2026-11-05",
-          "issue": "passed"
-        }
-      ],
-      "summary": "- Interdit aux organismes provinciaux (gouvernement, organismes publics, autorités de santé, écoles, municipalités, services policiers) les programmes d'embauche ou de promotion fondés sur des caractéristiques personnelles comme la race ou le genre, sauf exemption réglementaire\n- Interdit d'exiger des employés qu'ils suivent une formation sur les préjugés inconscients, la diversité, l'équité ou l'inclusion, ou qui attribue une valeur morale selon des caractéristiques personnelles\n- Élargit la définition de « contenu intime » dans la Loi sur la protection du contenu intime pour inclure les images modifiées par l'IA, avec de nouveaux recours civils et une infraction passible d'une amende maximale de 10 000 $ et de 2 ans de prison\n- Permet de révoquer un consentement antérieur à la diffusion de son contenu intime et exige des efforts raisonnables pour le retirer une fois révoqué\n- Met à jour la définition de l'intimidation scolaire pour inclure la diffusion ou la menace de diffusion de contenu intime\n- Modifie l'admissibilité au titre de conseiller du Roi, exigeant 5 ans comme membre du Barreau de l'Alberta plus 5 ans supplémentaires de pratique du droit combinée\n- Retire l'obligation d'approbation ministérielle pour les règlements administratifs de la Fondation du droit de l'Alberta et certaines décisions de financement et abolit le pouvoir du ministre d'adopter des règlements pour la Fondation",
-      "summaryEn": "- Bans provincial bodies (government, agencies, health authorities, schools, municipalities, police) from hiring or promotion programs based on personal characteristics like race or gender, unless exempted under regulations\n- Prohibits requiring employees to take training on unconscious bias, diversity, equity or inclusion, or that assigns moral worth based on personal characteristics\n- Expands the definition of 'intimate content' in the Intimate Content Protection Act to include AI-altered or manipulated images, not just unaltered ones, with new civil remedies and an offence punishable by up to $10,000 fine and 2 years in prison\n- Lets people revoke earlier consent to distribution of their intimate content and requires reasonable efforts to remove it once revoked\n- Updates school bullying definitions to include distribution or threatened distribution of intimate content\n- Changes King's Counsel eligibility to require 5 years as a member of the Alberta Bar plus 5 more years of combined legal practice\n- Removes Minister's approval requirement for Alberta Law Foundation bylaws and certain funding decisions, and repeals Minister's bylaw-making powers over the Foundation",
-      "summaryAiGenerated": true,
-      "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
-      "summaryGeneratedAt": "2026-12-03T12:35:06.806Z"
     },
     {
       "id": 3102211,
@@ -1281,8 +1438,8 @@
       "titleFrTraduit": true,
       "status": "sanctionne",
       "step": 5,
-      "note": "Sanctionné le 2026-05-14",
-      "noteEn": "Received Royal Assent on 2026-05-14",
+      "note": "Sanctionné le 2026-05-14 (SA 2026, c26)",
+      "noteEn": "Received Royal Assent on 2026-05-14 (SA 2026, c26)",
       "presentedOn": "2026-03-26",
       "lastActivity": "2026-05-14",
       "dates": {
@@ -1293,7 +1450,7 @@
         "sanction": "2026-05-14",
         "vigueur": "2026-05-14"
       },
-      "loi": null,
+      "loi": "SA 2026, c26",
       "amende": false,
       "projetArgent": false,
       "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
@@ -1338,7 +1495,7 @@
         {
           "lecture": "CF",
           "date": "2026-05-14",
-          "issue": ""
+          "issue": "SA 2026, c26"
         }
       ],
       "summary": "- Renumérote un article existant sur les ententes de rentes de don, sans en changer le contenu\n- Élargit les pouvoirs du Prairie Bible Institute d'accorder des diplômes au-delà de la théologie\n- Lui permet d'offrir des programmes approuvés selon la loi sur l'enseignement postsecondaire menant à des baccalauréats, maîtrises et doctorats\n- Lui permet d'offrir des programmes approuvés menant à des diplômes et certificats",
@@ -1360,8 +1517,8 @@
       "titleFrTraduit": true,
       "status": "sanctionne",
       "step": 5,
-      "note": "Sanctionné le 2026-05-14",
-      "noteEn": "Received Royal Assent on 2026-05-14",
+      "note": "Sanctionné le 2026-05-14 (SA 2026, c27)",
+      "noteEn": "Received Royal Assent on 2026-05-14 (SA 2026, c27)",
       "presentedOn": "2026-03-26",
       "lastActivity": "2026-05-14",
       "dates": {
@@ -1372,7 +1529,7 @@
         "sanction": "2026-05-14",
         "vigueur": "2026-05-14"
       },
-      "loi": null,
+      "loi": "SA 2026, c27",
       "amende": false,
       "projetArgent": false,
       "url": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
@@ -1417,7 +1574,7 @@
         {
           "lecture": "CF",
           "date": "2026-05-14",
-          "issue": ""
+          "issue": "SA 2026, c27"
         }
       ],
       "summary": "- Renomme la loi constituant le Ranchmen's Club, auparavant appelée An Ordinance to Incorporate the Ranchmen's Club of the Town of Calgary\n- Le nouveau titre abrégé devient The Ranchmen's Club Ordinance\n- Supprime la limite de 75 000 $ sur les sommes que la corporation du Club pouvait emprunter\n- La corporation peut désormais emprunter sans ce plafond antérieur",
