@@ -1,5 +1,5 @@
 {
- "luLe": "2026-12-04T09:12:52.811Z",
+ "luLe": "2026-12-04T22:18:14.724Z",
  "modele": "claude-sonnet-5",
  "versionConsigne": 1,
  "avis": "Résumés écrits par un modèle de langage à partir du texte officiel anglais de l'Assemblée. Ils ne sont pas officiels.",
@@ -2760,33 +2760,35 @@
    "numero": "31-1-15",
    "langue": "en",
    "puces": [
-    "Authorizes $412,667,000 in additional operating expenses for the fiscal year ending March 31, 2024",
+    "Authorizes $412,667,000 in additional operating expense spending for the fiscal year ending March 31, 2024",
     "Authorizes $4,463,000 in additional capital investment spending for the same fiscal year",
     "Authorizes $304,102,000 in additional financial transactions spending for the same fiscal year",
-    "Funds cover departments including Health, Education, Justice, Children and Family Services, and others",
-    "Requires all money spent under this Act to be accounted for"
+    "Funds come from the General Revenue Fund to cover costs not already provided for",
+    "Money is allocated across departments including Health, Education, Justice, Seniors and Social Services, and others as listed in the Schedule",
+    "Requires that all money spent under the Act be accounted for"
    ],
    "sansContenu": false,
    "tronque": false,
-   "signature": "claude-sonnet-5|v1|8b8a3f44bfef8755",
+   "signature": "claude-sonnet-5|v1|012db930a15b66b5",
    "modele": "claude-sonnet-5",
-   "faitLe": "2026-12-03T12:40:52.761Z"
+   "faitLe": "2026-12-04T22:18:00.122Z"
   },
   "31-1-15-fr": {
    "numero": "31-1-15",
    "langue": "fr",
    "puces": [
-    "Autorise 412 667 000 $ en dépenses de fonctionnement supplémentaires pour l'exercice se terminant le 31 mars 2024",
-    "Autorise 4 463 000 $ en dépenses d'investissement en capital supplémentaires pour le même exercice",
-    "Autorise 304 102 000 $ en dépenses de transactions financières supplémentaires pour le même exercice",
-    "Les fonds visent des ministères comme la Santé, l'Éducation, la Justice et les Services à l'enfance et à la famille",
-    "Exige que toutes les sommes dépensées en vertu de cette loi soient comptabilisées"
+    "Autorise 412 667 000 $ de dépenses de fonctionnement supplémentaires pour l'exercice se terminant le 31 mars 2024",
+    "Autorise 4 463 000 $ d'investissements en capital supplémentaires pour le même exercice",
+    "Autorise 304 102 000 $ de dépenses supplémentaires en transactions financières pour le même exercice",
+    "Les fonds proviennent du Trésor pour couvrir des coûts non déjà prévus",
+    "L'argent est réparti entre plusieurs ministères, dont la Santé, l'Éducation, la Justice, les Aînés et les Services sociaux",
+    "Exige que toutes les sommes dépensées en vertu de la loi soient comptabilisées"
    ],
    "sansContenu": false,
    "tronque": false,
-   "signature": "claude-sonnet-5|v1|8b8a3f44bfef8755",
+   "signature": "claude-sonnet-5|v1|012db930a15b66b5",
    "modele": "claude-sonnet-5",
-   "faitLe": "2026-12-03T12:40:52.761Z"
+   "faitLe": "2026-12-04T22:18:00.122Z"
   },
   "31-1-16-en": {
    "numero": "31-1-16",
@@ -3006,37 +3008,37 @@
    "numero": "31-1-22",
    "langue": "en",
    "puces": [
-    "Replaces the Regional Health Authorities Act framework with a new Provincial Health Agencies Act structure across dozens of Alberta statutes",
-    "Updates legal definitions so references to 'regional health authority' now also include 'provincial health agency' and 'provincial health board'",
-    "Creates a new Department of Mental Health and Addiction and Minister of Mental Health and Addiction with powers to access and manage health information",
-    "Designates the Canadian Centre of Recovery Excellence as a health information custodian and repository",
-    "Extends labour relations rules (strike/lockout provisions) to cover provincial health agencies and their subsidiary health corporations",
-    "Removes the Health Quality Council's link to Alberta Health Services, replacing it with provincial health agencies and boards",
-    "Updates privacy, access-to-information and auditing rules to reflect the new provincial health agency structure"
+    "Replaces references to the Regional Health Authorities Act with the new Provincial Health Agencies Act across dozens of Alberta statutes",
+    "Adds legal definitions for \"provincial health agency\", \"provincial health board\" and \"regional health authority\" under the new Act",
+    "Updates many laws (evidence, elections, privacy, municipal, labour relations, etc.) to recognize provincial health agencies alongside regional health authorities",
+    "Creates a new Minister of Mental Health and Addiction with powers over health information, parallel to the Minister of Health",
+    "Allows the Canadian Centre of Recovery Excellence to be designated as a health information repository",
+    "Removes the requirement that a health region's own medical officer handle mandatory disease-testing notifications, allowing any medical officer of health",
+    "Repeals the \"regional health authority\" definition from the Continuing Care Act"
    ],
    "sansContenu": false,
    "tronque": true,
-   "signature": "claude-sonnet-5|v1|97d683f6db56276e",
+   "signature": "claude-sonnet-5|v1|6633bd1d75ab2b4d",
    "modele": "claude-sonnet-5",
-   "faitLe": "2026-12-03T12:41:49.382Z"
+   "faitLe": "2026-12-04T22:18:07.876Z"
   },
   "31-1-22-fr": {
    "numero": "31-1-22",
    "langue": "fr",
    "puces": [
-    "Remplace le cadre de la Loi sur les régies régionales de la santé par une nouvelle Loi sur les agences provinciales de santé dans des dizaines de lois albertaines",
-    "Met à jour les définitions légales pour que « régie régionale de la santé » inclue aussi « agence provinciale de santé » et « conseil provincial de santé »",
-    "Crée un nouveau ministère et un nouveau ministre de la Santé mentale et des Dépendances, avec des pouvoirs d'accès aux renseignements sur la santé",
-    "Désigne le Centre canadien pour l'excellence en matière de rétablissement comme dépositaire et répertoire de renseignements sur la santé",
-    "Étend les règles sur les relations de travail (grèves et lock-out) aux agences provinciales de santé et à leurs filiales",
-    "Supprime le lien entre le Conseil de la qualité des services de santé et Alberta Health Services, le remplaçant par les agences et conseils provinciaux de santé",
-    "Met à jour les règles sur la protection de la vie privée, l'accès à l'information et la vérification selon la nouvelle structure des agences provinciales de santé"
+    "Remplace les mentions de la Loi sur les autorités régionales de santé par la nouvelle Loi sur les agences provinciales de santé dans des dizaines de lois albertaines",
+    "Ajoute des définitions légales pour « agence provinciale de santé », « conseil provincial de santé » et « autorité régionale de santé » selon la nouvelle loi",
+    "Met à jour plusieurs lois (preuve, élections, vie privée, municipalités, relations de travail, etc.) pour reconnaître les agences provinciales de santé en plus des autorités régionales",
+    "Crée un nouveau poste de ministre de la Santé mentale et des Dépendances, avec des pouvoirs sur l'information de santé semblables à ceux du ministre de la Santé",
+    "Permet de désigner le Centre canadien d'excellence en rétablissement comme dépôt d'information de santé",
+    "Retire l'obligation que ce soit le médecin hygiéniste de la région même du patient qui gère les avis de dépistage obligatoire de maladies, permettant à tout médecin hygiéniste de le faire",
+    "Supprime la définition d'« autorité régionale de santé » de la Loi sur les soins continus"
    ],
    "sansContenu": false,
    "tronque": true,
-   "signature": "claude-sonnet-5|v1|97d683f6db56276e",
+   "signature": "claude-sonnet-5|v1|6633bd1d75ab2b4d",
    "modele": "claude-sonnet-5",
-   "faitLe": "2026-12-03T12:41:49.382Z"
+   "faitLe": "2026-12-04T22:18:07.876Z"
   },
   "31-1-24-en": {
    "numero": "31-1-24",
@@ -4638,37 +4640,37 @@
    "numero": "31-1-214",
    "langue": "en",
    "puces": [
-    "Permanently withdraws all Category 1 and Category 2 coal from disposition under the Mines and Minerals Act in the Eastern Slopes",
-    "Blocks the Energy Regulator from approving coal activities in Category 1 and 2 areas",
-    "Withdraws Category 3 and 4 coal from disposition until an enhanced regional plan sets required regulatory requirements",
-    "Requires enhanced regional plans for the Eastern Slopes, including at least 6 months of Indigenous and public consultation",
-    "Requires regional plans to designate protected areas versus coal activity areas, with a cumulative effects framework",
-    "Cancels existing coal leases and approvals for these categories, except for actively operating mines or plants",
-    "Bars lawsuits or damages claims over these cancellations, though compensation rights under the Mines and Minerals Act remain"
+    "Permanently withdraws all Category 1 and Category 2 coal in the Eastern Slopes from development under the Mines and Minerals Act",
+    "Blocks the Regulator from allowing coal activity in those Category 1 and 2 areas",
+    "Withdraws Category 3 and 4 coal from development until an enhanced regional plan sets out required regulatory requirements",
+    "Requires regional plans for the Eastern Slopes to include at least 6 months of consultation with Indigenous peoples and the public",
+    "Requires regional plans to designate protected areas and set cumulative effects limits for water, land and air",
+    "Cancels most existing coal leases and approvals in these areas, except active coal mines or processing plants",
+    "Bars lawsuits over these cancellations, while preserving existing rights to compensation under the Mines and Minerals Act"
    ],
    "sansContenu": false,
    "tronque": false,
-   "signature": "claude-sonnet-5|v1|859978f6b9726660",
+   "signature": "claude-sonnet-5|v1|7393dd978ee92ffc",
    "modele": "claude-sonnet-5",
-   "faitLe": "2026-12-03T12:47:26.137Z"
+   "faitLe": "2026-12-04T22:18:14.721Z"
   },
   "31-1-214-fr": {
    "numero": "31-1-214",
    "langue": "fr",
    "puces": [
-    "Retire de façon permanente le charbon de catégories 1 et 2 de toute aliénation sous la Loi sur les mines et les minéraux dans les contreforts est",
-    "Empêche le Régulateur de l'énergie d'approuver des activités charbonnières dans les zones de catégories 1 et 2",
-    "Retire le charbon de catégories 3 et 4 de l'aliénation jusqu'à ce qu'un plan régional amélioré fixe les exigences réglementaires requises",
-    "Exige des plans régionaux améliorés pour les contreforts est, incluant au moins 6 mois de consultation autochtone et publique",
-    "Exige que les plans régionaux désignent des zones protégées et des zones d'activité charbonnière, avec un cadre d'effets cumulatifs",
-    "Annule les baux et approbations charbonniers existants dans ces catégories, sauf pour les mines ou usines déjà en exploitation",
-    "Interdit les poursuites ou demandes de dommages liées à ces annulations, bien que les droits à compensation sous la Loi sur les mines et les minéraux demeurent"
+    "Retire définitivement le charbon de catégories 1 et 2 des Contreforts de l'exploitation sous la Loi sur les mines et les minéraux",
+    "Empêche le Régulateur d'autoriser toute activité charbonnière dans ces zones de catégories 1 et 2",
+    "Retire le charbon de catégories 3 et 4 de l'exploitation jusqu'à l'adoption d'un plan régional renforcé fixant des exigences réglementaires",
+    "Exige pour les Contreforts des plans régionaux incluant au moins 6 mois de consultation des peuples autochtones et du public",
+    "Exige que les plans régionaux désignent des zones protégées et fixent des limites d'effets cumulatifs sur l'eau, le sol et l'air",
+    "Annule la plupart des baux et autorisations charbonnières existants, sauf les mines ou usines de traitement déjà actives",
+    "Interdit les poursuites liées à ces annulations, tout en maintenant les droits à indemnisation prévus par la Loi sur les mines et les minéraux"
    ],
    "sansContenu": false,
    "tronque": false,
-   "signature": "claude-sonnet-5|v1|859978f6b9726660",
+   "signature": "claude-sonnet-5|v1|7393dd978ee92ffc",
    "modele": "claude-sonnet-5",
-   "faitLe": "2026-12-03T12:47:26.137Z"
+   "faitLe": "2026-12-04T22:18:14.721Z"
   },
   "31-1-215-en": {
    "numero": "31-1-215",
