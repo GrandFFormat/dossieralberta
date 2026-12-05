@@ -1,7 +1,7 @@
 {
   "source": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
   "legislature": 31,
-  "scrapedAt": "2026-12-04T21:54:33.251Z",
+  "scrapedAt": "2026-12-05T21:50:11.328Z",
   "avis": "Seuls les documents publiés par l'Assemblée législative de l’Alberta font foi. L'Assemblée publie en anglais ; les titres français sont des traductions non officielles.",
   "count": 141,
   "bills": [
@@ -8251,7 +8251,7 @@
       "introSession": 1,
       "type": "Projet de loi du gouvernement",
       "typeEn": "Government Bill",
-      "title": "Loi de 2024 modifiant des lois concernant la santé",
+      "title": "Loi de 2024 modifiant les lois sur la santé",
       "titleEn": "Health Statutes Amendment Act, 2024",
       "titleFrOfficiel": false,
       "titleFrTraduit": true,
@@ -8331,11 +8331,11 @@
           "issue": "SA 2024 c10"
         }
       ],
-      "summary": "- Remplace le cadre de la Loi sur les régies régionales de la santé par une nouvelle Loi sur les agences provinciales de santé dans des dizaines de lois albertaines\n- Met à jour les définitions légales pour que « régie régionale de la santé » inclue aussi « agence provinciale de santé » et « conseil provincial de santé »\n- Crée un nouveau ministère et un nouveau ministre de la Santé mentale et des Dépendances, avec des pouvoirs d'accès aux renseignements sur la santé\n- Désigne le Centre canadien pour l'excellence en matière de rétablissement comme dépositaire et répertoire de renseignements sur la santé\n- Étend les règles sur les relations de travail (grèves et lock-out) aux agences provinciales de santé et à leurs filiales\n- Supprime le lien entre le Conseil de la qualité des services de santé et Alberta Health Services, le remplaçant par les agences et conseils provinciaux de santé\n- Met à jour les règles sur la protection de la vie privée, l'accès à l'information et la vérification selon la nouvelle structure des agences provinciales de santé\n- (Résumé tiré du début du texte officiel seulement : le projet est trop long pour être lu en entier.)",
-      "summaryEn": "- Replaces the Regional Health Authorities Act framework with a new Provincial Health Agencies Act structure across dozens of Alberta statutes\n- Updates legal definitions so references to 'regional health authority' now also include 'provincial health agency' and 'provincial health board'\n- Creates a new Department of Mental Health and Addiction and Minister of Mental Health and Addiction with powers to access and manage health information\n- Designates the Canadian Centre of Recovery Excellence as a health information custodian and repository\n- Extends labour relations rules (strike/lockout provisions) to cover provincial health agencies and their subsidiary health corporations\n- Removes the Health Quality Council's link to Alberta Health Services, replacing it with provincial health agencies and boards\n- Updates privacy, access-to-information and auditing rules to reflect the new provincial health agency structure\n- (Summary based on the start of the official text only: the bill is too long to be read in full.)",
+      "summary": "- Remplace les mentions de la Loi sur les autorités régionales de santé par la nouvelle Loi sur les agences provinciales de santé dans des dizaines de lois albertaines\n- Ajoute des définitions légales pour « agence provinciale de santé », « conseil provincial de santé » et « autorité régionale de santé » selon la nouvelle loi\n- Met à jour plusieurs lois (preuve, élections, vie privée, municipalités, relations de travail, etc.) pour reconnaître les agences provinciales de santé en plus des autorités régionales\n- Crée un nouveau poste de ministre de la Santé mentale et des Dépendances, avec des pouvoirs sur l'information de santé semblables à ceux du ministre de la Santé\n- Permet de désigner le Centre canadien d'excellence en rétablissement comme dépôt d'information de santé\n- Retire l'obligation que ce soit le médecin hygiéniste de la région même du patient qui gère les avis de dépistage obligatoire de maladies, permettant à tout médecin hygiéniste de le faire\n- Supprime la définition d'« autorité régionale de santé » de la Loi sur les soins continus\n- (Résumé tiré du début du texte officiel seulement : le projet est trop long pour être lu en entier.)",
+      "summaryEn": "- Replaces references to the Regional Health Authorities Act with the new Provincial Health Agencies Act across dozens of Alberta statutes\n- Adds legal definitions for \"provincial health agency\", \"provincial health board\" and \"regional health authority\" under the new Act\n- Updates many laws (evidence, elections, privacy, municipal, labour relations, etc.) to recognize provincial health agencies alongside regional health authorities\n- Creates a new Minister of Mental Health and Addiction with powers over health information, parallel to the Minister of Health\n- Allows the Canadian Centre of Recovery Excellence to be designated as a health information repository\n- Removes the requirement that a health region's own medical officer handle mandatory disease-testing notifications, allowing any medical officer of health\n- Repeals the \"regional health authority\" definition from the Continuing Care Act\n- (Summary based on the start of the official text only: the bill is too long to be read in full.)",
       "summaryAiGenerated": true,
       "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
-      "summaryGeneratedAt": "2026-12-03T12:41:49.382Z"
+      "summaryGeneratedAt": "2026-12-04T22:18:07.876Z"
     },
     {
       "id": 3101021,
@@ -8640,7 +8640,7 @@
       "introSession": 1,
       "type": "Projet de loi d'intérêt public émanant d'un député",
       "typeEn": "Private Member's Public Bill",
-      "title": "Loi sur la protection des contreforts est",
+      "title": "Loi sur la protection des Contreforts",
       "titleEn": "Eastern Slopes Protection Act",
       "titleFrOfficiel": false,
       "titleFrTraduit": true,
@@ -8671,11 +8671,11 @@
           "issue": "passed"
         }
       ],
-      "summary": "- Retire de façon permanente le charbon de catégories 1 et 2 de toute aliénation sous la Loi sur les mines et les minéraux dans les contreforts est\n- Empêche le Régulateur de l'énergie d'approuver des activités charbonnières dans les zones de catégories 1 et 2\n- Retire le charbon de catégories 3 et 4 de l'aliénation jusqu'à ce qu'un plan régional amélioré fixe les exigences réglementaires requises\n- Exige des plans régionaux améliorés pour les contreforts est, incluant au moins 6 mois de consultation autochtone et publique\n- Exige que les plans régionaux désignent des zones protégées et des zones d'activité charbonnière, avec un cadre d'effets cumulatifs\n- Annule les baux et approbations charbonniers existants dans ces catégories, sauf pour les mines ou usines déjà en exploitation\n- Interdit les poursuites ou demandes de dommages liées à ces annulations, bien que les droits à compensation sous la Loi sur les mines et les minéraux demeurent",
-      "summaryEn": "- Permanently withdraws all Category 1 and Category 2 coal from disposition under the Mines and Minerals Act in the Eastern Slopes\n- Blocks the Energy Regulator from approving coal activities in Category 1 and 2 areas\n- Withdraws Category 3 and 4 coal from disposition until an enhanced regional plan sets required regulatory requirements\n- Requires enhanced regional plans for the Eastern Slopes, including at least 6 months of Indigenous and public consultation\n- Requires regional plans to designate protected areas versus coal activity areas, with a cumulative effects framework\n- Cancels existing coal leases and approvals for these categories, except for actively operating mines or plants\n- Bars lawsuits or damages claims over these cancellations, though compensation rights under the Mines and Minerals Act remain",
+      "summary": "- Retire définitivement le charbon de catégories 1 et 2 des Contreforts de l'exploitation sous la Loi sur les mines et les minéraux\n- Empêche le Régulateur d'autoriser toute activité charbonnière dans ces zones de catégories 1 et 2\n- Retire le charbon de catégories 3 et 4 de l'exploitation jusqu'à l'adoption d'un plan régional renforcé fixant des exigences réglementaires\n- Exige pour les Contreforts des plans régionaux incluant au moins 6 mois de consultation des peuples autochtones et du public\n- Exige que les plans régionaux désignent des zones protégées et fixent des limites d'effets cumulatifs sur l'eau, le sol et l'air\n- Annule la plupart des baux et autorisations charbonnières existants, sauf les mines ou usines de traitement déjà actives\n- Interdit les poursuites liées à ces annulations, tout en maintenant les droits à indemnisation prévus par la Loi sur les mines et les minéraux",
+      "summaryEn": "- Permanently withdraws all Category 1 and Category 2 coal in the Eastern Slopes from development under the Mines and Minerals Act\n- Blocks the Regulator from allowing coal activity in those Category 1 and 2 areas\n- Withdraws Category 3 and 4 coal from development until an enhanced regional plan sets out required regulatory requirements\n- Requires regional plans for the Eastern Slopes to include at least 6 months of consultation with Indigenous peoples and the public\n- Requires regional plans to designate protected areas and set cumulative effects limits for water, land and air\n- Cancels most existing coal leases and approvals in these areas, except active coal mines or processing plants\n- Bars lawsuits over these cancellations, while preserving existing rights to compensation under the Mines and Minerals Act",
       "summaryAiGenerated": true,
       "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
-      "summaryGeneratedAt": "2026-12-03T12:47:26.137Z"
+      "summaryGeneratedAt": "2026-12-04T22:18:14.721Z"
     },
     {
       "id": 3101212,
@@ -9738,7 +9738,7 @@
       "introSession": 1,
       "type": "Projet de loi du gouvernement",
       "typeEn": "Government Bill",
-      "title": "Loi de 2024 sur l'affectation anticipée de crédits (crédits supplémentaires)",
+      "title": "Loi de 2024 sur l'affectation de crédits (crédits supplémentaires)",
       "titleEn": "Appropriation (Supplementary Supply) Act, 2024 ($)",
       "titleFrOfficiel": false,
       "titleFrTraduit": true,
@@ -9809,11 +9809,11 @@
           "issue": "SA 2024 c2"
         }
       ],
-      "summary": "- Autorise 412 667 000 $ en dépenses de fonctionnement supplémentaires pour l'exercice se terminant le 31 mars 2024\n- Autorise 4 463 000 $ en dépenses d'investissement en capital supplémentaires pour le même exercice\n- Autorise 304 102 000 $ en dépenses de transactions financières supplémentaires pour le même exercice\n- Les fonds visent des ministères comme la Santé, l'Éducation, la Justice et les Services à l'enfance et à la famille\n- Exige que toutes les sommes dépensées en vertu de cette loi soient comptabilisées",
-      "summaryEn": "- Authorizes $412,667,000 in additional operating expenses for the fiscal year ending March 31, 2024\n- Authorizes $4,463,000 in additional capital investment spending for the same fiscal year\n- Authorizes $304,102,000 in additional financial transactions spending for the same fiscal year\n- Funds cover departments including Health, Education, Justice, Children and Family Services, and others\n- Requires all money spent under this Act to be accounted for",
+      "summary": "- Autorise 412 667 000 $ de dépenses de fonctionnement supplémentaires pour l'exercice se terminant le 31 mars 2024\n- Autorise 4 463 000 $ d'investissements en capital supplémentaires pour le même exercice\n- Autorise 304 102 000 $ de dépenses supplémentaires en transactions financières pour le même exercice\n- Les fonds proviennent du Trésor pour couvrir des coûts non déjà prévus\n- L'argent est réparti entre plusieurs ministères, dont la Santé, l'Éducation, la Justice, les Aînés et les Services sociaux\n- Exige que toutes les sommes dépensées en vertu de la loi soient comptabilisées",
+      "summaryEn": "- Authorizes $412,667,000 in additional operating expense spending for the fiscal year ending March 31, 2024\n- Authorizes $4,463,000 in additional capital investment spending for the same fiscal year\n- Authorizes $304,102,000 in additional financial transactions spending for the same fiscal year\n- Funds come from the General Revenue Fund to cover costs not already provided for\n- Money is allocated across departments including Health, Education, Justice, Seniors and Social Services, and others as listed in the Schedule\n- Requires that all money spent under the Act be accounted for",
       "summaryAiGenerated": true,
       "summarySource": "texte officiel tel que déposé (anglais) ; résumé français écrit depuis le texte anglais",
-      "summaryGeneratedAt": "2026-12-03T12:40:52.761Z"
+      "summaryGeneratedAt": "2026-12-04T22:18:00.122Z"
     },
     {
       "id": 3101014,
