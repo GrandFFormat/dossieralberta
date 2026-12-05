@@ -99,6 +99,7 @@
 <link rel="stylesheet" href="/commun/nb.css">
 </head>
 <body>
+<a class="saut-contenu" href="#contenu" data-i18n="saut.contenu">Aller au contenu</a>
 
 <!-- Ticker brutaliste : bande noire défilante — contenu rempli avec les VRAIES
      données par renderTicker() (appelé une fois les datasets chargés). -->
@@ -176,8 +177,7 @@
          pastille à côté du nom du site, comme chez DossierQuébec. Voir .brand plus haut. -->
   </nav>
   <div class="header-ctrls">
-    <a class="lien-reddit" href="https://www.reddit.com/r/DossierCanada/" target="_blank" rel="noopener" aria-label="r/DossierCanada (Reddit)" title="r/DossierCanada"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#FF4500"/><g fill="#fff"><ellipse cx="12" cy="14" rx="7" ry="4.8"/><circle cx="5.4" cy="11.6" r="1.7"/><circle cx="18.6" cy="11.6" r="1.7"/><circle cx="17" cy="5.6" r="1.4"/></g><path d="M12 9.5l1-4.2 3.6.8" fill="none" stroke="#fff"/><circle cx="9.3" cy="13.3" r="1.2" fill="#FF4500"/><circle cx="14.7" cy="13.3" r="1.2" fill="#FF4500"/><path d="M9.2 16.2c1.6 1.1 4 1.1 5.6 0" fill="none" stroke="#FF4500" stroke-linecap="round"/></svg></a>
-    <a class="lien-benevoles" href="/benevoles" aria-label="Bénévoles / Volunteers" title="Bénévoles / Volunteers"><img class="paix-clair" src="/commun/paix-plein.svg" alt="" width="21" height="22"><img class="paix-sombre" src="/commun/paix-contour.svg" alt="" width="21" height="22"></a>
+    <a class="lien-benevoles" href="/benevoles" aria-label="S’impliquer / Get involved" title="S’impliquer / Get involved"><img class="paix-clair" src="/commun/paix-plein.svg" alt="" width="21" height="22"><img class="paix-sombre" src="/commun/paix-contour.svg" alt="" width="21" height="22"></a>
     <div class="font-size-ctrl" id="fontSizeCtrl">
       <button id="fontMinus" aria-label="Réduire le texte">A−</button>
       <span id="fontPct">100%</span>
@@ -237,7 +237,7 @@ function goToFederal(evt){
 })();
 </script>
 
-<div class="app">
+<div class="app" id="contenu" tabindex="-1">
 
   <!-- APERÇU -->
   <section class="view active" id="view-apercu">
@@ -1005,23 +1005,32 @@ function goToFederal(evt){
         <span data-i18n="benevoleshero.l1">Bénévoles,</span>
         <span class="hero-outline" data-i18n="benevoleshero.l2">à vos plumes.</span>
       </h2>
-      <p class="view-hero-sub" data-i18n="benevoleshero.sub">Plusieurs résumés de projets de loi sont encore écrits par IA. Le but est de les remplacer, un projet à la fois, par des résumés <b>écrits et relus par des personnes.</b></p>
+      <p class="view-hero-sub" data-i18n="benevoleshero.sub">Vous voulez donner un coup de main à DossierAlberta ? Il y a plusieurs façons. <b>La plus simple, c’est Reddit.</b></p>
     </div>
+    <!-- Alberta (Martin, 5 déc. 2026) : l'icône Reddit a quitté l'en-tête ; cette page, ouverte par le V,
+         explique comment s'impliquer, Reddit d'abord. -->
+    <h2 class="benevoles-titre" data-i18n="benevoles.reddit.h">Le plus simple : r/DossierCanada</h2>
+    <p class="regles-suite" data-i18n="benevoles.reddit.p">Sur <a href="https://www.reddit.com/r/DossierCanada/" target="_blank" rel="noopener">r/DossierCanada</a>, vous pouvez poser une question sur un projet de loi, signaler une erreur dans un résumé ou proposer votre propre résumé. Un compte Reddit suffit.</p>
     <ol class="regles-liste">
       <li class="regle">
         <h2 class="regle-titre"><span class="regle-no">7</span><span data-i18n="benevoles.1.h">Choisissez un projet de loi</span></h2>
         <p data-i18n="benevoles.1.p">Prenez un projet qui vous intéresse dans la <a href="/projets-de-loi">liste des projets de loi</a> puis lisez son texte officiel.</p>
       </li>
       <li class="regle">
-        <h2 class="regle-titre"><span class="regle-no">8</span><span data-i18n="benevoles.2.h">Proposez votre résumé</span></h2>
-        <p data-i18n="benevoles.2.p">Publiez votre résumé ou votre correction sur <a href="https://www.reddit.com/r/DossierCanada/" target="_blank" rel="noopener">r/DossierCanada</a> avec un lien vers le projet. Quelques courtes puces suffisent : ce que le projet change et qui il touche, sans dire si c'est une bonne idée.</p>
+        <h2 class="regle-titre"><span class="regle-no">8</span><span data-i18n="benevoles.2.h">Faites un post sur r/DossierCanada</span></h2>
+        <p data-i18n="benevoles.2.p">Mettez en titre la province et le numéro du projet de loi, par exemple « Alberta – projet de loi 12 ». Dans le post, écrivez votre résumé ou votre correction en quelques courtes puces : ce que le projet change et qui il touche, sans dire si c’est une bonne idée.</p>
       </li>
       <li class="regle">
         <h2 class="regle-titre"><span class="regle-no">9</span><span data-i18n="benevoles.3.h">On vérifie, puis on publie</span></h2>
-        <p data-i18n="benevoles.3.p">Votre texte est comparé au projet de loi officiel puis relu par une personne. Il remplace ensuite le résumé IA sur le site, avec votre nom d'utilisateur.</p>
+        <p data-i18n="benevoles.3.p">Votre texte est vérifié par IA : chaque affirmation est comparée au texte officiel du projet de loi. S’il est exact, il remplace le résumé actuel sur le site, avec votre nom d’utilisateur.</p>
       </li>
     </ol>
     <p class="benevoles-action"><a href="https://www.reddit.com/r/DossierCanada/" target="_blank" rel="noopener" data-i18n="benevoles.cta">Aller sur r/DossierCanada</a></p>
+    <h2 class="benevoles-titre" data-i18n="benevoles.autres.h">D’autres façons de s’impliquer</h2>
+    <ul class="benevoles-autres">
+      <li data-i18n="benevoles.autres.1"><b>Votre ville</b> : levez la main sur la page <a href="/represente-ta-ville">Représentez votre ville</a> pour qu’on suive votre conseil municipal.</li>
+      <li data-i18n="benevoles.autres.2"><b>Faites circuler</b> : chaque projet de loi a un bouton Partager. Envoyez-le à quelqu’un qu’il touche.</li>
+    </ul>
     <h2 class="benevoles-titre" data-i18n="benevoles.liste.h">Les bénévoles</h2>
     <p class="regles-suite" data-i18n="benevoles.liste.p">Aucun nom pour l'instant : le premier résumé accepté ouvrira cette liste. Les bénévoles écrivent en leur propre nom et ne parlent pas pour le site. Vous pouvez faire retirer votre nom en tout temps.</p>
   </section>

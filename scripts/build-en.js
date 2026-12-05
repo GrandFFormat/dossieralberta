@@ -103,6 +103,14 @@ export function construirePagesAnglaises() {
     $('#footerDafr').attr('href', 'https://www.dafrsolution.com/en');
     $('body').addClass('lang-en');
     $('nav.fil-ariane').attr('aria-label', 'Breadcrumb');
+    // Alberta (audit de Clara, 5 déc. 2026) : les boutons sans texte se lisaient en français au lecteur d'écran.
+    $('.brand-text[aria-label]').attr('aria-label', 'Back to the overview');
+    $('#mapleFlip').attr('aria-label', 'Go to the federal site — DossierCanada');
+    $('summary.nav-villes').attr({ 'aria-label': 'City sections', title: 'City sections' });
+    $('#fontMinus').attr('aria-label', 'Smaller text');
+    $('#fontPlus').attr('aria-label', 'Larger text');
+    $('#themeToggle').attr({ 'aria-label': 'Switch to dark theme', title: 'Switch to dark theme' });
+    $('#hamburgerBtn').attr('aria-label', 'Open the menu');
 
     // L'en-tête.
     $('title').text(page.title);

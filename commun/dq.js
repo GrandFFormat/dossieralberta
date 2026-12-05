@@ -519,13 +519,19 @@ const translations = {
     'sujet.benevoles':"DossierAlberta's volunteers",
     'benevoleshero.l1':"Volunteers,",
     'benevoleshero.l2':"pick up a pen.",
-    'benevoleshero.sub':"Many bill summaries are still written by AI. The goal is to replace them, one bill at a time, with summaries <b>written and reviewed by people.</b>",
+    'benevoleshero.sub':"Want to give DossierAlberta a hand? There are several ways. <b>The easiest is Reddit.</b>",
+    'benevoles.reddit.h':"The easiest: r/DossierCanada",
+    'benevoles.reddit.p':"On <a href=\"https://www.reddit.com/r/DossierCanada/\" target=\"_blank\" rel=\"noopener\">r/DossierCanada</a>, you can ask a question about a bill, report an error in a summary or propose your own summary. A Reddit account is all you need.",
+    'benevoles.autres.h':"Other ways to get involved",
+    'benevoles.autres.1':"<b>Your city</b>: raise your hand on the <a href=\"/en/represente-ta-ville\">Represent your city</a> page so we cover your city council.",
+    'benevoles.autres.2':"<b>Spread the word</b>: every bill has a Share button. Send it to someone it affects.",
+    'saut.contenu':"Skip to content",
     'benevoles.1.h':"Pick a bill",
     'benevoles.1.p':"Choose a bill you care about from the <a href=\"/en/projets-de-loi\">list of bills</a> and read its official text.",
-    'benevoles.2.h':"Propose your summary",
-    'benevoles.2.p':"Post your summary or correction on <a href=\"https://www.reddit.com/r/DossierCanada/\" target=\"_blank\" rel=\"noopener\">r/DossierCanada</a> with a link to the bill. A few short bullet points are enough. Say what the bill changes and who it affects, without saying whether it is a good idea.",
+    'benevoles.2.h':"Make a post on r/DossierCanada",
+    'benevoles.2.p':"Put the province and the bill number in the title, for example “Alberta – Bill 12”. In the post, write your summary or correction in a few short bullet points. Say what the bill changes and who it affects, without saying whether it is a good idea.",
     'benevoles.3.h':"We check it, then publish it",
-    'benevoles.3.p':"Your text is compared with the official bill and reviewed by a person. It then replaces the AI summary on the site, with your username.",
+    'benevoles.3.p':"Your text is checked by AI: every statement is compared with the official text of the bill. If it is accurate, it replaces the current summary on the site, with your username.",
     'benevoles.cta':"Go to r/DossierCanada",
     'benevoles.liste.h':"The volunteers",
     'benevoles.liste.p':"No names yet. The first accepted summary will start this list. Volunteers write in their own name and do not speak for the site. You can have your name removed at any time.",
@@ -966,8 +972,10 @@ document.getElementById('langToggle')?.addEventListener('click', ()=>{
 const partyColors = { UCP:'#1B3F8B', NPD:'#E8701A', PTP:'#2E7D6B', IND:'#8B8578' };   // Alberta (3 déc. 2026) : couleurs PROVISOIRES (UCP bleu, NPD orange, PTP vert-bleu), à confirmer par Martin
 // Refonte : badges de parti à fond PLEIN — couleur de texte lisible par parti
 // (noir sur cyan/orange clairs, blanc sur les foncés).
-const partyTextColors = { UCP:'#fff', NPD:'#fff', PTP:'#fff', IND:'#fff' };
+const partyTextColors = { UCP:'#fff', NPD:'#131313', PTP:'#fff', IND:'#fff' };   // NPD : texte noir sur l'orange (blanc = 3,1:1, audit de Clara 5 déc.)
 function partyText(p){ return partyTextColors[p] || '#fff'; }
+// Le sigle affiché : NPD en français, NDP en anglais (audit de Clara, 5 déc. 2026).
+function sigleParti(p){ return currentLang === 'en' && p === 'NPD' ? 'NDP' : p; }
 
 // N.-B. : les groupes de l'Assemblée législative. Le nombre de sièges n'est écrit nulle part : il se
 // compte sur la liste des député·e·s (deputesRaw), lue à chaque rafraîchissement sur assembly.ab.ca.
@@ -1520,7 +1528,7 @@ function spritePourMinistre(nom){
 }
 function pastilleMinistre(party, nom, styleCouleur){
   const disparu = PARTIS_DISPARUS[party];
-  if(!disparu) return `<span class="depute-party" style="${styleCouleur}">${party}</span>`;
+  if(!disparu) return `<span class="depute-party" style="${styleCouleur}">${sigleParti(party)}</span>`;
   const titre = `${party} — ${currentLang === 'en' ? disparu.en : disparu.fr}`.replace(/"/g, '&quot;');
   return `<span class="depute-party parti-arcade" title="${titre}" role="img" aria-label="${titre}">${spritePourMinistre(nom)}</span>`;
 }
@@ -3351,7 +3359,7 @@ function renderPromises(){
     .sort((a, b) => { const o = ASSEMBLY.ordrePartis || [], r = (x) => (x === ASSEMBLY.gagnant ? -1 : o.includes(x) ? o.indexOf(x) : 99); return r(a) - r(b); });
   const carte = (p) => {
     const couleur = partyColors[p.party] || '#8B8578';
-    const badge = `<span class="depute-party" style="background:${couleur}; color:${partyText(p.party)}">${p.party}</span>`;
+    const badge = `<span class="depute-party" style="background:${couleur}; color:${partyText(p.party)}">${sigleParti(p.party)}</span>`;
     const brouillon = p.draft ? `<span class="prom-draft">${isEn ? 'To verify' : 'À vérifier'}</span>` : '';
     const typeSrc = p.sourceType === 'primaire'
       ? (isEn ? 'Primary source (party)' : 'Source primaire (parti)')
@@ -3828,7 +3836,7 @@ function renderDeputes(filter){
       .sort((a, b) => ((CHEFS_OPPOSITION.indexOf(a.name) + 1 || 99) - (CHEFS_OPPOSITION.indexOf(b.name) + 1 || 99)) || a.name.localeCompare(b.name, 'fr')) }))
     .filter(g => g.members.length);
   const nameLabel = isEn ? 'Name' : 'Nom';
-  const ridingLabel = isEn ? 'Riding — region' : 'Circonscription — région';
+  const ridingLabel = deputes.some(d => d.region) ? (isEn ? 'Riding — region' : 'Circonscription — région') : (isEn ? 'Riding' : 'Circonscription');   // Alberta : pas de région
   const followColLabel = isEn ? 'Follow' : 'Suivre';
   const seatWord = isEn ? 'shown' : 'affiché·e·s';
   el.innerHTML = `<div class="dep-table">
@@ -3858,7 +3866,7 @@ function renderDeputes(filter){
             <a class="dep-mail" href="${mailHref}" ${email ? '' : 'target="_blank" rel="noopener"'}>✉ ${mailText}</a>
           </div>
           <div>
-            <div class="dep-riding">${d.riding} — ${d.region}</div>
+            <div class="dep-riding">${[d.riding, d.region].filter(Boolean).join(' — ')}</div>
             <div class="dep-att">${attNote}</div>
           </div>
           <div class="dep-actions">${partageBouton(d.name)}${wikiBouton(d.name)}${finBouton(d.name)}
@@ -4304,7 +4312,7 @@ function billCard(b, ctx){
   const presentedOnValue = b.presentedOn || (isEn ? 'unknown' : 'inconnu');
   const noSponsorLabel = isEn ? 'Not specified' : 'Non précisé';
   const party = sponsorParty(b.sponsor);
-  const partyBadge = party ? `<span class="depute-party" style="background:${partyColors[party]}; color:${partyText(party)}">${party}</span>` : '';
+  const partyBadge = party ? `<span class="depute-party" style="background:${partyColors[party]}; color:${partyText(party)}">${sigleParti(party)}</span>` : '';
   // Badge « 🔥 N demandes » (maquette) quand le projet est challengé — compte
   // AGRÉGÉ public (challengedCache) ; absent tant que le cache n'est pas chargé
   // (renderChallenged re-rend les listes une fois le cache arrivé).
@@ -4611,8 +4619,10 @@ function toggleBillSummary(domId, evt){
   // fermer le résumé du dessus fait remonter la page et laissait le titre hors écran.
   if(willOpen){
     const carte = el.closest('.bill');
-    const entete = document.querySelector('header');
-    const haut = entete && getComputedStyle(entete).position.match(/sticky|fixed/) ? entete.offsetHeight : 0;
+    // Alberta (audit de Clara, 5 déc. 2026) : c'est #dq-topbar qui colle en haut, pas <header> ; sans
+    // lui, le numéro et le titre du projet restaient cachés sous l'en-tête.
+    const entete = [document.getElementById('dq-topbar'), document.querySelector('header')].find(e => e && /sticky|fixed/.test(getComputedStyle(e).position));
+    const haut = entete ? entete.offsetHeight : 0;
     if(carte) window.scrollTo({ top: carte.getBoundingClientRect().top + scrollY - haut - 12, behavior: 'smooth' });
   }
 }
@@ -5610,7 +5620,7 @@ function renderVotes(keyword){
     const whoLabel = isEn ? 'who voted what' : 'qui a voté quoi';
     const numLine = (v.billNum ? `${billLabel} ${v.billNum} — ` : '') + (v.stage ? v.stage + ' — ' : '') + v.date;
     const sponsorParty_ = bill && bill.sponsor ? sponsorParty(bill.sponsor) : null;
-    const sponsorBadge = sponsorParty_ ? `<span class="depute-party" style="background:${partyColors[sponsorParty_]}; color:${partyText(sponsorParty_)}">${sponsorParty_}</span>` : '';
+    const sponsorBadge = sponsorParty_ ? `<span class="depute-party" style="background:${partyColors[sponsorParty_]}; color:${partyText(sponsorParty_)}">${sigleParti(sponsorParty_)}</span>` : '';
     const sponsorLine = bill && bill.sponsor ? `<div class="meta">${sponsorLabel} : ${bill.sponsor} ${sponsorBadge}</div>` : '';
     const isAdopted = v.totals.pour > v.totals.contre;
     const headTitle = (v.stage ? v.stage + ' — ' : '') + (v.billNum ? `${isEn ? 'Bill' : 'PL'} ${v.billNum}, ` : '') + title;
@@ -5691,7 +5701,7 @@ function contenuNominal(v, nominal, isEn){
     .concat(Object.keys(perParty).filter(p => !(p in partyColors)));
   const partyBoxes = partiesPresent.map(p => `
     <div class="vc-pbox">
-      <div class="vc-phead" style="background:${partyColors[p]||'#999'}; color:${partyText(p)}">${p}</div>
+      <div class="vc-phead" style="background:${partyColors[p]||'#999'}; color:${partyText(p)}">${sigleParti(p)}</div>
       <div class="vc-pbody">
         <div class="vc-prow"><span style="color:var(--green)">${isEn?'Yea':'Pour'}</span><b>${perParty[p].pour}</b></div>
         <div class="vc-prow"><span style="color:var(--red)">${isEn?'Nay':'Contre'}</span><b>${perParty[p].contre}</b></div>
@@ -5906,6 +5916,27 @@ document.getElementById('hamburgerBtn')?.addEventListener('click', ()=>{
   isOpen ? closeMobileMenu() : openMobileMenu();
 });
 document.getElementById('closeMenuBtn')?.addEventListener('click', closeMobileMenu);
+
+// Téléphone (≤ 640 px) : A− A+, thème, English et S'impliquer passent dans le menu ☰ pour que
+// l'en-tête tienne sur une rangée (repris de DQ, audit de Clara du 4 déc. 2026 ; Alberta le 5 déc.).
+// On DÉPLACE les vrais boutons, sans copie : leurs id et leurs écouteurs restent valides.
+(function(){
+  const ctrls = document.querySelector('.header-ctrls'), nav = document.querySelector('nav.tabs');
+  if(!ctrls || !nav) return;
+  const sel = ['.lien-benevoles','.font-size-ctrl','.theme-toggle','.lang-toggle'];
+  const items = sel.map(s => ctrls.querySelector(':scope > ' + s)).filter(Boolean);
+  if(!items.length) return;
+  const boite = document.createElement('div');
+  boite.className = 'menu-reglages';
+  const mq = matchMedia('(max-width:640px)');
+  const hamb = document.getElementById('hamburgerBtn');
+  function placer(){
+    if(mq.matches){ items.forEach(el => boite.appendChild(el)); if(!boite.parentNode) nav.appendChild(boite); }
+    else { items.forEach(el => ctrls.insertBefore(el, hamb)); boite.remove(); }
+  }
+  placer();
+  mq.addEventListener ? mq.addEventListener('change', placer) : mq.addListener(placer);
+})();
 
 const backToTopBtn = document.getElementById('backToTop');
 window.addEventListener('scroll', ()=>{

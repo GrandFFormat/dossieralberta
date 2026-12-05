@@ -134,6 +134,7 @@
 <link rel="stylesheet" href="/commun/nb.css">
 </head>
 <body data-page="ministre" data-donnees="ministers,deputesRaw,deputeEmails,presences,historiqueLeg,billsParrains,stats">
+<a class="saut-contenu" href="#contenu" data-i18n="saut.contenu">Aller au contenu</a>
 
 <!-- Ticker brutaliste : bande noire défilante — contenu rempli avec les VRAIES
      données par renderTicker() (appelé une fois les datasets chargés). -->
@@ -211,8 +212,7 @@
          pastille à côté du nom du site, comme chez DossierQuébec. Voir .brand plus haut. -->
   </nav>
   <div class="header-ctrls">
-    <a class="lien-reddit" href="https://www.reddit.com/r/DossierCanada/" target="_blank" rel="noopener" aria-label="r/DossierCanada (Reddit)" title="r/DossierCanada"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#FF4500"/><g fill="#fff"><ellipse cx="12" cy="14" rx="7" ry="4.8"/><circle cx="5.4" cy="11.6" r="1.7"/><circle cx="18.6" cy="11.6" r="1.7"/><circle cx="17" cy="5.6" r="1.4"/></g><path d="M12 9.5l1-4.2 3.6.8" fill="none" stroke="#fff"/><circle cx="9.3" cy="13.3" r="1.2" fill="#FF4500"/><circle cx="14.7" cy="13.3" r="1.2" fill="#FF4500"/><path d="M9.2 16.2c1.6 1.1 4 1.1 5.6 0" fill="none" stroke="#FF4500" stroke-linecap="round"/></svg></a>
-    <a class="lien-benevoles" href="/benevoles" aria-label="Bénévoles / Volunteers" title="Bénévoles / Volunteers"><img class="paix-clair" src="/commun/paix-plein.svg" alt="" width="21" height="22"><img class="paix-sombre" src="/commun/paix-contour.svg" alt="" width="21" height="22"></a>
+    <a class="lien-benevoles" href="/benevoles" aria-label="S’impliquer / Get involved" title="S’impliquer / Get involved"><img class="paix-clair" src="/commun/paix-plein.svg" alt="" width="21" height="22"><img class="paix-sombre" src="/commun/paix-contour.svg" alt="" width="21" height="22"></a>
     <div class="font-size-ctrl" id="fontSizeCtrl">
       <button id="fontMinus" aria-label="Réduire le texte">A−</button>
       <span id="fontPct">100%</span>
@@ -272,7 +272,7 @@ function goToFederal(evt){
 })();
 </script>
 
-<div class="app">
+<div class="app" id="contenu" tabindex="-1">
 
   <!-- APERÇU -->
   <section class="view active" id="view-ministre" data-titre-en="Rick Wilson, minister — DossierAlberta">
@@ -281,7 +281,7 @@ function goToFederal(evt){
       <div class="min-colphoto"></div>
       <div class="min-tete">
         <h1 class="hero-h1 hero-h1-md"><span class="hero-sujet"><span class="fr-txt">Ministre de l’Alberta</span><span class="en-txt">Alberta minister</span></span><span>Rick Wilson</span></h1>
-        <p class="view-hero-sub"><span class="fr-txt">Rick Wilson est ministre de la Santé mentale et des Dépendances dans le gouvernement Smith (au 4 décembre 2026).</span><span class="en-txt">Rick Wilson is a member of the Smith government’s Executive Council (as of December 4, 2026).</span></p>
+        <p class="view-hero-sub"><span class="fr-txt">Rick Wilson est ministre de la Santé mentale et des Dépendances dans le gouvernement Smith (au 5 décembre 2026).</span><span class="en-txt">Rick Wilson is a member of the Smith government’s Executive Council (as of December 5, 2026).</span></p>
         <button class="follow-btn" onclick="toggleFollow('Rick Wilson')" data-i18n="btn.follow">Suivre</button>
       </div>
     </div>

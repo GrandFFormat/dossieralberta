@@ -137,6 +137,7 @@
 <link rel="stylesheet" href="/commun/nb.css">
 </head>
 <body data-page="ministre" data-donnees="ministers,deputesRaw,deputeEmails,presences,historiqueLeg,billsParrains,stats" class="lang-en">
+<a class="saut-contenu" href="#contenu" data-i18n="saut.contenu">Skip to content</a>
 
 <!-- Ticker brutaliste : bande noire défilante — contenu rempli avec les VRAIES
      données par renderTicker() (appelé une fois les datasets chargés). -->
@@ -150,7 +151,7 @@
 <div id="dq-topbar">
 <header class="top">
   <div class="brand">
-    <div class="brand-text" role="button" tabindex="0" aria-label="Retour à l'aperçu" onclick="goToTab('apercu')">
+    <div class="brand-text" role="button" tabindex="0" aria-label="Back to the overview" onclick="goToTab('apercu')">
       <!-- Volontairement un div, et non un titre de niveau 1 : le nom du site se
            répète sur chaque page, alors que le titre de niveau 1 doit annoncer
            le sujet de LA page. C'est le titre de une de la vue active qui joue
@@ -163,7 +164,7 @@
     </div>
     <!-- Feuille d'érable : passerelle vers le site fédéral DossierCanada.
          Flippe jaune ↔ rouge toutes les 20 s (voir le script plus bas). -->
-    <a class="maple-flip" id="mapleFlip" role="button" tabindex="0" title="Aller au site fédéral — DossierCanada" aria-label="Aller au site fédéral — DossierCanada" onclick="goToFederal(event)">
+    <a class="maple-flip" id="mapleFlip" role="button" tabindex="0" title="Aller au site fédéral — DossierCanada" aria-label="Go to the federal site — DossierCanada" onclick="goToFederal(event)">
       <svg viewBox="-2015 -2000 4030 4030" aria-hidden="true"><path fill="currentColor" d="m-90 2030 45-863a95 95 0 0 0-111-98l-859 151 116-320a65 65 0 0 0-20-73l-941-762 212-99a65 65 0 0 0 34-79l-186-572 542 115a65 65 0 0 0 73-38l105-247 423 454a65 65 0 0 0 111-57l-204-1052 327 189a65 65 0 0 0 91-27l332-652 332 652a65 65 0 0 0 91 27l327-189-204 1052a65 65 0 0 0 111 57l423-454 105 247a65 65 0 0 0 73 38l542-115-186 572a65 65 0 0 0 34 79l212 99-941 762a65 65 0 0 0-20 73l116 320-859-151a95 95 0 0 0-111 98l45 863z"></path></svg>
     </a>
     <!-- LES VILLES, EN PASTILLE (Martin, 9 novembre 2026). Elle était devenue un onglet le
@@ -174,7 +175,7 @@
          apparaître une barre de défilement grise en travers des onglets. Hors de la barre, le
          conflit n'existe pas. -->
     <details class="villes-menu" id="villesMenu">
-      <summary class="city-flip nav-villes" title="Les volets municipaux" aria-label="Les volets municipaux">
+      <summary class="city-flip nav-villes" title="City sections" aria-label="City sections">
         <span data-i18n="nav.villes">Cities</span>
       </summary>
       <ul>
@@ -211,18 +212,17 @@
          pastille à côté du nom du site, comme chez DossierQuébec. Voir .brand plus haut. -->
   </nav>
   <div class="header-ctrls">
-    <a class="lien-reddit" href="https://www.reddit.com/r/DossierCanada/" target="_blank" rel="noopener" aria-label="r/DossierCanada (Reddit)" title="r/DossierCanada"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#FF4500"></circle><g fill="#fff"><ellipse cx="12" cy="14" rx="7" ry="4.8"></ellipse><circle cx="5.4" cy="11.6" r="1.7"></circle><circle cx="18.6" cy="11.6" r="1.7"></circle><circle cx="17" cy="5.6" r="1.4"></circle></g><path d="M12 9.5l1-4.2 3.6.8" fill="none" stroke="#fff"></path><circle cx="9.3" cy="13.3" r="1.2" fill="#FF4500"></circle><circle cx="14.7" cy="13.3" r="1.2" fill="#FF4500"></circle><path d="M9.2 16.2c1.6 1.1 4 1.1 5.6 0" fill="none" stroke="#FF4500" stroke-linecap="round"></path></svg></a>
-    <a class="lien-benevoles" href="/en/benevoles" aria-label="Bénévoles / Volunteers" title="Bénévoles / Volunteers"><img class="paix-clair" src="/commun/paix-plein.svg" alt="" width="21" height="22"><img class="paix-sombre" src="/commun/paix-contour.svg" alt="" width="21" height="22"></a>
+    <a class="lien-benevoles" href="/en/benevoles" aria-label="S’impliquer / Get involved" title="S’impliquer / Get involved"><img class="paix-clair" src="/commun/paix-plein.svg" alt="" width="21" height="22"><img class="paix-sombre" src="/commun/paix-contour.svg" alt="" width="21" height="22"></a>
     <div class="font-size-ctrl" id="fontSizeCtrl">
-      <button id="fontMinus" aria-label="Réduire le texte">A−</button>
+      <button id="fontMinus" aria-label="Smaller text">A−</button>
       <span id="fontPct">100%</span>
-      <button id="fontPlus" aria-label="Agrandir le texte">A+</button>
+      <button id="fontPlus" aria-label="Larger text">A+</button>
     </div>
     <!-- Aucun contenu textuel : l'icône est dessinée en CSS. Le nom accessible
          vient donc entièrement de aria-label, que le JS tient à jour. -->
-    <button class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Passer au thème sombre" title="Passer au thème sombre"></button>
+    <button class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Switch to dark theme" title="Switch to dark theme"></button>
     <button class="lang-toggle" id="langToggle">Français</button>
-    <button class="hamburger" id="hamburgerBtn" aria-label="Ouvrir le menu" aria-expanded="false">
+    <button class="hamburger" id="hamburgerBtn" aria-label="Open the menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -272,7 +272,7 @@ function goToFederal(evt){
 })();
 </script>
 
-<div class="app">
+<div class="app" id="contenu" tabindex="-1">
 
   <!-- APERÇU -->
   <section class="view active" id="view-ministre" data-titre-en="Mike Ellis, minister — DossierAlberta">
@@ -281,7 +281,7 @@ function goToFederal(evt){
       <div class="min-colphoto"></div>
       <div class="min-tete">
         <h1 class="hero-h1 hero-h1-md"><span class="hero-sujet">Alberta minister</span><span>Mike Ellis</span></h1>
-        <p class="view-hero-sub">Mike Ellis is a member of the Smith government’s Executive Council (as of December 4, 2026).</p>
+        <p class="view-hero-sub">Mike Ellis is a member of the Smith government’s Executive Council (as of December 5, 2026).</p>
         <button class="follow-btn" onclick="toggleFollow('Mike Ellis')" data-i18n="btn.follow">+ Follow</button>
       </div>
     </div>

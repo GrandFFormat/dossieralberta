@@ -107,7 +107,7 @@ export function construirePagesChefs() {
       <h2>${deux('Fonctions', 'Roles')}</h2>
       <ul class="min-liste">${c.roles.map((r, i) => `<li>${deux(esc(r), esc(c.rolesEn[i] ?? r))}</li>`).join('')}</ul>
       <div class="min-faits">
-        ${ligne(deux('Parti', 'Party'), deux(esc(`${partiFr} (${c.party})`), esc(`${partiEn} (${c.party})`)))}
+        ${ligne(deux('Parti', 'Party'), deux(esc(`${partiFr} (${c.party})`), esc(`${partiEn} (${c.party === 'NPD' ? 'NDP' : c.party})`)))}
         ${ligne(deux('Circonscription', 'Riding'), esc(riding + (region ? ` — ${region}` : '')))}
         ${mandats ? ligne(deux('Mandat', 'Term'), deux(mandats === 1 ? '1er' : `${mandats}e`, mandats === 1 ? '1st' : `no. ${mandats}`)) : ''}
       </div>
@@ -170,11 +170,11 @@ export function construirePagesChefs() {
     // N.-B. (8 nov. 2026) : la page anglaise (scripts/build-en.js). Le texte anglais est déjà dans la fiche.
     const urlEn = `${SITE}/en/${DOSSIER}/${slug}`;
     const longEn = `${c.name}, ${c.bandeau[1]} — DossierAlberta`;
-    let descEn = `${c.name} (${c.party}, ${riding}): ${c.rolesEn[0]}. Bills sponsored, vote attendance and biography.`;
-    if (descEn.length > 165) descEn = `${c.name} (${c.party}, ${riding}). Bills sponsored, vote attendance and biography.`;
+    let descEn = `${c.name} (${c.party === 'NPD' ? 'NDP' : c.party}, ${riding}): ${c.rolesEn[0]}. Bills sponsored, vote attendance and biography.`;
+    if (descEn.length > 165) descEn = `${c.name} (${c.party === 'NPD' ? 'NDP' : c.party}, ${riding}). Bills sponsored, vote attendance and biography.`;
     if (descEn.length < 120) descEn += ' Legislative Assembly of Alberta.';
     PAGES_EN.set(`${DOSSIER}/${slug}.html`, {
-      title: longEn.length <= 65 ? longEn : `${c.name}, ${c.party} — DossierAlberta`,
+      title: longEn.length <= 65 ? longEn : `${c.name}, ${c.party === 'NPD' ? 'NDP' : c.party} — DossierAlberta`,
       desc: descEn,
       ld: JSON.stringify({ '@context': 'https://schema.org', '@graph': [
         { '@type': 'BreadcrumbList', itemListElement: [

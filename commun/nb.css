@@ -935,3 +935,90 @@ html[lang="en"] #view-apercu .hero-h1::after{left:0; right:0; bottom:0; width:au
 html[lang="en"] .nb-boite.promo-accueil::after{top:10px; right:10px; width:150px; height:42px;
   -webkit-mask:none; mask:none; background:var(--nb-roc) center / contain no-repeat;}
 @media (max-width:900px){ html[lang="en"] #view-apercu .hero-h1{padding-bottom:100px;} }
+
+/* ===== Alberta, 5 déc. 2026 : audit de Clara (repris des corrections de DQ du 4 déc.) ===== */
+/* Lien « Aller au contenu » : caché jusqu'à la première touche Tab. */
+.saut-contenu{position:fixed; left:8px; top:-80px; z-index:2147483001; padding:10px 16px; background:#FFD24D; color:#131313; font-weight:700; border:2px solid #131313; text-decoration:none;}
+.saut-contenu:focus{top:8px;}
+#contenu:focus{outline:none;}
+
+/* Téléphone : cibles d'au moins 44 px et texte courant à 16 px. */
+@media (max-width:640px){
+  :root{--h-ctrl:44px;}
+  .header-ctrls > .lien-benevoles{width:44px; height:44px;}
+  .font-size-ctrl{padding:0; gap:0;}
+  .font-size-ctrl button{min-width:44px; min-height:44px; padding:0;}
+  .hamburger{width:44px; height:44px;}
+  .header-ctrls > .lang-toggle{padding:0 6px;}
+  .maple-flip{min-width:44px; min-height:44px; display:inline-flex; align-items:center; justify-content:center;}
+  .footer-nav a, .footer-gh, .footer-etmoi{display:inline-flex; align-items:center; min-height:44px;}
+  .footer-fb{min-width:44px; justify-content:center;}
+  .promo-mes-dossiers, .sort-toggle, .bill-more, .account-btn{min-height:44px; display:inline-flex; align-items:center;}
+  .app :is(p, li, .sub, .motion-meta, .db-vote-objet, .db-suite, .apercu-titre){font-size:16px;}
+  .app :is(.apercu-note, .motion-etape, .db-votes-titre, .db-tag, .motion-res, .db-vote-res, .tag, small, .sort-toggle){font-size:13px;}
+}
+
+/* Téléphone : l'en-tête sur une rangée, les réglages au bas du menu ☰ (déplacés par dq.js). */
+@media (max-width:640px){
+  .header-ctrls{flex-wrap:nowrap; flex:0 0 auto; margin-left:auto; gap:1px;}
+  header.top{flex-wrap:nowrap; column-gap:8px;}
+  .brand{flex-wrap:nowrap; gap:4px; min-width:0;}
+  .maple-flip{margin-left:0;}
+  nav.tabs .menu-reglages{display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:10px;
+    width:min(320px, calc(100% - 48px)); margin:18px auto 0; padding-top:18px; border-top:2px solid var(--ink);}
+  nav.tabs .menu-reglages > *{display:inline-flex; align-items:center; justify-content:center; box-sizing:border-box;
+    min-width:44px; height:44px; padding:0 10px; margin:0; border:2px solid var(--ink); background:var(--card); color:var(--ink);}
+  nav.tabs .menu-reglages a{text-align:center; font-size:inherit;}
+  nav.tabs .menu-reglages .font-size-ctrl{padding:0 4px; gap:2px;}
+  nav.tabs .menu-reglages .font-size-ctrl button{min-width:40px; min-height:40px; border:0; background:transparent;}
+  nav.tabs .menu-reglages .lang-toggle{font-weight:700; font-size:13px;}
+  html.entete-etroite #dq-topbar .brand{flex-wrap:nowrap; gap:4px;}
+  html.entete-etroite:not(.etroit) .brand-text .brand-title{font-size:17px;}
+  html.entete-etroite .maple-flip{min-width:30px; margin-left:0;}
+  html.entete-etroite .villes-menu{margin-left:4px;}
+}
+/* Sous 360 px (.etroit), le logo, la feuille, Villes et ☰ restent sur une rangée. */
+html.etroit #dq-topbar .brand{flex-wrap:nowrap; gap:4px;}
+html.etroit .villes-menu{margin-left:2px;}
+html.etroit .maple-flip{margin-left:0; min-width:28px;}
+html.etroit .maple-flip svg{width:24px; height:24px;}
+html.etroit #dq-topbar header.top{padding-left:10px; padding-right:10px; column-gap:6px;}
+html.etroit .brand-text .brand-title{font-size:15px;}
+html.etroit .city-flip{padding:0 6px;}
+
+/* Page S'impliquer : la liste des autres façons. */
+.benevoles-autres{margin:14px 0 0; padding-left:20px; max-width:68ch;}
+.benevoles-autres li{margin:0 0 10px; line-height:1.5;}
+
+/* Représentez votre ville, téléphone : le tableau des 15 villes tient dans l'écran ; les marques
+   Permission / Bloquée passent sous le prix (audit de Clara, 5 déc. 2026). */
+@media (max-width:640px){
+  .rtv-villes{table-layout:fixed;}
+  .rtv-villes th:first-child, .rtv-villes td:first-child{width:24px; padding-left:0; padding-right:4px;}
+  .rtv-villes th, .rtv-villes td{padding-left:4px; padding-right:4px; overflow-wrap:anywhere;}
+  .rtv-villes th:last-child, .rtv-villes td:last-child{white-space:normal; width:92px;}
+  .rtv-villes td:last-child .rtv-etat{display:table; margin:4px 0 0 auto;}
+}
+
+/* Accueil, téléphone : les chiffres clés montent juste sous le grand titre (audit de Clara, 5 déc. 2026).
+   L'affiche se « dissout » (display:contents) pour que ses blocs et la bande de chiffres s'ordonnent
+   ensemble ; chacun reprend la pleine largeur que l'affiche lui donnait. Le hero sur ordinateur ne change pas. */
+@media (max-width:900px){
+  #view-apercu{display:flex; flex-direction:column;}
+  #view-apercu > *{order:10;}
+  #view-apercu > .hero-poster{display:contents;}
+  #view-apercu .hero-poster > *{margin-inline:calc(-1 * var(--nb-gouttiere));}
+  #view-apercu .hero-session{order:1;}
+  #view-apercu .hero-h1{order:2;}
+  #view-apercu > .stat-band{order:3;}
+  #view-apercu .hero-row{order:4;}
+}
+/* Téléphone : la rose ne recouvre plus « Votes enregistrés » ; elle a sa place sous les chiffres. */
+@media (max-width:900px){
+  html:not([lang="en"]) #view-apercu .stat-band{padding-bottom:84px;}
+  html:not([lang="en"]) #view-apercu .stat-band::after{width:58px; height:57px; right:20px; bottom:16px;}
+}
+/* Fiche de projet de loi : à l'arrivée, le numéro et le titre ne glissent plus sous l'en-tête collant
+   (audit de Clara, 5 déc. 2026). */
+.bill{scroll-margin-top:84px;}
+@media (min-width:641px){ .bill{scroll-margin-top:var(--entete-h, 130px);} }
