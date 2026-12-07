@@ -25,7 +25,7 @@
 // Usage : node scrapers/lobby.js [--max N] [--sans-lecture]
 //   --max N : au plus N nouvelles fiches lues (essai) ; --sans-lecture : refait les rattachements depuis le cache.
 //   Les cas que la règle ne tranche pas sont dans data/lobby.json, « aVerifier » ; on les règle dans
-//   data/lobby-rattachements.json.
+//   scrapers/lobby-rattachements.json.
 
 import { existsSync, readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
 import { load } from 'cheerio';
@@ -206,7 +206,7 @@ function nomDeclare(num, titre, texte) {
 
 // Rattachements réglés à la main (Martin et Claude), quand la règle ne tranche pas :
 // { "OL-10099|28": 3102028 } ou { "OL-10099|28": null } pour écarter. Clé : inscription sans suffixe | numéro.
-const MANUELS = lireJson('data/lobby-rattachements.json', {});
+const MANUELS = lireJson('scrapers/lobby-rattachements.json', {});
 
 function rattacher(num, dateFiche, titre, texte, projets, base) {
   const cle = `${base}|${num}`;
