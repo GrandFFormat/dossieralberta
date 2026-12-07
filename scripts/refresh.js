@@ -50,6 +50,12 @@ const SCRAPERS = [
   ['Résumés IA des projets qui n’en ont pas', ['scrapers/ab-resumes.js'], { soft: true }],
   ['Scrape : votes nominatifs (Votes and Proceedings, assembly.ab.ca)', ['scrapers/votes.js']],
   ['Scrape : motions (Votes and Proceedings, assembly.ab.ca)', ['scrapers/motions.js'], { soft: true }],
+  // Le lobbying déclaré sur les projets de loi : le LUNDI seulement (Martin, 7 déc. 2026), dans l'envoi
+  // du matin, donc sans construction Vercel de plus. LOBBY=1 force la lecture un autre jour. Après
+  // bills.js : il rattache les numéros aux projets. Doux : une panne du registre ne bloque rien.
+  ...(new Date().getUTCDay() === 1 || process.env.LOBBY === '1'
+    ? [['Scrape : lobbying sur les projets de loi (registre des lobbyistes, le lundi)', ['scrapers/lobby.js'], { soft: true }]]
+    : []),
 ];
 
 const failed = [];      // sources critiques → déclenchent l'alerte (run rouge)

@@ -1022,3 +1022,13 @@ html.etroit .city-flip{padding:0 6px;}
    (audit de Clara, 5 déc. 2026). */
 .bill{scroll-margin-top:84px;}
 @media (min-width:641px){ .bill{scroll-margin-top:var(--entete-h, 130px);} }
+
+/* Lobbying déclaré sur un projet (scrapers/lobby.js, 7 déc. 2026) : même encadré que « Qui a voté ». */
+.bill-lobby{margin-top:12px; border:1px solid var(--line-soft); padding:12px 14px; background:var(--paper-2);}
+.bill-lobby h4{margin:0 0 6px;}
+.bill-lobby .bl-intro{margin:0 0 10px; color:var(--slate); font-size:13px;}
+.bill-lobby ul{list-style:none; margin:0; padding:0;}
+.bill-lobby li{padding:10px 0; border-top:1px solid var(--line-soft);}
+.bill-lobby .bl-meta{color:var(--slate); font-size:12.5px; margin-top:2px;}
+.bill-lobby .bl-texte{margin:6px 0 0; font-size:14px; line-height:1.5;}
+.bill-lobby .bl-source{margin:10px 0 0; font-size:12.5px; color:var(--slate);}

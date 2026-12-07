@@ -54,6 +54,21 @@ function archiverLegislature(bills) {
   return { leg, anciennes: toutes.filter((l) => l !== leg) };
 }
 
+// Le lobbying déclaré sur le projet (scrapers/lobby.js, le lundi), écrit dans la page pour les moteurs ;
+// commun/dq.js le redessine dans la carte (remplirLobby). Rien si le registre n'en nomme aucun.
+function lobbyEcrit(id, en) {
+  const donnees = lire('data/site/lobby-projets.json', { projets: {} });
+  const liste = donnees.projets?.[id] ?? [];
+  if (!liste.length) return '';
+  const qui = liste.map((d) => `<li><b>${echapper(d.org)}</b>${d.client ? `${en ? ', for ' : ', pour '}${echapper(d.client)}` : ''} (${echapper(d.reg)}, ${d.date})${d.texte ? `${en ? ':' : ' :'} <span lang="en">${echapper(d.texte)}</span>` : ''}</li>`).join('\n');
+  return `<h3>${en ? 'Lobbying declared on this bill' : 'Lobbying déclaré sur ce projet'}</h3>
+<ul>
+${qui}
+</ul>
+<p>${en ? 'Source: Alberta Lobbyist Registry.' : 'Source : registre des lobbyistes de l’Alberta.'}</p>
+`;
+}
+
 export function construirePagesProjets() {
   const modele = readFileSync(`${DOSSIER}.html`, 'utf8');
   const enDirect = JSON.parse(readFileSync('data/bills.json', 'utf8')).bills;
@@ -188,7 +203,7 @@ export function construirePagesProjets() {
 <h2>${echapper(en ? `${nomEn}: ${titreEn}` : `${nomFr} : ${b.title}`)}</h2>
 <p>${etape}${ligneParrain}</p>
 ${en ? resumePageEn : resumePage}
-<p><a href="${echapper(en ? (b.urlEn || b.url) : b.url)}" rel="noopener">${en ? 'The bill on the Legislative Assembly website (assembly.ab.ca)' : 'Le projet de loi sur le site de l’Assemblée législative (assembly.ab.ca)'}</a></p>
+${lobbyEcrit(b.id, en)}<p><a href="${echapper(en ? (b.urlEn || b.url) : b.url)}" rel="noopener">${en ? 'The bill on the Legislative Assembly website (assembly.ab.ca)' : 'Le projet de loi sur le site de l’Assemblée législative (assembly.ab.ca)'}</a></p>
 </article></div>`;
     };
     remplacer(/<div id="billsList"><\/div>/, fiche(false));

@@ -391,7 +391,7 @@ const translations = {
     'lobby.sub':"Who's paid to influence public decisions — and how to look it up",
     'pers.source':"Official source →",
     'lobby.body':"Lobbyists covered by the Act, paid to communicate with <b>public office holders</b> (ministers, MLAs, senior officials…) to influence a decision must register in <b>Alberta's Lobbyist Registry</b>, kept by the <b>Office of the Ethics Commissioner</b>, an independent office. Lobbyists declare who they work for and on what subjects.",
-    'lobby.note':"Why this site does not reproduce the registry: it can only be consulted through the official search tool. Rather than make a copy that would be neither reliable nor up to date, we link directly to the official public tools.",
+    'lobby.note':"This site does not copy the whole registry: to search it, use the official tool. But when a registration names a bill, we show it on that bill's page. The registry is read every Monday.",
     'lobby.link1':"Search the registry ↗",
     'lobby.link2':"Registry home ↗",
     'lobby.link3':"Ethics Commissioner ↗",
@@ -4489,6 +4489,43 @@ async function remplirResume(el){
   if(texte) el.dataset.rempli = '1';
   remplirMemoires(corps);
   remplirVotesProjet(corps);
+  remplirLobby(el.dataset.bill, el);
+}
+
+// LE LOBBYING DÉCLARÉ SUR UN PROJET (Martin, 7 déc. 2026). scrapers/lobby.js lit le registre des
+// lobbyistes de l'Alberta le lundi et garde les sujets de type « Legislative Proposal, Bill or
+// Resolution » qui nomment un projet. Le texte est celui que le lobbyiste a inscrit, en anglais : le
+// registre n'existe qu'en anglais, comme les procès-verbaux. Le fichier n'arrive qu'à l'ouverture
+// d'une carte, une seule fois. L'encadré va au bas de la carte, sous la mention du résumé IA.
+let _lobbyP = null;
+async function remplirLobby(id, carte){
+  if(!_lobbyP) _lobbyP = fetch('/data/site/lobby-projets.json').then(r => r.ok ? r.json() : null).catch(() => null);
+  const donnees = await _lobbyP;
+  const liste = donnees?.projets?.[id];
+  if(!liste?.length || carte.querySelector('.bill-lobby')) return;
+  const isEn = currentLang === 'en';
+  const esc = (s) => String(s ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  const date = (iso) => { const [a,m,j] = String(iso).split('-').map(Number); return a ? new Date(Date.UTC(a, m-1, j)).toLocaleDateString(isEn ? 'en-CA' : 'fr-CA', { day:'numeric', month: isEn ? 'short' : 'long', year:'numeric', timeZone:'UTC' }) : ''; };
+  const periode = (ps) => {
+    const passe = ps.includes('passe'), avenir = ps.includes('avenir');
+    if(passe && avenir) return isEn ? 'in the previous 6 months and planned for the next 6' : 'dans les 6 derniers mois et prévu dans les 6 prochains';
+    return avenir ? (isEn ? 'planned for the next 6 months' : 'prévu dans les 6 prochains mois') : (isEn ? 'in the previous 6 months' : 'dans les 6 derniers mois');
+  };
+  const items = liste.map(d => `<li>
+      <div class="bl-qui"><b>${esc(d.org)}</b>${d.client ? (isEn ? `, for <b>${esc(d.client)}</b>` : `, pour <b>${esc(d.client)}</b>`) : ''}</div>
+      <div class="bl-meta">Lobbying ${periode(d.periodes || [])} · ${isEn ? 'filed' : 'déclaré le'} ${date(d.date)} · ${esc(d.reg)}</div>
+      ${d.texte ? `<p class="bl-texte" lang="en">${esc(d.texte)}</p>` : ''}
+    </li>`).join('');
+  const bloc = document.createElement('section');
+  bloc.className = 'bill-lobby';
+  bloc.innerHTML = `<h4>${isEn ? 'Lobbying declared on this bill' : 'Lobbying déclaré sur ce projet'}</h4>
+    <p class="bl-intro">${isEn
+      ? 'What lobbyists entered about this bill in Alberta’s Lobbyist Registry, in their own words. A registration says who is lobbying and on what, never what was said.'
+      : 'Ce que des lobbyistes ont inscrit au registre des lobbyistes de l’Alberta à propos de ce projet, dans leurs mots (le registre n’existe qu’en anglais). Une inscription dit qui fait du lobbying et sur quoi, jamais ce qui s’est dit.'}</p>
+    <ul>${items}</ul>
+    <p class="bl-source">${isEn ? 'Source:' : 'Source :'} <a href="${esc(donnees.source)}" target="_blank" rel="noopener">${isEn ? 'Alberta Lobbyist Registry' : 'registre des lobbyistes de l’Alberta'} ↗</a>${isEn ? ', read on' : ', lu le'} ${date(donnees.lu)}.</p>`;
+  // Après la mention « résumé généré par IA », qui ne s'applique pas au registre.
+  carte.appendChild(bloc);
 }
 
 // LES VOTES D'UN PROJET DE LOI (30 oct. 2026 : les votes ont quitté la barre du haut pour vivre dans

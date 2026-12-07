@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-07",
+    "volet": "site",
+    "fr": {
+      "titre": "Le lobbying déclaré sur les projets de loi",
+      "texte": "Quand une inscription au registre des lobbyistes de l'Alberta nomme un projet de loi, elle paraît maintenant sur la page de ce projet : qui fait du lobbying et ce qu'il en dit, dans ses mots. Le registre est relu chaque lundi. Pour commencer, 34 déclarations touchent 23 projets."
+    },
+    "en": {
+      "titre": "Lobbying declared on bills",
+      "texte": "When a registration in Alberta's Lobbyist Registry names a bill, it now appears on that bill's page: who is lobbying and what they say about it, in their own words. The registry is read every Monday. To start, 34 declarations touch 23 bills."
+    }
+  },
+  {
     "date": "2026-12-03",
     "volet": "site",
     "fr": {
