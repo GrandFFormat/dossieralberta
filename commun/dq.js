@@ -4522,6 +4522,9 @@ async function remplirLobby(id, carte){
     <p class="bl-intro">${isEn
       ? 'What lobbyists entered about this bill in Alberta’s Lobbyist Registry, in their own words. A registration says who is lobbying and on what, never what was said.'
       : 'Ce que des lobbyistes ont inscrit au registre des lobbyistes de l’Alberta à propos de ce projet, dans leurs mots (le registre n’existe qu’en anglais). Une inscription dit qui fait du lobbying et sur quoi, jamais ce qui s’est dit.'}</p>
+    <p class="bl-note">${isEn
+      ? 'Work in progress: each registration is matched to a bill from the number and title the lobbyist entered. Some matches may still be off. We’re working on it.'
+      : 'Section en rodage : chaque inscription est reliée à un projet de loi d’après le numéro et le titre inscrits par le lobbyiste. Il peut rester des erreurs de rattachement. On y travaille.'}</p>
     <ul>${items}</ul>
     <p class="bl-source">${isEn ? 'Source:' : 'Source :'} <a href="${esc(donnees.source)}" target="_blank" rel="noopener">${isEn ? 'Alberta Lobbyist Registry' : 'registre des lobbyistes de l’Alberta'} ↗</a>${isEn ? ', read on' : ', lu le'} ${date(donnees.lu)}.</p>`;
   // Après la mention « résumé généré par IA », qui ne s'applique pas au registre.

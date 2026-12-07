@@ -62,6 +62,7 @@ function lobbyEcrit(id, en) {
   if (!liste.length) return '';
   const qui = liste.map((d) => `<li><b>${echapper(d.org)}</b>${d.client ? `${en ? ', for ' : ', pour '}${echapper(d.client)}` : ''} (${echapper(d.reg)}, ${d.date})${d.texte ? `${en ? ':' : ' :'} <span lang="en">${echapper(d.texte)}</span>` : ''}</li>`).join('\n');
   return `<h3>${en ? 'Lobbying declared on this bill' : 'Lobbying déclaré sur ce projet'}</h3>
+<p><em>${en ? 'Work in progress: each registration is matched to a bill from the number and title the lobbyist entered. Some matches may still be off. We’re working on it.' : 'Section en rodage : chaque inscription est reliée à un projet de loi d’après le numéro et le titre inscrits par le lobbyiste. Il peut rester des erreurs de rattachement. On y travaille.'}</em></p>
 <ul>
 ${qui}
 </ul>
