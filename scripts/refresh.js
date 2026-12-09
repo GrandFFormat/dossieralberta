@@ -53,7 +53,9 @@ const SCRAPERS = [
   // Le lobbying déclaré sur les projets de loi : le LUNDI seulement (Martin, 7 déc. 2026), dans l'envoi
   // du matin, donc sans construction Vercel de plus. LOBBY=1 force la lecture un autre jour. Après
   // bills.js : il rattache les numéros aux projets. Doux : une panne du registre ne bloque rien.
-  ...(new Date().getUTCDay() === 1 || process.env.LOBBY === '1'
+  // Le jour se lit à l'heure d'Edmonton : GitHub lance le robot du « matin » en soirée, souvent après
+  // minuit UTC (lundi 20 h 26 à Edmonton = mardi 03:26 UTC, le 8 déc. 2026 : le lundi était raté).
+  ...(new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Edmonton', weekday: 'short' }).format(new Date()) === 'Mon' || process.env.LOBBY === '1'
     ? [['Scrape : lobbying sur les projets de loi (registre des lobbyistes, le lundi)', ['scrapers/lobby.js'], { soft: true }]]
     : []),
 ];
