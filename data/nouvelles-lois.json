@@ -1,0 +1,931 @@
+{
+ "verifieLe": "2026-12-14",
+ "lois": [
+  {
+   "num": "213",
+   "sanction": "2026-12-03",
+   "chapitre": "SA 2026, c. 15",
+   "fr": {
+    "titre": "Pompiers volontaires et bénévoles en recherche et sauvetage : un crédit d’impôt dès 2027",
+    "texte": "Un pompier volontaire ou un bénévole en recherche et sauvetage qui donne au moins 200 heures de service dans l’année pourra réduire son impôt de l’Alberta. Le crédit se calcule sur un montant de 6 000 $, multiplié par le pourcentage prévu par la loi. On ne peut pas réclamer les deux crédits la même année. Le ministre peut exiger une attestation des heures signée par le chef du service d’incendie ou le responsable de l’organisme."
+   },
+   "en": {
+    "titre": "Volunteer firefighters and search and rescue volunteers: a tax credit starting in 2027",
+    "texte": "A volunteer firefighter or search and rescue volunteer who performs at least 200 hours of service in the year will be able to reduce their Alberta tax. The credit is based on an amount of $6,000 multiplied by the specified percentage for the year. Both credits cannot be claimed for the same year. The Minister may demand a written certificate of hours from the fire chief or the organization’s leader."
+   },
+   "etapes": [
+    {
+     "date": "2027-01-01",
+     "fr": "Toute la loi, le 1er janvier 2027",
+     "en": "The entire Act, on January 1, 2027"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-213.pdf",
+   "sources": [
+    {
+     "url": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_am-213-A1.pdf",
+     "fr": "L’amendement A1 adopté le 23 novembre 2026",
+     "en": "Amendment A1, agreed to November 23, 2026"
+    }
+   ]
+  },
+  {
+   "num": "45",
+   "sanction": "2026-12-03",
+   "chapitre": "SA 2026, c. N-0.5",
+   "fr": {
+    "titre": "Gaz naturel : le gouvernement pourra planifier les gazoducs et en construire",
+    "texte": "Le Cabinet peut désigner une Natural Gas System Planning Authority chargée de planifier à long terme les infrastructures de gaz naturel de la province. Le ministre ou une entité de l’État peut, avec l’approbation du Cabinet, construire une infrastructure prévue au plan qui ne serait pas construite autrement selon le ministre, puis la posséder et l’exploiter. Un propriétaire de gazoduc de transport ne peut plus conclure une entente de planification du réseau sans l’approbation du Cabinet. Le Cabinet peut désigner un gazoduc comme infrastructure essentielle et obliger la Commission des services publics à exiger une demande de permis."
+   },
+   "en": {
+    "titre": "Natural gas: the government will be able to plan and build pipelines",
+    "texte": "Cabinet may designate a Natural Gas System Planning Authority to plan the province’s natural gas infrastructure over the long term. The Minister or a Crown owner may, with Cabinet approval, build infrastructure identified in a plan that the Minister believes will not otherwise be built, then own and operate it. A gas transmission pipeline owner can no longer enter into a system planning agreement unless Cabinet approves it. Cabinet may designate a pipeline as critical infrastructure and require the Alberta Utilities Commission to order a licence application."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-03",
+     "fr": "Dès la sanction : l’article 17 et le paragraphe 18(5), deux corrections techniques",
+     "en": "On Royal Assent: section 17 and subsection 18(5), two technical corrections"
+    },
+    {
+     "date": null,
+     "fr": "À une date fixée par proclamation : le reste de la loi",
+     "en": "On a date set by proclamation: the rest of the Act"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-045.pdf",
+   "sources": [
+    {
+     "url": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_am-045-A1.pdf",
+     "fr": "L’amendement A1 adopté le 1er décembre 2026",
+     "en": "Amendment A1 agreed to on December 1, 2026"
+    }
+   ]
+  },
+  {
+   "num": "44",
+   "sanction": "2026-12-03",
+   "chapitre": "SA 2026, c. 21",
+   "fr": {
+    "titre": "Listes électorales : dépôt de 100 000 $ pour les partis et amende d’au plus 1 000 000 $ en cas d’abus",
+    "texte": "Un parti admissible doit verser un dépôt de 100 000 $ au directeur général des élections pour obtenir les listes d’électeurs. Un candidat ou un député doit verser 2 000 $. Utiliser volontairement une liste d’électeurs à mauvais escient devient une manœuvre frauduleuse passible d’une amende d’au plus 1 000 000 $ ou de 2 ans de prison au plus, ou des deux. La loi permet aussi au Bureau de la statistique de croiser les données des ministères et des organismes de santé pour des projets d’analyse approuvés."
+   },
+   "en": {
+    "titre": "Voter lists: $100,000 deposit for parties and fines of up to $1,000,000 for misuse",
+    "texte": "An eligible registered party must pay a $100,000 deposit to the Chief Electoral Officer to receive lists of electors. A candidate or a Member must pay $2,000. Wilful misuse of a list or record of electors becomes a corrupt practice punishable by a fine of up to $1,000,000 or up to 2 years in prison, or both. The Act also lets the Office of Statistics and Information match data from government departments and health bodies for approved data analytics projects."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-03",
+     "fr": "Dès la sanction : les articles 3, 4, 5, 7, 8, 11, 12, 13, 16, 17, 18 et 20 (dont la Loi électorale, le financement politique, la police et le Code de la route)",
+     "en": "On Royal Assent: sections 3, 4, 5, 7, 8, 11, 12, 13, 16, 17, 18 and 20 (including the Election Act, election finances, policing and the Traffic Safety Act)"
+    },
+    {
+     "date": null,
+     "fr": "À une date fixée par proclamation : les articles 1, 2, 6, 9, 10, 14, 15 et 19 (dont la Loi sur les enquêtes sur les décès et le Bureau de la statistique)",
+     "en": "On a date set by proclamation: sections 1, 2, 6, 9, 10, 14, 15 and 19 (including the Fatality Inquiries Act and the Office of Statistics and Information)"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-044.pdf"
+  },
+  {
+   "num": "43",
+   "sanction": "2026-12-03",
+   "chapitre": "SA 2026, c. 25",
+   "fr": {
+    "titre": "Pistes cyclables : une municipalité a besoin de l’accord du gouvernement",
+    "texte": "Depuis le 3 décembre 2026, une municipalité ne peut plus retirer ou restreindre une partie existante d’une chaussée pour y aménager une piste cyclable sans l’approbation du lieutenant-gouverneur en conseil (le Conseil des ministres). Celui-ci peut ordonner le retrait d’une telle piste et répartir les coûts admissibles entre la municipalité et le gouvernement, après un avis écrit d’au moins 30 jours auquel la municipalité a 30 jours pour répondre. Une fois la loi proclamée, chaque municipalité devra soumettre au ministre un plan de son réseau de transport urbain sur rail, que le ministre pourra approuver ou faire modifier. Les pénalités administratives que le registraire peut imposer aux transporteurs et autres personnes visées par la Traffic Safety Act passeront d’au plus 10 000 $ à au plus 50 000 $ par contravention."
+   },
+   "en": {
+    "titre": "Bike lanes: municipalities need the province’s approval",
+    "texte": "Since December 3, 2026, a municipality may not remove or restrict part of an existing roadway to build a bike lane without the approval of the Lieutenant Governor in Council (Cabinet). Cabinet may order such a lane removed and split the eligible costs between the municipality and the province, after at least 30 days’ written notice that the municipality has 30 days to answer. Once proclaimed, each municipality will have to submit an urban rail transit network plan to the Minister, who may approve it or order changes. Administrative penalties the Registrar may impose on carriers and other persons regulated under the Traffic Safety Act will rise from a maximum of $10,000 to a maximum of $50,000 per contravention."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-03",
+     "fr": "Article 3, paragraphes (4), (11), (28) et (32) (immunité de la Couronne, pistes cyclables, emprise des routes pour les véhicules hors route), dès la sanction",
+     "en": "Section 3, subsections (4), (11), (28) and (32) (Crown liability, bike lanes, highway rights-of-way for off-highway vehicles), on Royal Assent"
+    },
+    {
+     "date": null,
+     "fr": "Le reste de la loi (articles 1 et 2 et le reste de l’article 3), à une date fixée par proclamation",
+     "en": "The rest of the Act (sections 1 and 2 and the rest of section 3), on a date set by proclamation"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-043.pdf",
+   "sources": [
+    {
+     "url": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_am-043-A1.pdf",
+     "fr": "L’amendement A1 adopté le 1er décembre 2026",
+     "en": "Amendment A1 agreed to on December 1, 2026"
+    }
+   ]
+  },
+  {
+   "num": "42",
+   "sanction": "2026-12-03",
+   "chapitre": "SA 2026, c. 18",
+   "fr": {
+    "titre": "Sables bitumineux et centres de données : plafond d’émissions aboli et nouvelles règles d’approbation",
+    "texte": "Depuis le 3 décembre 2026, la loi qui plafonnait les émissions des sables bitumineux (Oil Sands Emissions Limit Act) est abrogée. Une entreprise qui enfreint l’Environmental Protection and Enhancement Act risque maintenant une amende d’au plus 6 000 000 $ au lieu de 1 000 000 $ ou d’au plus 3 000 000 $ au lieu de 500 000 $ selon l’infraction. Une fois la loi proclamée, un centre de données dont la demande maximale égale ou dépasse le seuil fixé par règlement devra être approuvé par la Commission des services publics de l’Alberta et, sur une terre agricole de grande qualité désignée, par décret du gouvernement. La loi désigne d’office le réseau du centre de données de Vibro Information Services Ltd. et permet à la Commission d’en désigner d’autres, en principe d’au moins 75 mégawatts, dont les propriétaires paient seuls les lignes de transport."
+   },
+   "en": {
+    "titre": "Oil sands and data centres: emissions cap repealed and new approval rules",
+    "texte": "Since December 3, 2026, the Oil Sands Emissions Limit Act is repealed. A corporation that breaks the Environmental Protection and Enhancement Act now faces a fine of up to $6,000,000 instead of $1,000,000 or up to $3,000,000 instead of $500,000 depending on the offence. Once proclaimed, a data centre with a maximum demand at or above the amount set by regulation will need approval from the Alberta Utilities Commission and, on designated high-quality agricultural land, an order of Cabinet. The Act designates the data centre system of Vibro Information Services Ltd. outright and lets the Commission designate others, generally of at least 75 megawatts, whose owners pay the full cost of their transmission lines."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-03",
+     "fr": "Articles 3 (amendes environnementales) et 8 (abrogation de l’Oil Sands Emissions Limit Act), dès la sanction",
+     "en": "Sections 3 (environmental fines) and 8 (repeal of the Oil Sands Emissions Limit Act), on Royal Assent"
+    },
+    {
+     "date": null,
+     "fr": "Articles 1, 2, 4 à 7 et 9 (centres de données, électricité, forêts, mines et minéraux, municipalités, rabais sur les services publics), à une date fixée par proclamation",
+     "en": "Sections 1, 2, 4 to 7 and 9 (data centres, electricity, forests, mines and minerals, municipalities, utility rebates), on a date set by proclamation"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-042.pdf",
+   "sources": [
+    {
+     "url": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_am-042-A1.pdf",
+     "fr": "L’amendement A1 adopté le 30 novembre 2026",
+     "en": "Amendment A1 agreed to on November 30, 2026"
+    }
+   ]
+  },
+  {
+   "num": "41",
+   "sanction": "2026-12-03",
+   "chapitre": "SA 2026, c. 19",
+   "fr": {
+    "titre": "Nouveau crédit d’impôt remboursable et règles d’assurance auto regroupées",
+    "texte": "La loi crée un crédit d’impôt remboursable de l’Alberta pour les adultes de 18 ans et plus dont le revenu ajusté ne dépasse pas un seuil fixé par règlement. Le montant est fixé par règlement. Il est doublé quand la personne a un conjoint admissible et il ne peut pas être saisi. Les règles des contrats d’assurance automobile passeront de l’Insurance Act à l’Automobile Insurance Act de 2025, dont celle qui interdit à un assureur de refuser ou d’annuler la couverture de base d’un véhicule de promenade sauf pour des motifs précis, comme le non-paiement de la prime."
+   },
+   "en": {
+    "titre": "New refundable tax credit and auto insurance rules brought together",
+    "texte": "The Act creates an Alberta refundable tax credit for adults 18 and over whose adjusted income is at or below a threshold set by regulation. The amount is set by regulation. It is doubled when the person has a qualified spouse or partner and it cannot be seized. Automobile insurance contract rules will move from the Insurance Act to the 2025 Automobile Insurance Act, including the rule that bars an insurer from refusing or cancelling basic coverage on a private passenger vehicle except for set reasons such as non-payment of the premium."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-03",
+     "fr": "Le crédit d’impôt remboursable (art. 2), les changements à l’Automobile Insurance Act (art. 3), à la Securities Act (art. 13) et à la Tobacco Tax Act (art. 14), ainsi que l’article 6(4) et (9) à (11), dès la sanction",
+     "en": "The refundable tax credit (s. 2), the changes to the Automobile Insurance Act (s. 3), the Securities Act (s. 13) and the Tobacco Tax Act (s. 14), plus section 6(4) and (9) to (11), on Royal Assent"
+    },
+    {
+     "date": null,
+     "fr": "Les articles 1, 4, 5, 7, 8, 9, 11, 12 et 15 et le reste de l’article 6, à une date fixée par proclamation",
+     "en": "Sections 1, 4, 5, 7, 8, 9, 11, 12 and 15 and the rest of section 6, on a date set by proclamation"
+    },
+    {
+     "date": null,
+     "fr": "L’article 10 (Motor Vehicle Accident Claims Act), à l’entrée en vigueur de l’article 5 de l’Automobile Insurance Act",
+     "en": "Section 10 (Motor Vehicle Accident Claims Act), when section 5 of the Automobile Insurance Act comes into force"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-041.pdf"
+  },
+  {
+   "num": "40",
+   "sanction": "2026-12-03",
+   "chapitre": "SA 2026, c. E-4.4",
+   "fr": {
+    "titre": "Prochaine élection : l’Alberta passera à 91 circonscriptions",
+    "texte": "La province comptera 91 circonscriptions électorales, dont les noms figurent à l’annexe de la loi. Leurs limites sont celles décrites par le directeur général des élections dans le document parlementaire 638/2025-26. La loi de 2017 sur les circonscriptions sera abrogée. En attendant, partis et candidats peuvent déjà se préparer selon les nouvelles circonscriptions, sans contourner les plafonds de dépenses."
+   },
+   "en": {
+    "titre": "Next election: Alberta will move to 91 electoral divisions",
+    "texte": "The province will have 91 electoral divisions, named in the Schedule to the Act. Their boundaries are those described by the Chief Electoral Officer in Sessional Paper 638/2025-26. The 2017 Electoral Divisions Act will be repealed. Until then, parties and candidates may already prepare under the new divisions, without getting around expense limits."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-03",
+     "fr": "Dès la sanction : l’article 5, qui permet de se préparer selon les nouvelles circonscriptions",
+     "en": "On Royal Assent: section 5, which allows preparations under the new divisions"
+    },
+    {
+     "date": null,
+     "fr": "Le reste de la loi, le jour où le bref de la prochaine élection générale sera émis",
+     "en": "The rest of the Act, on the day the writ for the next general election is issued"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-040.pdf"
+  },
+  {
+   "num": "39",
+   "sanction": "2026-12-03",
+   "chapitre": "SA 2026, c. 20",
+   "fr": {
+    "titre": "Santé : le ministre peut autoriser des régimes privés auto-assurés pour des services de médecins",
+    "texte": "Le ministre peut, par arrêté, autoriser des assureurs à offrir un régime auto-assuré et fixer les services que les médecins peuvent y fournir. Les analyses de laboratoire en milieu communautaire sont payées par l’État seulement si Alberta Precision Laboratories les fait pour des services assurés, jamais pour un service non assuré d’une clinique payante. La personne qui a demandé une ordonnance d’intervention avec compassion, ou un tuteur, peut demander à la Commission de l’annuler devant une preuve nouvelle. Le 1er janvier 2027, les syndicats des organismes de santé seront regroupés par groupe fonctionnel."
+   },
+   "en": {
+    "titre": "Health: the Minister can authorize private self-insurance plans for physician services",
+    "texte": "The Minister may, by order, authorize insurers to offer a self-insurance plan and set which services physicians may provide under it. Community-based lab services are publicly funded only when Alberta Precision Laboratories provides them in support of insured services, never for an uninsured service at a patient charge clinic. The person who applied for a compassionate intervention order, or a guardian, may ask the Commission to cancel it when new evidence emerges. On January 1, 2027, bargaining units in provincial health bodies will be organized by functional group."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-03",
+     "fr": "La plupart de la loi, dès la sanction (dont les régimes auto-assurés, les laboratoires et l’intervention avec compassion)",
+     "en": "Most of the Act, on Royal Assent (including self-insurance plans, lab services and compassionate intervention)"
+    },
+    {
+     "date": "2027-01-01",
+     "fr": "L’article 6 (Code des relations de travail) et une partie de l’article 11 (appels de certaines décisions en santé publique)",
+     "en": "Section 6 (Labour Relations Code) and part of section 11 (appeals of some public health decisions)"
+    },
+    {
+     "date": null,
+     "fr": "À une date fixée par proclamation : l’article 7 (Loi sur la santé mentale), l’article 9(2)(b), (e) et (15), l’article 10(3) et plusieurs paragraphes de l’article 11 (Loi sur la santé publique)",
+     "en": "On a date set by proclamation: section 7 (Mental Health Act), section 9(2)(b), (e) and (15), section 10(3) and several subsections of section 11 (Public Health Act)"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-039.pdf"
+  },
+  {
+   "num": "38",
+   "sanction": "2026-12-03",
+   "chapitre": "SA 2026, c. 14",
+   "fr": {
+    "titre": "Universités et collèges : plafond des droits de scolarité fixé par le ministre dès 2027-2028",
+    "texte": "À partir de l’année 2027-2028, le ministre pourra fixer par arrêté les droits de scolarité maximaux des programmes approuvés et de la formation en classe des apprentis. Un établissement public autre que le Banff Centre ne pourra pas exiger plus que ce plafond des étudiants nationaux (domestic students). Chaque conseil d’administration devra adopter un code de conduite étudiant qui traite au minimum de l’inconduite scolaire, de l’inconduite non scolaire et de la violence sexuelle et fondée sur le genre. Il devra aussi adopter des politiques de neutralité institutionnelle et de liberté d’expression, que le ministre peut approuver ou faire réviser."
+   },
+   "en": {
+    "titre": "Universities and colleges: the Minister will cap tuition starting in 2027-2028",
+    "texte": "Starting with the 2027-2028 academic year, the Minister may set maximum tuition fees by order for approved programs and for classroom instruction in apprenticeship programs. A public institution other than Banff Centre may not charge domestic students more than that cap. Each board must adopt a student code of conduct that covers, at minimum, academic misconduct, non-academic misconduct and sexual and gender-based violence. It must also adopt institutional neutrality and freedom of expression policies, which the Minister may approve or send back for revision."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-03",
+     "fr": "Article 2 (modifications à la Professional Governance Act sur les ordres professionnels), dès la sanction",
+     "en": "Section 2 (amendments to the Professional Governance Act on professional regulatory organizations), on Royal Assent"
+    },
+    {
+     "date": null,
+     "fr": "Article 1 (Post-secondary Learning Act : droits de scolarité, code de conduite, neutralité et liberté d’expression), à une date fixée par proclamation",
+     "en": "Section 1 (Post-secondary Learning Act: tuition, code of conduct, neutrality and free expression), on a date set by proclamation"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-038.pdf",
+   "sources": [
+    {
+     "url": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_am-038-A1.pdf",
+     "fr": "L’amendement A1 adopté le 18 novembre 2026",
+     "en": "Amendment A1 agreed to on November 18, 2026"
+    }
+   ]
+  },
+  {
+   "num": "37",
+   "sanction": "2026-12-03",
+   "chapitre": "SA 2026, c. 23",
+   "fr": {
+    "titre": "Corrections dans 14 lois et abrogation de 2 lois dépassées",
+    "texte": "La loi apporte des corrections surtout techniques à 14 lois et abroge l’Alberta Stock Exchange Restructuring Act et la Public Sector Wage Arbitration Deferral Act. La Fairness and Safety in Sport Act vise maintenant les écoles indépendantes au lieu des écoles privées. Le pouvoir du ministre de prêter aux administrations aéroportuaires régionales à cause de la COVID-19 est retiré de la Local Authorities Capital Financing Act. La version française de la Loi linguistique remet aussi deux définitions dans l’ordre alphabétique."
+   },
+   "en": {
+    "titre": "Fixes to 14 Acts and repeal of 2 outdated Acts",
+    "texte": "The Act makes mostly technical fixes to 14 Acts and repeals the Alberta Stock Exchange Restructuring Act and the Public Sector Wage Arbitration Deferral Act. The Fairness and Safety in Sport Act now applies to independent schools instead of private schools. The Minister’s power to lend to regional airports authorities because of COVID-19 is removed from the Local Authorities Capital Financing Act. The French version of the Languages Act also puts two definitions back in alphabetical order."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-03",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The entire Act, on Royal Assent"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-037.pdf"
+  },
+  {
+   "num": "36",
+   "sanction": "2026-12-03",
+   "chapitre": "SA 2026, c. 16",
+   "fr": {
+    "titre": "Protection de l’enfance : priorité au placement dans la parenté",
+    "texte": "Un directeur pourra approuver une personne comme famille d’accueil (foster caregiver) ou comme proche de la parenté qui accueille l’enfant (kinship caregiver). Toute décision de placement d’un enfant devra donner la priorité à un placement chez un proche de la parenté. L’exposition à la violence en ligne ou par d’autres moyens électroniques pourra être une cause de blessure émotionnelle qui justifie une intervention. L’exploitation sexuelle d’un enfant inclura le fait de l’attirer ou de le contraindre, en personne ou en ligne, à des actes sexuels ou à la production de matériel d’abus sexuel en échange d’argent, de drogue, d’alcool ou d’un abri."
+   },
+   "en": {
+    "titre": "Child protection: priority to placement with kin",
+    "texte": "A director will be able to approve a person as a foster caregiver or as a kinship caregiver. Any decision about placing a child will have to give priority to placement with a kinship caregiver. Exposure to violence online or by other electronic means will be a possible cause of emotional injury that calls for intervention. Sexual exploitation of a child will include coercing, luring or engaging the child, in person or online, into sexual acts or the making of sexual abuse material in exchange for money, drugs, alcohol or shelter."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi (articles 1 à 4), à une date fixée par proclamation",
+     "en": "The entire Act (sections 1 to 4), on a date set by proclamation"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-036.pdf"
+  },
+  {
+   "num": "35",
+   "sanction": "2026-12-03",
+   "chapitre": "SA 2026, c. 17",
+   "fr": {
+    "titre": "Garderies : tout incident critique devra être signalé sur-le-champ (à la police aussi s’il peut s’agir d’un crime)",
+    "texte": "Le titulaire d’un permis de garde devra signaler tout incident critique au directeur dès qu’il en a connaissance et informer les parents des enfants touchés. Un incident critique comprend la mort ou la disparition d’un enfant, un mauvais traitement, une blessure qui exige des soins d’urgence ou l’intervention de la police. S’il y a des motifs raisonnables de croire à un crime, il devra le signaler immédiatement à la police. Dans les écoles, le ministre peut fixer des normes pour les bulletins et chaque conseil devra rendre publique, dans les 60 jours, l’information sur les journées sans classe."
+   },
+   "en": {
+    "titre": "Child care: every critical incident will have to be reported at once (to police too if it may be a crime)",
+    "texte": "A child care licence holder will have to report any critical incident to the statutory director immediately and inform the parents of the children affected. A critical incident includes a child’s death or disappearance, abuse, an injury needing emergency medical care or police involvement. If there are reasonable grounds to believe a crime may be involved, the licence holder will have to report it to police immediately. In schools, the Minister may set standards for report cards and each board will have to publish information on non-instructional days within 60 days."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-03",
+     "fr": "Dès la sanction : l’article 2(4) et (10) à (12) (Loi sur l’éducation) et l’article 3 (nom des écoles)",
+     "en": "On Royal Assent: section 2(4) and (10) to (12) (Education Act) and section 3 (naming of schools)"
+    },
+    {
+     "date": null,
+     "fr": "À une date fixée par proclamation : l’article 1 (garde d’enfants) et l’article 2(2), (3) et (5) à (9) (bulletins, plaintes des parents, journées sans classe)",
+     "en": "On a date set by proclamation: section 1 (child care) and section 2(2), (3) and (5) to (9) (report cards, parent concerns, non-instructional days)"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-035.pdf",
+   "sources": [
+    {
+     "url": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_am-035-A3.pdf",
+     "fr": "L’amendement A3 adopté le 24 novembre 2026",
+     "en": "Amendment A3, agreed to November 24, 2026"
+    }
+   ]
+  },
+  {
+   "num": "34",
+   "sanction": "2026-12-03",
+   "chapitre": "SA 2026, c. 24",
+   "fr": {
+    "titre": "Voitures « citrons » et droit à la réparation : de nouveaux recours en justice",
+    "texte": "Avant 3 ans ou 60 000 km, un propriétaire pourra demander au tribunal de déclarer son véhicule irréparable s’il a été immobilisé plus de 30 jours pour des réparations sous garantie ou après 3 tentatives ratées pour le même défaut (12 pour plusieurs défauts). Un fabricant devra fournir sur demande les pièces, outils et informations de réparation qui ne sont pas offerts autrement, à un prix raisonnable pour les pièces et outils et sans frais pour l’information technique, sous réserve des règlements. Les revendeurs de billets devront afficher le prix total et une personne pourra faire bloquer l’accès à son dossier auprès d’une agence d’évaluation du crédit. Depuis le 3 décembre 2026, le ministre peut aussi autoriser par règlement des projets pilotes de vente de billets de loterie dans les établissements titulaires d’un permis d’alcool."
+   },
+   "en": {
+    "titre": "Lemon cars and right to repair: new court remedies",
+    "texte": "Within 3 years or 60,000 km, an owner will be able to ask the court to declare a vehicle unrepairable if it was out of service for more than 30 days for warranty repairs or after 3 failed repair attempts for the same defect (12 for multiple defects). A manufacturer will have to supply, on request, parts, tools and repair information that are not otherwise available, at a reasonable price for parts and tools and free of charge for technical information, subject to the regulations. Ticket resellers will have to show the total price and a person will be able to have access to their file restricted at a credit reporting agency. Since December 3, 2026, the Minister may also authorize, by regulation, pilot projects for selling lottery tickets in liquor-licensed premises."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-03",
+     "fr": "Article 6 (projets pilotes de vente de billets de loterie), dès la sanction",
+     "en": "Section 6 (lottery ticket pilot projects), on Royal Assent"
+    },
+    {
+     "date": null,
+     "fr": "Articles 1 à 5 et 7 à 12 (protection du consommateur, retour du Surface Rights Board et autres lois), à une date fixée par proclamation",
+     "en": "Sections 1 to 5 and 7 to 12 (consumer protection, return of the Surface Rights Board and other Acts), on a date set by proclamation"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-034.pdf"
+  },
+  {
+   "num": "33",
+   "sanction": "2026-12-03",
+   "chapitre": "SA 2026, c. 22",
+   "fr": {
+    "titre": "Secteur public : fin des mesures d’embauche et des formations axées sur la diversité",
+    "texte": "Les organismes publics (fonction publique, santé, universités, conseils scolaires, municipalités, polices et organismes financés par l’État) ne pourront plus adopter de mesures d’embauche ou de promotion visant à favoriser un groupe, sauf exemption accordée par règlement. Ils ne pourront plus obliger un employé à suivre une formation sur la compétence culturelle, les biais inconscients ou la diversité, l’équité et l’inclusion, sauf une formation sur un enjeu politique, historique, social ou culturel raisonnablement nécessaire à son travail. La loi sur les images intimes deviendra l’Intimate Content Protection Act et visera aussi les contenus modifiés, y compris par l’intelligence artificielle. Diffuser ou menacer de diffuser un tel contenu sans consentement sera une infraction passible d’une amende d’au plus 10 000 $, d’au plus 2 ans de prison ou des deux."
+   },
+   "en": {
+    "titre": "Public sector: no more diversity-based hiring measures or training",
+    "texte": "Public bodies (public service, health, post-secondary institutions, school boards, municipalities, police and publicly funded entities) will no longer be able to adopt hiring or promotion measures meant to favour a group, unless exempted by regulation. They will no longer be able to require employees to take training on cultural competency, unconscious bias or diversity, equity and inclusion, except training on a political, historical, social or cultural issue that is reasonably necessary for the job. The intimate images law will become the Intimate Content Protection Act and will also cover altered content, including content made with artificial intelligence. Distributing or threatening to distribute such content without consent will be an offence punishable by a fine of up to $10,000, up to 2 years in jail or both."
+   },
+   "etapes": [
+    {
+     "date": "2026-12-03",
+     "fr": "Articles 4, 5, 6 (sauf les paragraphes 6(4) à 6(6)) et 8 (profession d’avocat, conseil du roi, transparence de la rémunération dans le secteur public), dès la sanction",
+     "en": "Sections 4, 5, 6 (except subsections 6(4) to 6(6)) and 8 (legal profession, King’s Counsel, public sector compensation transparency), on Royal Assent"
+    },
+    {
+     "date": "2027-01-01",
+     "fr": "Article 2 (pouvoirs des juges des requêtes de la Cour du Banc du Roi), le 1er janvier 2027",
+     "en": "Section 2 (powers of applications judges of the Court of King’s Bench), on January 1, 2027"
+    },
+    {
+     "date": null,
+     "fr": "Articles 1, 3 et 7 et paragraphes 6(4) à 6(6) (droits de la personne, intimidation à l’école, contenus intimes, financement de la fondation du droit), à une date fixée par proclamation",
+     "en": "Sections 1, 3 and 7 and subsections 6(4) to 6(6) (human rights, school bullying, intimate content, law foundation funding), on a date set by proclamation"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-033.pdf"
+  },
+  {
+   "num": "Pr2",
+   "sanction": "2026-05-14",
+   "chapitre": "SA 2026, c. 26",
+   "fr": {
+    "titre": "Prairie Bible Institute peut offrir des baccalauréats, des maîtrises et des doctorats",
+    "texte": "Le Prairie Bible Institute peut désormais offrir des programmes menant au baccalauréat, à la maîtrise et au doctorat, approuvés selon la Post-secondary Learning Act. Il garde son pouvoir de décerner des diplômes en théologie."
+   },
+   "en": {
+    "titre": "Prairie Bible Institute can offer bachelor’s, master’s and doctoral degrees",
+    "texte": "Prairie Bible Institute may now provide programs leading to baccalaureate, master’s and doctoral degrees, approved under the Post-secondary Learning Act. It keeps its power to grant degrees in divinity."
+   },
+   "etapes": [
+    {
+     "date": "2026-05-14",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The entire Act, on Royal Assent"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-Pr2.pdf",
+   "prive": true
+  },
+  {
+   "num": "Pr1",
+   "sanction": "2026-05-14",
+   "chapitre": "SA 2026, c. 27",
+   "fr": {
+    "titre": "Ranchmen’s Club de Calgary : plafond d’emprunt retiré",
+    "texte": "Le Ranchmen’s Club de Calgary n’est plus limité à 75 000 $ d’emprunts au total. Le titre de sa loi constitutive de 1891-1892 devient The Ranchmen’s Club Ordinance."
+   },
+   "en": {
+    "titre": "Calgary’s Ranchmen’s Club: borrowing cap removed",
+    "texte": "The Ranchmen’s Club of Calgary is no longer limited to $75,000 in total borrowing. The title of its 1891-92 incorporating ordinance becomes The Ranchmen’s Club Ordinance."
+   },
+   "etapes": [
+    {
+     "date": "2026-05-14",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The entire Act, on Royal Assent"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-Pr1.pdf",
+   "prive": true
+  },
+  {
+   "num": "207",
+   "sanction": "2026-05-14",
+   "chapitre": "SA 2026, c. 11",
+   "fr": {
+    "titre": "Le 13 février deviendra la Journée de reconnaissance des combustibles fossiles",
+    "texte": "Le 13 février de chaque année sera la Journée de reconnaissance des combustibles fossiles (Fossil Fuel Recognition Day). Le ministre de l’Éducation devra fixer des objectifs d’enseignement adaptés à l’âge sur le rôle des industries primaires dans l’économie de l’Alberta et sur les carrières qu’elles offrent. Ces industries sont les combustibles fossiles, la forêt, l’agriculture et la construction. Avant de fixer ces objectifs, le ministre doit consulter des associations de ces industries."
+   },
+   "en": {
+    "titre": "February 13 will become Fossil Fuel Recognition Day",
+    "texte": "February 13 of each year will be Fossil Fuel Recognition Day. The Minister of Education will have to set age-appropriate learning goals on the role of primary industries in Alberta’s economy and the careers they offer. These industries are fossil fuels, forestry, agriculture and construction. Before setting those goals, the Minister must consult industry associations from these sectors."
+   },
+   "etapes": [
+    {
+     "date": "2027-01-01",
+     "fr": "Toute la loi, le 1er janvier 2027",
+     "en": "The entire Act, on January 1, 2027"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-207.pdf"
+  },
+  {
+   "num": "32",
+   "sanction": "2026-05-14",
+   "chapitre": "SA 2026, c. 7",
+   "fr": {
+    "titre": "La prochaine carte électorale comptera 91 circonscriptions au lieu de 89",
+    "texte": "La commission de délimitation des circonscriptions doit maintenant diviser l’Alberta en 91 circonscriptions proposées. Le nombre était de 89."
+   },
+   "en": {
+    "titre": "The next electoral map will have 91 divisions instead of 89",
+    "texte": "The Electoral Boundaries Commission must now divide Alberta into 91 proposed electoral divisions. The number was 89."
+   },
+   "etapes": [
+    {
+     "date": "2026-05-14",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The entire Act, on Royal Assent"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-032.pdf"
+  },
+  {
+   "num": "31",
+   "sanction": "2026-05-14",
+   "chapitre": "SA 2026, c. 12",
+   "fr": {
+    "titre": "Fin du changement d’heure : l’Alberta gardera la même heure toute l’année",
+    "texte": "La loi sur l’heure avancée devient l’Official Time Act : l’heure légale sera fixée toute l’année à 6 heures de retard sur le temps universel coordonné. Le changement d’heure de mars et de novembre disparaît. Le propriétaire d’un terrain de maison mobile doit maintenant attendre 365 jours, au lieu de 180, avant d’augmenter le loyer. Le délai de l’avis pour mettre fin à un bail en vue d’une conversion en condominium passe aussi de 180 à 365 jours."
+   },
+   "en": {
+    "titre": "No more clock changes: Alberta will keep the same time all year",
+    "texte": "The Daylight Saving Time Act becomes the Official Time Act: official time will be 6 hours behind Coordinated Universal Time all year. The clock changes in March and November end. A mobile home site landlord must now wait 365 days, instead of 180, before raising the rent. The notice period to end a tenancy for a condominium conversion also goes from 180 to 365 days."
+   },
+   "etapes": [
+    {
+     "date": "2026-05-14",
+     "fr": "Dès la sanction : loyers des maisons mobiles, avis de conversion en condominium, les autres articles sans clause d’entrée en vigueur",
+     "en": "On Royal Assent: mobile home rent, condominium conversion notice, the other sections with no coming-into-force clause"
+    },
+    {
+     "date": null,
+     "fr": "À une date fixée par proclamation : l’heure légale unique (Official Time Act), la publicité des jeux en ligne, les plans régionaux, la protection de l’environnement, les titres fonciers, la commercialisation du gaz, les parcs provinciaux, les travaux publics et les Women’s Institutes",
+     "en": "On a date set by proclamation: the single official time (Official Time Act), iGaming advertising, regional plans, environmental protection, land titles, natural gas marketing, provincial parks, public works and Women’s Institutes"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-031.pdf"
+  },
+  {
+   "num": "30",
+   "sanction": "2026-05-14",
+   "chapitre": "SA 2026, c. E-12.8",
+   "fr": {
+    "titre": "Grands projets : décisions d’autorisation en 120 jours ouvrables",
+    "texte": "Pour un projet désigné « projet admissible », chaque autorisation requise devra être décidée en au plus 120 jours ouvrables après la publication du décret, ou dans le délai plus court prévu par l’autre loi. Le promoteur fait la demande au ministre, qui peut la refuser ou recommander la désignation au Conseil des ministres. Le ministre peut tenir compte notamment de l’importance du projet pour l’économie et du fait que son seuil de dépenses en capital dépasse 250 millions de dollars. Le décret doit être publié dans la Gazette de l’Alberta au plus tard 60 jours après avoir été pris."
+   },
+   "en": {
+    "titre": "Major projects: approval decisions within 120 business days",
+    "texte": "For a project designated as a qualified project, each required approval will have to be decided within 120 business days after the order is published, or within any shorter time set by the other law. The proponent applies to the Minister, who may deny the application or recommend designation to Cabinet. The Minister may consider, among other things, the project’s importance to the economy and whether its capital spending threshold exceeds $250 million. The order must be published in The Alberta Gazette no later than 60 days after it is made."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par proclamation",
+     "en": "The entire Act, on a date set by proclamation"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-030.pdf"
+  },
+  {
+   "num": "29",
+   "sanction": "2026-05-14",
+   "chapitre": "SA 2026, c. 9",
+   "fr": {
+    "titre": "Tests de dépistage préventifs sans référence : le régime public pourra les payer",
+    "texte": "Le régime d’assurance-santé devra offrir des tests de santé préventifs qu’une personne obtient d’un professionnel sans référence. Le ministre choisira ces tests et fixera leur tarif par arrêté. Le régime paiera seulement la part qu’une assurance privée n’a pas payée et un refus ne pourra pas être porté en appel. Un professionnel de la santé pourra aussi acheter certains médicaments en pharmacie par commande écrite pour traiter ses patients."
+   },
+   "en": {
+    "titre": "Preventive tests without a referral: the public plan will be able to pay for them",
+    "texte": "The health insurance plan will have to provide preventative health testing services that a person obtains from a practitioner through a self-referral. The Minister will choose these tests and set their rates by order. The plan will pay only the part a private insurer did not pay and a denied claim cannot be appealed. A regulated health professional will also be able to buy certain drugs from a pharmacy by written order to treat patients."
+   },
+   "etapes": [
+    {
+     "date": "2026-05-14",
+     "fr": "Le reste de la loi, dès la sanction",
+     "en": "The rest of the Act, on Royal Assent"
+    },
+    {
+     "date": null,
+     "fr": "À une date fixée par proclamation : l’article 1(2) à (10), (12) et (13) (tests préventifs), l’article 6 (Loi sur les professions de la santé) et l’article 9 (commandes écrites en pharmacie)",
+     "en": "On a date set by proclamation: section 1(2) to (10), (12) and (13) (preventive tests), section 6 (Health Professions Act) and section 9 (pharmacy written orders)"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-029.pdf"
+  },
+  {
+   "num": "28",
+   "sanction": "2026-05-14",
+   "chapitre": "SA 2026, c. 10",
+   "fr": {
+    "titre": "Municipalités : les salaires élevés seront publiés en ligne chaque année",
+    "texte": "À compter de 2027, chaque municipalité doit publier sur son site, au plus tard le 30 juin, le nom, le poste, la rémunération et l’indemnité de départ de chaque employé payé au-dessus du seuil de la Public Sector Compensation Transparency Act l’année précédente. Une municipalité ne peut plus classer dans une sous-catégorie de taxe pour résidences secondaires un logement appartenant à une personne qui habite l’Alberta au moins 183 jours par année. Cette règle est rétroactive au 1er janvier 2026. Le ministre peut établir par règlement un cadre de responsabilité des conseillers municipaux, avec enquêteurs, sanctions et appel."
+   },
+   "en": {
+    "titre": "Municipalities: high salaries will be published online every year",
+    "texte": "Starting in 2027, each municipality must publish on its website, by June 30, the name, position, compensation and severance of every employee paid above the threshold in the Public Sector Compensation Transparency Act in the previous year. A municipality can no longer assign a non-primary residence tax sub-class to a home owned by someone who lives in Alberta at least 183 days a year. This rule is retroactive to January 1, 2026. The Minister may set up a councillor accountability framework by regulation, with investigators, sanctions and appeals."
+   },
+   "etapes": [
+    {
+     "date": "2026-01-01",
+     "fr": "Rétroactif au 1er janvier 2026 : l’interdiction de classer comme résidence secondaire la propriété d’une personne qui habite l’Alberta",
+     "en": "Retroactive to January 1, 2026: the ban on classing property owned by an Alberta resident as a non-primary residence"
+    },
+    {
+     "date": "2026-05-14",
+     "fr": "Dès la sanction : la publication des salaires municipaux (dès 2027), le cadre de responsabilité des conseillers, les bibliothèques et la plupart des autres articles",
+     "en": "On Royal Assent: municipal salary disclosure (starting in 2027), the councillor accountability framework, libraries and most other sections"
+    },
+    {
+     "date": "2027-01-01",
+     "fr": "Le 1er janvier 2027 : les réquisitions des foyers pour aînés (lodges) et les fonds de réserve de l’Alberta Housing Act",
+     "en": "January 1, 2027: lodge requisitions and reserve funds under the Alberta Housing Act"
+    },
+    {
+     "date": null,
+     "fr": "À une date fixée par proclamation : les articles 4(2), (23), (28) et (37), sur l’enregistrement des sablières et gravières",
+     "en": "On a date set by proclamation: sections 4(2), (23), (28) and (37), on pit registrations"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-028.pdf"
+  },
+  {
+   "num": "27",
+   "sanction": "2026-05-14",
+   "chapitre": "SA 2026, c. 8",
+   "fr": {
+    "titre": "Aînés : la prestation annuelle maximale monte à 3 946 $ pour une personne seule",
+    "texte": "Depuis le 1er juillet 2026, la prestation en argent maximale du Seniors Benefit est de 3 946 $ par année pour une personne âgée seule et de 5 918 $ pour un couple, au lieu de 3 868 $ et 5 801 $. Le revenu non déductible passe à 23 020 $ pour une personne seule et à 34 460 $ pour un couple. Le nouveau régime d’assurance auto de l’Automobile Insurance Act de 2025 ne commence plus d’office le 1er janvier 2027 : il s’appliquera aux accidents survenus à compter de l’entrée en vigueur de son article 2. Les sociétés de recherche et d’innovation de l’État pourront investir pour donner accès à du capital de croissance aux entreprises albertaines."
+   },
+   "en": {
+    "titre": "Seniors: the maximum annual benefit rises to $3,946 for a single senior",
+    "texte": "Since July 1, 2026, the maximum annual cash benefit under the Seniors Benefit Act is $3,946 for a single senior and $5,918 for a senior couple, up from $3,868 and $5,801. The non-deductible income amount rises to $23,020 for a single senior and $34,460 for a couple. The new auto insurance system in the 2025 Automobile Insurance Act no longer starts automatically on January 1, 2027: it will apply to accidents that occur on or after its section 2 comes into force. Provincial research and innovation corporations will be able to invest to improve access to growth capital for Alberta-based companies."
+   },
+   "etapes": [
+    {
+     "date": "2026-05-14",
+     "fr": "Dès la sanction : les changements à l’Automobile Insurance Act de 2025 et à l’Insurance Act",
+     "en": "On Royal Assent: the changes to the 2025 Automobile Insurance Act and the Insurance Act"
+    },
+    {
+     "date": "2026-07-01",
+     "fr": "Le 1er juillet 2026 : les nouveaux montants du Seniors Benefit",
+     "en": "July 1, 2026: the new Seniors Benefit amounts"
+    },
+    {
+     "date": null,
+     "fr": "À une date fixée par proclamation : les articles sur l’Alberta Enterprise Corporation et sur les sociétés de recherche et d’innovation",
+     "en": "On a date set by proclamation: the sections on the Alberta Enterprise Corporation and the research and innovation corporations"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-027.pdf"
+  },
+  {
+   "num": "26",
+   "sanction": "2026-05-14",
+   "chapitre": "SA 2026, c. I-0.3",
+   "fr": {
+    "titre": "Travailleurs étrangers : employeurs enregistrés et recruteurs titulaires d’un permis",
+    "texte": "Un employeur ne pourra recruter ou embaucher un ressortissant étranger que s’il détient un certificat d’enregistrement délivré en vertu de la loi. Un recruteur de travailleurs étrangers ou un consultant en immigration devra détenir un permis pour offrir ses services. Il sera interdit de faire payer un ressortissant étranger pour l’embaucher ou de réduire le salaire d’un travailleur étranger pour récupérer les coûts de son recrutement. L’amende maximale sera de 1 000 000 $ pour une personne (avec au plus 12 mois de prison possibles) et de 1 500 000 $ pour une organisation."
+   },
+   "en": {
+    "titre": "Foreign workers: registered employers and licensed recruiters",
+    "texte": "An employer will be able to recruit or hire a foreign national only with a certificate of registration issued under the Act. A foreign worker recruiter or immigration consultant will need a licence to offer services. Charging a foreign national a fee to hire them, or cutting a foreign worker’s pay to recover recruitment costs, will be prohibited. The maximum fine will be $1,000,000 for an individual (with up to 12 months in jail possible) and $1,500,000 for any other person such as a corporation."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par proclamation",
+     "en": "The entire Act, on a date set by proclamation"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-026.pdf"
+  },
+  {
+   "num": "25",
+   "sanction": "2026-05-14",
+   "chapitre": "SA 2026, c. 13",
+   "fr": {
+    "titre": "Écoles : hymne national chaque semaine et seulement deux drapeaux",
+    "texte": "Chaque école devra faire jouer l’hymne national au moins une fois par semaine. Un élève peut en être dispensé sur demande écrite signée par un parent. Seuls les drapeaux du Canada et de l’Alberta pourront être affichés, sauf ceux que le ministre permet par règlement. Les conseils scolaires devront s’abstenir de prendre des positions politiques, sociales ou idéologiques sans lien avec leurs obligations, alors que le contrat d’une direction générale et le nom d’une école publique exigeront l’accord du ministre."
+   },
+   "en": {
+    "titre": "Schools: national anthem every week and only two flags",
+    "texte": "Every school will have to play the national anthem at least once a week. A student can be excused through a written request signed by a parent. Only the Canadian and Alberta flags will be allowed, except flags the Minister permits by regulation. School boards will have to refrain from political, social or ideological positions not related to their duties, while a superintendent’s contract and the name of a public school building will need the Minister’s approval."
+   },
+   "etapes": [
+    {
+     "date": "2026-05-14",
+     "fr": "L’article 23 (soutiens en lecture, écriture et calcul après un dépistage), dès la sanction",
+     "en": "Section 23 (literacy and numeracy supports after a screening), on Royal Assent"
+    },
+    {
+     "date": null,
+     "fr": "Le reste de la loi, à une date fixée par proclamation",
+     "en": "The rest of the Act, on a date set by proclamation"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-025.pdf"
+  },
+  {
+   "num": "24",
+   "sanction": "2026-05-14",
+   "chapitre": "SA 2026, c. A-37.7",
+   "fr": {
+    "titre": "Le nom « Alberta Whisky » sera protégé",
+    "texte": "Un fabricant ne pourra vendre ou annoncer un spiritueux sous le nom « Alberta Whisky » que s’il est désigné par la Commission des jeux, des alcools et du cannabis de l’Alberta. Le spiritueux doit être produit entièrement en Alberta, avec de l’eau de l’Alberta et au moins les 2/3 du poids des céréales cultivées en Alberta, en plus de respecter les normes du whisky canadien. La Commission doit le désigner quand le fabricant le déclare et peut retirer la désignation si les normes ou la loi ne sont pas respectées. Le fabricant peut demander une révision au chef de la direction dans les 30 jours."
+   },
+   "en": {
+    "titre": "The “Alberta Whisky” name will be protected",
+    "texte": "A manufacturer will only be able to sell or advertise a spirit as “Alberta Whisky” if the Alberta Gaming, Liquor and Cannabis Commission designates it. The spirit must be produced entirely in Alberta with Alberta water, use cereal grain of which at least 2/3 by weight is grown in Alberta and meet the Canadian whisky standards. The Commission must designate it when the manufacturer declares it and may revoke the designation if the standards or the Act are not met. The manufacturer can ask the chief executive officer for a review within 30 days."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par proclamation",
+     "en": "The entire Act, on a date set by proclamation"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-024.pdf"
+  },
+  {
+   "num": "22",
+   "sanction": "2026-05-14",
+   "chapitre": "SA 2026, c. 6",
+   "fr": {
+    "titre": "Cruauté envers les animaux : amende maximale portée à 250 000 $",
+    "texte": "Une infraction vaudra une amende d’au plus 250 000 $, jusqu’à 12 mois de prison, ou les deux. L’amende maximale était de 20 000 $. La personne responsable d’un animal devra lui assurer des conditions sanitaires, une lumière appropriée et assez d’occasions de bouger et d’exprimer ses comportements naturels. Un agent de la paix pourra arrêter un véhicule qui transporte un animal s’il soupçonne une détresse, alors que l’usage d’un animal dans un sport, y compris les courses de chariots et le rodéo, reste permis s’il suit les pratiques raisonnables et généralement acceptées."
+   },
+   "en": {
+    "titre": "Animal cruelty: maximum fine raised to $250,000",
+    "texte": "An offence will carry a fine of not more than $250,000, up to 12 months in jail, or both. The maximum fine was $20,000. A person responsible for an animal will have to provide sanitary conditions, appropriate light and adequate opportunity to move and express natural behaviours. A peace officer will be able to stop a vehicle carrying an animal if distress is suspected, while using an animal in a sporting activity, including chuckwagon racing and rodeo, stays allowed if it follows reasonable and generally accepted practices."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par proclamation",
+     "en": "The entire Act, on a date set by proclamation"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-022.pdf",
+   "sources": [
+    {
+     "url": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_am-022-A1.pdf",
+     "fr": "L’amendement A1 adopté le 22 avril 2026",
+     "en": "Amendment A1 agreed to on April 22, 2026"
+    }
+   ]
+  },
+  {
+   "num": "18",
+   "sanction": "2026-05-14",
+   "chapitre": "SA 2026, c. S-0.3",
+   "fr": {
+    "titre": "Aide médicale à mourir : réservée aux personnes dont la mort est prévisible dans les 12 mois",
+    "texte": "Un médecin ou une infirmière praticienne ne pourra fournir l’aide médicale à mourir qu’à une personne d’au moins 18 ans dont la mort naturelle est raisonnablement prévisible dans les 12 mois, de l’avis de 2 praticiens approuvés. La demande ne pourra pas reposer uniquement sur une maladie mentale et un membre adulte de la famille devra en être témoin s’il est raisonnablement disponible. Un professionnel de la santé ne pourra parler de l’aide médicale à mourir que si la personne le demande d’elle-même. Si un établissement désigné refuse ce service, le ministre doit fixer autour de lui une zone de 150 mètres où il ne peut pas être fourni."
+   },
+   "en": {
+    "titre": "Medical assistance in dying: limited to people whose death is foreseeable within 12 months",
+    "texte": "A physician or nurse practitioner will only be able to provide medical assistance in dying to a person at least 18 years old whose natural death is reasonably foreseeable within 12 months, in the opinion of 2 approved practitioners. The request cannot rest solely on a mental illness and an adult family member must witness it if one is reasonably available. A health professional will only be able to discuss medical assistance in dying if the person asks on their own initiative. If a prescribed facility refuses the service, the Minister must set a 150-metre zone around it where the service cannot be provided."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par proclamation",
+     "en": "The entire Act, on a date set by proclamation"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-018.pdf"
+  },
+  {
+   "num": "23",
+   "sanction": "2026-04-16",
+   "chapitre": "SA 2026, c. 4",
+   "fr": {
+    "titre": "Élections : les hypertrucages trompeurs de politiciens sont interdits",
+    "texte": "Il est interdit de créer ou de diffuser un hypertrucage (deepfake) d’un chef de parti, d’un ministre, d’un député, d’un candidat ou d’un responsable électoral susceptible de tromper les électeurs, sauf si la personne y a consenti. Le commissaire aux élections peut ordonner de cesser et de détruire l’hypertrucage, sous peine d’une amende d’au plus 10 000 $ par jour pour une personne et 100 000 $ par jour pour une organisation. Une pétition d’initiative citoyenne ne pourra plus être lancée dans les 12 mois qui précèdent ou qui suivent une élection générale. Pour 2026, le seuil de divulgation des salaires du secteur public sera de 130 000 $."
+   },
+   "en": {
+    "titre": "Elections: misleading deepfakes of politicians are banned",
+    "texte": "No one may create or distribute a deepfake of a party leader, Minister, MLA, candidate or election official that is likely to mislead electors, unless the person consented. The Election Commissioner may order the deepfake stopped and destroyed, with a fine of up to $10,000 a day for a person and $100,000 a day for an entity that does not comply. A citizen initiative petition will no longer be allowed in the 12 months before or after a general election. For 2026, the public sector salary disclosure threshold will be $130,000."
+   },
+   "etapes": [
+    {
+     "date": "2026-04-16",
+     "fr": "Dès la sanction : les hypertrucages, les scrutateurs des pétitions de révocation et le reste de la loi",
+     "en": "On Royal Assent: deepfakes, recall petition scrutineers and the rest of the Act"
+    },
+    {
+     "date": "2027-01-01",
+     "fr": "Le 1er janvier 2027 : le nouveau seuil de divulgation des salaires du secteur public",
+     "en": "January 1, 2027: the new public sector salary disclosure threshold"
+    },
+    {
+     "date": null,
+     "fr": "À une date fixée par proclamation : les changements à la Citizen Initiative Act",
+     "en": "On a date set by proclamation: the changes to the Citizen Initiative Act"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-023.pdf"
+  },
+  {
+   "num": "21",
+   "sanction": "2026-04-16",
+   "chapitre": "SA 2026, c. I-9.5",
+   "fr": {
+    "titre": "Biens et services approuvés ailleurs au Canada acceptés en Alberta",
+    "texte": "Un bien qui respecte les normes et a reçu les approbations d’une autre province, d’un territoire ou du fédéral sera traité comme s’il respectait celles de l’Alberta, sans test, approbation ni frais supplémentaires, sauf exigences prévues par règlement. Un fournisseur de services qui détient une autorisation équivalente ailleurs au Canada et y est en règle aura droit à une autorisation en Alberta, sous réserve des règlements. Chaque ministre devra décider quels domaines sous sa responsabilité échappent à ces règles et les exempter par arrêté. La loi ne vise pas les professions et métiers régis par la Labour Mobility Act ou la Fair Registration Practices Act."
+   },
+   "en": {
+    "titre": "Goods and services approved elsewhere in Canada accepted in Alberta",
+    "texte": "A good that meets the standards and has the approvals of another province, a territory or Canada will be treated as meeting Alberta’s, with no extra testing, approval or fees unless required by regulation. A service provider holding an equivalent authorization elsewhere in Canada and in good standing there will be entitled to an Alberta authorization, subject to the regulations. Each Minister will have to decide which matters under their administration are excluded from these rules and exempt them by order. The Act does not cover professions and trades governed by the Labour Mobility Act or the Fair Registration Practices Act."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par proclamation",
+     "en": "The entire Act, on a date set by proclamation"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-021.pdf"
+  },
+  {
+   "num": "15",
+   "sanction": "2026-04-16",
+   "chapitre": "SA 2026, c. 5",
+   "fr": {
+    "titre": "Nouvelle police provinciale : des employés de l’État peuvent y être transférés sans indemnité de départ",
+    "texte": "Le ministre peut, par arrêté, transférer des employés de l’État au service de police indépendant de l’Alberta. Un employé transféré à un poste à peu près semblable n’a droit à aucune indemnité de départ ni à aucun préavis. Sa convention collective et son syndicat le suivent chez le nouvel employeur. Le ministre ne doit pas publier un arrêté qui nomme un employé."
+   },
+   "en": {
+    "titre": "New provincial police: government employees can be transferred with no severance",
+    "texte": "The Minister may, by order, transfer government employees to Alberta’s independent agency police service. An employee moved to a substantially similar position is not entitled to severance pay or notice. The collective agreement and the union carry over to the new employer. The Minister must not publish a transfer order that names an employee."
+   },
+   "etapes": [
+    {
+     "date": "2026-04-16",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The entire Act, on Royal Assent"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-015.pdf"
+  },
+  {
+   "num": "20",
+   "sanction": "2026-03-26",
+   "chapitre": "SA 2026, c. 2",
+   "fr": {
+    "titre": "Budget 2025-2026 : crédits supplémentaires votés",
+    "texte": "Il s’agit des crédits supplémentaires votés pour l’exercice qui s’est terminé le 31 mars 2026. La loi accorde 326 164 000 $ de dépenses de plus au gouvernement, 17 843 000 $ en investissements en capital et 202 200 000 $ en opérations financières. L’Assemblée législative reçoit 18 170 000 $ de plus. La loi transfère aussi 721 289 000 $ du ministère des Services hospitaliers et chirurgicaux vers celui de l’Hébergement et des Services sociaux (Assisted Living and Social Services)."
+   },
+   "en": {
+    "titre": "2025-2026 budget: supplementary supply voted",
+    "texte": "These are the supplementary amounts voted for the fiscal year that ended March 31, 2026. The Act grants the government $326,164,000 more in expense, $17,843,000 in capital investment and $202,200,000 in financial transactions. The Legislative Assembly receives $18,170,000 more. The Act also moves $721,289,000 from the Department of Hospital and Surgical Health Services to the Department of Assisted Living and Social Services."
+   },
+   "etapes": [
+    {
+     "date": "2026-03-26",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The entire Act, on Royal Assent"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-020.pdf"
+  },
+  {
+   "num": "19",
+   "sanction": "2026-03-26",
+   "chapitre": "SA 2026, c. 1",
+   "fr": {
+    "titre": "Budget 2026-2027 : les crédits de l’année sont votés",
+    "texte": "Il s’agit des crédits votés pour l’exercice qui se termine le 31 mars 2027. La loi accorde 62 475 782 000 $ en dépenses, 4 760 259 000 $ en investissements en capital, 1 445 081 000 $ en opérations financières et 2 000 000 000 $ pour les imprévus. L’Assemblée législative reçoit 217 670 000 $. Les plus gros crédits de dépenses vont aux Services de santé primaires et préventifs (14 901 507 000 $) et à l’Hébergement et aux Services sociaux (11 926 347 000 $)."
+   },
+   "en": {
+    "titre": "2026-2027 budget: the year’s spending is voted",
+    "texte": "These are the amounts voted for the fiscal year ending March 31, 2027. The Act grants $62,475,782,000 in expense, $4,760,259,000 in capital investment, $1,445,081,000 in financial transactions and $2,000,000,000 for contingencies. The Legislative Assembly receives $217,670,000. The largest expense votes go to Primary and Preventative Health Services ($14,901,507,000) and Assisted Living and Social Services ($11,926,347,000)."
+   },
+   "etapes": [
+    {
+     "date": "2026-03-26",
+     "fr": "Toute la loi, dès la sanction",
+     "en": "The entire Act, on Royal Assent"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-019.pdf"
+  },
+  {
+   "num": "17",
+   "sanction": "2026-03-26",
+   "chapitre": "SA 2026, c. 3",
+   "fr": {
+    "titre": "Taxe d’hébergement touristique haussée à 6 %",
+    "texte": "La taxe sur l’hébergement passe de 4 % à 6 % du prix pour l’hébergement acheté après le 31 mars 2026. Dès l’année d’imposition 2027, un seul crédit d’impôt de l’Alberta pour aidant naturel remplace deux crédits, avec un montant de base de 13 180 $ réduit du revenu de la personne à charge au-delà de 20 956 $. Le prélèvement sur l’équipement informatique des centres de données change de formule et l’exemption des centres qui ne sont pas reliés au réseau électrique disparaît, rétroactivement au 1er janvier 2026. La loi touche aussi les caisses d’épargne (credit unions) et les régimes de retraite d’employeurs."
+   },
+   "en": {
+    "titre": "Tourism levy raised to 6%",
+    "texte": "The tourism levy goes from 4% to 6% of the price for accommodation purchased after March 31, 2026. Starting in the 2027 taxation year, a single Alberta caregiver credit replaces two credits, with a base amount of $13,180 reduced by the dependant’s income over $20,956. The levy on data centre computing equipment gets a new formula and the exemption for centres not connected to the power grid is removed, retroactive to January 1, 2026. The Act also changes rules for credit unions and employment pension plans."
+   },
+   "etapes": [
+    {
+     "date": "2026-01-01",
+     "fr": "Le prélèvement sur les centres de données (art. 1), avec effet rétroactif au 1er janvier 2026",
+     "en": "The data centre levy (s. 1), retroactive to January 1, 2026"
+    },
+    {
+     "date": "2026-03-26",
+     "fr": "Le reste de la loi, dès la sanction, sauf les parties ci-dessous",
+     "en": "The rest of the Act, on Royal Assent, except the parts below"
+    },
+    {
+     "date": "2026-04-01",
+     "fr": "La taxe d’hébergement à 6 % (art. 7)",
+     "en": "The 6% tourism levy (s. 7)"
+    },
+    {
+     "date": "2027-01-01",
+     "fr": "Le nouveau crédit pour aidant naturel (art. 2)",
+     "en": "The new caregiver credit (s. 2)"
+    },
+    {
+     "date": null,
+     "fr": "Les règles de liquidité des caisses (art. 4(9) à (11) et (20)) et une partie des changements aux régimes de retraite (art. 5(2), (3), (5) à (7), (10), (11), (13) et (15)), à une date fixée par proclamation",
+     "en": "Credit union liquidity rules (s. 4(9) to (11) and (20)) and part of the pension plan changes (s. 5(2), (3), (5) to (7), (10), (11), (13) and (15)), on a date set by proclamation"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-017.pdf"
+  },
+  {
+   "num": "16",
+   "sanction": "2026-03-26",
+   "chapitre": "SA 2026, c. T-6.7",
+   "fr": {
+    "titre": "Tourisme : un cadre pour les frais de marketing de destination",
+    "texte": "Un hébergeur ou un fournisseur d’expériences touristiques pourra exiger des frais de marketing de destination au taux établi pour sa région, sans y être obligé. Le ministre désignera un seul organisme de marketing de destination par région et l’argent, détenu en fiducie par un fiduciaire désigné, ne pourra servir qu’aux fins prévues par règlement. Aucuns frais d’administration ne pourront être ajoutés pour percevoir ces frais et un fournisseur d’hébergement devra afficher tous les frais obligatoires au moment de la réservation. Une infraction sera passible d’une amende d’au plus 3 fois le montant obtenu, d’au plus 2 ans de prison ou des deux."
+   },
+   "en": {
+    "titre": "Tourism: a framework for destination marketing fees",
+    "texte": "An accommodation or tourism experience operator will be able to charge a destination marketing fee at the rate set for its area, but will not be required to. The Minister will designate only one destination marketing organization per area and the money, held in trust by a designated trustee, may be used only for purposes set by regulation. No administrative fee may be added for collecting the fee and an accommodation provider will have to disclose all mandatory fees and charges at the time of booking. An offence will be punishable by a fine of up to 3 times the amount obtained, up to 2 years in jail or both."
+   },
+   "etapes": [
+    {
+     "date": null,
+     "fr": "Toute la loi, à une date fixée par proclamation",
+     "en": "The entire Act, on a date set by proclamation"
+    }
+   ],
+   "source": "https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-016.pdf"
+  }
+ ]
+}
