@@ -203,8 +203,9 @@
          loi, et /votes reste lié du pied de page et de la page des projets. -->
     <!-- N.-B. : l'onglet Archives, comme chez DQ (Martin, 9 nov. 2026), même avant la première
          législature terminée. Toujours pas de page Promesses : aucune promesse du N.-B. -->
-    <a href="/archives" data-view="archives"><span class="n">04</span><span data-i18n="nav.archives">Archives</span></a>
-    <a href="/lexique" data-view="lexique"><span class="n">05</span><span data-i18n="nav.lexique">Lexique</span></a>
+    <a href="/nouvelles-lois" data-view="nouvelles-lois"><span class="n">04</span><span data-i18n="nav.nouvelleslois">Loi +</span></a>
+    <a href="/archives" data-view="archives"><span class="n">05</span><span data-i18n="nav.archives">Archives</span></a>
+    <a href="/lexique" data-view="lexique"><span class="n">06</span><span data-i18n="nav.lexique">Lexique</span></a>
     <a href="/mon-dossier" data-view="mondossier" class="nav-mondossier"><span class="n">★</span><span data-i18n="nav.mondossier">Mon dossier</span></a>
     <!-- Le menu des villes a quitté la barre d'onglets le 9 novembre 2026 : il est redevenu la
          pastille à côté du nom du site, comme chez DossierQuébec. Voir .brand plus haut. -->
@@ -322,7 +323,7 @@ function goToFederal(evt){
     <div id="billsList"><article class="bill-prerendu">
 <h2>Projet de loi 213 : Loi de 2026 modifiant l'impôt sur le revenu des particuliers de l'Alberta (crédits d'impôt pour bénévoles des services d'urgence)</h2>
 <p>Sanctionné le 3 décembre 2026 (SA 2026, c15) · Parrain : Brandon Lunty</p>
-<ul class="bill-summary-list"><li>Crée un nouveau crédit d'impôt pour les pompiers volontaires qui font au moins 200 heures de service admissible par année</li><li>Crée un crédit semblable pour les bénévoles d'organismes de recherche et sauvetage admissibles faisant au moins 200 heures par année</li><li>Les deux crédits correspondent à un pourcentage déterminé de 3000 $, déduit de l'impôt provincial à payer</li><li>Les heures de pompier volontaire et de recherche et sauvetage peuvent être combinées pour atteindre le seuil de 200 heures</li><li>Une personne ne peut pas réclamer les deux crédits pour la même année</li><li>Les bénévoles peuvent devoir fournir un certificat écrit du chef des pompiers ou du président de l'organisme confirmant leurs heures</li><li>Plusieurs autres articles de la loi sont mis à jour pour tenir compte de ces nouveaux crédits dans les calculs d'impôt</li></ul><details class="bill-votes"><summary>Qui a voté pour ou contre</summary><p class="bill-votes-note"><b>Il n’existe pas de liste de noms pour cette loi.</b> Elle a été adoptée de vive voix : les député·e·s répondent de leur place, et seule l’issue est consignée au Journal de l’Assemblée. Personne n’est compté.</p><p class="bill-votes-note">Une liste nom par nom existe seulement lors d’un <b>vote par appel nominal</b> : chaque député·e est alors compté·e pour ou contre, et son nom est inscrit au Journal. <a href="https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&amp;session=2&amp;sectionb=d&amp;btn=i" target="_blank" rel="noopener">Le projet sur le site de l’Assemblée</a>.</p></details>
+<ul class="bill-summary-list"><li>Crée un nouveau crédit d'impôt pour les pompiers volontaires qui font au moins 200 heures de service admissible par année</li><li>Crée un crédit semblable pour les bénévoles d'organismes de recherche et sauvetage admissibles faisant au moins 200 heures par année</li><li>Les deux crédits correspondent à un pourcentage déterminé de 6000 $, déduit de l'impôt provincial à payer</li><li>Les heures de pompier volontaire et de recherche et sauvetage peuvent être combinées pour atteindre le seuil de 200 heures</li><li>Une personne ne peut pas réclamer les deux crédits pour la même année</li><li>Les bénévoles peuvent devoir fournir un certificat écrit du chef des pompiers ou du président de l'organisme confirmant leurs heures</li><li>Plusieurs autres articles de la loi sont mis à jour pour tenir compte de ces nouveaux crédits dans les calculs d'impôt</li></ul><details class="bill-votes"><summary>Qui a voté pour ou contre</summary><p class="bill-votes-note"><b>Il n’existe pas de liste de noms pour cette loi.</b> Elle a été adoptée de vive voix : les député·e·s répondent de leur place, et seule l’issue est consignée au Journal de l’Assemblée. Personne n’est compté.</p><p class="bill-votes-note">Une liste nom par nom existe seulement lors d’un <b>vote par appel nominal</b> : chaque député·e est alors compté·e pour ou contre, et son nom est inscrit au Journal. <a href="https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&amp;session=2&amp;sectionb=d&amp;btn=i" target="_blank" rel="noopener">Le projet sur le site de l’Assemblée</a>.</p></details>
 <p><a href="https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&amp;session=2&amp;sectionb=d&amp;btn=i" rel="noopener">Le projet de loi sur le site de l’Assemblée législative (assembly.ab.ca)</a></p>
 </article></div>
     <div class="prerendu" data-prerendu="bills">
@@ -431,6 +432,9 @@ function goToFederal(evt){
        chacune (projets de loi, votes), dessinées par commun/dq.js (renderArchives) depuis
        data/archives/index.json. La 61e y entrera seule à l'ouverture de la 62e ; d'ici là, la
        page le dit. Pas de promesses ni d'anciens ministres, contrairement à DQ. -->
+  <!-- LES NOUVELLES LOIS (14 déc. 2026, repris de DossierQuébec) : scripts/build-nouvelles-lois.js. -->
+  
+
   
 
   <!-- LEXIQUE (fusion : personnes, lexique, apropos) -->
@@ -480,6 +484,7 @@ function goToFederal(evt){
     <a href="/projets-de-loi" data-i18n="nav.projets">Projets de loi</a>
     <a href="/votes" data-i18n="nav.votes">Votes</a>
     <a href="/archives" data-i18n="nav.archives">Archives</a>
+    <a href="/nouvelles-lois" data-i18n="fil.nouvelleslois">Nouvelles lois</a>
     <a href="/lexique" data-i18n="nav.lexique">Lexique</a>
     <a href="/sources" data-i18n="fil.bd">Mises à jour du site</a>
     <a href="/mon-dossier" data-i18n="nav.mondossier">Mon dossier</a>

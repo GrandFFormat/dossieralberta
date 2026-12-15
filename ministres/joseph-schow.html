@@ -205,8 +205,9 @@
          loi, et /votes reste lié du pied de page et de la page des projets. -->
     <!-- N.-B. : l'onglet Archives, comme chez DQ (Martin, 9 nov. 2026), même avant la première
          législature terminée. Toujours pas de page Promesses : aucune promesse du N.-B. -->
-    <a href="/archives" data-view="archives"><span class="n">04</span><span data-i18n="nav.archives">Archives</span></a>
-    <a href="/lexique" data-view="lexique"><span class="n">05</span><span data-i18n="nav.lexique">Lexique</span></a>
+    <a href="/nouvelles-lois" data-view="nouvelles-lois"><span class="n">04</span><span data-i18n="nav.nouvelleslois">Loi +</span></a>
+    <a href="/archives" data-view="archives"><span class="n">05</span><span data-i18n="nav.archives">Archives</span></a>
+    <a href="/lexique" data-view="lexique"><span class="n">06</span><span data-i18n="nav.lexique">Lexique</span></a>
     <a href="/mon-dossier" data-view="mondossier" class="nav-mondossier"><span class="n">★</span><span data-i18n="nav.mondossier">Mon dossier</span></a>
     <!-- Le menu des villes a quitté la barre d'onglets le 9 novembre 2026 : il est redevenu la
          pastille à côté du nom du site, comme chez DossierQuébec. Voir .brand plus haut. -->
@@ -281,7 +282,7 @@ function goToFederal(evt){
       <div class="min-colphoto"></div>
       <div class="min-tete">
         <h1 class="hero-h1 hero-h1-md"><span class="hero-sujet"><span class="fr-txt">Ministre de l’Alberta</span><span class="en-txt">Alberta minister</span></span><span>Joseph Schow</span></h1>
-        <p class="view-hero-sub"><span class="fr-txt">Joseph Schow est ministre de l'Emploi, de l'Économie, du Commerce et de l'Immigration dans le gouvernement Smith (au 14 décembre 2026).</span><span class="en-txt">Joseph Schow is a member of the Smith government’s Executive Council (as of December 14, 2026).</span></p>
+        <p class="view-hero-sub"><span class="fr-txt">Joseph Schow est ministre de l'Emploi, de l'Économie, du Commerce et de l'Immigration dans le gouvernement Smith (au 15 décembre 2026).</span><span class="en-txt">Joseph Schow is a member of the Smith government’s Executive Council (as of December 15, 2026).</span></p>
         <button class="follow-btn" onclick="toggleFollow('Joseph Schow')" data-i18n="btn.follow">Suivre</button>
       </div>
     </div>
@@ -339,6 +340,9 @@ function goToFederal(evt){
        chacune (projets de loi, votes), dessinées par commun/dq.js (renderArchives) depuis
        data/archives/index.json. La 61e y entrera seule à l'ouverture de la 62e ; d'ici là, la
        page le dit. Pas de promesses ni d'anciens ministres, contrairement à DQ. -->
+  <!-- LES NOUVELLES LOIS (14 déc. 2026, repris de DossierQuébec) : scripts/build-nouvelles-lois.js. -->
+  
+
   
 
   <!-- LEXIQUE (fusion : personnes, lexique, apropos) -->
@@ -388,6 +392,7 @@ function goToFederal(evt){
     <a href="/projets-de-loi" data-i18n="nav.projets">Projets de loi</a>
     <a href="/votes" data-i18n="nav.votes">Votes</a>
     <a href="/archives" data-i18n="nav.archives">Archives</a>
+    <a href="/nouvelles-lois" data-i18n="fil.nouvelleslois">Nouvelles lois</a>
     <a href="/lexique" data-i18n="nav.lexique">Lexique</a>
     <a href="/sources" data-i18n="fil.bd">Mises à jour du site</a>
     <a href="/mon-dossier" data-i18n="nav.mondossier">Mon dossier</a>

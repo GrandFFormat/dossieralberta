@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-14",
+    "volet": "assemblee",
+    "fr": {
+      "titre": "Loi + : les nouvelles lois de 2026, mois par mois",
+      "texte": "Un nouvel onglet, Loi +, résume en quelques phrases chaque loi sanctionnée depuis janvier 2026, mois par mois. Chaque boîte dit ce qui s’applique déjà et ce qui reste à venir, avec un lien vers le texte officiel. Pour commencer : 35 lois."
+    },
+    "en": {
+      "titre": "Law +: 2026’s new laws, month by month",
+      "texte": "A new tab, Law +, sums up in a few sentences every law given Royal Assent since January 2026, month by month. Each box says what already applies and what is still to come, with a link to the official text. To start: 35 laws."
+    }
+  },
+  {
     "date": "2026-12-07",
     "volet": "site",
     "fr": {

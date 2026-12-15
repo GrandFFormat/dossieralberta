@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Consentement (Loi 25) : par défaut, Google Analytics n'a PAS le droit de déposer de témoins.
+     La bannière (commun/consentement.js) passe analytics_storage à « granted » après « Accepter ». -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { analytics_storage: (function(){ try { return localStorage.getItem('dq:temoins') === 'oui' ? 'granted' : 'denied'; } catch (e) { return 'denied'; } })(), ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
+</script>
+<!-- Google Analytics : propriété DossierAlberta (3 déc. 2026). -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-77C75PCNQ0"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-77C75PCNQ0', { content_group: 'Assemblée' });
+</script>
+<script src="/commun/consentement.js" defer></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+/* La langue, avant d'afficher quoi que ce soit — EXACTEMENT la décision de langueDeDepart
+   (commun/dq.js) : « ?lang=en » dans l'adresse, sinon le choix gardé dans dvq:langue (commun à
+   tout le site) ; en revenant par Précédent ou Suivant, le choix gardé passe avant l'adresse.
+   En anglais, la page reste cachée le temps que dq.js la traduise : 1,5 s au plus, même s'il
+   échoue. lang="en" n'est posé qu'au moment de traduire (dq.js) : si la traduction n'arrive pas,
+   la page française ne s'annonce pas en anglais.
+   Tout est dans une fonction : une variable globale ici entrerait en collision avec les
+   déclarations de dq.js et le ferait planter en entier. */
+(function(){
+  try{
+    var valide = function(l){ return l === 'en' || l === 'fr'; };
+    var gardee = null;
+    try{ gardee = localStorage.getItem('dvq:langue'); }catch(e){}
+    var q = new URLSearchParams(location.search).get('lang');
+    var nav = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+    var parHistorique = !!nav && nav.type === 'back_forward';
+    var choix = (parHistorique && valide(gardee)) ? gardee : (valide(q) ? q : gardee);
+    if(choix !== 'en') return;
+    var racine = document.documentElement;
+    racine.classList.add('dq-en');
+    setTimeout(function(){ racine.classList.add('dq-pret'); }, 1500);
+  }catch(e){}
+})();
+</script>
+<title>Nouvelles lois de l’Alberta, mois par mois — DossierAlberta</title>
+<meta name="description" content="Chaque loi de l’Alberta sanctionnée depuis janvier 2026, mois par mois : ce qu'elle change, ce qui est déjà en vigueur et ce qui reste à venir.">
+<link rel="canonical" href="https://dossieralberta.ca/nouvelles-lois">
+<link rel="alternate" hreflang="fr-CA" href="https://dossieralberta.ca/nouvelles-lois">
+<link rel="alternate" hreflang="en-CA" href="https://dossieralberta.ca/en/nouvelles-lois">
+<link rel="alternate" hreflang="x-default" href="https://dossieralberta.ca/nouvelles-lois">
+<!-- Plus de <link rel="alternate"> vers /feed.xml : le flux RSS est réservé aux abonné·e·s depuis le
+     21 oct. 2026 (api/feed.js), chacun avec son adresse personnelle dans Mon dossier. -->
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0E4FC1">
+
+<!-- Open Graph (aperçu au partage : Facebook, LinkedIn, iMessage…) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DossierAlberta">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:title" content="Nouvelles lois de l’Alberta, mois par mois — DossierAlberta">
+<meta property="og:description" content="Chaque loi de l’Alberta sanctionnée depuis janvier 2026, mois par mois : ce qu'elle change, ce qui est déjà en vigueur et ce qui reste à venir.">
+<meta property="og:url" content="https://dossieralberta.ca/nouvelles-lois">
+<meta property="og:image" content="https://dossieralberta.ca/dossieralberta-partage.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DossierAlberta — veille citoyenne de l'Assemblée législative de l’Alberta">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nouvelles lois de l’Alberta, mois par mois — DossierAlberta">
+<meta name="twitter:description" content="Chaque loi de l’Alberta sanctionnée depuis janvier 2026, mois par mois : ce qu'elle change, ce qui est déjà en vigueur et ce qui reste à venir.">
+<meta name="twitter:image" content="https://dossieralberta.ca/dossieralberta-partage.png">
+
+<link rel="icon" type="image/svg+xml" href="/commun/nb.svg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="48x48" href="/commun/nb-48.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/commun/nb-512.png">
+<link rel="apple-touch-icon" href="/commun/nb-512.png">
+
+<!-- Données structurées (aide Google à comprendre le site) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://dossieralberta.ca/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Nouvelles lois",
+      "item": "https://dossieralberta.ca/nouvelles-lois"
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/commun/dq.css">
+<!-- Le design de l’Alberta, posé par-dessus dq.css. Il apporte ses polices (Barlow,
+     servies par le site, commun/polices/) : plus rien n'est chargé chez Google Fonts. -->
+<link rel="stylesheet" href="/commun/nb.css">
+</head>
+<body data-page="nouvelles-lois" data-donnees="stats">
+<a class="saut-contenu" href="#contenu" data-i18n="saut.contenu">Aller au contenu</a>
+
+<!-- Ticker brutaliste : bande noire défilante — contenu rempli avec les VRAIES
+     données par renderTicker() (appelé une fois les datasets chargés). -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span class="ticker-text" id="tickerA">● DossierAlberta — site citoyen indépendant · vraies données publiques&nbsp;&nbsp;&nbsp;</span>
+    <span class="ticker-text" id="tickerB">● DossierAlberta — site citoyen indépendant · vraies données publiques&nbsp;&nbsp;&nbsp;</span>
+  </div>
+</div>
+
+<div id="dq-topbar">
+<header class="top">
+  <div class="brand">
+    <div class="brand-text" role="button" tabindex="0" aria-label="Retour à l'aperçu" onclick="goToTab('apercu')">
+      <!-- Volontairement un div, et non un titre de niveau 1 : le nom du site se
+           répète sur chaque page, alors que le titre de niveau 1 doit annoncer
+           le sujet de LA page. C'est le titre de une de la vue active qui joue
+           ce rôle, et le générateur de pages de section s'en assure.
+           (Pas de balise écrite en toutes lettres dans ce commentaire : elle
+           fausserait les outils qui comptent les titres à l'expression
+           régulière.) -->
+      <div class="brand-title">Dossier<span class="brand-blue">Alberta</span></div>
+      <p>Qui siège, qui légifère, qui vote quoi</p>
+    </div>
+    <!-- Feuille d'érable : passerelle vers le site fédéral DossierCanada.
+         Flippe jaune ↔ rouge toutes les 20 s (voir le script plus bas). -->
+    <a class="maple-flip" id="mapleFlip" role="button" tabindex="0"
+       title="Aller au site fédéral — DossierCanada"
+       aria-label="Aller au site fédéral — DossierCanada"
+       onclick="goToFederal(event)">
+      <svg viewBox="-2015 -2000 4030 4030" aria-hidden="true"><path fill="currentColor" d="m-90 2030 45-863a95 95 0 0 0-111-98l-859 151 116-320a65 65 0 0 0-20-73l-941-762 212-99a65 65 0 0 0 34-79l-186-572 542 115a65 65 0 0 0 73-38l105-247 423 454a65 65 0 0 0 111-57l-204-1052 327 189a65 65 0 0 0 91-27l332-652 332 652a65 65 0 0 0 91 27l327-189-204 1052a65 65 0 0 0 111 57l423-454 105 247a65 65 0 0 0 73 38l542-115-186 572a65 65 0 0 0 34 79l212 99-941 762a65 65 0 0 0-20 73l116 320-859-151a95 95 0 0 0-111 98l45 863z"/></svg>
+    </a>
+    <!-- LES VILLES, EN PASTILLE (Martin, 9 novembre 2026). Elle était devenue un onglet le
+         7 novembre. Deux raisons de la ramener ici : ce menu ne mène pas à une section du site
+         mais à d'AUTRES sites, et dans la barre il vivait à l'intérieur d'un conteneur qui défile
+         (nav.tabs, overflow-x:auto). Or overflow-x:auto force overflow-y:auto : le panneau qui
+         descend sous la barre était découpé, donc invisible, et son débordement faisait
+         apparaître une barre de défilement grise en travers des onglets. Hors de la barre, le
+         conflit n'existe pas. -->
+    <details class="villes-menu" id="villesMenu">
+      <summary class="city-flip nav-villes" title="Les volets municipaux" aria-label="Les volets municipaux">
+        <span data-i18n="nav.villes">Villes</span>
+      </summary>
+      <ul>
+        <!-- Alberta : aucun volet de ville pour l'instant. -->
+        <li class="villes-rtv"><a id="lienRtv" href="/represente-ta-ville">+ <span data-i18n="nav.rtv">Représentez votre ville</span></a></li>
+      </ul>
+    </details>
+    <!-- Les volets municipaux (DossierVille) : un bouton « Villes » qui ouvre la liste.
+         Vrais liens <a href> : le clavier, le clic du milieu et « ouvrir dans un
+         nouvel onglet » fonctionnent sans une ligne de code. La barre oblique finale
+         est OBLIGATOIRE — sans elle, les chemins relatifs du volet (assets/, data/)
+         se résolvent depuis la racine du site. Plus de rel="nofollow" depuis le
+         21 sept. 2026 : les volets sont ouverts aux moteurs de recherche. Le chemin dit /quebec/ : c'est la
+         liste, sous « Villes », qui dit qu'il s'agit de la ville. -->
+  </div>
+  <!-- Nav DANS la ligne du header (maquette : logo | menu | contrôles sur
+       UNE seule rangée). Sur mobile, le nav devient le panneau plein écran
+       du hamburger (position:fixed), peu importe où il vit dans le DOM. -->
+  <nav class="tabs">
+    <div class="close-menu" id="closeMenuBtn"><span data-i18n="nav.close">Fermer</span> ✕</div>
+    <!-- De vrais liens, pas des <button> : un moteur de recherche ne suit pas un bouton, et
+         /ministres, /projets-de-loi, /votes et /lexique n'avaient aucun lien qu'il puisse suivre. -->
+    <a href="/" data-view="apercu"><span class="n">01</span><span data-i18n="nav.apercu">Aperçu</span></a>
+    <a href="/ministres" data-view="ministres"><span class="n">02</span><span data-i18n="nav.ministres">Ministres</span></a>
+    <a href="/projets-de-loi" data-view="projets"><span class="n">03</span><span data-i18n="nav.projets">Projets de loi</span></a>
+    <!-- Votes a quitté la barre le 30 oct. 2026 : les votes vivent dans les cartes des projets de
+         loi, et /votes reste lié du pied de page et de la page des projets. -->
+    <!-- N.-B. : l'onglet Archives, comme chez DQ (Martin, 9 nov. 2026), même avant la première
+         législature terminée. Toujours pas de page Promesses : aucune promesse du N.-B. -->
+    <a class="active" aria-current="page" href="/nouvelles-lois" data-view="nouvelles-lois"><span class="n">04</span><span data-i18n="nav.nouvelleslois">Loi +</span></a>
+    <a href="/archives" data-view="archives"><span class="n">05</span><span data-i18n="nav.archives">Archives</span></a>
+    <a href="/lexique" data-view="lexique"><span class="n">06</span><span data-i18n="nav.lexique">Lexique</span></a>
+    <a href="/mon-dossier" data-view="mondossier" class="nav-mondossier"><span class="n">★</span><span data-i18n="nav.mondossier">Mon dossier</span></a>
+    <!-- Le menu des villes a quitté la barre d'onglets le 9 novembre 2026 : il est redevenu la
+         pastille à côté du nom du site, comme chez DossierQuébec. Voir .brand plus haut. -->
+  </nav>
+  <div class="header-ctrls">
+    <a class="lien-benevoles" href="/benevoles" aria-label="S’impliquer / Get involved" title="S’impliquer / Get involved"><img class="paix-clair" src="/commun/paix-plein.svg" alt="" width="21" height="22"><img class="paix-sombre" src="/commun/paix-contour.svg" alt="" width="21" height="22"></a>
+    <div class="font-size-ctrl" id="fontSizeCtrl">
+      <button id="fontMinus" aria-label="Réduire le texte">A−</button>
+      <span id="fontPct">100%</span>
+      <button id="fontPlus" aria-label="Agrandir le texte">A+</button>
+    </div>
+    <!-- Aucun contenu textuel : l'icône est dessinée en CSS. Le nom accessible
+         vient donc entièrement de aria-label, que le JS tient à jour. -->
+    <button class="theme-toggle" id="themeToggle" aria-pressed="false" aria-label="Passer au thème sombre" title="Passer au thème sombre"></button>
+    <button class="lang-toggle" id="langToggle">English</button>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+</div>
+
+<script>
+/* Bascule le bloc logo+menu en mode compact après un peu de défilement.
+   Hystérésis (80 vs 20) pour éviter le clignotement autour du seuil. */
+(function(){
+  var bar = document.getElementById('dq-topbar');
+  var compact = false;
+  function onScroll(){
+    var y = window.scrollY;
+    if(!compact && y > 80){ compact = true; bar.classList.add('compact'); }
+    else if(compact && y < 20){ compact = false; bar.classList.remove('compact'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+})();
+
+// Ouvre le site fédéral DossierCanada dans un nouvel onglet.
+function goToFederal(evt){
+  if(evt) evt.stopPropagation();
+  window.open('https://dossiercanada.ca/', '_blank', 'noopener');
+}
+// Feuille d'érable : flippe jaune ↔ rouge toutes les 20 secondes.
+(function(){
+  var leaf = document.getElementById('mapleFlip');
+  if(!leaf) return;
+  setInterval(function(){ leaf.classList.toggle('is-red'); }, 20000);
+})();
+
+// Menu « Villes » : compte les clics vers chaque volet municipal (événement
+// personnalisé Vercel Web Analytics — onglet « Events » du tableau de bord), et
+// referme le menu quand on clique ailleurs ou qu'on appuie sur Échap.
+(function(){
+  var menu = document.getElementById('villesMenu');
+  if(!menu) return;
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.va) window.va('event', { name: 'clic_icone_ville', data: { ville: a.getAttribute('href') } });
+    });
+  });
+  document.addEventListener('click', function(e){ if(menu.open && !menu.contains(e.target)) menu.open = false; });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && menu.open){ menu.open = false; menu.querySelector('summary').focus(); } });
+})();
+</script>
+
+<div class="app" id="contenu" tabindex="-1">
+
+  <!-- APERÇU -->
+  <section class="view active" id="view-nouvelles-lois">
+    <nav class="fil-ariane" aria-label="Fil d'Ariane"><a href="/" data-i18n="fil.accueil">Accueil</a><span class="sep" aria-hidden="true">›</span><span aria-current="page" data-i18n="fil.nouvelleslois">Nouvelles lois</span></nav>
+    <div class="view-hero">
+      <h1 class="hero-h1 hero-h1-md">
+        <span class="hero-sujet" data-i18n="sujet.nouvelleslois">Les nouvelles lois de l’Alberta</span>
+        <span data-i18n="nlhero.l1">Ce qui a changé,</span>
+        <span class="hero-outline" data-i18n="nlhero.l2">mois par mois.</span>
+      </h1>
+      <p class="view-hero-sub" data-i18n="nlhero.sub"><b>Chaque loi de l’Alberta sanctionnée depuis janvier 2026, en quelques phrases.</b> Une loi sanctionnée n’est pas toujours en vigueur : chaque boîte dit ce qui s’applique déjà et ce qui reste à venir.</p>
+    </div>
+    <p class="nl-compte"><span class="nl-vert"><b>7</b> <span class="fr-txt" lang="fr">en vigueur</span><span class="en-txt" lang="en">in force</span></span><span class="nl-jaune"><b>18</b> <span class="fr-txt" lang="fr">en vigueur en partie</span><span class="en-txt" lang="en">partly in force</span></span><span class="nl-gouvernement"><b>8</b> <span class="fr-txt" lang="fr">date fixée par le gouvernement</span><span class="en-txt" lang="en">date set by the government</span></span><span class="nl-gris"><b>2</b> <span class="fr-txt" lang="fr">pas encore en vigueur</span><span class="en-txt" lang="en">not yet in force</span></span></p>
+    <nav class="nl-mois" aria-label="Mois / Months"><a href="#december-2026"><span class="fr-txt" lang="fr">Décembre 2026</span><span class="en-txt" lang="en">December 2026</span> <small>14</small></a><a href="#may-2026"><span class="fr-txt" lang="fr">Mai 2026</span><span class="en-txt" lang="en">May 2026</span> <small>14</small></a><a href="#april-2026"><span class="fr-txt" lang="fr">Avril 2026</span><span class="en-txt" lang="en">April 2026</span> <small>3</small></a><a href="#march-2026"><span class="fr-txt" lang="fr">Mars 2026</span><span class="en-txt" lang="en">March 2026</span> <small>4</small></a></nav>
+    <h2 class="nl-titre" id="december-2026"><span class="fr-txt" lang="fr">Décembre 2026</span><span class="en-txt" lang="en">December 2026</span></h2>
+    <div class="nl-liste">
+      <article class="nl-carte nl-gris" id="loi-213">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">Pas encore en vigueur</span><span class="en-txt" lang="en">Not yet in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Pompiers volontaires et bénévoles en recherche et sauvetage : un crédit d’impôt dès 2027</span><span class="en-txt" lang="en">Volunteer firefighters and search and rescue volunteers: a tax credit starting in 2027</span></h3>
+        <p><span class="fr-txt" lang="fr">Un pompier volontaire ou un bénévole en recherche et sauvetage qui donne au moins 200 heures de service dans l’année pourra réduire son impôt de l’Alberta. Le crédit se calcule sur un montant de 6 000 $, multiplié par le pourcentage prévu par la loi. On ne peut pas réclamer les deux crédits la même année. Le ministre pourra exiger une attestation des heures signée par le chef du service d’incendie ou le responsable de l’organisme.</span><span class="en-txt" lang="en">A volunteer firefighter or search and rescue volunteer who performs at least 200 hours of service in the year will be able to reduce their Alberta tax. The credit is based on an amount of $6,000 multiplied by the specified percentage for the year. Both credits cannot be claimed for the same year. The Minister will be able to demand a written certificate of hours from the fire chief or the organization’s leader.</span></p>
+        <ul class="nl-quand"><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Le 1er janvier 2027</b> : Toute la loi, le 1er janvier 2027</span><span class="en-txt" lang="en"><b>On January 1, 2027</b>: The entire Act, on January 1, 2027</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/213-31-2"><span class="fr-txt" lang="fr">Projet de loi 213 →</span><span class="en-txt" lang="en">Bill 213 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-213.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_am-213-A1.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">L’amendement A1 adopté le 23 novembre 2026 ↗</span><span class="en-txt" lang="en">Amendment A1, agreed to November 23, 2026 ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 3 décembre 2026 · SA 2026, c. 15</span><span class="en-txt" lang="en">Royal Assent on December 3, 2026 · SA 2026, c. 15</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-45">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Gaz naturel : le gouvernement pourra planifier les gazoducs et en construire</span><span class="en-txt" lang="en">Natural gas: the government will be able to plan and build pipelines</span></h3>
+        <p><span class="fr-txt" lang="fr">Le Cabinet pourra désigner une Natural Gas System Planning Authority chargée de planifier à long terme les infrastructures de gaz naturel de la province. Le ministre ou une entité de l’État pourra, avec l’approbation du Cabinet, construire une infrastructure prévue au plan qui ne serait pas construite autrement selon le ministre, puis la posséder et l’exploiter. Un propriétaire de gazoduc de transport ne pourra plus conclure une entente de planification du réseau sans l’approbation du Cabinet. Le Cabinet pourra désigner un gazoduc comme infrastructure essentielle et obliger la Commission des services publics à exiger une demande de permis.</span><span class="en-txt" lang="en">Cabinet will be able to designate a Natural Gas System Planning Authority to plan the province’s natural gas infrastructure over the long term. The Minister or a Crown owner will be able, with Cabinet approval, to build infrastructure identified in a plan that the Minister believes will not otherwise be built, then own and operate it. A gas transmission pipeline owner will no longer be able to enter into a system planning agreement unless Cabinet approves it. Cabinet will be able to designate a pipeline as critical infrastructure and require the Alberta Utilities Commission to order a licence application.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 3 décembre 2026</b> : Dès la sanction : l’article 17 et le paragraphe 18(5), deux corrections techniques</span><span class="en-txt" lang="en"><b>Since December 3, 2026</b>: On Royal Assent: section 17 and subsection 18(5), two technical corrections</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : À une date fixée par proclamation : le reste de la loi</span><span class="en-txt" lang="en"><b>Date to come</b>: On a date set by proclamation: the rest of the Act</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/45-31-2"><span class="fr-txt" lang="fr">Projet de loi 45 →</span><span class="en-txt" lang="en">Bill 45 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-045.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_am-045-A1.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">L’amendement A1 adopté le 1er décembre 2026 ↗</span><span class="en-txt" lang="en">Amendment A1 agreed to on December 1, 2026 ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 3 décembre 2026 · SA 2026, c. N-0.5</span><span class="en-txt" lang="en">Royal Assent on December 3, 2026 · SA 2026, c. N-0.5</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-44">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Listes électorales : dépôt de 100 000 $ pour les partis et amende d’au plus 1 000 000 $ en cas d’abus</span><span class="en-txt" lang="en">Voter lists: $100,000 deposit for parties and fines of up to $1,000,000 for misuse</span></h3>
+        <p><span class="fr-txt" lang="fr">Un parti admissible doit verser un dépôt de 100 000 $ au directeur général des élections pour obtenir les listes d’électeurs. Un candidat ou un député doit verser 2 000 $. Utiliser volontairement une liste d’électeurs à mauvais escient devient une manœuvre frauduleuse passible d’une amende d’au plus 1 000 000 $ ou de 2 ans de prison au plus, ou des deux. La loi permettra aussi au Bureau de la statistique de croiser les données des ministères et des organismes de santé pour des projets d’analyse approuvés.</span><span class="en-txt" lang="en">An eligible registered party must pay a $100,000 deposit to the Chief Electoral Officer to receive lists of electors. A candidate or a Member must pay $2,000. Wilful misuse of a list or record of electors becomes a corrupt practice punishable by a fine of up to $1,000,000 or up to 2 years in prison, or both. The Act will also let the Office of Statistics and Information match data from government departments and health bodies for approved data analytics projects.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 3 décembre 2026</b> : Dès la sanction : les articles 3, 4, 5, 7, 8, 11, 12, 13, 16, 17, 18 et 20 (dont la Loi électorale, le financement politique, la police et le Code de la route)</span><span class="en-txt" lang="en"><b>Since December 3, 2026</b>: On Royal Assent: sections 3, 4, 5, 7, 8, 11, 12, 13, 16, 17, 18 and 20 (including the Election Act, election finances, policing and the Traffic Safety Act)</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : À une date fixée par proclamation : les articles 1, 2, 6, 9, 10, 14, 15 et 19 (dont la Loi sur les enquêtes sur les décès et le Bureau de la statistique)</span><span class="en-txt" lang="en"><b>Date to come</b>: On a date set by proclamation: sections 1, 2, 6, 9, 10, 14, 15 and 19 (including the Fatality Inquiries Act and the Office of Statistics and Information)</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/44-31-2"><span class="fr-txt" lang="fr">Projet de loi 44 →</span><span class="en-txt" lang="en">Bill 44 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-044.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 3 décembre 2026 · SA 2026, c. 21</span><span class="en-txt" lang="en">Royal Assent on December 3, 2026 · SA 2026, c. 21</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-43">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Pistes cyclables : une municipalité a besoin de l’accord du gouvernement</span><span class="en-txt" lang="en">Bike lanes: municipalities need the province’s approval</span></h3>
+        <p><span class="fr-txt" lang="fr">Depuis le 3 décembre 2026, une municipalité ne peut plus retirer ou restreindre une partie existante d’une chaussée pour y aménager une piste cyclable sans l’approbation du lieutenant-gouverneur en conseil (le Conseil des ministres). Celui-ci peut ordonner le retrait d’une telle piste et répartir les coûts admissibles entre la municipalité et le gouvernement, après un avis écrit d’au moins 30 jours auquel la municipalité a 30 jours pour répondre. Une fois la loi proclamée, chaque municipalité devra soumettre au ministre un plan de son réseau de transport urbain sur rail, que le ministre pourra approuver ou faire modifier. Les pénalités administratives que le registraire peut imposer aux transporteurs et autres personnes visées par la Traffic Safety Act passeront d’au plus 10 000 $ à au plus 50 000 $ par contravention.</span><span class="en-txt" lang="en">Since December 3, 2026, a municipality may not remove or restrict part of an existing roadway to build a bike lane without the approval of the Lieutenant Governor in Council (Cabinet). Cabinet may order such a lane removed and split the eligible costs between the municipality and the province, after at least 30 days’ written notice that the municipality has 30 days to answer. Once proclaimed, each municipality will have to submit an urban rail transit network plan to the Minister, who may approve it or order changes. Administrative penalties the Registrar may impose on carriers and other persons regulated under the Traffic Safety Act will rise from a maximum of $10,000 to a maximum of $50,000 per contravention.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 3 décembre 2026</b> : Article 3, paragraphes (4), (11), (28) et (32) (immunité de la Couronne, pistes cyclables, emprise des routes pour les véhicules hors route), dès la sanction</span><span class="en-txt" lang="en"><b>Since December 3, 2026</b>: Section 3, subsections (4), (11), (28) and (32) (Crown liability, bike lanes, highway rights-of-way for off-highway vehicles), on Royal Assent</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : Le reste de la loi (articles 1 et 2 et le reste de l’article 3), à une date fixée par proclamation</span><span class="en-txt" lang="en"><b>Date to come</b>: The rest of the Act (sections 1 and 2 and the rest of section 3), on a date set by proclamation</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/43-31-2"><span class="fr-txt" lang="fr">Projet de loi 43 →</span><span class="en-txt" lang="en">Bill 43 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-043.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_am-043-A1.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">L’amendement A1 adopté le 1er décembre 2026 ↗</span><span class="en-txt" lang="en">Amendment A1 agreed to on December 1, 2026 ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 3 décembre 2026 · SA 2026, c. 25</span><span class="en-txt" lang="en">Royal Assent on December 3, 2026 · SA 2026, c. 25</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-42">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Sables bitumineux et centres de données : plafond d’émissions aboli et nouvelles règles d’approbation</span><span class="en-txt" lang="en">Oil sands and data centres: emissions cap repealed and new approval rules</span></h3>
+        <p><span class="fr-txt" lang="fr">Depuis le 3 décembre 2026, la loi qui plafonnait les émissions des sables bitumineux (Oil Sands Emissions Limit Act) est abrogée. Une entreprise qui enfreint l’Environmental Protection and Enhancement Act risque maintenant une amende d’au plus 6 000 000 $ au lieu de 1 000 000 $ ou d’au plus 3 000 000 $ au lieu de 500 000 $ selon l’infraction. Une fois la loi proclamée, un centre de données dont la demande maximale égale ou dépasse le seuil fixé par règlement devra être approuvé par la Commission des services publics de l’Alberta et, sur une terre agricole de grande qualité désignée, par décret du gouvernement. La loi désignera d’office le réseau du centre de données de Vibro Information Services Ltd. et permettra à la Commission d’en désigner d’autres, en principe d’au moins 75 mégawatts, dont les propriétaires paieront seuls les lignes de transport.</span><span class="en-txt" lang="en">Since December 3, 2026, the Oil Sands Emissions Limit Act is repealed. A corporation that breaks the Environmental Protection and Enhancement Act now faces a fine of up to $6,000,000 instead of $1,000,000 or up to $3,000,000 instead of $500,000 depending on the offence. Once proclaimed, a data centre with a maximum demand at or above the amount set by regulation will need approval from the Alberta Utilities Commission and, on designated high-quality agricultural land, an order of Cabinet. The Act will designate the data centre system of Vibro Information Services Ltd. outright and will let the Commission designate others, generally of at least 75 megawatts, whose owners will pay the full cost of their transmission lines.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 3 décembre 2026</b> : Articles 3 (amendes environnementales) et 8 (abrogation de l’Oil Sands Emissions Limit Act), dès la sanction</span><span class="en-txt" lang="en"><b>Since December 3, 2026</b>: Sections 3 (environmental fines) and 8 (repeal of the Oil Sands Emissions Limit Act), on Royal Assent</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : Articles 1, 2, 4 à 7 et 9 (centres de données, électricité, forêts, mines et minéraux, municipalités, rabais sur les services publics), à une date fixée par proclamation</span><span class="en-txt" lang="en"><b>Date to come</b>: Sections 1, 2, 4 to 7 and 9 (data centres, electricity, forests, mines and minerals, municipalities, utility rebates), on a date set by proclamation</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/42-31-2"><span class="fr-txt" lang="fr">Projet de loi 42 →</span><span class="en-txt" lang="en">Bill 42 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-042.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_am-042-A1.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">L’amendement A1 adopté le 30 novembre 2026 ↗</span><span class="en-txt" lang="en">Amendment A1 agreed to on November 30, 2026 ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 3 décembre 2026 · SA 2026, c. 18</span><span class="en-txt" lang="en">Royal Assent on December 3, 2026 · SA 2026, c. 18</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-41">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Nouveau crédit d’impôt remboursable et règles d’assurance auto regroupées</span><span class="en-txt" lang="en">New refundable tax credit and auto insurance rules brought together</span></h3>
+        <p><span class="fr-txt" lang="fr">La loi crée un crédit d’impôt remboursable de l’Alberta pour les adultes de 18 ans et plus dont le revenu ajusté ne dépasse pas un seuil fixé par règlement. Le montant est fixé par règlement. Il est doublé quand la personne a un conjoint admissible et il ne peut pas être saisi. Les règles des contrats d’assurance automobile passeront de l’Insurance Act à l’Automobile Insurance Act de 2025, dont celle qui interdit à un assureur de refuser ou d’annuler la couverture de base d’un véhicule de promenade sauf pour des motifs précis, comme le non-paiement de la prime.</span><span class="en-txt" lang="en">The Act creates an Alberta refundable tax credit for adults 18 and over whose adjusted income is at or below a threshold set by regulation. The amount is set by regulation. It is doubled when the person has a qualified spouse or partner and it cannot be seized. Automobile insurance contract rules will move from the Insurance Act to the 2025 Automobile Insurance Act, including the rule that bars an insurer from refusing or cancelling basic coverage on a private passenger vehicle except for set reasons such as non-payment of the premium.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 3 décembre 2026</b> : Le crédit d’impôt remboursable (art. 2), les changements à l’Automobile Insurance Act (art. 3), à la Securities Act (art. 13) et à la Tobacco Tax Act (art. 14), ainsi que l’article 6(4) et (9) à (11), dès la sanction</span><span class="en-txt" lang="en"><b>Since December 3, 2026</b>: The refundable tax credit (s. 2), the changes to the Automobile Insurance Act (s. 3), the Securities Act (s. 13) and the Tobacco Tax Act (s. 14), plus section 6(4) and (9) to (11), on Royal Assent</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : Les articles 1, 4, 5, 7, 8, 9, 11, 12 et 15 et le reste de l’article 6, à une date fixée par proclamation</span><span class="en-txt" lang="en"><b>Date to come</b>: Sections 1, 4, 5, 7, 8, 9, 11, 12 and 15 and the rest of section 6, on a date set by proclamation</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : L’article 10 (Motor Vehicle Accident Claims Act), à l’entrée en vigueur de l’article 5 de l’Automobile Insurance Act</span><span class="en-txt" lang="en"><b>Date to come</b>: Section 10 (Motor Vehicle Accident Claims Act), when section 5 of the Automobile Insurance Act comes into force</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/41-31-2"><span class="fr-txt" lang="fr">Projet de loi 41 →</span><span class="en-txt" lang="en">Bill 41 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-041.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 3 décembre 2026 · SA 2026, c. 19</span><span class="en-txt" lang="en">Royal Assent on December 3, 2026 · SA 2026, c. 19</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-40">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Prochaine élection : l’Alberta passera à 91 circonscriptions</span><span class="en-txt" lang="en">Next election: Alberta will move to 91 electoral divisions</span></h3>
+        <p><span class="fr-txt" lang="fr">La province comptera 91 circonscriptions électorales, dont les noms figurent à l’annexe de la loi. Leurs limites sont celles décrites par le directeur général des élections dans le document parlementaire 638/2025-26. La loi de 2017 sur les circonscriptions sera abrogée. En attendant, partis et candidats peuvent déjà se préparer selon les nouvelles circonscriptions, sans contourner les plafonds de dépenses.</span><span class="en-txt" lang="en">The province will have 91 electoral divisions, named in the Schedule to the Act. Their boundaries are those described by the Chief Electoral Officer in Sessional Paper 638/2025-26. The 2017 Electoral Divisions Act will be repealed. Until then, parties and candidates may already prepare under the new divisions, without getting around expense limits.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 3 décembre 2026</b> : Dès la sanction : l’article 5, qui permet de se préparer selon les nouvelles circonscriptions</span><span class="en-txt" lang="en"><b>Since December 3, 2026</b>: On Royal Assent: section 5, which allows preparations under the new divisions</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : Le reste de la loi, le jour où le bref de la prochaine élection générale sera émis</span><span class="en-txt" lang="en"><b>Date to come</b>: The rest of the Act, on the day the writ for the next general election is issued</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/40-31-2"><span class="fr-txt" lang="fr">Projet de loi 40 →</span><span class="en-txt" lang="en">Bill 40 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-040.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 3 décembre 2026 · SA 2026, c. E-4.4</span><span class="en-txt" lang="en">Royal Assent on December 3, 2026 · SA 2026, c. E-4.4</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-39">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Santé : le ministre peut autoriser des régimes privés auto-assurés pour des services de médecins</span><span class="en-txt" lang="en">Health: the Minister can authorize private self-insurance plans for physician services</span></h3>
+        <p><span class="fr-txt" lang="fr">Le ministre peut, par arrêté, autoriser des assureurs à offrir un régime auto-assuré et fixer les services que les médecins peuvent y fournir. Les analyses de laboratoire en milieu communautaire sont payées par l’État quand Alberta Precision Laboratories les fait pour des services assurés. Elles ne le sont jamais pour un service non assuré d’une clinique payante. La personne qui a demandé l’ordonnance d’évaluation, ou un tuteur, peut demander à la Commission d’annuler les ordonnances d’appréhension et d’évaluation avant l’appréhension, notamment devant une preuve nouvelle. Le 1er janvier 2027, les unités de négociation des organismes de santé seront formées par groupe fonctionnel fixé par règlement.</span><span class="en-txt" lang="en">The Minister may, by order, authorize insurers to offer a self-insurance plan and set which services physicians may provide under it. Community-based lab services are publicly funded when Alberta Precision Laboratories provides them in support of insured services. They are never publicly funded for an uninsured service at a patient charge clinic. The person who applied for the assessment order, or a guardian, may ask the Commission to cancel the apprehension and assessment orders before apprehension, including when new evidence emerges. On January 1, 2027, bargaining units in provincial health bodies will be organized by functional group.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 3 décembre 2026</b> : La plupart de la loi, dès la sanction (dont les régimes auto-assurés, les laboratoires et l’intervention avec compassion)</span><span class="en-txt" lang="en"><b>Since December 3, 2026</b>: Most of the Act, on Royal Assent (including self-insurance plans, lab services and compassionate intervention)</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Le 1er janvier 2027</b> : L’article 6 (Code des relations de travail) et une partie de l’article 11 (appels de certaines décisions en santé publique)</span><span class="en-txt" lang="en"><b>On January 1, 2027</b>: Section 6 (Labour Relations Code) and part of section 11 (appeals of some public health decisions)</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : À une date fixée par proclamation : l’article 7 (Loi sur la santé mentale), l’article 9(2)(b), (e) et (15), l’article 10(3) et plusieurs paragraphes de l’article 11 (Loi sur la santé publique)</span><span class="en-txt" lang="en"><b>Date to come</b>: On a date set by proclamation: section 7 (Mental Health Act), section 9(2)(b), (e) and (15), section 10(3) and several subsections of section 11 (Public Health Act)</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/39-31-2"><span class="fr-txt" lang="fr">Projet de loi 39 →</span><span class="en-txt" lang="en">Bill 39 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-039.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 3 décembre 2026 · SA 2026, c. 20</span><span class="en-txt" lang="en">Royal Assent on December 3, 2026 · SA 2026, c. 20</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-38">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Universités et collèges : le ministre pourra plafonner les droits de scolarité dès 2027-2028</span><span class="en-txt" lang="en">Universities and colleges: the Minister will be able to cap tuition starting in 2027-2028</span></h3>
+        <p><span class="fr-txt" lang="fr">À partir de l’année 2027-2028, le ministre pourra fixer par arrêté les droits de scolarité maximaux des programmes approuvés et de la formation en classe des apprentis. Un établissement public autre que le Banff Centre ne pourra pas exiger plus que ce plafond des étudiants nationaux (domestic students). Chaque conseil d’administration devra adopter un code de conduite étudiant qui traite au minimum de l’inconduite scolaire, de l’inconduite non scolaire et de la violence sexuelle et fondée sur le genre. Il devra aussi adopter des politiques de neutralité institutionnelle et de liberté d’expression, que le ministre peut approuver ou faire réviser.</span><span class="en-txt" lang="en">Starting with the 2027-2028 academic year, the Minister may set maximum tuition fees by order for approved programs and for classroom instruction in apprenticeship programs. A public institution other than Banff Centre may not charge domestic students more than that cap. Each board must adopt a student code of conduct that covers, at minimum, academic misconduct, non-academic misconduct and sexual and gender-based violence. It must also adopt institutional neutrality and freedom of expression policies, which the Minister may approve or send back for revision.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 3 décembre 2026</b> : Article 2 (modifications à la Professional Governance Act sur les ordres professionnels), dès la sanction</span><span class="en-txt" lang="en"><b>Since December 3, 2026</b>: Section 2 (amendments to the Professional Governance Act on professional regulatory organizations), on Royal Assent</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : Article 1 (Post-secondary Learning Act : droits de scolarité, code de conduite, neutralité et liberté d’expression), à une date fixée par proclamation</span><span class="en-txt" lang="en"><b>Date to come</b>: Section 1 (Post-secondary Learning Act: tuition, code of conduct, neutrality and free expression), on a date set by proclamation</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/38-31-2"><span class="fr-txt" lang="fr">Projet de loi 38 →</span><span class="en-txt" lang="en">Bill 38 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-038.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_am-038-A1.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">L’amendement A1 adopté le 18 novembre 2026 ↗</span><span class="en-txt" lang="en">Amendment A1 agreed to on November 18, 2026 ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 3 décembre 2026 · SA 2026, c. 14</span><span class="en-txt" lang="en">Royal Assent on December 3, 2026 · SA 2026, c. 14</span></p>
+      </article>
+      <article class="nl-carte nl-vert" id="loi-37">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur</span><span class="en-txt" lang="en">In force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Corrections dans 14 lois et abrogation de 2 lois dépassées</span><span class="en-txt" lang="en">Fixes to 14 Acts and repeal of 2 outdated Acts</span></h3>
+        <p><span class="fr-txt" lang="fr">La loi apporte des corrections surtout techniques à 14 lois et abroge l’Alberta Stock Exchange Restructuring Act et la Public Sector Wage Arbitration Deferral Act. La Fairness and Safety in Sport Act vise maintenant les écoles indépendantes au lieu des écoles privées. Le pouvoir du ministre de prêter aux administrations aéroportuaires régionales à cause de la COVID-19 est retiré de la Local Authorities Capital Financing Act. La version française de la Loi linguistique remet aussi deux définitions dans l’ordre alphabétique.</span><span class="en-txt" lang="en">The Act makes mostly technical fixes to 14 Acts and repeals the Alberta Stock Exchange Restructuring Act and the Public Sector Wage Arbitration Deferral Act. The Fairness and Safety in Sport Act now applies to independent schools instead of private schools. The Minister’s power to lend to regional airports authorities because of COVID-19 is removed from the Local Authorities Capital Financing Act. The French version of the Languages Act also puts two definitions back in alphabetical order.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 3 décembre 2026</b> : Toute la loi, dès la sanction</span><span class="en-txt" lang="en"><b>Since December 3, 2026</b>: The entire Act, on Royal Assent</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/37-31-2"><span class="fr-txt" lang="fr">Projet de loi 37 →</span><span class="en-txt" lang="en">Bill 37 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-037.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 3 décembre 2026 · SA 2026, c. 23</span><span class="en-txt" lang="en">Royal Assent on December 3, 2026 · SA 2026, c. 23</span></p>
+      </article>
+      <article class="nl-carte nl-gouvernement" id="loi-36">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">Date fixée par le gouvernement</span><span class="en-txt" lang="en">Date set by the government</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Protection de l’enfance : priorité au placement dans la parenté</span><span class="en-txt" lang="en">Child protection: priority to placement with kin</span></h3>
+        <p><span class="fr-txt" lang="fr">Un directeur pourra approuver une personne comme famille d’accueil (foster caregiver) ou comme proche de la parenté qui accueille l’enfant (kinship caregiver). Toute décision de placement d’un enfant devrait donner la priorité à un placement chez un proche de la parenté. L’exposition à la violence en ligne ou par d’autres moyens électroniques pourra être une cause de blessure émotionnelle qui justifie une intervention. L’exploitation sexuelle d’un enfant inclura le fait de l’attirer ou de le contraindre, en personne ou en ligne, à des actes sexuels ou à la production de matériel d’abus sexuel en échange d’argent, de drogue, d’alcool, d’un abri, de nourriture, de protection ou de tout autre avantage.</span><span class="en-txt" lang="en">A director will be able to approve a person as a foster caregiver or as a kinship caregiver. Any decision about placing a child should give priority to placement with a kinship caregiver. Exposure to violence online or by other electronic means will be a possible cause of emotional injury that calls for intervention. Sexual exploitation of a child will include coercing, luring or engaging the child, in person or online, into sexual acts or the making of sexual abuse material in exchange for money, drugs, alcohol, shelter, food, protection or any other benefit.</span></p>
+        <ul class="nl-quand"><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : Toute la loi (articles 1 à 4), à une date fixée par proclamation</span><span class="en-txt" lang="en"><b>Date to come</b>: The entire Act (sections 1 to 4), on a date set by proclamation</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/36-31-2"><span class="fr-txt" lang="fr">Projet de loi 36 →</span><span class="en-txt" lang="en">Bill 36 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-036.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 3 décembre 2026 · SA 2026, c. 16</span><span class="en-txt" lang="en">Royal Assent on December 3, 2026 · SA 2026, c. 16</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-35">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Garderies : tout incident critique devra être signalé sur-le-champ (à la police aussi s’il peut s’agir d’un crime)</span><span class="en-txt" lang="en">Child care: every critical incident will have to be reported at once (to police too if it may be a crime)</span></h3>
+        <p><span class="fr-txt" lang="fr">Le titulaire d’un permis de garde devra signaler tout incident critique au directeur dès qu’il en a connaissance et informer les parents des enfants touchés. Un incident critique comprend la mort ou la disparition d’un enfant, un mauvais traitement, une blessure qui exige des soins d’urgence ou l’intervention de la police. S’il y a des motifs raisonnables de croire à un crime, il devra le signaler immédiatement à la police. Dans les écoles, le ministre pourra fixer des normes pour les bulletins et chaque conseil devra rendre publique, dans les 60 jours, l’information sur les journées sans classe.</span><span class="en-txt" lang="en">A child care licence holder will have to report any critical incident to the statutory director immediately and inform the parents of the children affected. A critical incident includes a child’s death or disappearance, abuse, an injury needing emergency medical care or police involvement. If there are reasonable grounds to believe a crime may be involved, the licence holder will have to report it to police immediately. In schools, the Minister will be able to set standards for report cards and each board will have to publish information on non-instructional days within 60 days.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 3 décembre 2026</b> : Dès la sanction : l’article 2(4) et (10) à (12) (Loi sur l’éducation) et l’article 3 (nom des écoles)</span><span class="en-txt" lang="en"><b>Since December 3, 2026</b>: On Royal Assent: section 2(4) and (10) to (12) (Education Act) and section 3 (naming of schools)</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : À une date fixée par proclamation : l’article 1 (garde d’enfants) et l’article 2(2), (3) et (5) à (9) (bulletins, plaintes des parents, journées sans classe)</span><span class="en-txt" lang="en"><b>Date to come</b>: On a date set by proclamation: section 1 (child care) and section 2(2), (3) and (5) to (9) (report cards, parent concerns, non-instructional days)</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/35-31-2"><span class="fr-txt" lang="fr">Projet de loi 35 →</span><span class="en-txt" lang="en">Bill 35 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-035.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_am-035-A3.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">L’amendement A3 adopté le 24 novembre 2026 ↗</span><span class="en-txt" lang="en">Amendment A3, agreed to November 24, 2026 ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 3 décembre 2026 · SA 2026, c. 17</span><span class="en-txt" lang="en">Royal Assent on December 3, 2026 · SA 2026, c. 17</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-34">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Voitures « citrons » et droit à la réparation : de nouveaux recours en justice</span><span class="en-txt" lang="en">Lemon cars and right to repair: new court remedies</span></h3>
+        <p><span class="fr-txt" lang="fr">Un propriétaire pourra demander au tribunal de déclarer son véhicule irréparable si, avant 3 ans ou 60 000 km, il a été immobilisé plus de 30 jours pour des réparations sous garantie ou a subi 3 tentatives ratées pour le même défaut (12 pour plusieurs défauts). Un fabricant devra fournir sur demande les pièces, outils et informations de réparation qui ne sont pas offerts autrement, à un prix raisonnable pour les pièces et outils et sans frais pour l’information technique, sous réserve des règlements. Les revendeurs de billets devront afficher le prix total et une personne pourra faire bloquer l’accès à son dossier auprès d’une agence d’évaluation du crédit. Depuis le 3 décembre 2026, le ministre peut aussi autoriser par règlement des projets pilotes de vente de billets de loterie dans les établissements titulaires d’un permis d’alcool.</span><span class="en-txt" lang="en">An owner will be able to ask the court to declare a vehicle unrepairable if, within 3 years or 60,000 km, it was out of service for more than 30 days for warranty repairs or had 3 failed repair attempts for the same defect (12 for multiple defects). A manufacturer will have to supply, on request, parts, tools and repair information that are not otherwise available, at a reasonable price for parts and tools and free of charge for technical information, subject to the regulations. Ticket resellers will have to show the total price and a person will be able to have access to their file restricted at a credit reporting agency. Since December 3, 2026, the Minister may also authorize, by regulation, pilot projects for selling lottery tickets in liquor-licensed premises.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 3 décembre 2026</b> : Article 6 (projets pilotes de vente de billets de loterie), dès la sanction</span><span class="en-txt" lang="en"><b>Since December 3, 2026</b>: Section 6 (lottery ticket pilot projects), on Royal Assent</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : Articles 1 à 5 et 7 à 12 (protection du consommateur, retour du Surface Rights Board et autres lois), à une date fixée par proclamation</span><span class="en-txt" lang="en"><b>Date to come</b>: Sections 1 to 5 and 7 to 12 (consumer protection, return of the Surface Rights Board and other Acts), on a date set by proclamation</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/34-31-2"><span class="fr-txt" lang="fr">Projet de loi 34 →</span><span class="en-txt" lang="en">Bill 34 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-034.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 3 décembre 2026 · SA 2026, c. 24</span><span class="en-txt" lang="en">Royal Assent on December 3, 2026 · SA 2026, c. 24</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-33">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Secteur public : fin des mesures d’embauche et des formations axées sur la diversité</span><span class="en-txt" lang="en">Public sector: no more diversity-based hiring measures or training</span></h3>
+        <p><span class="fr-txt" lang="fr">Les organismes publics (fonction publique, santé, universités, conseils scolaires, municipalités, polices et organismes financés par l’État) ne pourront plus adopter de mesures d’embauche ou de promotion visant à favoriser un groupe, sauf exemption accordée par règlement. Ils ne pourront plus obliger un employé à suivre une formation sur la compétence culturelle, les biais inconscients ou la diversité, l’équité et l’inclusion, sauf une formation sur un enjeu politique, historique, social ou culturel raisonnablement nécessaire à son travail. La loi sur les images intimes deviendra l’Intimate Content Protection Act et visera aussi les contenus modifiés, y compris par l’intelligence artificielle. Diffuser ou menacer de diffuser un tel contenu sans consentement sera une infraction passible d’une amende d’au plus 10 000 $, d’au plus 2 ans de prison ou des deux.</span><span class="en-txt" lang="en">Public bodies (public service, health, post-secondary institutions, school boards, municipalities, police and publicly funded entities) will no longer be able to adopt hiring or promotion measures meant to favour a group, unless exempted by regulation. They will no longer be able to require employees to take training on cultural competency, unconscious bias or diversity, equity and inclusion, except training on a political, historical, social or cultural issue that is reasonably necessary for the job. The intimate images law will become the Intimate Content Protection Act and will also cover altered content, including content made with artificial intelligence. Distributing or threatening to distribute such content without consent will be an offence punishable by a fine of up to $10,000, up to 2 years in jail or both.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 3 décembre 2026</b> : Articles 4, 5, 6 (sauf les paragraphes 6(4) à 6(6)) et 8 (profession d’avocat, conseil du roi, transparence de la rémunération dans le secteur public), dès la sanction</span><span class="en-txt" lang="en"><b>Since December 3, 2026</b>: Sections 4, 5, 6 (except subsections 6(4) to 6(6)) and 8 (legal profession, King’s Counsel, public sector compensation transparency), on Royal Assent</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Le 1er janvier 2027</b> : Article 2 (pouvoirs des juges des requêtes de la Cour du Banc du Roi), le 1er janvier 2027</span><span class="en-txt" lang="en"><b>On January 1, 2027</b>: Section 2 (powers of applications judges of the Court of King’s Bench), on January 1, 2027</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : Articles 1, 3 et 7 et paragraphes 6(4) à 6(6) (droits de la personne, intimidation à l’école, contenus intimes, financement de la fondation du droit), à une date fixée par proclamation</span><span class="en-txt" lang="en"><b>Date to come</b>: Sections 1, 3 and 7 and subsections 6(4) to 6(6) (human rights, school bullying, intimate content, law foundation funding), on a date set by proclamation</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/33-31-2"><span class="fr-txt" lang="fr">Projet de loi 33 →</span><span class="en-txt" lang="en">Bill 33 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-033.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 3 décembre 2026 · SA 2026, c. 22</span><span class="en-txt" lang="en">Royal Assent on December 3, 2026 · SA 2026, c. 22</span></p>
+      </article>
+    </div>
+    <h2 class="nl-titre" id="may-2026"><span class="fr-txt" lang="fr">Mai 2026</span><span class="en-txt" lang="en">May 2026</span></h2>
+    <div class="nl-liste">
+      <article class="nl-carte nl-vert" id="loi-pr2">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur</span><span class="en-txt" lang="en">In force</span></span><span class="nl-prive"><span class="fr-txt" lang="fr">Loi d’intérêt privé</span><span class="en-txt" lang="en">Private Act</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Prairie Bible Institute peut offrir des baccalauréats, des maîtrises et des doctorats</span><span class="en-txt" lang="en">Prairie Bible Institute can offer bachelor’s, master’s and doctoral degrees</span></h3>
+        <p><span class="fr-txt" lang="fr">Le Prairie Bible Institute peut désormais offrir des programmes menant au baccalauréat, à la maîtrise et au doctorat, approuvés selon la Post-secondary Learning Act. Il garde son pouvoir de décerner des diplômes en théologie.</span><span class="en-txt" lang="en">Prairie Bible Institute may now provide programs leading to baccalaureate, master’s and doctoral degrees, approved under the Post-secondary Learning Act. It keeps its power to grant degrees in divinity.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 14 mai 2026</b> : Toute la loi, dès la sanction</span><span class="en-txt" lang="en"><b>Since May 14, 2026</b>: The entire Act, on Royal Assent</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/Pr2-31-2"><span class="fr-txt" lang="fr">Projet de loi Pr2 →</span><span class="en-txt" lang="en">Bill Pr2 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-Pr2.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 14 mai 2026 · SA 2026, c. 26</span><span class="en-txt" lang="en">Royal Assent on May 14, 2026 · SA 2026, c. 26</span></p>
+      </article>
+      <article class="nl-carte nl-vert" id="loi-pr1">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur</span><span class="en-txt" lang="en">In force</span></span><span class="nl-prive"><span class="fr-txt" lang="fr">Loi d’intérêt privé</span><span class="en-txt" lang="en">Private Act</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Ranchmen’s Club de Calgary : plafond d’emprunt retiré</span><span class="en-txt" lang="en">Calgary’s Ranchmen’s Club: borrowing cap removed</span></h3>
+        <p><span class="fr-txt" lang="fr">Le Ranchmen’s Club de Calgary n’est plus limité à 75 000 $ d’emprunts au total. Le titre de sa loi constitutive de 1891-1892 devient The Ranchmen’s Club Ordinance.</span><span class="en-txt" lang="en">The Ranchmen’s Club of Calgary is no longer limited to $75,000 in total borrowing. The title of its 1891-92 incorporating ordinance becomes The Ranchmen’s Club Ordinance.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 14 mai 2026</b> : Toute la loi, dès la sanction</span><span class="en-txt" lang="en"><b>Since May 14, 2026</b>: The entire Act, on Royal Assent</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/Pr1-31-2"><span class="fr-txt" lang="fr">Projet de loi Pr1 →</span><span class="en-txt" lang="en">Bill Pr1 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-Pr1.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 14 mai 2026 · SA 2026, c. 27</span><span class="en-txt" lang="en">Royal Assent on May 14, 2026 · SA 2026, c. 27</span></p>
+      </article>
+      <article class="nl-carte nl-gris" id="loi-207">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">Pas encore en vigueur</span><span class="en-txt" lang="en">Not yet in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Le 13 février deviendra la Journée de reconnaissance des combustibles fossiles</span><span class="en-txt" lang="en">February 13 will become Fossil Fuel Recognition Day</span></h3>
+        <p><span class="fr-txt" lang="fr">Le 13 février de chaque année sera la Journée de reconnaissance des combustibles fossiles (Fossil Fuel Recognition Day). Le ministre de l’Éducation devra fixer des objectifs d’enseignement adaptés à l’âge sur le rôle des industries primaires dans l’économie de l’Alberta et sur les carrières qu’elles offrent. Ces industries sont les combustibles fossiles, la forêt, l’agriculture et la construction. Avant de fixer ces objectifs, le ministre devra consulter des associations de ces industries.</span><span class="en-txt" lang="en">February 13 of each year will be Fossil Fuel Recognition Day. The Minister of Education will have to set age-appropriate learning goals on the role of primary industries in Alberta’s economy and the careers they offer. These industries are fossil fuels, forestry, agriculture and construction. Before setting those goals, the Minister will have to consult industry associations from these sectors.</span></p>
+        <ul class="nl-quand"><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Le 1er janvier 2027</b> : Toute la loi, le 1er janvier 2027</span><span class="en-txt" lang="en"><b>On January 1, 2027</b>: The entire Act, on January 1, 2027</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/207-31-2"><span class="fr-txt" lang="fr">Projet de loi 207 →</span><span class="en-txt" lang="en">Bill 207 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-207.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 14 mai 2026 · SA 2026, c. 11</span><span class="en-txt" lang="en">Royal Assent on May 14, 2026 · SA 2026, c. 11</span></p>
+      </article>
+      <article class="nl-carte nl-vert" id="loi-32">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur</span><span class="en-txt" lang="en">In force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">La prochaine carte électorale comptera 91 circonscriptions au lieu de 89</span><span class="en-txt" lang="en">The next electoral map will have 91 divisions instead of 89</span></h3>
+        <p><span class="fr-txt" lang="fr">La commission de délimitation des circonscriptions doit maintenant diviser l’Alberta en 91 circonscriptions proposées. Le nombre était de 89.</span><span class="en-txt" lang="en">The Electoral Boundaries Commission must now divide Alberta into 91 proposed electoral divisions. The number was 89.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 14 mai 2026</b> : Toute la loi, dès la sanction</span><span class="en-txt" lang="en"><b>Since May 14, 2026</b>: The entire Act, on Royal Assent</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/32-31-2"><span class="fr-txt" lang="fr">Projet de loi 32 →</span><span class="en-txt" lang="en">Bill 32 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-032.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 14 mai 2026 · SA 2026, c. 7</span><span class="en-txt" lang="en">Royal Assent on May 14, 2026 · SA 2026, c. 7</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-31">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Fin du changement d’heure : l’Alberta gardera la même heure toute l’année</span><span class="en-txt" lang="en">No more clock changes: Alberta will keep the same time all year</span></h3>
+        <p><span class="fr-txt" lang="fr">La loi sur l’heure avancée deviendra l’Official Time Act : l’heure légale sera fixée toute l’année à 6 heures de retard sur le temps universel coordonné. Le changement d’heure de mars et de novembre disparaîtra. Le propriétaire d’un terrain de maison mobile doit maintenant attendre 365 jours, au lieu de 180, avant d’augmenter le loyer. Le délai de l’avis pour mettre fin à un bail en vue d’une conversion en condominium passe aussi de 180 à 365 jours.</span><span class="en-txt" lang="en">The Daylight Saving Time Act will become the Official Time Act: official time will be 6 hours behind Coordinated Universal Time all year. The clock changes in March and November will end. A mobile home site landlord must now wait 365 days, instead of 180, before raising the rent. The notice period to end a tenancy for a condominium conversion also goes from 180 to 365 days.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 14 mai 2026</b> : Dès la sanction : loyers des maisons mobiles, avis de conversion en condominium, les autres articles sans clause d’entrée en vigueur</span><span class="en-txt" lang="en"><b>Since May 14, 2026</b>: On Royal Assent: mobile home rent, condominium conversion notice, the other sections with no coming-into-force clause</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : À une date fixée par proclamation : l’heure légale unique (Official Time Act), la publicité des jeux en ligne, les plans régionaux, la protection de l’environnement, les titres fonciers, la commercialisation du gaz, les parcs provinciaux, les travaux publics et les Women’s Institutes</span><span class="en-txt" lang="en"><b>Date to come</b>: On a date set by proclamation: the single official time (Official Time Act), iGaming advertising, regional plans, environmental protection, land titles, natural gas marketing, provincial parks, public works and Women’s Institutes</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/31-31-2"><span class="fr-txt" lang="fr">Projet de loi 31 →</span><span class="en-txt" lang="en">Bill 31 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-031.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 14 mai 2026 · SA 2026, c. 12</span><span class="en-txt" lang="en">Royal Assent on May 14, 2026 · SA 2026, c. 12</span></p>
+      </article>
+      <article class="nl-carte nl-gouvernement" id="loi-30">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">Date fixée par le gouvernement</span><span class="en-txt" lang="en">Date set by the government</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Grands projets : décisions d’autorisation en 120 jours ouvrables</span><span class="en-txt" lang="en">Major projects: approval decisions within 120 business days</span></h3>
+        <p><span class="fr-txt" lang="fr">Pour un projet désigné « projet admissible », chaque autorisation requise devra être décidée en au plus 120 jours ouvrables après la publication du décret, ou dans le délai plus court prévu par l’autre loi. Le promoteur fera la demande au ministre, qui pourra la refuser ou recommander la désignation au Conseil des ministres. Le ministre pourra tenir compte notamment de l’importance du projet pour l’économie et du fait que son seuil de dépenses en capital dépasse 250 millions de dollars. Le décret devra être publié dans la Gazette de l’Alberta au plus tard 60 jours après avoir été pris.</span><span class="en-txt" lang="en">For a project designated as a qualified project, each required approval will have to be decided within 120 business days after the order is published, or within any shorter time set by the other law. The proponent will apply to the Minister, who will be able to deny the application or recommend designation to Cabinet. The Minister will be able to consider, among other things, the project’s importance to the economy and whether its capital spending threshold exceeds $250 million. The order will have to be published in The Alberta Gazette no later than 60 days after it is made.</span></p>
+        <ul class="nl-quand"><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : Toute la loi, à une date fixée par proclamation</span><span class="en-txt" lang="en"><b>Date to come</b>: The entire Act, on a date set by proclamation</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/30-31-2"><span class="fr-txt" lang="fr">Projet de loi 30 →</span><span class="en-txt" lang="en">Bill 30 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-030.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 14 mai 2026 · SA 2026, c. E-12.8</span><span class="en-txt" lang="en">Royal Assent on May 14, 2026 · SA 2026, c. E-12.8</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-29">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Tests de dépistage préventifs sans référence : le régime public pourra les payer</span><span class="en-txt" lang="en">Preventive tests without a referral: the public plan will be able to pay for them</span></h3>
+        <p><span class="fr-txt" lang="fr">Le régime d’assurance-santé devra offrir des tests de santé préventifs qu’une personne obtient d’un professionnel sans référence. Le ministre choisira ces tests et fixera leur tarif par arrêté. Le régime paiera seulement la part qu’une assurance privée n’a pas payée et un refus ne pourra pas être porté en appel. Un professionnel de la santé pourra aussi acheter certains médicaments en pharmacie par commande écrite pour traiter ses patients.</span><span class="en-txt" lang="en">The health insurance plan will have to provide preventative health testing services that a person obtains from a practitioner through a self-referral. The Minister will choose these tests and set their rates by order. The plan will pay only the part a private insurer did not pay and a denied claim cannot be appealed. A regulated health professional will also be able to buy certain drugs from a pharmacy by written order to treat patients.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 14 mai 2026</b> : Le reste de la loi, dès la sanction</span><span class="en-txt" lang="en"><b>Since May 14, 2026</b>: The rest of the Act, on Royal Assent</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : À une date fixée par proclamation : l’article 1(2) à (10), (12) et (13) (tests préventifs), l’article 6 (Loi sur les professions de la santé) et l’article 9 (commandes écrites en pharmacie)</span><span class="en-txt" lang="en"><b>Date to come</b>: On a date set by proclamation: section 1(2) to (10), (12) and (13) (preventive tests), section 6 (Health Professions Act) and section 9 (pharmacy written orders)</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/29-31-2"><span class="fr-txt" lang="fr">Projet de loi 29 →</span><span class="en-txt" lang="en">Bill 29 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-029.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 14 mai 2026 · SA 2026, c. 9</span><span class="en-txt" lang="en">Royal Assent on May 14, 2026 · SA 2026, c. 9</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-28">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Municipalités : les salaires élevés seront publiés en ligne chaque année</span><span class="en-txt" lang="en">Municipalities: high salaries will be published online every year</span></h3>
+        <p><span class="fr-txt" lang="fr">À compter de 2027, chaque municipalité doit publier sur son site, au plus tard le 30 juin, le nom, le poste, la rémunération et l’indemnité de départ de chaque employé payé au-dessus du seuil de la Public Sector Compensation Transparency Act l’année précédente. Une municipalité ne peut plus classer dans une sous-catégorie de taxe pour résidences secondaires un logement appartenant à une personne qui habite l’Alberta au moins 183 jours par année. Cette règle est rétroactive au 1er janvier 2026. Le ministre peut établir par règlement un cadre de responsabilité des conseillers municipaux, avec enquêteurs, sanctions et appel.</span><span class="en-txt" lang="en">Starting in 2027, each municipality must publish on its website, by June 30, the name, position, compensation and severance of every employee paid above the threshold in the Public Sector Compensation Transparency Act in the previous year. A municipality can no longer assign a non-primary residence tax sub-class to a home owned by someone who lives in Alberta at least 183 days a year. This rule is retroactive to January 1, 2026. The Minister may set up a councillor accountability framework by regulation, with investigators, sanctions and appeals.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 1er janvier 2026</b> : Rétroactif au 1er janvier 2026 : l’interdiction de classer comme résidence secondaire la propriété d’une personne qui habite l’Alberta</span><span class="en-txt" lang="en"><b>Since January 1, 2026</b>: Retroactive to January 1, 2026: the ban on classing property owned by an Alberta resident as a non-primary residence</span></li><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 14 mai 2026</b> : Dès la sanction : la publication des salaires municipaux (dès 2027), le cadre de responsabilité des conseillers, les bibliothèques et la plupart des autres articles</span><span class="en-txt" lang="en"><b>Since May 14, 2026</b>: On Royal Assent: municipal salary disclosure (starting in 2027), the councillor accountability framework, libraries and most other sections</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Le 1er janvier 2027</b> : Le 1er janvier 2027 : les réquisitions des foyers pour aînés (lodges) et les fonds de réserve de l’Alberta Housing Act</span><span class="en-txt" lang="en"><b>On January 1, 2027</b>: January 1, 2027: lodge requisitions and reserve funds under the Alberta Housing Act</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : À une date fixée par proclamation : les articles 4(2), (23), (28) et (37), sur l’enregistrement des sablières et gravières</span><span class="en-txt" lang="en"><b>Date to come</b>: On a date set by proclamation: sections 4(2), (23), (28) and (37), on pit registrations</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/28-31-2"><span class="fr-txt" lang="fr">Projet de loi 28 →</span><span class="en-txt" lang="en">Bill 28 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-028.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 14 mai 2026 · SA 2026, c. 10</span><span class="en-txt" lang="en">Royal Assent on May 14, 2026 · SA 2026, c. 10</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-27">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Aînés : la prestation annuelle maximale monte à 3 946 $ pour une personne seule</span><span class="en-txt" lang="en">Seniors: the maximum annual benefit rises to $3,946 for a single senior</span></h3>
+        <p><span class="fr-txt" lang="fr">Depuis le 1er juillet 2026, la prestation en argent maximale du Seniors Benefit est de 3 946 $ par année (au lieu de 3 868 $) pour une personne âgée seule propriétaire, locataire, en foyer (lodge) ou en soins continus. Elle est de 5 918 $ (au lieu de 5 801 $) pour un couple. Le revenu non déductible passe à 23 020 $ pour une personne seule et à 34 460 $ pour un couple. Le nouveau régime d’assurance auto de l’Automobile Insurance Act de 2025 ne commence plus d’office le 1er janvier 2027 : il s’appliquera aux accidents survenus à compter de l’entrée en vigueur de son article 2. Les sociétés de recherche et d’innovation de l’État pourront investir pour donner accès à du capital de croissance aux entreprises albertaines.</span><span class="en-txt" lang="en">Since July 1, 2026, the maximum annual cash benefit under the Seniors Benefit Act is $3,946 (up from $3,868) for a single senior who owns, rents, lives in a lodge or lives in a continuing care home. It is $5,918 (up from $5,801) for a senior couple. The non-deductible income amount rises to $23,020 for a single senior and $34,460 for a couple. The new auto insurance system in the 2025 Automobile Insurance Act no longer starts automatically on January 1, 2027: it will apply to accidents that occur on or after its section 2 comes into force. Provincial research and innovation corporations will be able to invest to improve access to growth capital for Alberta-based companies.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 14 mai 2026</b> : Dès la sanction : les changements à l’Automobile Insurance Act de 2025 et à l’Insurance Act</span><span class="en-txt" lang="en"><b>Since May 14, 2026</b>: On Royal Assent: the changes to the 2025 Automobile Insurance Act and the Insurance Act</span></li><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 1er juillet 2026</b> : Le 1er juillet 2026 : les nouveaux montants du Seniors Benefit</span><span class="en-txt" lang="en"><b>Since July 1, 2026</b>: July 1, 2026: the new Seniors Benefit amounts</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : À une date fixée par proclamation : les articles sur l’Alberta Enterprise Corporation et sur les sociétés de recherche et d’innovation</span><span class="en-txt" lang="en"><b>Date to come</b>: On a date set by proclamation: the sections on the Alberta Enterprise Corporation and the research and innovation corporations</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/27-31-2"><span class="fr-txt" lang="fr">Projet de loi 27 →</span><span class="en-txt" lang="en">Bill 27 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-027.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 14 mai 2026 · SA 2026, c. 8</span><span class="en-txt" lang="en">Royal Assent on May 14, 2026 · SA 2026, c. 8</span></p>
+      </article>
+      <article class="nl-carte nl-gouvernement" id="loi-26">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">Date fixée par le gouvernement</span><span class="en-txt" lang="en">Date set by the government</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Travailleurs étrangers : employeurs enregistrés et recruteurs titulaires d’un permis</span><span class="en-txt" lang="en">Foreign workers: registered employers and licensed recruiters</span></h3>
+        <p><span class="fr-txt" lang="fr">Un employeur ne pourra recruter ou embaucher un ressortissant étranger que s’il détient un certificat d’enregistrement délivré en vertu de la loi. Un recruteur de travailleurs étrangers ou un consultant en immigration devra détenir un permis pour offrir ses services. Il sera interdit de faire payer un ressortissant étranger pour l’embaucher ou de réduire le salaire d’un travailleur étranger pour récupérer les coûts de son recrutement. L’amende maximale sera de 1 000 000 $ pour une personne (avec au plus 12 mois de prison possibles) et de 1 500 000 $ pour une organisation.</span><span class="en-txt" lang="en">An employer will be able to recruit or hire a foreign national only with a certificate of registration issued under the Act. A foreign worker recruiter or immigration consultant will need a licence to offer services. Charging a foreign national a fee to hire them, or cutting a foreign worker’s pay to recover recruitment costs, will be prohibited. The maximum fine will be $1,000,000 for an individual (with up to 12 months in jail possible) and $1,500,000 for any other person such as a corporation.</span></p>
+        <ul class="nl-quand"><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : Toute la loi, à une date fixée par proclamation</span><span class="en-txt" lang="en"><b>Date to come</b>: The entire Act, on a date set by proclamation</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/26-31-2"><span class="fr-txt" lang="fr">Projet de loi 26 →</span><span class="en-txt" lang="en">Bill 26 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-026.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 14 mai 2026 · SA 2026, c. I-0.3</span><span class="en-txt" lang="en">Royal Assent on May 14, 2026 · SA 2026, c. I-0.3</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-25">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Écoles : hymne national chaque semaine et seulement deux drapeaux</span><span class="en-txt" lang="en">Schools: national anthem every week and only two flags</span></h3>
+        <p><span class="fr-txt" lang="fr">Chaque école devra faire jouer l’hymne national au moins une fois par semaine. Un élève pourra en être dispensé sur demande écrite signée par un parent. Seuls les drapeaux du Canada et de l’Alberta pourront être affichés, sauf ceux que le ministre permet par règlement. Les conseils scolaires devront s’abstenir de prendre des positions politiques, sociales ou idéologiques sans lien avec leurs obligations, alors que le contrat d’une direction générale et le nom d’une école publique exigeront l’accord du ministre.</span><span class="en-txt" lang="en">Every school will have to play the national anthem at least once a week. A student will be able to be excused through a written request signed by a parent. Only the Canadian and Alberta flags will be allowed, except flags the Minister permits by regulation. School boards will have to refrain from political, social or ideological positions not related to their duties, while a superintendent’s contract and the name of a public school building will need the Minister’s approval.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 14 mai 2026</b> : L’article 23 (soutiens en lecture, écriture et calcul après un dépistage), dès la sanction</span><span class="en-txt" lang="en"><b>Since May 14, 2026</b>: Section 23 (literacy and numeracy supports after a screening), on Royal Assent</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : Le reste de la loi, à une date fixée par proclamation</span><span class="en-txt" lang="en"><b>Date to come</b>: The rest of the Act, on a date set by proclamation</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/25-31-2"><span class="fr-txt" lang="fr">Projet de loi 25 →</span><span class="en-txt" lang="en">Bill 25 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-025.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 14 mai 2026 · SA 2026, c. 13</span><span class="en-txt" lang="en">Royal Assent on May 14, 2026 · SA 2026, c. 13</span></p>
+      </article>
+      <article class="nl-carte nl-gouvernement" id="loi-24">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">Date fixée par le gouvernement</span><span class="en-txt" lang="en">Date set by the government</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Le nom « Alberta Whisky » sera protégé</span><span class="en-txt" lang="en">The “Alberta Whisky” name will be protected</span></h3>
+        <p><span class="fr-txt" lang="fr">Un fabricant ne pourra vendre ou annoncer un spiritueux sous le nom « Alberta Whisky » que s’il est désigné par la Commission des jeux, des alcools et du cannabis de l’Alberta. Le spiritueux devra être produit entièrement en Alberta, avec de l’eau de l’Alberta et au moins les 2/3 du poids des céréales cultivées en Alberta, en plus de respecter les normes du whisky canadien. La Commission devra le désigner quand le fabricant le déclare et pourra retirer la désignation si les normes ou la loi ne sont pas respectées. Le fabricant pourra demander une révision au chef de la direction dans les 30 jours.</span><span class="en-txt" lang="en">A manufacturer will only be able to sell or advertise a spirit as “Alberta Whisky” if the Alberta Gaming, Liquor and Cannabis Commission designates it. The spirit will have to be produced entirely in Alberta with Alberta water, use cereal grain of which at least 2/3 by weight is grown in Alberta and meet the Canadian whisky standards. The Commission will have to designate it when the manufacturer declares it and will be able to revoke the designation if the standards or the Act are not met. The manufacturer will be able to ask the chief executive officer for a review within 30 days.</span></p>
+        <ul class="nl-quand"><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : Toute la loi, à une date fixée par proclamation</span><span class="en-txt" lang="en"><b>Date to come</b>: The entire Act, on a date set by proclamation</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/24-31-2"><span class="fr-txt" lang="fr">Projet de loi 24 →</span><span class="en-txt" lang="en">Bill 24 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-024.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 14 mai 2026 · SA 2026, c. A-37.7</span><span class="en-txt" lang="en">Royal Assent on May 14, 2026 · SA 2026, c. A-37.7</span></p>
+      </article>
+      <article class="nl-carte nl-gouvernement" id="loi-22">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">Date fixée par le gouvernement</span><span class="en-txt" lang="en">Date set by the government</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Cruauté envers les animaux : amende maximale portée à 250 000 $</span><span class="en-txt" lang="en">Animal cruelty: maximum fine raised to $250,000</span></h3>
+        <p><span class="fr-txt" lang="fr">Une infraction vaudra une amende d’au plus 250 000 $, jusqu’à 12 mois de prison, ou les deux. L’amende maximale est actuellement de 20 000 $. La personne responsable d’un animal devra lui assurer des conditions sanitaires, une lumière appropriée et assez d’occasions de bouger et d’exprimer ses comportements naturels. Un agent de la paix pourra arrêter un véhicule qui transporte un animal s’il soupçonne une détresse, alors que l’usage d’un animal dans un sport, y compris les courses de chariots et le rodéo, reste permis s’il suit les pratiques raisonnables et généralement acceptées.</span><span class="en-txt" lang="en">An offence will carry a fine of not more than $250,000, up to 12 months in jail, or both. The maximum fine is currently $20,000. A person responsible for an animal will have to provide sanitary conditions, appropriate light and adequate opportunity to move and express natural behaviours. A peace officer will be able to stop a vehicle carrying an animal if distress is suspected, while using an animal in a sporting activity, including chuckwagon racing and rodeo, stays allowed if it follows reasonable and generally accepted practices.</span></p>
+        <ul class="nl-quand"><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : Toute la loi, à une date fixée par proclamation</span><span class="en-txt" lang="en"><b>Date to come</b>: The entire Act, on a date set by proclamation</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/22-31-2"><span class="fr-txt" lang="fr">Projet de loi 22 →</span><span class="en-txt" lang="en">Bill 22 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-022.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_am-022-A1.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">L’amendement A1 adopté le 22 avril 2026 ↗</span><span class="en-txt" lang="en">Amendment A1 agreed to on April 22, 2026 ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 14 mai 2026 · SA 2026, c. 6</span><span class="en-txt" lang="en">Royal Assent on May 14, 2026 · SA 2026, c. 6</span></p>
+      </article>
+      <article class="nl-carte nl-gouvernement" id="loi-18">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">Date fixée par le gouvernement</span><span class="en-txt" lang="en">Date set by the government</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Aide médicale à mourir : réservée aux personnes dont la mort est prévisible dans les 12 mois</span><span class="en-txt" lang="en">Medical assistance in dying: limited to people whose death is foreseeable within 12 months</span></h3>
+        <p><span class="fr-txt" lang="fr">Un médecin ou une infirmière praticienne ne pourra fournir l’aide médicale à mourir qu’à une personne d’au moins 18 ans dont la mort naturelle est raisonnablement prévisible dans les 12 mois, de l’avis de 2 praticiens approuvés. La demande ne pourra pas reposer uniquement sur une maladie mentale. Un membre adulte de la famille devra être témoin, en personne, de l’administration de l’aide médicale à mourir s’il est raisonnablement disponible. Un professionnel de la santé ne pourra parler de l’aide médicale à mourir que si la personne le demande d’elle-même. Si un établissement désigné refuse ce service, le ministre devra fixer autour de lui une zone de 150 mètres où il ne pourra pas être fourni.</span><span class="en-txt" lang="en">A physician or nurse practitioner will only be able to provide medical assistance in dying to a person at least 18 years old whose natural death is reasonably foreseeable within 12 months, in the opinion of 2 approved practitioners. The request cannot rest solely on a mental illness. An adult family member must witness the provision of medical assistance in dying in person if one is reasonably available. A health professional will only be able to discuss medical assistance in dying if the person asks on their own initiative. If a prescribed facility refuses the service, the Minister will have to set a 150-metre zone around it where the service cannot be provided.</span></p>
+        <ul class="nl-quand"><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : Toute la loi, à une date fixée par proclamation</span><span class="en-txt" lang="en"><b>Date to come</b>: The entire Act, on a date set by proclamation</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/18-31-2"><span class="fr-txt" lang="fr">Projet de loi 18 →</span><span class="en-txt" lang="en">Bill 18 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-018.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 14 mai 2026 · SA 2026, c. S-0.3</span><span class="en-txt" lang="en">Royal Assent on May 14, 2026 · SA 2026, c. S-0.3</span></p>
+      </article>
+    </div>
+    <h2 class="nl-titre" id="april-2026"><span class="fr-txt" lang="fr">Avril 2026</span><span class="en-txt" lang="en">April 2026</span></h2>
+    <div class="nl-liste">
+      <article class="nl-carte nl-jaune" id="loi-23">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Élections : les hypertrucages trompeurs de politiciens sont interdits</span><span class="en-txt" lang="en">Elections: misleading deepfakes of politicians are banned</span></h3>
+        <p><span class="fr-txt" lang="fr">Il est interdit de créer un hypertrucage (deepfake) d’un chef de parti, d’un ministre, d’un député, d’un candidat ou d’un responsable électoral susceptible de tromper les électeurs, ou de le diffuser dans l’intention de les tromper, sauf si la personne y a consenti. Le commissaire aux élections peut ordonner de cesser et de détruire l’hypertrucage, sous peine d’une amende d’au plus 10 000 $ par jour pour une personne et 100 000 $ par jour pour une organisation. Une pétition d’initiative citoyenne ne pourra plus être lancée dans les 12 mois qui précèdent ou qui suivent une élection générale. Pour 2026, le seuil de divulgation des salaires du secteur public sera de 130 000 $.</span><span class="en-txt" lang="en">No one may create a deepfake of a party leader, Minister, MLA, candidate or election official that is likely to mislead electors, or distribute one with the intent to mislead electors, unless the person consented. The Election Commissioner may order the deepfake stopped and destroyed, with a fine of up to $10,000 a day for a person and $100,000 a day for an entity that does not comply. A citizen initiative petition will no longer be allowed in the 12 months before or after a general election. For 2026, the public sector salary disclosure threshold will be $130,000.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 16 avril 2026</b> : Dès la sanction : les hypertrucages, les scrutateurs des pétitions de révocation et le reste de la loi</span><span class="en-txt" lang="en"><b>Since April 16, 2026</b>: On Royal Assent: deepfakes, recall petition scrutineers and the rest of the Act</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Le 1er janvier 2027</b> : Le 1er janvier 2027 : le nouveau seuil de divulgation des salaires du secteur public</span><span class="en-txt" lang="en"><b>On January 1, 2027</b>: January 1, 2027: the new public sector salary disclosure threshold</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : À une date fixée par proclamation : les changements à la Citizen Initiative Act</span><span class="en-txt" lang="en"><b>Date to come</b>: On a date set by proclamation: the changes to the Citizen Initiative Act</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/23-31-2"><span class="fr-txt" lang="fr">Projet de loi 23 →</span><span class="en-txt" lang="en">Bill 23 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-023.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 16 avril 2026 · SA 2026, c. 4</span><span class="en-txt" lang="en">Royal Assent on April 16, 2026 · SA 2026, c. 4</span></p>
+      </article>
+      <article class="nl-carte nl-gouvernement" id="loi-21">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">Date fixée par le gouvernement</span><span class="en-txt" lang="en">Date set by the government</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Biens et services approuvés ailleurs au Canada acceptés en Alberta</span><span class="en-txt" lang="en">Goods and services approved elsewhere in Canada accepted in Alberta</span></h3>
+        <p><span class="fr-txt" lang="fr">Un bien qui respecte les normes et a reçu les approbations d’une autre province, d’un territoire ou du fédéral sera traité comme s’il respectait celles de l’Alberta, sans test, approbation ni frais supplémentaires, sauf exigences prévues par règlement. Un fournisseur de services qui détient une autorisation équivalente ailleurs au Canada et y est en règle aura droit à une autorisation en Alberta, sous réserve des règlements. Chaque ministre devra décider quels domaines sous sa responsabilité échappent à ces règles et les exempter par arrêté. La loi ne vise pas les professions et métiers régis par la Labour Mobility Act ou la Fair Registration Practices Act.</span><span class="en-txt" lang="en">A good that meets the standards and has the approvals of another province, a territory or Canada will be treated as meeting Alberta’s, with no extra testing, approval or fees unless required by regulation. A service provider holding an equivalent authorization elsewhere in Canada and in good standing there will be entitled to an Alberta authorization, subject to the regulations. Each Minister will have to decide which matters under their administration are excluded from these rules and exempt them by order. The Act does not cover professions and trades governed by the Labour Mobility Act or the Fair Registration Practices Act.</span></p>
+        <ul class="nl-quand"><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : Toute la loi, à une date fixée par proclamation</span><span class="en-txt" lang="en"><b>Date to come</b>: The entire Act, on a date set by proclamation</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/21-31-2"><span class="fr-txt" lang="fr">Projet de loi 21 →</span><span class="en-txt" lang="en">Bill 21 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-021.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 16 avril 2026 · SA 2026, c. I-9.5</span><span class="en-txt" lang="en">Royal Assent on April 16, 2026 · SA 2026, c. I-9.5</span></p>
+      </article>
+      <article class="nl-carte nl-vert" id="loi-15">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur</span><span class="en-txt" lang="en">In force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Nouvelle police provinciale : des employés de l’État peuvent y être transférés sans indemnité de départ</span><span class="en-txt" lang="en">New provincial police: government employees can be transferred with no severance</span></h3>
+        <p><span class="fr-txt" lang="fr">Le ministre peut, par arrêté, transférer des employés de l’État au service de police indépendant de l’Alberta. Un employé transféré à un poste essentiellement le même n’a droit à aucune indemnité de départ ni à aucun préavis. Sa convention collective et son syndicat le suivent chez le nouvel employeur. Le ministre ne doit pas publier un arrêté qui nomme un employé.</span><span class="en-txt" lang="en">The Minister may, by order, transfer government employees to Alberta’s independent agency police service. An employee moved to a substantially similar position is not entitled to severance pay or notice. The collective agreement and the union carry over to the new employer. The Minister must not publish a transfer order that names an employee.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 16 avril 2026</b> : Toute la loi, dès la sanction</span><span class="en-txt" lang="en"><b>Since April 16, 2026</b>: The entire Act, on Royal Assent</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/15-31-2"><span class="fr-txt" lang="fr">Projet de loi 15 →</span><span class="en-txt" lang="en">Bill 15 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-015.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 16 avril 2026 · SA 2026, c. 5</span><span class="en-txt" lang="en">Royal Assent on April 16, 2026 · SA 2026, c. 5</span></p>
+      </article>
+    </div>
+    <h2 class="nl-titre" id="march-2026"><span class="fr-txt" lang="fr">Mars 2026</span><span class="en-txt" lang="en">March 2026</span></h2>
+    <div class="nl-liste">
+      <article class="nl-carte nl-vert" id="loi-20">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur</span><span class="en-txt" lang="en">In force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Budget 2025-2026 : crédits supplémentaires votés</span><span class="en-txt" lang="en">2025-2026 budget: supplementary supply voted</span></h3>
+        <p><span class="fr-txt" lang="fr">Il s’agit des crédits supplémentaires votés pour l’exercice qui s’est terminé le 31 mars 2026. La loi accorde 326 164 000 $ de dépenses de plus au gouvernement, 17 843 000 $ en investissements en capital et 202 200 000 $ en opérations financières. L’Assemblée législative reçoit 18 170 000 $ de plus. La loi transfère aussi 721 289 000 $ du ministère des Services hospitaliers et chirurgicaux vers celui de l’Hébergement et des Services sociaux (Assisted Living and Social Services).</span><span class="en-txt" lang="en">These are the supplementary amounts voted for the fiscal year that ended March 31, 2026. The Act grants the government $326,164,000 more in expense, $17,843,000 in capital investment and $202,200,000 in financial transactions. The Legislative Assembly receives $18,170,000 more. The Act also moves $721,289,000 from the Department of Hospital and Surgical Health Services to the Department of Assisted Living and Social Services.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 26 mars 2026</b> : Toute la loi, dès la sanction</span><span class="en-txt" lang="en"><b>Since March 26, 2026</b>: The entire Act, on Royal Assent</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/20-31-2"><span class="fr-txt" lang="fr">Projet de loi 20 →</span><span class="en-txt" lang="en">Bill 20 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-020.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 26 mars 2026 · SA 2026, c. 2</span><span class="en-txt" lang="en">Royal Assent on March 26, 2026 · SA 2026, c. 2</span></p>
+      </article>
+      <article class="nl-carte nl-vert" id="loi-19">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur</span><span class="en-txt" lang="en">In force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Budget 2026-2027 : les crédits de l’année sont votés</span><span class="en-txt" lang="en">2026-2027 budget: the year’s spending is voted</span></h3>
+        <p><span class="fr-txt" lang="fr">Il s’agit des crédits votés pour l’exercice qui se termine le 31 mars 2027. La loi accorde 62 475 782 000 $ en dépenses, 4 760 259 000 $ en investissements en capital, 1 445 081 000 $ en opérations financières et 2 000 000 000 $ pour les imprévus. L’Assemblée législative reçoit 217 670 000 $. Les plus gros crédits de dépenses vont aux Services de santé primaires et préventifs (14 901 507 000 $) et à l’Hébergement et aux Services sociaux (11 926 347 000 $).</span><span class="en-txt" lang="en">These are the amounts voted for the fiscal year ending March 31, 2027. The Act grants $62,475,782,000 in expense, $4,760,259,000 in capital investment, $1,445,081,000 in financial transactions and $2,000,000,000 for contingencies. The Legislative Assembly receives $217,670,000. The largest expense votes go to Primary and Preventative Health Services ($14,901,507,000) and Assisted Living and Social Services ($11,926,347,000).</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 26 mars 2026</b> : Toute la loi, dès la sanction</span><span class="en-txt" lang="en"><b>Since March 26, 2026</b>: The entire Act, on Royal Assent</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/19-31-2"><span class="fr-txt" lang="fr">Projet de loi 19 →</span><span class="en-txt" lang="en">Bill 19 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-019.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 26 mars 2026 · SA 2026, c. 1</span><span class="en-txt" lang="en">Royal Assent on March 26, 2026 · SA 2026, c. 1</span></p>
+      </article>
+      <article class="nl-carte nl-jaune" id="loi-17">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">En vigueur en partie</span><span class="en-txt" lang="en">Partly in force</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Taxe d’hébergement touristique haussée à 6 %</span><span class="en-txt" lang="en">Tourism levy raised to 6%</span></h3>
+        <p><span class="fr-txt" lang="fr">La taxe sur l’hébergement passe de 4 % à 6 % du prix pour l’hébergement acheté après le 31 mars 2026. Dès l’année d’imposition 2027, un seul crédit d’impôt de l’Alberta pour aidant naturel remplacera deux crédits, avec un montant de base de 13 180 $ réduit du revenu de la personne à charge au-delà de 20 956 $. Le prélèvement sur l’équipement informatique des centres de données change de formule et l’exemption des centres qui ne sont pas reliés au réseau électrique disparaît, rétroactivement au 1er janvier 2026. La loi touche aussi les caisses d’épargne (credit unions) et les régimes de retraite d’employeurs.</span><span class="en-txt" lang="en">The tourism levy goes from 4% to 6% of the price for accommodation purchased after March 31, 2026. Starting in the 2027 taxation year, a single Alberta caregiver credit will replace two credits, with a base amount of $13,180 reduced by the dependant’s income over $20,956. The levy on data centre computing equipment gets a new formula and the exemption for centres not connected to the power grid is removed, retroactive to January 1, 2026. The Act also changes rules for credit unions and employment pension plans.</span></p>
+        <ul class="nl-quand"><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 1er janvier 2026</b> : Le prélèvement sur les centres de données (art. 1), avec effet rétroactif au 1er janvier 2026</span><span class="en-txt" lang="en"><b>Since January 1, 2026</b>: The data centre levy (s. 1), retroactive to January 1, 2026</span></li><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 26 mars 2026</b> : Le reste de la loi, dès la sanction, sauf les parties ci-dessous</span><span class="en-txt" lang="en"><b>Since March 26, 2026</b>: The rest of the Act, on Royal Assent, except the parts below</span></li><li class="nl-fait"><span class="fr-txt" lang="fr"><b>Depuis le 1er avril 2026</b> : La taxe d’hébergement à 6 % (art. 7)</span><span class="en-txt" lang="en"><b>Since April 1, 2026</b>: The 6% tourism levy (s. 7)</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Le 1er janvier 2027</b> : Le nouveau crédit pour aidant naturel (art. 2)</span><span class="en-txt" lang="en"><b>On January 1, 2027</b>: The new caregiver credit (s. 2)</span></li><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : Les règles de liquidité des caisses (art. 4(9) à (11) et (20)) et une partie des changements aux régimes de retraite (art. 5(2), (3), (5) à (7), (10), (11), (13) et (15)), à une date fixée par proclamation</span><span class="en-txt" lang="en"><b>Date to come</b>: Credit union liquidity rules (s. 4(9) to (11) and (20)) and part of the pension plan changes (s. 5(2), (3), (5) to (7), (10), (11), (13) and (15)), on a date set by proclamation</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/17-31-2"><span class="fr-txt" lang="fr">Projet de loi 17 →</span><span class="en-txt" lang="en">Bill 17 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-017.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 26 mars 2026 · SA 2026, c. 3</span><span class="en-txt" lang="en">Royal Assent on March 26, 2026 · SA 2026, c. 3</span></p>
+      </article>
+      <article class="nl-carte nl-gouvernement" id="loi-16">
+        <p class="nl-meta"><span class="nl-statut"><span class="fr-txt" lang="fr">Date fixée par le gouvernement</span><span class="en-txt" lang="en">Date set by the government</span></span></p>
+        <h3><span class="fr-txt" lang="fr">Tourisme : un cadre pour les frais de marketing de destination</span><span class="en-txt" lang="en">Tourism: a framework for destination marketing fees</span></h3>
+        <p><span class="fr-txt" lang="fr">Un hébergeur ou un fournisseur d’expériences touristiques pourra exiger des frais de marketing de destination au taux établi pour sa région, sans y être obligé. Le ministre ne pourra désigner qu’un seul organisme de marketing de destination par région. L’argent, détenu en fiducie par un fiduciaire désigné, ne pourra servir qu’aux fins prévues par règlement. Aucuns frais d’administration ne pourront être ajoutés pour percevoir ces frais et un fournisseur d’hébergement devra afficher tous les frais obligatoires au moment de la réservation. Une infraction sera passible d’une amende d’au plus 3 fois le montant obtenu, d’au plus 2 ans de prison ou des deux.</span><span class="en-txt" lang="en">An accommodation or tourism experience operator will be able to charge a destination marketing fee at the rate set for its area, but will not be required to. The Minister may designate only one destination marketing organization per area. The money, held in trust by a designated trustee, may be used only for purposes set by regulation. No administrative fee may be added for collecting the fee and an accommodation provider will have to disclose all mandatory fees and charges at the time of booking. An offence will be punishable by a fine of up to 3 times the amount obtained, up to 2 years in jail or both.</span></p>
+        <ul class="nl-quand"><li class="nl-avenir"><span class="fr-txt" lang="fr"><b>Date à venir</b> : Toute la loi, à une date fixée par proclamation</span><span class="en-txt" lang="en"><b>Date to come</b>: The entire Act, on a date set by proclamation</span></li></ul>
+        <p class="nl-liens"><a class="nl-fiche" href="/projets-de-loi/16-31-2"><span class="fr-txt" lang="fr">Projet de loi 16 →</span><span class="en-txt" lang="en">Bill 16 →</span></a><a href="https://docs.assembly.ab.ca/LADDAR_files/docs/bills/bill/legislature_31/session_2/20251023_bill-016.pdf" target="_blank" rel="noopener"><span class="fr-txt" lang="fr">Le texte officiel ↗</span><span class="en-txt" lang="en">The official text ↗</span></a></p>
+        <p class="nl-sanction"><span class="fr-txt" lang="fr">Sanctionnée le 26 mars 2026 · SA 2026, c. T-6.7</span><span class="en-txt" lang="en">Royal Assent on March 26, 2026 · SA 2026, c. T-6.7</span></p>
+      </article>
+    </div>
+    <p class="regles-suite"><span class="fr-txt" lang="fr">Sources : le texte de chaque projet de loi et, s’il a été amendé, les procès-verbaux des amendements, publiés par l’Assemblée législative de l’Alberta (assembly.ab.ca), lu le 14 décembre 2026. « Date à venir » : la loi laisse au gouvernement le soin de fixer la date, par proclamation ou par règlement. Nous ne l’affirmons qu’après l’avoir lue dans une source officielle. Les résumés sont rédigés par une IA. Le texte officiel fait toujours foi.</span><span class="en-txt" lang="en">Sources: the text of each bill and, if amended, the minutes of the amendments, published by the Legislative Assembly of Alberta (assembly.ab.ca), read on December 14, 2026. “Date to come”: the Act lets the government set the date, by proclamation or by regulation. We only state it once we have read it in an official source. Summaries are written by an AI. The official text always prevails.</span></p>
+  </section>
+
+  <!-- MINISTRES & DÉPUTÉS -->
+  
+
+  <!-- PROJETS DE LOI -->
+  
+
+  <!-- VOTES -->
+  
+
+  <!-- L'ABONNEMENT FACULTATIF (retiré le 27 sept. 2026, remis le 21 oct. 2026). Le texte du site et
+       le suivi restent gratuits ; l'abonnement vend des outils en plus, aucun municipal. Chaque outil
+       porte son état : « Disponible » seulement s'il est réellement livré. La zone #abEtat (s'abonner,
+       gérer, annuler) est remplie par renderAbonnement (commun/dq.js) depuis /api/abonnement. -->
+  <!-- N.-B. (Martin, 7 nov. 2026) : vue de l'abonnement retirée pour l'instant (à reprendre de DossierQuébec). -->
+
+  <!-- REPRÉSENTEZ VOTRE VILLE (Martin, 9 novembre 2026). Jusqu'ici la pastille « Villes »
+       envoyait vers le formulaire de DossierQuébec, avec une liste de villes québécoises :
+       quelqu'un de Bathurst n'y trouvait rien. DossierAlberta a maintenant la sienne, avec les
+       quinze villes de la province et l'état de chacune, relevé le 8 novembre 2026.
+       Les textes vivent en double (.fr-txt / .en-txt) : c'est une page à part, qui ne sert
+       qu'ici, et scripts/build-en.js en tire la version anglaise. Le formulaire poste sur
+       /api/represente, qui envoie le tout par courriel. -->
+  
+
+  <!-- ARCHIVES (N.-B., Martin, 9 nov. 2026) : copiée de DQ. Les législatures terminées, une carte
+       chacune (projets de loi, votes), dessinées par commun/dq.js (renderArchives) depuis
+       data/archives/index.json. La 61e y entrera seule à l'ouverture de la 62e ; d'ici là, la
+       page le dit. Pas de promesses ni d'anciens ministres, contrairement à DQ. -->
+  <!-- LES NOUVELLES LOIS (14 déc. 2026, repris de DossierQuébec) : scripts/build-nouvelles-lois.js. -->
+  
+
+  
+
+  <!-- LEXIQUE (fusion : personnes, lexique, apropos) -->
+  
+
+  <!-- PAGE CACHÉE — la BD « l'idée derrière le site ». Aucun onglet n'y mène :
+       accessible seulement par le « et moi » du bas de page (à côté de
+       « Construit avec Claude »). goToTab('bd') fonctionne sans bouton d'onglet. -->
+  <!-- /mon-dossier : l'espace de la personne connectée, côté ASSEMBLÉE seulement (Martin,
+       22 sept. 2026 : « mes dossiers provincial et les villes doivent être complètement séparés »).
+       Les villes y ont leur section (#villes) depuis le 30 sept. 2026 ; avant, /mes-dossiers. Tout le contenu
+       est rempli par commun/dq.js (renderMonDossier) : rien de personnel n'est dans le HTML. -->
+  <!-- LES RÈGLES (Martin, 5 oct. 2026 : « on pourrait quasiment faire une page de ça… à côté de
+       Facebook »). Les règles de sources du site, écrites une fois pour être montrées à quelqu'un :
+       tout ce que les encadrés de méthode disent page par page, réuni. Lien dans le pied de page. -->
+  
+
+  <!-- N.-B. (Martin, 23 nov. 2026) : la page des bénévoles, ouverte par l'icône V de l'en-tête. -->
+  
+
+  <!-- LA PAGE 404 (Martin, 6 oct. 2026 : « faut une page drôle 404 », puis : avec le jaune et tout
+       le kit du site, « morte dans l'œuf », et pas de blanc sur noir). Vercel sert 404.html, avec le
+       code 404, pour toute adresse qui n'existe pas ; avant, c'était le message brut de l'hébergeur,
+       en anglais. Fabriquée comme les autres pages (scripts/build-section-pages.js, vue
+       « introuvable »), donc avec l'en-tête, le menu et le pied du site.
+       « Morte dans l'œuf » est le libellé des projets de loi jamais rendus plus loin que la
+       présentation. Le faux vote est ÉTIQUETÉ comme une blague : ce site n'invente jamais de donnée. -->
+  
+
+  <!-- L'ABONNEMENT FACULTATIF (retiré le 27 sept. 2026, remis le 21 oct. 2026). Le texte du site et
+       le suivi restent gratuits ; l'abonnement vend des outils en plus, aucun municipal. Chaque outil
+       porte son état : « Disponible » seulement s'il est réellement livré. La zone #abEtat (s'abonner,
+       gérer, annuler) est remplie par renderAbonnement (commun/dq.js) depuis /api/abonnement. -->
+
+  
+
+  
+
+</div>
+
+<!-- Footer maquette : texte à gauche (avec « construit avec Claude » suivi du
+     lien caché « et moi » vers la BD), liens texte en majuscules à droite. -->
+<footer>
+  <nav class="footer-nav" aria-label="Plan du site">
+    <a href="/" data-i18n="nav.apercu">Aperçu</a>
+    <a href="/ministres" data-i18n="nav.ministres">Ministres</a>
+    <a href="/projets-de-loi" data-i18n="nav.projets">Projets de loi</a>
+    <a href="/votes" data-i18n="nav.votes">Votes</a>
+    <a href="/archives" data-i18n="nav.archives">Archives</a>
+    <a href="/nouvelles-lois" data-i18n="fil.nouvelleslois">Nouvelles lois</a>
+    <a href="/lexique" data-i18n="nav.lexique">Lexique</a>
+    <a href="/sources" data-i18n="fil.bd">Mises à jour du site</a>
+    <a href="/mon-dossier" data-i18n="nav.mondossier">Mon dossier</a>
+    <span class="footer-nav-villes"><span data-i18n="footer.villes">Villes :</span>
+      <a class="lienRtv" href="/represente-ta-ville">+ <span data-i18n="nav.rtv">Représentez votre ville</span></a>
+    </span>
+  </nav>
+  <div class="footer-inner">
+  <span class="footer-left-line"><span id="footerLeft">Site non officiel — données publiques de l'Assemblée législative de l’Alberta ·</span> <span id="footerRight">Une réalisation de</span> <a class="footer-etmoi" id="footerDafr" href="https://www.dafrsolution.com" target="_blank" rel="noopener">DAFR Solution</a></span>
+  <span class="footer-right-group">
+    <a class="footer-gh" href="/regles" data-i18n="footer.regles">Les règles</a>
+    <!-- N.-B. (Martin, 7 nov. 2026) : abonnement, café, flux RSS des abonné·e·s et crédit Flaticon retirés pour l'instant. -->
+    <a class="footer-gh" href="https://github.com/GrandFFormat/dossieralberta" target="_blank" rel="noopener" data-i18n="footer.source">Code source</a>
+  </span>
+  </div>
+</footer>
+
+<button id="backToTop" class="dq-remonter" aria-label="Remonter en haut" title="Remonter en haut" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/commun/apercu.js"></script>
+<script src="/commun/dq.js"></script>
+<!-- Vercel Web Analytics — sans cookie, sans donnée personnelle (donc pas de
+     bannière de consentement requise). Le script est servi automatiquement par
+     Vercel quand Web Analytics est activé dans le tableau de bord du projet. -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body>
+</html>
