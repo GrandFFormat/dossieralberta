@@ -1,9 +1,9 @@
 {
   "source": "https://www.assembly.ab.ca/members/members-of-the-legislative-assembly",
   "sourceFr": "https://www.assembly.ab.ca/members/members-of-the-legislative-assembly",
-  "scrapedAt": "2026-12-16T06:56:09.118Z",
+  "scrapedAt": "2026-12-16T22:07:55.502Z",
   "sieges": 87,
-  "count": 86,
+  "count": 85,
   "deputes": [
     {
       "name": "Nagwan Al-Guneid",
@@ -2269,54 +2269,6 @@
         "courriel": "Lacombe.Ponoka@assembly.ab.ca",
         "roles": [],
         "luLe": "2026-12-11T07:09:23.011Z"
-      }
-    },
-    {
-      "name": "Matt Jones",
-      "officiel": "Jones, Matt",
-      "riding": "Calgary-South East",
-      "ridingEn": "Calgary-South East",
-      "region": null,
-      "party": "UCP",
-      "partyFull": "Parti conservateur uni",
-      "partyFullEn": "United Conservative Party",
-      "assnatId": 923,
-      "mid": "0923",
-      "fiche": "https://www.assembly.ab.ca/members/members-of-the-legislative-assembly/member-information?mid=0923&legl=31&from=mla_home",
-      "ficheFr": "https://www.assembly.ab.ca/members/members-of-the-legislative-assembly/member-information?mid=0923&legl=31&from=mla_home",
-      "photo": "https://www.assembly.ab.ca/images/default-source/members/mla-photos/ph-mla0923.jpg",
-      "courriel": "Calgary.SouthEast@assembly.ab.ca",
-      "postes": [],
-      "_fiche": {
-        "caucusComplet": "United Conservative Caucus",
-        "courriel": "Calgary.SouthEast@assembly.ab.ca",
-        "roles": [
-          {
-            "debut": "2025-May-16",
-            "fin": "2026-May-20",
-            "type": "Executive Council",
-            "poste": "Minister of Hospital and Surgical Health Services"
-          },
-          {
-            "debut": "2023-Jun-09",
-            "fin": "2025-May-15",
-            "type": "Executive Council",
-            "poste": "Minister of Jobs, Economy and Trade"
-          },
-          {
-            "debut": "2022-Oct-24",
-            "fin": "2023-Jun-08",
-            "type": "Executive Council",
-            "poste": "Minister of Affordability and Utilities"
-          },
-          {
-            "debut": "2022-Jun-21",
-            "fin": "2022-Oct-23",
-            "type": "Executive Council",
-            "poste": "Minister of Children’s Services"
-          }
-        ],
-        "luLe": "2026-12-11T07:09:33.171Z"
       }
     },
     {
@@ -4745,6 +4697,13 @@
       "assnatId": 917,
       "mid": "0917",
       "fiche": "https://www.assembly.ab.ca/members/members-of-the-legislative-assembly/member-information?mid=0917&legl=31&from=mla_home"
+    },
+    {
+      "name": "Matt Jones",
+      "officiel": "Jones, Matt",
+      "assnatId": 923,
+      "mid": "0923",
+      "fiche": "https://www.assembly.ab.ca/members/members-of-the-legislative-assembly/member-information?mid=0923&legl=31&from=mla_home"
     },
     {
       "name": "Rodrigo Loyola",

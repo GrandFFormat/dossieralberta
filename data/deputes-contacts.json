@@ -1,8 +1,8 @@
 {
   "source": "https://www.assembly.ab.ca/members/members-of-the-legislative-assembly",
-  "scrapedAt": "2026-12-16T06:56:09.158Z",
+  "scrapedAt": "2026-12-16T22:07:55.540Z",
   "note": "Courriels de circonscription publiés sur la fiche officielle de chaque député·e (assembly.ab.ca).",
-  "count": 86,
+  "count": 85,
   "contacts": [
     {
       "name": "Nagwan Al-Guneid",
@@ -208,11 +208,6 @@
       "name": "Jennifer Johnson",
       "email": "Lacombe.Ponoka@assembly.ab.ca",
       "fiche": "https://www.assembly.ab.ca/members/members-of-the-legislative-assembly/member-information?mid=0972&legl=31&from=mla_home"
-    },
-    {
-      "name": "Matt Jones",
-      "email": "Calgary.SouthEast@assembly.ab.ca",
-      "fiche": "https://www.assembly.ab.ca/members/members-of-the-legislative-assembly/member-information?mid=0923&legl=31&from=mla_home"
     },
     {
       "name": "Kyle Kasawski",

@@ -1,7 +1,7 @@
 {
  "legislature": 31,
  "source": "https://www.assembly.ab.ca/assembly-business/assembly-dashboard?legl=31&session=2&sectionb=d&btn=i",
- "scrapedAt": "2026-12-16T07:20:11.525Z",
+ "scrapedAt": "2026-12-16T22:31:49.675Z",
  "note": "Votes nominatifs lus dans les procès-verbaux (Votes and Proceedings) de l'Assemblée législative de l’Alberta. Bien des projets de loi y sont adoptés de vive voix : l'absence de vote nominatif ne veut pas dire « unanime ».",
  "journauxLus": 190,
  "journauxIllisibles": [],
@@ -44,8 +44,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -732,8 +732,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -1038,8 +1038,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -2052,8 +2052,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -2364,8 +2364,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -2786,8 +2786,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -3184,8 +3184,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 945,
@@ -3684,8 +3684,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -4172,8 +4172,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -4654,8 +4654,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -5136,8 +5136,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -5636,8 +5636,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -6576,8 +6576,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -7324,8 +7324,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 945,
@@ -7740,8 +7740,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 875,
@@ -8089,8 +8089,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -8537,8 +8537,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -8807,8 +8807,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -9205,8 +9205,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 942,
@@ -9585,8 +9585,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 942,
@@ -10363,8 +10363,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -10871,8 +10871,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -11129,8 +11129,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -11521,8 +11521,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -12273,8 +12273,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     }
    ],
    "contre": [
@@ -12521,8 +12521,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -12907,8 +12907,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -13311,8 +13311,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -13703,8 +13703,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -14119,8 +14119,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -14499,8 +14499,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -14971,8 +14971,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -15375,8 +15375,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -15681,8 +15681,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -16061,8 +16061,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -16441,8 +16441,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -16821,8 +16821,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -17195,8 +17195,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -17569,8 +17569,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -17949,8 +17949,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -18317,8 +18317,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -18721,8 +18721,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -19517,8 +19517,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -19897,8 +19897,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -20277,8 +20277,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -20657,8 +20657,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -21025,8 +21025,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -21405,8 +21405,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -21857,8 +21857,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -24083,8 +24083,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -24457,8 +24457,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -24739,8 +24739,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -25215,8 +25215,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -25715,8 +25715,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -26209,8 +26209,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -26643,8 +26643,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 937,
@@ -27089,8 +27089,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -28065,8 +28065,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -28547,8 +28547,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -35032,8 +35032,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -35412,8 +35412,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -35840,8 +35840,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -36220,8 +36220,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -36684,8 +36684,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 942,
@@ -36961,8 +36961,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -37371,8 +37371,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -37855,8 +37855,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -38125,8 +38125,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 937,
@@ -38567,8 +38567,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -39031,8 +39031,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -39435,8 +39435,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 942,
@@ -39699,8 +39699,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 942,
@@ -40079,8 +40079,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 942,
@@ -40447,8 +40447,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -40919,8 +40919,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -41219,8 +41219,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -41599,8 +41599,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -41973,8 +41973,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 937,
@@ -42415,8 +42415,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 937,
@@ -42721,8 +42721,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -43089,8 +43089,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -43445,8 +43445,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -43825,8 +43825,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -44223,8 +44223,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -44579,8 +44579,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -44953,8 +44953,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -45345,8 +45345,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -45725,8 +45725,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -46087,8 +46087,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -46467,8 +46467,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -46847,8 +46847,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -47227,8 +47227,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 942,
@@ -47577,8 +47577,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -47963,8 +47963,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -48325,8 +48325,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -48711,8 +48711,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -49091,8 +49091,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -49447,8 +49447,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -49839,8 +49839,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -50219,8 +50219,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -50617,8 +50617,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -51015,8 +51015,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -51389,8 +51389,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -51787,8 +51787,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -52275,8 +52275,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -52757,8 +52757,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -53263,8 +53263,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -53769,8 +53769,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -54275,8 +54275,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -54793,8 +54793,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -55269,8 +55269,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -55787,8 +55787,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -56299,8 +56299,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -56805,8 +56805,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -57323,8 +57323,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -57835,8 +57835,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -58347,8 +58347,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -58859,8 +58859,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -59359,8 +59359,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -59865,8 +59865,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -60383,8 +60383,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -60865,8 +60865,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -61353,8 +61353,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -61835,8 +61835,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -62317,8 +62317,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -62799,8 +62799,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -63287,8 +63287,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -63769,8 +63769,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -64257,8 +64257,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -64879,8 +64879,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -65167,8 +65167,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -65679,8 +65679,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -66197,8 +66197,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -66687,8 +66687,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -66993,8 +66993,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -67355,8 +67355,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -67821,8 +67821,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -68109,8 +68109,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -68483,8 +68483,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -68815,8 +68815,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -69165,8 +69165,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -69659,8 +69659,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -70153,8 +70153,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -70779,8 +70779,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 875,
@@ -71044,8 +71044,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -71454,8 +71454,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -71828,8 +71828,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -72298,8 +72298,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -72774,8 +72774,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -73238,8 +73238,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -73726,8 +73726,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -74214,8 +74214,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -74708,8 +74708,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -75190,8 +75190,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -75684,8 +75684,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -76178,8 +76178,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -76666,8 +76666,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -77160,8 +77160,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -77672,8 +77672,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -78136,8 +78136,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -78630,8 +78630,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -79124,8 +79124,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -79612,8 +79612,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -80108,8 +80108,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -80482,8 +80482,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -80770,8 +80770,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -81728,8 +81728,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     }
    ],
    "abstentions": []
@@ -81868,8 +81868,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -82162,8 +82162,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -82542,8 +82542,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -82892,8 +82892,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -83266,8 +83266,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -84142,8 +84142,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -84694,8 +84694,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     }
    ],
    "contre": [
@@ -84942,8 +84942,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -85448,8 +85448,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -85828,8 +85828,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -86190,8 +86190,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -86564,8 +86564,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -87036,8 +87036,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -87398,8 +87398,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -87704,8 +87704,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -88102,8 +88102,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -88482,8 +88482,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -88892,8 +88892,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 941,
@@ -89290,8 +89290,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 942,
@@ -89676,8 +89676,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 942,
@@ -90050,8 +90050,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 942,
@@ -90406,8 +90406,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -90930,8 +90930,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -91448,8 +91448,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -91978,8 +91978,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -92636,8 +92636,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -93088,8 +93088,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -93352,8 +93352,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -93852,8 +93852,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -94358,8 +94358,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -94944,8 +94944,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -95238,8 +95238,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -95728,8 +95728,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -96016,8 +96016,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -96774,8 +96774,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     }
    ],
    "contre": [
@@ -97034,8 +97034,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -97408,8 +97408,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -97914,8 +97914,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -98197,8 +98197,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -98921,8 +98921,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     }
    ],
    "abstentions": []
@@ -99043,8 +99043,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -99331,8 +99331,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -99837,8 +99837,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -100349,8 +100349,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 940,
@@ -100843,8 +100843,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -101349,8 +101349,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -101855,8 +101855,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -102367,8 +102367,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -102867,8 +102867,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
@@ -103385,8 +103385,8 @@
     {
      "assnatId": 923,
      "lastName": "Jones",
-     "riding": "Calgary-South East",
-     "party": "UCP"
+     "riding": null,
+     "party": null
     },
     {
      "assnatId": 986,
