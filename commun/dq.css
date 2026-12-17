@@ -2710,3 +2710,9 @@ body.abonne .bill-abo, body.abonne .bill-abo-devenir{display:none;}
 .rtv-grille td{padding:5px 18px 5px 0; border-bottom:1px solid var(--line, #ddd);}
 .rtv-grille td:last-child{font-weight:800; text-align:right; padding-right:0;}
 .rtv-fondateur{background:#FFF3C4; color:#131313; border-left:4px solid #FFD24D; padding:8px 10px;}
+
+/* Le lien LinkedIn, à la fin du mot de Martin (17 déc. 2026). La couleur n'est pas fixée :
+   le lien prend celle du site, qui n'est pas la même d'un Dossier à l'autre. */
+.createur-lien{margin:18px 0 0;}
+.createur-lien a{color:inherit; font-weight:600; font-size:14px; letter-spacing:.04em; text-decoration:underline; text-underline-offset:3px; text-decoration-color:currentColor; opacity:.9;}
+.createur-lien a:hover{text-decoration-thickness:2px;}
