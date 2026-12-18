@@ -4,6 +4,18 @@
 //
 // Servi par api/export.js (?jeu=consultations, JSON, abonné·e·s seulement) et par les alertes du matin
 // (api/_alertes-assemblee.js, les rappels d'échéance).
+//
+// ATTENTION, CE FICHIER EST VIDE ICI (17 décembre 2026), comme au Manitoba depuis le 4 déc.
+// api/consultations-data.json est arrivé avec la copie du dépôt d'origine en portant les données
+// du QUÉBEC : il servait les consultations de l'Assemblée nationale à des gens venus pour
+// l'Assemblée législative de l'Alberta. Il a été vidé, et il dit lui-même pourquoi.
+//
+// Tout tient sans données : consultationsAVenir() rend une liste vide, indexOrganismes() rend un
+// index vide, les alertes du matin n'ont aucun rappel d'échéance à envoyer. Rien ne plante.
+//
+// NE PAS LE REMPLIR EN COPIANT UN AUTRE SITE. Pour ouvrir les deux outils qui en dépendent, il
+// faut d'abord vérifier si l'Assemblée législative de l'Alberta publie ses consultations et les mémoires déposés, puis
+// écrire scrapers/consultations.js pour cette source et un robot qui le lance chaque jour.
 
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
