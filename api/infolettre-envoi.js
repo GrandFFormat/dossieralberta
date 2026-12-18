@@ -1,6 +1,7 @@
-// La tâche planifiée de chaque matin (Vercel Cron, vercel.json) : les alertes sur mesure des
-// abonné·e·s (api/_alertes-assemblee.js), puis la veille par thème du lundi (api/_veille-theme.js),
-// PUIS l'infolettre gratuite (api/_infolettre.js). Une seule fonction pour les trois : Vercel Hobby n'accepte que 2 tâches planifiées (l'autre est
+// La tâche planifiée de chaque matin (Vercel Cron, vercel.json). SUR CE SITE, elle n'envoie QUE
+// l'infolettre de l'Assemblée (api/_infolettre.js) : les alertes sur mesure
+// (api/_alertes-assemblee.js) et la veille par thème (api/_veille-theme.js) sont éteintes par
+// ALERTES_ET_VEILLE, voir la note plus bas. Une seule fonction pour les trois : Vercel Hobby n'accepte que 2 tâches planifiées (l'autre est
 // api/weekly-digest.js) et 12 fonctions.
 //
 //   GET  /api/infolettre-envoi                  Authorization: Bearer <CRON_SECRET>   le passage du matin
@@ -31,6 +32,16 @@ import { envoyerNumerosEnAttente, PAR_JOUR } from './_infolettre.js';
 import { envoyerAlertes, essaiPourSoi } from './_alertes-assemblee.js';
 import { envoyerVeille } from './_veille-theme.js';
 
+// ALERTES ET VEILLE ÉTEINTES ICI (18 déc. 2026, en posant le cron de ce site).
+// Les deux modules sont arrivés tels quels de DossierQuébec et n'ont jamais été adaptés : leur
+// en-tête dit « DossierQuébec · Alertes sur mesure », leur titre « Du nouveau à l'Assemblée
+// nationale ». Les thèmes de la veille sont les ministères du Québec (laïcité, relations
+// canadiennes…). Avant ce cron, aucune tâche planifiée n'existait sur ce site, alors rien n'était
+// jamais parti. L'allumer tel quel aurait envoyé des courriels signés DossierQuébec, parlant de
+// l'Assemblée nationale, à des abonné·e·s de dossieralberta.ca. L'infolettre, elle, est adaptée.
+// À remettre à true quand _alertes-assemblee.js et _veille-theme.js parleront de l'Alberta.
+const ALERTES_ET_VEILLE = false;
+
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
   for (const v of ['SUPABASE_URL', 'SUPABASE_SERVICE_ROLE_KEY', 'RESEND_API_KEY', 'DIGEST_FROM', 'CRON_SECRET']) {
@@ -42,6 +53,7 @@ export default async function handler(req, res) {
   // L'essai demandé depuis Mon dossier : seulement à soi-même, et seulement les alertes.
   if (!serveur) {
     if (req.method !== 'POST' || req.query?.essai !== 'moi' || !jeton) return res.status(401).json({ erreur: 'non autorisé' });
+    if (!ALERTES_ET_VEILLE) return res.status(503).json({ erreur: 'les alertes ne sont pas encore offertes sur ce site' });
     try {
       const pourSoi = await essaiPourSoi(jeton);
       if (!pourSoi.uid) return res.status(pourSoi.statut).json(pourSoi.corps);
@@ -58,6 +70,7 @@ export default async function handler(req, res) {
   const rapport = { ok: true };
   // La veille seule (?veille=1) : aperçu ou essai, sans les alertes ni l'infolettre.
   if (req.query?.veille === '1' && (apercu || essai)) {
+    if (!ALERTES_ET_VEILLE) return res.status(503).json({ ok: false, erreur: 'la veille par thème n’est pas encore offerte sur ce site' });
     try {
       rapport.veille = await envoyerVeille({ apercu, essai });
     } catch (erreur) {
@@ -66,20 +79,26 @@ export default async function handler(req, res) {
     }
     return res.status(200).json(rapport);
   }
-  try {
-    rapport.alertes = await envoyerAlertes({ apercu, essai, plafond: PAR_JOUR });
-  } catch (erreur) {
-    console.error('alertes (cron) :', erreur);
-    rapport.ok = false;
-    rapport.alertes = { erreur: erreur.message, envoyes: 0 };
-  }
-  if (apercu || essai) return res.status(200).json(rapport);
-  try {
-    rapport.veille = await envoyerVeille({ plafond: Math.max(0, PAR_JOUR - (rapport.alertes.envoyes ?? 0)) });
-  } catch (erreur) {
-    console.error('veille (cron) :', erreur);
-    rapport.ok = false;
-    rapport.veille = { erreur: erreur.message, envoyes: 0 };
+  if (ALERTES_ET_VEILLE) {
+    try {
+      rapport.alertes = await envoyerAlertes({ apercu, essai, plafond: PAR_JOUR });
+    } catch (erreur) {
+      console.error('alertes (cron) :', erreur);
+      rapport.ok = false;
+      rapport.alertes = { erreur: erreur.message, envoyes: 0 };
+    }
+    if (apercu || essai) return res.status(200).json(rapport);
+    try {
+      rapport.veille = await envoyerVeille({ plafond: Math.max(0, PAR_JOUR - (rapport.alertes.envoyes ?? 0)) });
+    } catch (erreur) {
+      console.error('veille (cron) :', erreur);
+      rapport.ok = false;
+      rapport.veille = { erreur: erreur.message, envoyes: 0 };
+    }
+  } else {
+    rapport.alertes = { eteint: true, envoyes: 0 };
+    rapport.veille = { eteint: true, envoyes: 0 };
+    if (apercu || essai) return res.status(200).json(rapport);
   }
   try {
     rapport.infolettre = await envoyerNumerosEnAttente(Math.max(0, PAR_JOUR - (rapport.alertes.envoyes ?? 0) - (rapport.veille.envoyes ?? 0)));

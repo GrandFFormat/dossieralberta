@@ -17,8 +17,8 @@
     "build:votes": "node scrapers/build-votes-data.js",
     "build:ministers": "node scrapers/build-ministers-data.js",
     "build:pages": "node scripts/build-section-pages.js",
-    "test:abonnement": "node scripts/test-infolettre-envoi.js",
-    "test:abonnement:robot": "node scripts/test-infolettre-envoi.js"
+    "test:abonnement": "node scripts/test-infolettre-envoi.js && node scripts/test-cron-matin.js",
+    "test:abonnement:robot": "node scripts/test-infolettre-envoi.js && node scripts/test-cron-matin.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.68.0",
