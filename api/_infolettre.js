@@ -23,7 +23,7 @@ import { aUneSection, choisirVersion } from './_section-abonnes.js';
 export const ASSEMBLEE = 'assemblee';
 // Le nom du site, écrit dans les courriels et sur les pages de la chaîne d'inscription. Il était
 // resté « DossierQuébec » partout (18 déc. 2026) : un nouvel inscrit d'ici recevait une
-// confirmation signée DossierQuébec, et la page de désinscription s'appelait DossierQuébec.
+// confirmation signée DossierQuébec. La page de désinscription s'appelait DossierQuébec aussi.
 export const NOM_SITE = 'DossierAlberta';
 // Le code du site dans les deux tables d'infolettre, partagées par les 8 sites Dossier sur un seul
 // projet Supabase (supabase-schema-infolettre-site.sql). Sans lui, chaque site lit et écrit la file

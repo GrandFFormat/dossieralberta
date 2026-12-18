@@ -8,7 +8,7 @@
 // La fonction elle-même a déjà servi en vrai : sa requête ne filtre pas sur la ville, donc les 99
 // numéros partis aux villes sont passés par là. Ce qui n'a jamais tourné, c'est son chemin PAYANT.
 // Les villes sont gratuites, alors exigeAbonnement() répondait faux, ayantsDroit() laissait tout
-// passer sans lire acces_acquis ni la table abonnements, et choisirVersion() ne servait pas (un
+// passer sans lire acces_acquis ni la table abonnements. choisirVersion() ne servait pas non plus (un
 // compte rendu de ville n'a pas de section abonné·e·s). Aucun numéro d'assemblée n'a encore été
 // publié : novembre 2026 était vide, l'Assemblée était dissoute. Le premier sort le 1er janvier.
 //

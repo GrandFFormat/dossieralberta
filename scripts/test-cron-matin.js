@@ -2,7 +2,7 @@
 //
 // Le cron de ce site a été posé en même temps que l'infolettre. Il appelle TROIS mécaniques, pas
 // une : les alertes sur mesure, la veille par thème, puis l'infolettre. Les deux premières sont
-// arrivées telles quelles de DossierQuébec, jamais adaptées, et parlent encore de l'Assemblée
+// arrivées telles quelles de DossierQuébec, jamais adaptées. Elles parlent encore de l'Assemblée
 // nationale sous l'en-tête « DossierQuébec ». Elles sont éteintes par ALERTES_ET_VEILLE.
 //
 // Cet essai prouve qu'elles le restent : aucun appel à Supabase ni à Resend pour elles, et
