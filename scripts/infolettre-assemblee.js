@@ -1,7 +1,7 @@
 // L'infolettre mensuelle de DossierAlberta sur l'Assemblée législative de l'Alberta (18 déc. 2026).
 // Portée telle quelle depuis dossierquebec/scripts/infolettre-assemblee.js : mêmes données, mêmes
 // gabarits, seuls le site, le code de site, les libellés et le début de législature changent. Voir
-// MODELE-ABONNEMENT.md du dépôt de DossierAlberta, section 7, pour la liste des ingrédients.
+// MODELE-ABONNEMENT.md du dépôt de DossierQuébec, section 7, pour la liste des ingrédients.
 //
 //   node scripts/infolettre-assemblee.js                      le mois précédent
 //   node scripts/infolettre-assemblee.js --mois=2026-11
@@ -16,7 +16,7 @@
 // aucun appel IA, aucun verdict. Un mois sans rien : pas de numéro.
 //
 // Le numéro porte la section « Pour les abonné·e·s » (api/_section-abonnes.js) en deux versions ;
-// l'envoi (api/_infolettre.js, cron quotidien de 11 h UTC) garde celle du destinataire.
+// l'envoi (api/_infolettre.js, cron quotidien de 17 h UTC) garde celle du destinataire.
 // Publication automatique : .github/workflows/refresh.yml, chaque matin, --publier --si-nouveau.
 
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
@@ -32,7 +32,7 @@ const VILLE = 'assemblee';
 // Le code du site vient de api/_infolettre.js, il n'est JAMAIS recopié ici : les deux tables
 // d'infolettre sont partagées par les 8 sites Dossier sur un seul projet Supabase
 // (scripts/supabase-schema-infolettre-site.sql), alors un 'qc' oublié dans une copie écrirait le
-// numéro albertain dans la file de DossierAlberta.
+// numéro albertain dans la file de DossierQuébec.
 const POLICE = "font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
 const ENCRE = '#131313';
 const DOUX = '#5B6470';
@@ -197,7 +197,7 @@ async function main() {
     throw new Error('--publier : SUPABASE_URL et SUPABASE_SERVICE_ROLE_KEY manquent.');
   }
   const fait = await publier(mois, numero, { siNouveau: drapeau('si-nouveau') });
-  console.log(fait === 'deja' ? `Déjà publié : ${mois}. Rien à faire.` : `Publié : ${mois}. Il part aux inscrits au prochain passage du cron (11 h UTC), et à chaque nouvel inscrit.`);
+  console.log(fait === 'deja' ? `Déjà publié : ${mois}. Rien à faire.` : `Publié : ${mois}. Il part aux inscrits au prochain passage du cron (17 h UTC). Chaque nouvel inscrit le reçoit aussi.`);
 }
 
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {

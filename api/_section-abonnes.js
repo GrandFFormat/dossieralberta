@@ -33,7 +33,12 @@ const ENCRE = '#16191D';
 const GRIS = '#5B6470';
 const OR = '#F5B301';
 
-const ADOPTIONS = ['Adoption', 'Adoption du principe'];
+// Les étapes qui valent une adoption, de la plus forte à la plus faible. En Alberta, la troisième
+// lecture adopte le projet de loi et la deuxième adopte son principe : les mots « Adoption » et
+// « Adoption du principe » de DossierQuébec ne paraissent jamais dans data/votes.json d'ici, alors
+// la liste du Québec ne trouvait aucun vote et le bloc le plus riche de la section ne sortait
+// jamais, même un mois à quatre troisièmes lectures.
+const ADOPTIONS = ['Troisième lecture', 'Deuxième lecture'];
 const SANS_PARTI = new Set(['IND', '', null, undefined]);   // les indépendants ne forment pas un parti
 const court = (s, n = 110) => { const t = String(s ?? '').replace(/\s+/g, ' ').trim(); return t.length > n ? `${t.slice(0, n - 1).trimEnd()}…` : t; };
 const nombre = (n) => n.toLocaleString('fr-CA');
@@ -97,7 +102,14 @@ export function calculerSection(mois, { consultations, votes }) {
     }
     return Object.entries(t).sort((a, b) => (b[1].pour + b[1].contre + b[1].abstentions) - (a[1].pour + a[1].contre + a[1].abstentions));
   };
-  const fiche = (v) => ({ num: v.num, date: v.date, stage: v.stage, billNum: v.billNum ?? null, sujet: String(v.subject || v.title || '').replace(/^Projet de loi n° ?\d+,\s*/, ''), url: v.url, ...tot(v) });
+  // Le sujet n'est repris QUE pour un vote qui porte un numéro de projet de loi. Les votes sur une
+  // motion ou un amendement n'ont pas de sujet dans les procès-verbaux d'ici : le scraper range
+  // alors un bout de la phrase anglaise du document, parfois coupé en plein mot. 112 des 242 votes
+  // lus sont dans ce cas. Le numéro de décembre en montrait deux. Mieux vaut l'étape et la date
+  // seules qu'un charabia anglais dans un courriel français.
+  // Le « n° » est optionnel dans le nettoyage du préfixe : l'Alberta écrit « Projet de loi 44, » là
+  // où le Québec écrit « Projet de loi n° 44, ». Sans cela le titre se répétait.
+  const fiche = (v) => ({ num: v.num, date: v.date, stage: v.stage, billNum: v.billNum ?? null, sujet: v.billNum ? String(v.subject || v.title || '').replace(/^Projet de loi (n° ?)?\d+,\s*/, '') : '', url: v.url, ...tot(v) });
 
   // L'adoption à retenir : une adoption ou une adoption du principe ; la plus contestée (le plus de
   // « contre »), puis l'adoption finale avant le principe, puis la plus récente.
@@ -141,7 +153,7 @@ const lien = (url, texte) => (url ? `<a href="${e(url)}" style="color:#0B5CAD;te
 const pl = (num) => `projet de loi n° ${e(num)}`;
 const nomVote = (v) => {
   const quoi = v.billNum ? `${e(v.stage)} — ${pl(v.billNum)}` : e(v.stage);
-  return `${quoi}<br><span style="color:${GRIS};font-size:13px">${e(court(v.sujet, 120))} · ${e(dateLongue(v.date))}</span>`;
+  return `${quoi}<br><span style="color:${GRIS};font-size:13px">${v.sujet ? `${e(court(v.sujet, 120))} · ` : ''}${e(dateLongue(v.date))}</span>`;
 };
 const decompte = (v) => `${nombre(v.pour)} pour, ${nombre(v.contre)} contre${v.abstentions ? `, ${nombre(v.abstentions)} abst.` : ''}`;
 const repartition = (t) => [t.pour && `${t.pour} pour`, t.contre && `${t.contre} contre`, t.abstentions && `${t.abstentions} abst.`].filter(Boolean).join(', ');
@@ -192,8 +204,8 @@ export function sectionComplete(s) {
     blocs.push(phrase(`<strong>${pluriel(v.total, 'vote nominal', 'votes nominaux')}</strong> ce mois-ci.`));
     if (v.adoption) {
       const a = v.adoption;
-      blocs.push(sousTitre(a.stage === 'Adoption' ? 'L’adoption à retenir' : 'L’adoption du principe à retenir'));
-      blocs.push(phrase(`${lien(a.url, a.billNum ? `${e(a.stage)} du ${pl(a.billNum)}` : e(a.stage))} — ${e(court(a.sujet, 140))}, le ${e(dateLongue(a.date))} : <strong>${decompte(a)}</strong>.`));
+      blocs.push(sousTitre(a.stage === ADOPTIONS[0] ? 'L’adoption à retenir' : 'L’adoption du principe à retenir'));
+      blocs.push(phrase(`${lien(a.url, a.billNum ? `${e(a.stage)} du ${pl(a.billNum)}` : e(a.stage))}${a.sujet ? ` — ${e(court(a.sujet, 140))}` : ''}, le ${e(dateLongue(a.date))} : <strong>${decompte(a)}</strong>.`));
       blocs.push(tableau(a.partis.map((p) => [e(p.parti), repartition(p)])));
     }
     if (v.moinsLarges.length) {
@@ -234,7 +246,7 @@ export function sectionApercu(s) {
   if (v.total) {
     blocs.push(titreBloc('Les votes à surveiller'));
     const a = v.adoption;
-    const quoi = a ? (a.billNum ? `${a.stage === 'Adoption' ? 'l’adoption' : 'l’adoption du principe'} du ${pl(a.billNum)}` : null) : null;
+    const quoi = a ? (a.billNum ? `${a.stage === ADOPTIONS[0] ? 'l’adoption' : 'l’adoption du principe'} du ${pl(a.billNum)}` : null) : null;
     blocs.push(phrase(`${pluriel(v.total, 'vote nominal', 'votes nominaux')}${quoi ? `, dont ${quoi}` : ''}.`));
   }
   if (s.fichiers.votes) {

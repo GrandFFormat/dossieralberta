@@ -98,8 +98,6 @@ jobs:
             echo "publie=oui" >> "$GITHUB_OUTPUT"
           fi
 
-      # Seulement si quelque chose a été publié. Doux : une panne d'IndexNow ne rougit pas le run.
-
       # L'infolettre de l'Assemblée (scripts/infolettre-assemblee.js), portée de DossierQuébec le
       # 18 déc. 2026 : chaque matin, le numéro du mois précédent est fabriqué et publié s'il n'existe
       # pas déjà (--si-nouveau). Le cron du site (api/infolettre-envoi.js, 17 h UTC) l'envoie ensuite.
@@ -107,23 +105,28 @@ jobs:
       # numéro qu'un numéro cassé envoyé à tout le monde.
       - name: Essais du module « L'abonnement »
         id: essais_abonnement
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.refresh.outcome == 'success' }}
         continue-on-error: true
         run: npm run test:abonnement:robot
 
       - name: Publier l'infolettre de l'Assemblée du mois précédent
-        if: ${{ !cancelled() && steps.essais_abonnement.outcome == 'success' }}
+        if: ${{ !cancelled() && steps.refresh.outcome == 'success' && steps.essais_abonnement.outcome == 'success' }}
         continue-on-error: true
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
         run: node scripts/infolettre-assemblee.js --publier --si-nouveau
+
+      # Les deux étapes ci-dessus sont continue-on-error : sans cette alerte, un essai cassé
+      # sauterait la publication en silence et le run resterait vert.
       - name: Alerter si l'infolettre n'a pas pu être publiée
         if: ${{ !cancelled() && steps.essais_abonnement.outcome == 'failure' }}
         run: |
           echo "::error::Les essais du module « L'abonnement » ont échoué : l'infolettre de l'Assemblée N'A PAS été publiée ce matin."
+          echo "Lancer « npm run test:abonnement » en local pour voir lequel casse."
           exit 1
 
+      # Seulement si quelque chose a été publié. Doux : une panne d'IndexNow ne rougit pas le run.
       - name: Annoncer les pages changées (IndexNow)
         if: ${{ steps.publication.outputs.publie == 'oui' }}
         continue-on-error: true
