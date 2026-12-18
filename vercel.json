@@ -74,5 +74,11 @@
       "destination": "/",
       "permanent": false
     }
+  ],
+  "crons": [
+    {
+      "path": "/api/infolettre-envoi",
+      "schedule": "0 17 * * *"
+    }
   ]
 }

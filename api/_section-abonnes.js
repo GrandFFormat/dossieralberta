@@ -1,4 +1,5 @@
-// LA SECTION « POUR LES ABONNÉ·E·S » de l'infolettre mensuelle sur l'Assemblée nationale (21 oct. 2026).
+// LA SECTION « POUR LES ABONNÉ·E·S » de l'infolettre mensuelle sur l'Assemblée législative de
+// l'Alberta (21 oct. 2026 pour le Québec, portée ici le 18 déc. 2026).
 // Le « _ » : Vercel n'en fait pas une route. Aucune nouvelle fonction, aucune tâche planifiée.
 //
 // Trois blocs, calculés pour le mois couvert par le numéro, tous tirés des données officielles déjà
@@ -22,7 +23,11 @@ const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 
 const nomMois = (aaaamm) => { const [a, m] = aaaamm.split('-').map(Number); return `${MOIS[m - 1]} ${a}`; };
 const e = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-const SITE = 'https://dossierquebec.ca';
+const SITE = 'https://dossieralberta.ca';
+// L'abonnement ne se vend que sur DossierQuébec : un seul compte, un seul prix, reconnu sur les 8
+// sites. Ici /abonnement est redirigé vers l'accueil (vercel.json), alors le bouton de l'aperçu
+// doit sortir du site, sinon il mène nulle part.
+const SITE_ABONNEMENT = 'https://dossierquebec.ca';
 const POLICE = "font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
 const ENCRE = '#16191D';
 const GRIS = '#5B6470';
@@ -154,7 +159,7 @@ function entete(mois) {
     <td style="${POLICE};font-size:21px;font-weight:800;color:${ENCRE};padding:0 10px 0 0">Pour les abonné·e·s</td>
     <td style="${POLICE};font-size:12px;font-weight:700;color:${ENCRE};background:${OR};border-radius:999px;padding:3px 10px;white-space:nowrap">Abonné·e</td>
   </tr></table></td></tr>
-  ${phrase(`<span style="color:${GRIS}">Ce que ${e(nomMois(mois))} a apporté à l'Assemblée nationale, en chiffres et en liens. Source : Assemblée nationale du Québec.</span>`)}`;
+  ${phrase(`<span style="color:${GRIS}">Ce que ${e(nomMois(mois))} a apporté à l'Assemblée législative, en chiffres et en liens. Source : Assemblée législative de l'Alberta.</span>`)}`;
 }
 // Un tableau autonome (pas une rangée) : il se glisse aussi bien dans une cellule que dans un div.
 const enveloppe = (contenu) => `<table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="max-width:660px;margin:8px 0 18px;text-align:left">${contenu}</table>`;
@@ -236,7 +241,7 @@ export function sectionApercu(s) {
     blocs.push(titreBloc('Les fichiers du mois'));
     blocs.push(phrase(`${pluriel(s.fichiers.lignesDeputes, 'ligne', 'lignes')} « qui a voté quoi » en CSV.`));
   }
-  blocs.push(`<tr><td style="padding:18px 0 4px"><a href="${SITE}/abonnement" style="display:inline-block;${POLICE};font-size:15px;font-weight:700;color:${ENCRE};background:${OR};border-radius:8px;padding:11px 18px;text-decoration:none">Voir l’abonnement — dès 9,99 $ par mois</a></td></tr>`);
+  blocs.push(`<tr><td style="padding:18px 0 4px"><a href="${SITE_ABONNEMENT}/abonnement" style="display:inline-block;${POLICE};font-size:15px;font-weight:700;color:${ENCRE};background:${OR};border-radius:8px;padding:11px 18px;text-decoration:none">Voir l’abonnement — dès 9,99 $ par mois</a></td></tr>`);
   return enveloppe(blocs.join('\n'));
 }
 
