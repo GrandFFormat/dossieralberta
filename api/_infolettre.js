@@ -21,6 +21,10 @@ import { aUneSection, choisirVersion } from './_section-abonnes.js';
 // « assemblee » n'est pas une ville : c'est l'infolettre mensuelle sur l'Assemblée législative de
 // l'Alberta, une seule sorte (mensuel), en français. Même table, mêmes liens signés.
 export const ASSEMBLEE = 'assemblee';
+// Le nom du site, écrit dans les courriels et sur les pages de la chaîne d'inscription. Il était
+// resté « DossierQuébec » partout (18 déc. 2026) : un nouvel inscrit d'ici recevait une
+// confirmation signée DossierQuébec, et la page de désinscription s'appelait DossierQuébec.
+export const NOM_SITE = 'DossierAlberta';
 // Le code du site dans les deux tables d'infolettre, partagées par les 8 sites Dossier sur un seul
 // projet Supabase (supabase-schema-infolettre-site.sql). Sans lui, chaque site lit et écrit la file
 // des autres. Deux lettres, vérifiées par un check en base.
@@ -226,7 +230,7 @@ export async function envoyerBienvenue(inscriptions) {
       messages.push({
         a: i.email,
         sujet: `Inscription confirmée — ${quoi}`,
-        html: `<div style="font-family:Arial,sans-serif;max-width:560px;margin:0 auto;padding:24px;color:#16191D;line-height:1.55"><h1 style="font-size:20px;color:#0B8A4B">📬 C'est confirmé</h1><p>Vous recevrez « ${echapper(quoi)} ». <strong>Le premier arrive ${echapper(quand)}.</strong></p><p style="font-size:13px;color:#5B6470">En attendant : <a href="${pageDe(i.ville)}" style="color:#0B8A4B">${i.ville === ASSEMBLEE ? "ce qui se passe à l'Assemblée nationale" : 'les décisions de la Ville'}</a>. <a href="${lienSigne('desinscrire', [i.id])}" style="color:#5B6470">Me désinscrire</a></p></div>`,
+        html: `<div style="font-family:Arial,sans-serif;max-width:560px;margin:0 auto;padding:24px;color:#16191D;line-height:1.55"><h1 style="font-size:20px;color:#0B8A4B">📬 C'est confirmé</h1><p>Vous recevrez « ${echapper(quoi)} ». <strong>Le premier arrive ${echapper(quand)}.</strong></p><p style="font-size:13px;color:#5B6470">En attendant : <a href="${pageDe(i.ville)}" style="color:#0B8A4B">${i.ville === ASSEMBLEE ? "ce qui se passe à l'Assemblée législative" : 'les décisions de la Ville'}</a>. <a href="${lienSigne('desinscrire', [i.id])}" style="color:#5B6470">Me désinscrire</a></p></div>`,
         desinscription: lienSigne('desinscrire', [i.id]),
       });
     }

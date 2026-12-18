@@ -22,7 +22,7 @@ async function utilisateurDe(jeton) {
   const u = res?.ok ? await res.json() : null;
   return u?.id && /^[0-9a-f-]{36}$/.test(u.id) ? { id: u.id, email: u.email ?? '' } : null;
 }
-import { CODE_SITE, COURRIEL, VILLES_INFOLETTRE, LANGUES_PAR_VILLE, choixValide, deMois, dernierNumero, echapper, envoyerBienvenue, envoyerCourriels, idsSignes, lienSigne, nomComplet, offreDe, prochainEnvoiDe, pageDe, ASSEMBLEE, NOTES_INFOLETTRE } from './_infolettre.js';
+import { CODE_SITE, COURRIEL, VILLES_INFOLETTRE, LANGUES_PAR_VILLE, choixValide, deMois, dernierNumero, echapper, envoyerBienvenue, envoyerCourriels, idsSignes, lienSigne, nomComplet, offreDe, prochainEnvoiDe, pageDe, ASSEMBLEE, NOTES_INFOLETTRE, NOM_SITE } from './_infolettre.js';
 
 const jetonDe = (req) => String(req.headers.authorization ?? '').replace(/^Bearer\s+/i, '') || null;
 const corpsDe = (req) => {
@@ -34,7 +34,7 @@ function page(titre, message) {
   return `<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
     <link rel="icon" type="image/svg+xml" href="/commun/dq.svg">
-    <title>${titre} — DossierQuébec</title>
+    <title>${titre} — ${NOM_SITE}</title>
     <style>body{font-family:Arial,sans-serif;background:#F7F8FA;color:#16191D;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;padding:24px}
     .carte{background:#fff;border:1px solid #DDE2E7;border-top:5px solid #0B8A4B;border-radius:12px;padding:32px;max-width:460px;text-align:center;line-height:1.55}
     h1{font-size:21px;margin:0 0 12px}a{color:#076338;font-weight:bold}.note{font-size:13px;color:#5B6570}</style>
@@ -107,7 +107,7 @@ export default async function handler(req, res) {
       if (!lignes.length) return res.status(404).send(page('Inscription introuvable', `<p>Cette inscription n'existe plus. <a href="${site()}/">Revenir au site</a></p>`));
       const noms = (ls) => ls.map((l) => `« ${nomComplet(l)} »`).join(', ');
       // « Revenir au site » : le volet de l'inscription, pas toujours Québec (ville vérifiée par la table) ;
-      // l'accueil de DossierQuébec pour l'infolettre de l'Assemblée.
+      // l'accueil de DossierAlberta pour l'infolettre de l'Assemblée.
       const retour = pageDe(lignes[0].ville);
 
       if (action === 'confirmer') {
@@ -126,7 +126,7 @@ export default async function handler(req, res) {
           `<p>Vous recevrez ${echapper(noms(aConfirmer))}.</p>
            <p>${numeros.length ? `<strong>Le plus récent vient de partir vers votre boîte${mensuel ? ` (celui ${echapper(deMois(mensuel.mois))})` : ''}.</strong>` : ''} ${aConfirmer.some((l) => (l.type ?? 'mensuel') === 'mensuel') ? `${mensuel ? 'Le prochain' : 'Le premier'} ${aConfirmer.every((l) => l.ville === ASSEMBLEE) ? 'numéro' : 'compte rendu du mois'} arrive ${prochainEnvoiDe(aConfirmer.find((l) => (l.type ?? 'mensuel') === 'mensuel').ville)}.` : 'Le prochain arrive après la prochaine séance.'}</p>
            <p class="note">Pas dans votre boîte d'ici quelques minutes ? Regardez dans les courriels indésirables.</p>
-           <p><a href="${pageDe(aConfirmer[0].ville)}">${aConfirmer[0].ville === ASSEMBLEE ? 'Revenir à DossierQuébec' : 'Voir les décisions de la Ville'}</a></p>`
+           <p><a href="${pageDe(aConfirmer[0].ville)}">${aConfirmer[0].ville === ASSEMBLEE ? `Revenir à ${NOM_SITE}` : 'Voir les décisions de la Ville'}</a></p>`
         ));
       }
 
@@ -189,13 +189,13 @@ export default async function handler(req, res) {
         const noms = lignes.map((l) => `« ${nomComplet(l)} »`).join(', ');
         await envoyerCourriels([{
           a: email,
-          sujet: lignes.length > 1 ? 'Confirmez votre inscription — les courriels de DossierQuébec' : `Confirmez votre inscription — ${nomComplet(lignes[0])}`,
+          sujet: lignes.length > 1 ? `Confirmez votre inscription — les courriels de ${NOM_SITE}` : `Confirmez votre inscription — ${nomComplet(lignes[0])}`,
           html: `<div style="font-family:Arial,sans-serif;max-width:560px;margin:0 auto;padding:24px;color:#16191D;line-height:1.55">
             <h1 style="font-size:21px;margin:0 0 12px;color:#0B8A4B">📬 Une dernière étape</h1>
             <p>Quelqu'un — vous, on l'espère — a demandé à recevoir ${echapper(noms)} à cette adresse.</p>
             <p style="margin:22px 0"><a href="${lienSigne('confirmer', lignes.map((l) => l.id))}" style="display:inline-block;padding:11px 20px;border-radius:6px;background:#0B8A4B;color:#ffffff;font-weight:bold;text-decoration:none">Confirmer mon inscription</a></p>
             <p>Dès que c'est confirmé, le plus récent courriel de chaque sorte part vers votre boîte.</p>
-            <p style="font-size:13px;color:#5B6570">Ce n'est pas vous ? Ignorez ce courriel : rien ne vous sera envoyé.<br>DossierQuébec — site citoyen indépendant, sans publicité. ${site()}</p>
+            <p style="font-size:13px;color:#5B6570">Ce n'est pas vous ? Ignorez ce courriel : rien ne vous sera envoyé.<br>${NOM_SITE} — site citoyen indépendant, sans publicité. ${site()}</p>
           </div>`,
         }]);
       }

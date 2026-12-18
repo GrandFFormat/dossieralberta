@@ -28,7 +28,7 @@ function verifyToken(token) {
 function page(message) {
   return `<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>DossierQuébec</title>
+    <title>DossierAlberta</title>
     <style>body{font-family:Arial,sans-serif;background:#EDEEE8;color:#16213E;display:flex;
       align-items:center;justify-content:center;min-height:100vh;margin:0;padding:24px;}
       .card{background:#fff;border:1px solid #e0e0da;border-radius:12px;padding:32px;max-width:440px;
