@@ -162,6 +162,9 @@ function extraireDonnees() {
     challengeBills: valeurs.bills.map((b) => ({
       id: b.id, num: b.num, title: b.title, titleEn: b.titleEn,
       status: b.status, step: b.step, lastActivity: b.lastActivity,
+      // « En bref » : cette liste allégée nourrit la bande des plus consultés. Sans ce champ,
+      // la bande montrerait le titre officiel pendant que les cartes montrent la phrase.
+      enBref: b.enBref ?? null,
     })),
   };
   for (const [nom, valeur] of Object.entries(derives)) {
@@ -373,9 +376,15 @@ const slugDe = (b) => (b.legislature && b.introSession ? `${b.num}-${b.legislatu
 const projet = (b, en = false) => {
   const s = slugDe(b);
   const nom = en ? `Bill ${ht(b.num)}` : `Projet de loi n° ${ht(b.num)}`;
-  const titre = en ? (b.titleEn || b.title) : b.title;
+  // « En bref » (19 déc. 2026) : la phrase claire prend la place du titre, ici comme sur la carte
+  // du projet. Ce bloc est le HTML SERVI, celui que les robots de recherche lisent : sans ce
+  // changement, la page afficherait le titre officiel une fraction de seconde, puis la phrase.
+  // Un projet sans phrase, faute de résumé, garde son titre.
+  const court = b.enBref && (en ? b.enBref.en : b.enBref.fr);
+  const titre = court || (en ? (b.titleEn || b.title) : b.title);
   const note = en ? (b.noteEn || b.note) : b.note;
-  return `<b>${s ? `<a href="${en ? '/en' : ''}/projets-de-loi/${s}">${nom}</a>` : nom}</b> — ${ht(titre)}${note ? ` <span class="pr-meta">· ${ht(note)}</span>` : ''}`;
+  const tag = court ? `<span class="enbref-tag">${en ? 'In short' : 'En bref'} · </span>` : '';
+  return `<b>${s ? `<a href="${en ? '/en' : ''}/projets-de-loi/${s}">${nom}</a>` : nom}</b> — ${tag}${ht(titre)}${note ? ` <span class="pr-meta">· ${ht(note)}</span>` : ''}`;
 };
 // Même normalisation que norm() dans commun/dq.js : c'est elle qui sépare les ministres du reste
 // de l'Assemblée.

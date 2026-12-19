@@ -2716,3 +2716,29 @@ body.abonne .bill-abo, body.abonne .bill-abo-devenir{display:none;}
 .createur-lien{margin:18px 0 0;}
 .createur-lien a{color:inherit; font-weight:600; font-size:14px; letter-spacing:.04em; text-decoration:underline; text-underline-offset:3px; text-decoration-color:currentColor; opacity:.9;}
 .createur-lien a:hover{text-decoration-thickness:2px;}
+
+/* « En bref » (19 déc. 2026, repris de DossierNewfoundland) : la phrase claire prend la place
+   du titre sur la carte, le titre officiel passe dessous, en petit. Les deux jetons ci-dessous
+   ne sont PAS limités à .bill : la phrase paraît aussi dans la bande des plus consultés
+   (.ch-card), dans les rangées de l’accueil (.nb-ligne) et dans le HTML servi avant le script.
+   Un sélecteur scopé les y laisserait sans style. */
+.bill h3.bill-enbref{font-size:20px; line-height:1.35; font-weight:700;}
+/* Les deux jetons ci-dessous ne sont PLUS limités à .bill : la phrase paraît aussi dans la bande
+   des plus consultés (.ch-card), dans les rangées de l'accueil (.nb-ligne) et dans le HTML servi
+   avant le script (scripts/build-section-pages.js). Un sélecteur scopé les y laissait sans style. */
+.enbref-tag{color:var(--gold); font-size:13px; text-transform:uppercase; letter-spacing:.04em; font-weight:800;}
+.titre-officiel-court{margin:6px 0 0; font-size:12.5px; line-height:1.4; color:var(--slate);
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;}
+/* Carte compacte de la bande : la phrase fait jusqu'à 180 signes dans une colonne au tiers de la
+   largeur. Trois lignes au plus. Le poids du titre retombe à 600 pour qu'elle reste lisible. */
+.ch-card .ch-title.ch-enbref{font-weight:600; line-height:1.4;
+  display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden;}
+.ch-card .enbref-tag{font-size:11px;}
+.ch-card .titre-officiel-court{margin:4px 0 0; font-size:11.5px;}
+/* Rangée de l'accueil : l'étiquette est en ligne dans le <summary>, pas en bloc. */
+.nb-ligne .enbref-tag{font-size:11px;}
+.nb-ligne .titre-officiel-court{margin:10px 0 0; -webkit-line-clamp:3;}
+/* Le corps de la rangée est une grille à deux colonnes. Le titre officiel y entre en troisième
+   enfant : sans cette règle il se serre dans la première colonne et pousse les métadonnées sous
+   le résumé. Il tient toute la largeur, comme la ligne de titre qu’il remplace. */
+.nb-ligne-corps .titre-officiel-court{grid-column:1 / -1;}

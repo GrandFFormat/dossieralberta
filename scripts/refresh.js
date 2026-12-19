@@ -48,6 +48,11 @@ const SCRAPERS = [
   // projet) ; bills.js les verse dans les projets au passage suivant. Doux : une panne de l'API ne
   // bloque pas le reste.
   ['Résumés IA des projets qui n’en ont pas', ['scrapers/ab-resumes.js'], { soft: true }],
+  // « En bref » (19 déc. 2026) : la phrase claire qui remplace le titre officiel sur la carte.
+  // Après les résumés, puisqu’elle en est le récap, et en doux : une panne du modèle ne doit pas
+  // empêcher la publication du reste. Un projet qui a déjà sa phrase n’est pas refait, donc un
+  // passage quotidien ne coûte que les nouveaux projets.
+  ['« En bref » des projets qui n’en ont pas', ['scrapers/ab-enbref.js'], { soft: true }],
   ['Scrape : votes nominatifs (Votes and Proceedings, assembly.ab.ca)', ['scrapers/votes.js']],
   ['Scrape : motions (Votes and Proceedings, assembly.ab.ca)', ['scrapers/motions.js'], { soft: true }],
   // Le lobbying déclaré sur les projets de loi : le LUNDI seulement (Martin, 7 déc. 2026), dans l'envoi

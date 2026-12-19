@@ -165,3 +165,42 @@ export function dateAlberta(s) {
   if (!mois || +m[2] < 1 || +m[2] > 31) return null;
   return `${m[3]}-${String(mois).padStart(2, '0')}-${m[2].padStart(2, '0')}`;
 }
+
+/**
+ * L’apostrophe française (19 déc. 2026, repris de DossierNewfoundland). Les modèles de langage
+ * écrivent la droite, « l'alcool », alors que tout le reste du site porte la courbe : à l’écran,
+ * la droite signe le texte comme venant d’une machine. On ne le demande pas au modèle, qui
+ * l’oublierait : on le corrige dans le code, à l’écriture.
+ *
+ * Uniquement le FRANÇAIS. Les titres officiels anglais de l’Assemblée législative portent la
+ * droite. On ne retouche pas une source.
+ *
+ * Touche l’apostrophe qui suit une lettre ET qui précède une lettre, un chiffre ou un guillemet
+ * ouvrant : « l'alcool », « jusqu'à », « la définition d'« organisme » ». Une droite isolée, ou
+ * qui ouvre une citation, n’est pas une élision et reste telle quelle.
+ */
+export const apostropheFr = (s) => String(s ?? '').replace(/(\p{L})'(?=[\p{L}\p{N}«“"])/gu, '$1\u2019');
+
+/**
+ * Les montants en français (19 déc. 2026). Le modèle écrit tantôt « 1 000 000 $ », tantôt
+ * « 6000$ » : sur la même page, les deux se voient. La règle du français est l’espace insécable
+ * entre les tranches de mille ET devant le signe de dollar. Même raison que pour apostropheFr :
+ * on ne le demande pas au modèle, qui l’oublierait, on le corrige à l’écriture.
+ *
+ * Uniquement le FRANÇAIS. L’anglais écrit « $1,000,000 », signe devant et virgules.
+ *
+ * Ne touche qu’un nombre suivi du signe de dollar. Une année, un numéro de loi ou un compte
+ * d’heures n’est pas un montant et reste tel quel.
+ */
+export const montantFr = (s) => String(s ?? '').replace(
+  /(\d[\d\s\u00a0]*?)(,\d+)?\s*\$/g,
+  (_, entier, dec) => entier.replace(/[\s\u00a0]/g, '').replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') + (dec || '') + '\u00a0$',
+);
+
+/**
+ * La virgule devant « et » (19 déc. 2026). Règle d’écriture de Martin, dans les deux langues :
+ * jamais de virgule devant « et » ni devant « and ». La consigne du modèle la demande déjà. Sur
+ * 41 phrases à Terre-Neuve il n’en a laissé aucune, sur 140 ici il en a laissé 10. Troisième fois
+ * que le même constat revient : une règle confiée au modèle tient le plus souvent, pas toujours.
+ */
+export const sansVirguleAvantEt = (s) => String(s ?? '').replace(/,(\s+(?:et|and)\s)/g, '$1');
