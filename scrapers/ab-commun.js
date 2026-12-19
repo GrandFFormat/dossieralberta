@@ -193,7 +193,10 @@ export const apostropheFr = (s) => String(s ?? '').replace(/(\p{L})'(?=[\p{L}\p{
  * d’heures n’est pas un montant et reste tel quel.
  */
 export const montantFr = (s) => String(s ?? '').replace(
-  /(\d[\d\s\u00a0]*?)(,\d+)?\s*\$/g,
+  // Le nombre se lit SOIT en tranches de trois exactement (« 1 000 000 »), SOIT d’un bloc collé
+  // (« 6000 »). Une suite d’espaces et de chiffres quelconque avalerait le nombre d’à côté :
+  // « en 2026 5 000 $ » devenait « en 20 265 000 $ », un chiffre faussé. (19 déc. 2026)
+  /(\d{1,3}(?:[\s\u00a0]\d{3})+|\d+)(,\d+)?[\s\u00a0]*\$/g,
   (_, entier, dec) => entier.replace(/[\s\u00a0]/g, '').replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') + (dec || '') + '\u00a0$',
 );
 

@@ -1,4 +1,28 @@
-[{"date":"2026-12-17","volet":"site","fr":{"titre":"Le profil LinkedIn de Martin, à la fin de son mot","texte":"Le mot de Martin, sur cette page, se termine maintenant par un lien vers son profil LinkedIn. Son âge sort de sa bulle de présentation : il vieillissait tout seul chaque année."},"en":{"titre":"Martin's LinkedIn, at the end of his note","texte":"Martin's note on this page now ends with a link to his LinkedIn profile. His age is gone from the introduction: it aged on its own every year."}},
+[
+  {
+    "date": "2026-12-19",
+    "volet": "projets-de-loi",
+    "fr": {
+      "titre": "Une phrase claire à la place du titre officiel",
+      "texte": "Chaque projet de loi s’annonce maintenant par une phrase qui dit ce qu’il changerait et pour qui, à la place de son titre officiel. Le titre officiel reste juste en dessous, en petit. Le résumé détaillé s’ouvre toujours d’un clic. 140 projets sur 141 ont la leur."
+    },
+    "en": {
+      "titre": "A plain sentence instead of the official title",
+      "texte": "Every bill now opens with a sentence saying what it would change and for whom, in place of its official title. The official title sits just below, in small type. The detailed summary still opens with one click. 140 bills out of 141 have theirs."
+    }
+  },
+  {
+    "date": "2026-12-17",
+    "volet": "site",
+    "fr": {
+      "titre": "Le profil LinkedIn de Martin, à la fin de son mot",
+      "texte": "Le mot de Martin, sur cette page, se termine maintenant par un lien vers son profil LinkedIn. Son âge sort de sa bulle de présentation : il vieillissait tout seul chaque année."
+    },
+    "en": {
+      "titre": "Martin's LinkedIn, at the end of his note",
+      "texte": "Martin's note on this page now ends with a link to his LinkedIn profile. His age is gone from the introduction: it aged on its own every year."
+    }
+  },
   {
     "date": "2026-12-14",
     "volet": "assemblee",
