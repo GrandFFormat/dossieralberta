@@ -64,15 +64,24 @@ export function lire(chemin, options = {}) {
     }
     const attente = regles.delai - (Date.now() - derniere);
     if (attente > 0) await dormir(attente);
+    // Jusqu'à 3 essais, une minute d'écart, si la connexion coupe ou si le site répond 429 ou 5xx
+    // (panne passagère : les 9 et 19 déc. 2026, trois sections ont sauté pour la journée). Jamais
+    // sur un 403 ou un défi anti-robot : on ne le contourne pas.
     let res;
     for (let essai = 1; ; essai++) {
       derniere = Date.now();
       try {
         res = await fetch(url, { headers: { 'User-Agent': USER_AGENT }, redirect: 'follow' });
+        if ((res.status === 429 || res.status >= 500) && essai < 3) {
+          console.warn(`  ${url} : HTTP ${res.status}, nouvel essai dans une minute`);
+          await dormir(60000);
+          continue;
+        }
         break;
       } catch (e) {
-        if (essai > 1) throw new Error(`${url} : ${e.message}`);
-        await dormir(regles.delai);
+        if (essai >= 3) throw new Error(`${url} : ${e.message}`);
+        console.warn(`  ${url} : ${e.message}, nouvel essai dans une minute`);
+        await dormir(60000);
       }
     }
     const octets = Buffer.from(await res.arrayBuffer());
