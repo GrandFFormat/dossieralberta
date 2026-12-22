@@ -175,6 +175,9 @@ html[data-theme="dark"] .band-blue{ --slate:#c8cbee; --gold:#b6b9e6; }
 .prom-ailleurs{border-width:1px; border-color:var(--nb-filet);}
 .prom-ailleurs-liste a{border-width:1px; border-color:var(--nb-filet);}
 .legend-strip{border-block-width:1px; border-block-color:var(--nb-filet);}
+/* Écrans très larges (21 déc. 2026) : ce cadre reste dans la colonne, sans marge négative ; la marge
+   intérieure de .bleed (la moitié du vide de l'écran) l'élargissait hors de la page dès ~2 500 px. */
+@media (min-width:641px){.legend-strip.bleed{padding-inline:28px;}}
 .bstep{border-width:1px; border-color:var(--nb-filet);}
 .bill .num{border-width:1px; border-color:var(--nb-filet);}
 .last-event-box{border-width:1px; border-color:var(--nb-filet);}
