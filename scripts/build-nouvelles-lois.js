@@ -149,11 +149,16 @@ export function nouvellesLois(bills) {
   const { lois, verifieLe } = JSON.parse(readFileSync('data/nouvelles-lois.json', 'utf8'));
   const jour = aujourdhui();
   const triees = [...lois].sort((a, b) => (a.sanction < b.sanction ? 1 : a.sanction > b.sanction ? -1 : String(b.num).localeCompare(String(a.num), 'en', { numeric: true })));
-  // Le projet de loi de chaque loi : sanctionné, avec 2026 dans sa note (un même numéro revient d'une session à l'autre).
-  const de2026 = bills.filter((b) => b.status === 'sanctionne' && /2026/.test(b.note || ''));
-  const parNum = new Map(de2026.map((b) => [String(b.num).toLowerCase(), b]));
-  const connues = new Set(lois.map((l) => String(l.num).toLowerCase()));
-  for (const b of de2026) if (!connues.has(String(b.num).toLowerCase())) console.warn(`⚠ nouvelles lois : le projet de loi ${b.num} (${b.note}) manque dans data/nouvelles-lois.json`);
+  // Le projet de loi de chaque loi : même numéro ET même année de sanction. Un numéro revient d'une
+  // session à l'autre ; l'année se lit dans la note du projet, jamais écrite en dur (22 déc. 2026).
+  const cleLoi = (num, annee) => `${annee}|${String(num).toLowerCase()}`;
+  const anneeDe = (b) => ((b.note || '').match(/\b20\d\d\b/) || [''])[0];
+  const sanctionnes = bills.filter((b) => b.status === 'sanctionne' && anneeDe(b));
+  const parNum = new Map(sanctionnes.map((b) => [cleLoi(b.num, anneeDe(b)), b]));
+  const connues = new Set(lois.map((l) => cleLoi(l.num, l.sanction.slice(0, 4))));
+  // Une loi sanctionnée absente du fichier : on avertit, à partir de la première année qu'il couvre.
+  const depuis = lois.map((l) => l.sanction.slice(0, 4)).sort()[0] ?? jour.slice(0, 4);
+  for (const b of sanctionnes) if (anneeDe(b) >= depuis && !connues.has(cleLoi(b.num, anneeDe(b)))) console.warn(`⚠ nouvelles lois : le projet de loi ${b.num} (${b.note}) manque dans data/nouvelles-lois.json`);
 
   const mois = [...new Set(triees.map((l) => l.sanction.slice(0, 7)))];
   const nom = (m, l) => MOIS[l][Number(m.slice(5)) - 1];
@@ -165,7 +170,7 @@ export function nouvellesLois(bills) {
     <nav class="nl-mois" aria-label="Mois / Months">${mois.map((m) => `<a href="#${ancre(m)}">${deux(`${maj(nom(m, 'fr'))} ${m.slice(0, 4)}`, `${nom(m, 'en')} ${m.slice(0, 4)}`)} <small>${triees.filter((l) => l.sanction.startsWith(m)).length}</small></a>`).join('')}</nav>
 ${aLEtude(bills)}${mois.map((m) => `    <h2 class="nl-titre" id="${ancre(m)}">${deux(`${maj(nom(m, 'fr'))} ${m.slice(0, 4)}`, `${nom(m, 'en')} ${m.slice(0, 4)}`)}</h2>
     <div class="nl-liste">
-${triees.filter((l) => l.sanction.startsWith(m)).map((l) => carte(l, parNum.get(String(l.num).toLowerCase()), jour)).join('\n')}
+${triees.filter((l) => l.sanction.startsWith(m)).map((l) => carte(l, parNum.get(cleLoi(l.num, l.sanction.slice(0, 4))), jour)).join('\n')}
     </div>`).join('\n')}
     <p class="regles-suite">${deux(
     `Sources : le texte de chaque projet de loi et, s’il a été amendé, les procès-verbaux des amendements, publiés par ${CONFIG.source.fr}, lu le ${date(verifieLe, 'fr')}. « Date à venir » : la loi laisse au gouvernement le soin de fixer la date, par proclamation ou par règlement. Nous ne l’affirmons qu’après l’avoir lue dans une source officielle. Les résumés sont rédigés par une IA. Le texte officiel fait toujours foi.`,
