@@ -5017,7 +5017,7 @@ function ligneProjetAccueil(b, ouvert){
   const etapes = isEn ? ['1st reading', '2nd reading · committee', '3rd reading'] : ['1<sup>re</sup> lecture', '2<sup>e</sup> lecture · comité', '3<sup>e</sup> lecture'];
   const [etiquette, genre] = b.status === 'sanctionne' ? [statusLabel(b.status, b.step), 'sanctionne']
     : b.status === 'laisse_de_cote' ? [statusLabel(b.status, b.step), 'arret']
-    : [etapes[Math.min(Math.max(Number(b.step) || 1, 1), 3) - 1], 'etape'];
+    : [etapes[Math.min(Math.max(displayStep(b.step) || 1, 1), 3) - 1], 'etape'];
   const jour = (iso) => { const [a, m, j] = String(iso).split('-').map(Number); return new Date(a, m - 1, j).toLocaleDateString(isEn ? 'en-CA' : 'fr-CA', { day:'numeric', month:'short', year:'numeric' }); };
   const fiche = b.legislature && b.introSession ? `/projets-de-loi/${b.num}-${b.legislature}-${b.introSession}${paramLangue(true)}` : `/projets-de-loi?pl=${encodeURIComponent(b.num)}${paramLangue(false)}`;
   const resume = (isEn ? b.enClairEn : null) || b.enClair;
