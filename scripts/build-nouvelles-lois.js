@@ -121,16 +121,16 @@ ${liste.map((b) => {
               su ? `<span class="nl-etude-sujet">${deux(h(su.fr), h(su.en))}</span>` : ''}</span>
             ${(() => {
               // « En bref » (22 déc. 2026) : la phrase claire prend la place du titre dans la
-              // boîte, comme sur la carte du projet. Le titre officiel passe dessous, en petit.
+              // boîte, comme sur la carte du projet. Le titre officiel est au-dessus, en petit (23 déc. 2026).
               // Un projet sans phrase, faute de résumé, garde son titre seul : on n'invente rien
               // à partir d'un titre.
               // L'Alberta ne légifère qu'en anglais : le titre officiel est l'anglais dans les deux langues.
               const fr = b.enBref && b.enBref.fr, en = b.enBref && b.enBref.en;
               if (!fr && !en) return `<span class="nl-etude-nom">${deux(h(b.title), h(b.titleEn || b.title))}</span>`;
-              return `<span class="nl-etude-nom">${deux(h(fr || b.title), h(en || b.titleEn || b.title))}</span>`
-                + `<span class="nl-etude-titre-off">${deux(
-                    `<b>Titre officiel, en anglais :</b> ${h(b.titleEn || b.title)}`,
-                    `<b>Official title:</b> ${h(b.titleEn || b.title)}`)}</span>`;
+              return `<span class="nl-etude-titre-off">${deux(
+                    `${h(b.titleEn || b.title)} <span class="sur-titre-langue">(titre officiel, en anglais)</span>`,
+                    `${h(b.titleEn || b.title)}`)}</span>`
+                + `<span class="nl-etude-nom">${deux(h(fr || b.title), h(en || b.titleEn || b.title))}</span>`;
             })()}
           </summary>
           <div class="nl-etude-corps">

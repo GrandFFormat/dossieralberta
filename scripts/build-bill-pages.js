@@ -75,7 +75,7 @@ export function construirePagesProjets() {
   const enDirect = JSON.parse(readFileSync('data/bills.json', 'utf8')).bills;
   // « En bref » dans le HTML SERVI (19 déc. 2026). commun/dq.js dessine déjà la phrase claire sur
   // ces pages, mais seulement après le chargement : le HTML que Google lit portait le titre
-  // officiel seul. Ici la phrase y entre d’emblée, et le titre officiel passe dessous.
+  // officiel seul. Ici la phrase y entre d’emblée, et le titre officiel passe au-dessus.
   const enbref = lire('data/bills-enbref.json', {});
   const archive = archiverLegislature(enDirect);
   // Les projets en direct d'abord, puis ceux des législatures archivées, chacun avec ses résumés.
@@ -206,8 +206,8 @@ export function construirePagesProjets() {
       const ligneParrain = parrain ? `${etape ? ' · ' : ''}${en ? 'Sponsor: ' : 'Parrain : '}${p}` : '';
       const court = enbref[b.id] && (en ? enbref[b.id].en : enbref[b.id].fr);
       const tete = court
-        ? `<h2><span class="enbref-tag">${en ? 'In short' : 'En bref'} · </span>${echapper(court)}</h2>\n`
-          + `<p class="titre-officiel-court"><b>${en ? 'Official title:' : 'Titre officiel, en anglais :'}</b> ${echapper(b.titleEn || titreEn)}</p>`
+        ? `<p class="sur-titre-officiel"><b>${en ? 'Bill' : 'Projet de loi n°'} ${echapper(b.num)}</b> — ${echapper(b.titleEn || titreEn)}${en ? '' : ' <span class="sur-titre-langue">(titre officiel, en anglais)</span>'}</p>\n`
+          + `<h2><span class="enbref-tag">${en ? 'In short' : 'En bref'} · </span>${echapper(court)}</h2>`
         : `<h2>${echapper(en ? `${nomEn}: ${titreEn}` : `${nomFr} : ${b.title}`)}</h2>`;
       return `<div id="billsList"><article class="bill-prerendu">
 ${tete}

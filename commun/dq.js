@@ -4408,14 +4408,14 @@ function billCard(b, ctx){
         <div class="bill-head-main">
           ${(() => {
             // « En bref » (19 déc. 2026, repris de DossierNewfoundland) : la phrase claire prend la
-            // place du titre sur la carte, le titre officiel passe dessous, en petit. Un projet
+            // place du titre sur la carte, le titre officiel passe AU-DESSUS, en petit (23 déc. 2026). Un projet
             // sans phrase, faute de résumé, garde sa carte d’avant.
             const court = b.enBref && (isEn ? b.enBref.en : b.enBref.fr);
             if (!court) return `<h3>${title}</h3>`;
             // L’étiquette ne porte QUE sur l’anglais. L’Assemblée législative de l’Alberta ne publie
             // aucun titre français : celui du site est une traduction, jamais l’officiel.
-            return `<h3 class="bill-enbref"><span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${court}</h3>`
-              + `<p class="titre-officiel-court"><b>${isEn ? 'Official title:' : 'Titre officiel, en anglais :'}</b> ${b.titleEn || title}</p>`;
+            return `<p class="sur-titre-officiel"><b>${isEn ? 'Bill' : 'Projet de loi n°'} ${b.num}</b> — ${b.titleEn || title}${isEn ? '' : ' <span class="sur-titre-langue">(titre officiel, en anglais)</span>'}</p>`
+              + `<h3 class="bill-enbref"><span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${court}</h3>`;
           })()}
           <div class="meta">${sponsorLabel} : ${b.sponsor || noSponsorLabel} · ${presentedOnLabel} ${presentedOnValue}</div>
         </div>
@@ -5026,9 +5026,8 @@ function ligneProjetAccueil(b, ouvert){
   const court = b.enBref && (isEn ? b.enBref.en : b.enBref.fr);
   const v = b.dernierVote;
   return `<details class="nb-ligne"${ouvert ? ' open' : ''}>
-    <summary><span class="nb-ligne-num">${isEn ? 'No.' : 'N°'} ${esc(String(b.num))}</span><span class="nb-ligne-titre">${court ? `<span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${esc(court)}` : esc(isEn ? (b.titleEn || b.title) : b.title)}</span><span class="nb-ligne-etape nb-ligne-${genre}">${etiquette}</span><svg class="nb-ligne-fleche" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
+    <summary><span class="nb-ligne-num">${isEn ? 'No.' : 'N°'} ${esc(String(b.num))}</span><span class="nb-ligne-titre">${court ? `<span class="sur-titre-officiel">${esc(b.titleEn || b.title)}${isEn ? '' : ' <span class="sur-titre-langue">(titre officiel, en anglais)</span>'}</span><span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${esc(court)}` : esc(isEn ? (b.titleEn || b.title) : b.title)}</span><span class="nb-ligne-etape nb-ligne-${genre}">${etiquette}</span><svg class="nb-ligne-fleche" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
     <div class="nb-ligne-corps">
-      ${court ? `<div class="titre-officiel-court"><b>${isEn ? 'Official title:' : 'Titre officiel, en anglais :'}</b> ${esc(b.titleEn || b.title)}</div>` : ''}
       <div><div class="nb-ligne-sur">${isEn ? 'Plain language' : 'En clair'}</div><p>${resume ? esc(resume) : (isEn ? 'No plain-language summary yet: the official text, on assembly.ab.ca, is the reference.' : 'Pas encore de résumé en langage clair : le texte officiel, sur assembly.ab.ca, fait foi.')}</p></div>
       <div class="nb-ligne-meta">${b.presentedOn ? `<div>${isEn ? 'Introduced' : 'Dépôt'} · ${jour(b.presentedOn)}</div>` : ''}${v ? `<div>${isEn ? 'Last vote' : 'Dernier vote'} · <b>${v.pour} ${isEn ? 'yea' : 'pour'} · ${v.contre} ${isEn ? 'nay' : 'contre'}</b></div>` : ''}<a href="${fiche}">${isEn ? 'Open the bill →' : 'Ouvrir la fiche →'}</a></div>
     </div>
@@ -5397,8 +5396,8 @@ async function renderChallenged(){
           // le style s’en charge. Un projet sans phrase garde son titre seul.
           const court = b.enBref && (isEn ? b.enBref.en : b.enBref.fr);
           if (!court) return `<div class="ch-title">${title}</div>`;
-          return `<div class="ch-title ch-enbref"><span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${court}</div>`
-            + `<div class="titre-officiel-court"><b>${isEn ? 'Official title:' : 'Titre officiel, en anglais :'}</b> ${b.titleEn || title}</div>`;
+          return `<div class="sur-titre-officiel">${b.titleEn || title}${isEn ? '' : ' <span class="sur-titre-langue">(titre officiel, en anglais)</span>'}</div>`
+            + `<div class="ch-title ch-enbref"><span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${court}</div>`;
         })()}
         ${petition}
         <div class="ch-stage">${stageLabel}</div>

@@ -383,8 +383,8 @@ const projet = (b, en = false) => {
   const court = b.enBref && (en ? b.enBref.en : b.enBref.fr);
   const titre = court || (en ? (b.titleEn || b.title) : b.title);
   const note = en ? (b.noteEn || b.note) : b.note;
-  const tag = court ? `<span class="enbref-tag">${en ? 'In short' : 'En bref'} · </span>` : '';
-  return `<b>${s ? `<a href="${en ? '/en' : ''}/projets-de-loi/${s}">${nom}</a>` : nom}</b> — ${tag}${ht(titre)}${note ? ` <span class="pr-meta">· ${ht(note)}</span>` : ''}`;
+  const tag = court ? `${ht(b.titleEn || b.title)}${en ? '' : ' <span class="sur-titre-langue">(titre officiel, en anglais)</span>'}</span> <span class="enbref-tag">${en ? 'In short' : 'En bref'} · </span>` : '';
+  return `${court ? '<span class="sur-titre-officiel">' : ''}<b>${s ? `<a href="${en ? '/en' : ''}/projets-de-loi/${s}">${nom}</a>` : nom}</b> — ${tag}${ht(titre)}${note ? ` <span class="pr-meta">· ${ht(note)}</span>` : ''}`;
 };
 // Même normalisation que norm() dans commun/dq.js : c'est elle qui sépare les ministres du reste
 // de l'Assemblée.
