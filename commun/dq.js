@@ -467,6 +467,7 @@ const translations = {
     'h.petitionsrecent':"Petitions open right now",
     'apercu.petitions.sub':"Click the \u201cPetitions\u201d tab for the full list",
     'quicknav.label':"Jump to:",
+    'footer.coffee':"Buy me a coffee",
     'footer.regles':"The rules",
     'footer.abonnement':"Subscription",
     'fil.abonnement':"Subscription",
@@ -4195,7 +4196,7 @@ const ASSEMBLY = {
   challenge: false,    // Martin, 3 déc. 2026 : challenge retiré (sans pétition en ligne au N.-B., il ne menait à rien). Bouton, badge et bande jaune disparaissent ; les 3 demandes restent dans ab_bill_flags
   filtreChallenge: false,   // … mais pas de filtre « 🔥 Challengés » (l'accueil garde ses « projets signalés », maquette)
   abonnement: false,   // Martin, 7 nov. 2026 (soir) : abonnement éteint au N.-B. pour l'instant
-  cafe: false,         // … et les pastilles « ☕ Appuyez-nous » aussi
+  cafe: true,          // Bouton café remis le 28 déc. 2026 (Martin)
   dissolvedOn: null,
   electionOn: null,
   // Le premier dépôt de la 61e législature, lu dans data/bills.json (session 1) : un projet
@@ -4398,7 +4399,7 @@ function billCard(b, ctx){
   const shareRow = `<div class="bill-share-row">
       <span class="bill-share-label">${isEn ? 'Share:' : 'Partager :'}</span>
       ${shareCtrls}
-    </div>${boiteAbonnement(isEn)}`;
+    </div>${boutonCafe(b, isEn)}${boiteAbonnement(isEn)}`;
   // Les votes ne sont plus affichés sur les cartes de projets de loi — le
   // détail complet (décomptes + qui a voté quoi) vit dans l'onglet Votes.
   return `
@@ -4870,6 +4871,7 @@ function renderBillsQuickFilters(){
 function renderBills(keyword){
   if(!document.getElementById('billsList')) return;   // vue absente de cette page
   renderArchivesNote();
+  _rangCafe = 0;   // les libellés du bouton café repartent du premier (boutonCafe)
   keyword = keyword !== undefined ? keyword : (document.getElementById('searchBills')?.value || '');
   const kw = norm(keyword);
   const isEn = currentLang === 'en';
@@ -6470,3 +6472,88 @@ function nbSuivisDecorer(){
   try{ if(sessionStorage.getItem('nb:vue:' + id)) return; sessionStorage.setItem('nb:vue:' + id, '1'); }catch(e){}
   try{ supabaseClient.rpc('ab_compter_vue', { p_bill: id }).then(() => {}, () => {}); }catch(e){}
 })();
+
+// Bouton café remis le 28 déc. 2026 (Martin), copié de DossierNBrunswick.
+// LE BOUTON CAFÉ sous « Partager » (Martin, 18 oct. 2026) : bleu poudre, vers le même lien de don
+// que les volets de Québec et de Montréal. Sur tous les projets, ceux de la 43e
+// compris (30 oct. 2026) : archivés, ils gardent leur bouton.
+// Les libellés défilent un projet après l'autre, sans répétition (« je veux pas que le client voie
+// Appuyez-nous, Appuyez-nous, Appuyez-nous à chaque PL ») : renderBills remet le compteur à zéro,
+// chaque bouton affiché prend le libellé suivant.
+const LIEN_CAFE = 'https://donate.stripe.com/fZu6oH4pt5OY3sY5Fy9fW01';
+const LIBELLES_CAFE = [
+  ['Soutenez-nous !', 'Support us!'],
+  ['Aidez DossierAlberta à rester gratuit !', 'Help keep DossierAlberta free!'],
+  ['Gardez DossierAlberta vivant !', 'Keep DossierAlberta alive!'],
+  ['Vive DossierAlberta libre !', 'Long live a free DossierAlberta!'],
+  ['Contribuez au site !', 'Contribute to the site!'],
+  ['Vive l’information publique !', 'Long live public information!'],
+  ['Donnez un coup de pouce !', 'Give us a hand!'],
+  ['Soutenez la cause !', 'Support the cause!'],
+  ['Un café pour l’équipe ?', 'A coffee for the team?'],
+  ['Cappuccino ou espresso ?', 'Cappuccino or espresso?'],
+  ['Appuyez-nous !', 'Back us!'],
+  ['La démocratie, lisible !', 'Democracy, readable!'],
+  ['Un petit geste !', 'A small gesture!'],
+  ['Appuyez la cause !', 'Back the cause!'],
+  ['Croyez au projet !', 'Believe in the project!'],
+  ['Allongé ou serré ?', 'Long or short?'],
+  ['Latté ou espresso ?', 'Latte or espresso?'],
+  ['Un double, peut-être ?', 'A double, maybe?'],
+];
+// Mélangés une fois par chargement de page (Martin : « un shuffle à chaque fois ») : l'ordre change
+// d'une visite à l'autre, mais reste le même quand la liste se redessine, et jamais deux pareils de suite.
+const ORDRE_CAFE = LIBELLES_CAFE.map((_, i) => i);
+for(let i = ORDRE_CAFE.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [ORDRE_CAFE[i], ORDRE_CAFE[j]] = [ORDRE_CAFE[j], ORDRE_CAFE[i]]; }
+const ICONES_CAFE = ['cafe-croissant', 'cafe-carafe', 'cafe-moulin', 'cafe-filtre', 'cafe-coeur',
+  'cafe-machine4', 'cafe-terrasse', 'cafe-tasse-or', 'cafe-latte', 'cafe-the', 'cafe-pastille'].map((n) => `/commun/${n}.png`);
+// Chaque case ouvre sur une icône différente de ses voisines (Martin, 3 nov. 2026), comme les textes.
+const ORDRE_ICONES = ICONES_CAFE.map((_, i) => i);
+for(let i = ORDRE_ICONES.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [ORDRE_ICONES[i], ORDRE_ICONES[j]] = [ORDRE_ICONES[j], ORDRE_ICONES[i]]; }
+var _rangCafe = 0;
+function boutonCafe(b, isEn){
+  if(ASSEMBLY.cafe === false) return '';
+  const rangIcone = ORDRE_ICONES[_rangCafe % ORDRE_ICONES.length];
+  const [fr, en] = LIBELLES_CAFE[ORDRE_CAFE[_rangCafe++ % ORDRE_CAFE.length]];
+  return `<div class="bill-cafe-row"><a class="bill-cafe-btn" href="${LIEN_CAFE}" target="_blank" rel="noopener" onclick="event.stopPropagation()" aria-label="${isEn ? 'Buy us a coffee (opens in a new tab)' : 'Offrez-nous un café (s’ouvre dans un nouvel onglet)'}"><img class="icone" src="${ICONES_CAFE[rangIcone]}" data-rang="${rangIcone}" width="24" height="24" alt="">${isEn ? en : fr}<span class="bulle" aria-hidden="true">${'<i class="pt" style="animation:none"></i>'.repeat(5)}</span></a></div>`;
+}
+
+const DUREE_CAFE = 8;
+const CAFE_tasse = `<svg width="18" height="18" viewBox="0 0 18 18"><g class="couvercle"><rect x="1" y="3" width="12" height="3" fill="#131313"/></g><path d="M2 7h10v7a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z" fill="#fff" stroke="#131313" stroke-width="1.6"/><path d="M12 9h2a2 2 0 0 1 0 4h-2" fill="none" stroke="#131313" stroke-width="1.6"/></svg>`;
+const CAFE_emporter = `<svg width="14" height="18" viewBox="0 0 14 18"><rect x="1" y="1" width="12" height="3" rx="1" fill="#6B4A3A" stroke="#3A2A22" stroke-width="1"/><path d="M2 4h10l-1.3 13H3.3z" fill="#F6D7A7" stroke="#3A2A22" stroke-width="1"/><path d="M2.5 7.5h9l-.5 5h-8z" fill="#C88A55"/><ellipse cx="7" cy="10" rx="1.4" ry="2" fill="#5A3A2A"/></svg>`;
+const CAFE_brune = `<svg width="18" height="18" viewBox="0 0 18 18"><path d="M5 4c-1-1.5 1-2 0-3.5M8 4c-1-1.5 1-2 0-3.5" fill="none" stroke="#9A9A9A" stroke-width="1.1"/><path d="M2 6h10v8a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z" fill="#8A5A3B" stroke="#3A2A22" stroke-width="1"/><path d="M12 8h1.5a2 2 0 0 1 0 4H12" fill="none" stroke="#8A5A3B" stroke-width="1.8"/><ellipse cx="7" cy="6.3" rx="4.4" ry=".8" fill="#fff"/></svg>`;
+const CAFE_glace = `<svg width="14" height="19" viewBox="0 0 14 19"><path d="M8 6l2-5h2" fill="none" stroke="#555" stroke-width="1.4"/><path d="M2 7a5 4 0 0 1 10 0z" fill="#E4E4E4" stroke="#131313" stroke-width="1"/><rect x="1" y="7" width="12" height="2" fill="#D0D0D0" stroke="#131313" stroke-width="1"/><path d="M2 9h10l-1 9H3z" fill="#fff" stroke="#131313" stroke-width="1"/><path d="M2.4 12h9.2l-.7 6H3.1z" fill="#C9A27E"/><rect x="4" y="13" width="2" height="2" fill="#fff" stroke="#131313" stroke-width=".6"/><rect x="7.5" y="14.5" width="2" height="2" fill="#fff" stroke="#131313" stroke-width=".6"/></svg>`;
+const CAFES_BULLE = [CAFE_tasse, CAFE_emporter, CAFE_brune, CAFE_glace];
+// L'icône de gauche flippe toutes les 8 s, comme la feuille d'érable (Martin, 3 nov. 2026), 4 s après
+// le passage des cafés dans la bulle, jamais en même temps :
+// croissant et tasse d'abord, puis carafe, moulin, filtre, tasse au cœur, et on recommence.
+// Préchargées : sans ça, la première fois, l'icône clignotait le temps que l'image arrive.
+let _iconesCafe = false;   // les icônes se chargent au premier passage d'un café, pas à l'ouverture de chaque page
+function flipIcone(bouton){
+  const i = bouton.querySelector('.icone');
+  if(!i) return;
+  // Au hasard, jamais la même deux fois de suite (le croissant reste la première).
+  const avant = Number(i.dataset.rang || 0);
+  const rang = (avant + 1 + Math.floor(Math.random() * (ICONES_CAFE.length - 1))) % ICONES_CAFE.length;
+  i.dataset.rang = rang;
+  i.classList.add('tourne');
+  setTimeout(() => { i.src = ICONES_CAFE[rang]; i.classList.remove('tourne'); }, 300);
+}
+function passageCafe(bulle){
+  if(!_iconesCafe){ _iconesCafe = true; ICONES_CAFE.forEach((u) => { const p = new Image(); p.src = u; }); }
+  const file = CAFES_BULLE.slice().sort(() => Math.random() - .5).slice(0, 1 + Math.floor(Math.random() * 3));
+  bulle.innerHTML = '<i class="pt"></i>'.repeat(5)
+    + file.map((ic, i) => `<span class="passant" style="--suite:${i}">${ic}</span>`).reverse().join('');
+}
+setInterval(() => {
+  if(document.hidden || document.body.classList.contains('abonne') || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const maintenant = Date.now();
+  document.querySelectorAll('.bill-cafe-btn .bulle').forEach((bulle) => {
+    if(!bulle.dataset.prochain) bulle.dataset.prochain = maintenant + Math.random() * DUREE_CAFE * 1000;
+    else if(maintenant >= Number(bulle.dataset.prochain)){
+      bulle.dataset.prochain = maintenant + DUREE_CAFE * 1000;
+      passageCafe(bulle);
+      setTimeout(() => flipIcone(bulle.closest('.bill-cafe-btn')), DUREE_CAFE * 500);
+    }
+  });
+}, 400);
