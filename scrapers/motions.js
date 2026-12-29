@@ -39,8 +39,10 @@ function extraireTexte(octets, nom) {
 }
 
 const DEBUT = /^(\d{1,3})\.\s+Moved by\s+([^:]{3,80}):\s*(.*)$/;
-// Ce qui ferme le bloc d'une motion : un intertitre, la journée suivante, l'ajournement.
-const INTERTITRE = /^(Government Motions|Motions Other Than Government Motions|Motions for Returns|Written Questions|Government Bills and Orders|Public Bills and Orders Other Than Government Bills and Orders|Adjournment|ORDERS OF THE DAY|ROUTINE|Committee of the Whole|Second Reading|Third Reading|Introduction of Bills|Notices of Motions|Tabling Returns and Reports|Members’ Statements|Oral Question Period|(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY),)/;
+// Ce qui ferme le bloc d'une motion : un intertitre, la journée suivante, l'ajournement. Pas un titre
+// d'article cité DANS une motion : « Written Questions 34(1) … » coupait la motion 28, adoptée, qui
+// restait « à débattre » (28 déc. 2026).
+const INTERTITRE = /^(?![^\d]{3,60}\s\d+(?:\.\d+)?\(\d)(Government Motions|Motions Other Than Government Motions|Motions for Returns|Written Questions|Government Bills and Orders|Public Bills and Orders Other Than Government Bills and Orders|Adjournment|ORDERS OF THE DAY|ROUTINE|Committee of the Whole|Second Reading|Third Reading|Introduction of Bills|Notices of Motions|Tabling Returns and Reports|Members’ Statements|Oral Question Period|(MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY),)/;
 // Ce qui ferme le TEXTE de la motion (la suite du bloc dit ce qui lui est arrivé).
 const FIN_TEXTE = /^(A debate followed|The question being put|Debate adjourned|Sessional Paper|For the motion|Against the motion|.{3,120}\bmoved (that the motion be amended|adjournment of the debate|the following amendment)|.{0,80}\bwithdrawn\b)/;
 
@@ -70,12 +72,18 @@ export function lireMotions(texte) {
     else if (/the motion was (defeated|negatived)/i.test(suite)) statut = 'rejetee';
     else if (/\bwithdrawn\b/i.test(suite)) statut = 'retiree';
     else if (/Debate adjourned|moved adjournment of the debate/i.test(suite)) statut = 'debatAjourne';
+    // Amendée le jour même : le procès-verbal donne le texte d'AVANT, puis l'amendement. On garde les deux,
+    // sinon le site attribue à l'Assemblée des passages qu'elle a retirés (motion 512, 28 déc. 2026).
+    const am = /the amendment was agreed to/i.test(suite)
+      ? suite.match(/\bmoved (?:that the motion be amended as follows:?|the following amendment:?)\s*(.*?)\s*(?:Sessional Paper [\d/-]+\s*)?(?:A debate followed on the amendment|The question being put)/i) : null;
     motions.push({
       num,
       // Section d'abord ; à défaut, les motions des député·e·s portent les numéros 501 et plus.
       type: section || (num >= 500 ? 'depute' : 'gouvernement'),
       auteurEn: d[2].replace(/\s*\(amended\)/i, '').trim(),
       texteEn,
+      ...(am && am[1] ? { amendementEn: am[1].trim() } : {}),
+      ...(/\(amended\)/i.test(d[2]) ? { texteAmende: true } : {}),
       statut,
     });
   }
@@ -125,10 +133,13 @@ async function main() {
           num: m.num, type: m.type, auteurEn: m.auteurEn, auteurFr: m.auteurEn,
           premiereParution: j.date, statut: m.statut, dateStatut: j.date,
           dispositifEn: m.texteEn.replace(/^(A\.\s+)?Be it resolved that,?\s*/i, 'that '),
-          texteEn: m.texteEn, sourceEn: j.url, vuLe: j.date,
+          texteEn: m.texteEn, ...(m.amendementEn ? { amendementEn: m.amendementEn } : {}), sourceEn: j.url, vuLe: j.date,
         });
       } else if (m.statut !== 'aDebattre') {
         Object.assign(deja, { statut: m.statut, dateStatut: j.date, sourceEn: j.url, vuLe: j.date });
+        if (m.amendementEn) deja.amendementEn = m.amendementEn;
+        // Le procès-verbal imprime le texte déjà amendé : c'est lui qui a été voté.
+        if (m.texteAmende) Object.assign(deja, { texteEn: m.texteEn, dispositifEn: m.texteEn.replace(/^(A\.\s+)?Be it resolved that,?\s*/i, 'that ') });
       }
     }
   }

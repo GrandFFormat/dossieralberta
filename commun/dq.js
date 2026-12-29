@@ -18,7 +18,7 @@
 // fonction de rendu tourne APRÈS chargerDonnees(), et celles dont la vue n'est pas sur la page
 // sortent immédiatement (voir les gardes en tête de chacune).
 let ministers = [], bills = [], votes = [], presences = {}, historiqueLeg = {}, deputesRaw = [],
-    deputeEmails = {}, newsItems = [], petitions = [], promises = [], stats = null, journal = [];
+    deputeEmails = {}, newsItems = [], journalAccueil = [], petitions = [], promises = [], stats = null, journal = [];
 
 // Dérivés des précédents, recalculés une fois les fichiers arrivés.
 let deputes = [], deputeById = new Map(), voteById = new Map();
@@ -40,6 +40,7 @@ const _remplir = {
   deputesRaw: (v) => { deputesRaw = v; },
   deputeEmails: (v) => { deputeEmails = v; },
   newsItems: (v) => { newsItems = v; },
+  journalAccueil: (v) => { journalAccueil = v; },
   petitions: (v) => { petitions = v; },
   promises: (v) => { promises = v; },
   stats: (v) => { stats = v; },
@@ -188,15 +189,15 @@ const translations = {
     'nav.lexique':"Lexique",'nav.personnes':"Qui gravite autour",'nav.petitions':"Pétitions",'nav.apropos':"D'où viennent ces données",
     'stat.ministres':"Ministres",'stat.projets':"Projets de loi",'stat.votes':"Votes enregistrés",
     'h.composition':"Composition de l'Assemblée",
-    'h.billsrecent':"Projets de loi récemment actifs",
+    'kicker.projets':"Projets de loi",'h.billsrecent':"Récemment actifs à l’Assemblée",
     'h.ministres':"Ministres et député·e·s",
     'h.projets':"Projets de loi",
     'h.votes':"Registre des votes",
     'h.compte':"Compte",
     'h.trouve':"Trouvez votre député",
-    'h.quoideneuf':"Quoi de neuf",
-    'h.quoideneuf.sub':"Les dernières motions à l'Assemblée",
-    'quoideneuf.fil':"Les 2 dernières semaines, du plus récent au plus ancien. Cliquez sur une motion pour voir sa source officielle.",
+    'h.quoideneuf':"Journal",
+    'h.quoideneuf.sub':"Ce qui s’est vraiment passé",
+    'quoideneuf.fil':"Les dernières motions à l’Assemblée, de la plus récente à la plus ancienne. « En bref » est notre résumé. Cliquez sur une motion pour voir son texte officiel, en anglais, et sa source.",
     'h.lexique':"Lexique du jargon parlementaire",
     'h.lexique.sub':"Pour comprendre le reste du site sans avoir fait un cours de science politique",
     'h.personnes':"Qui gravite autour de l'Assemblée",
@@ -222,12 +223,12 @@ const translations = {
     'fil.nouvelleslois':"New laws",'nav.nouvelleslois':"Law +",'sujet.nouvelleslois':"Alberta's new laws",'nlhero.l1':"What changed,",'nlhero.l2':"month by month.",'nlhero.sub':"<b>Every Alberta law given Royal Assent since January 2026, in a few sentences.</b> A law that has received Royal Assent is not always in force: each box says what already applies and what is still to come.",
     'nav.close':"Close",'nav.villes':"Cities",'nav.rtv':"Represent your city",
     'signales.avis':"<b>No online petitions in Alberta.</b> The Assembly only accepts paper petitions, tabled by an MLA. Flagging a bill here has no official value: it is a citizen counter that shows what worries people, and points you to how to act. Quebec’s <a href=\"https://www.assnat.qc.ca/fr/exprimez-votre-opinion/petition/index.html\" target=\"_blank\" rel=\"noopener\">National Assembly</a> has accepted online petitions since 2009, the <a href=\"https://www.ourcommons.ca/procedure/procedure-and-practice-3/ch_22_4-e.html\" target=\"_blank\" rel=\"noopener\">House of Commons</a> since 2015.",
-    'signales.agir':"To act officially:",'signales.depute':"write to your MLA",'quoideneuf.fil':"The last 2 weeks, newest first. Click a motion to see its official source.",'nav.apercu':"Overview",'nav.ministres':"Ministers",'nav.projets':"Bills",
+    'signales.agir':"To act officially:",'signales.depute':"write to your MLA",'quoideneuf.fil':"The latest motions in the Assembly, newest first. “In short” is our summary. Click a motion to see its official text and its source.",'nav.apercu':"Overview",'nav.ministres':"Ministers",'nav.projets':"Bills",
     'nav.votes':"Votes",'nav.archives':"Archives",'nav.quoideneuf':"What's new",'nav.compte':"Account & about",'nav.trouve':"Find your MLA",
     'nav.lexique':"Glossary",'nav.personnes':"Who's involved",'nav.petitions':"Petitions",'nav.apropos':"Where this data comes from",
     'stat.ministres':"Ministers",'stat.projets':"Bills",'stat.votes':"Votes recorded",
     'h.composition':"Composition of the Assembly",
-    'h.billsrecent':"Recently active bills",
+    'kicker.projets':"Bills",'h.billsrecent':"Recently active in the Assembly",
     'h.ministres':"Ministers and MLAs",
     'h.ministres2':"The ministers",
     'min.merged.sub':"The Cabinet, then all 125 MNAs from every party — one search box for both",
@@ -243,8 +244,8 @@ const translations = {
     'h.votes':"Vote registry",
     'h.compte':"Account",
     'h.trouve':"Find your MLA",
-    'h.quoideneuf':"What's new",
-    'h.quoideneuf.sub':"The latest motions in the Assembly",
+    'h.quoideneuf':"Journal",
+    'h.quoideneuf.sub':"What actually happened",
     'h.lexique':"Parliamentary glossary",
     'h.lexique.sub':"To understand the rest of the site without a political science degree",
     'h.personnes':"Who's involved around the Assembly",
@@ -3640,10 +3641,14 @@ function renderNews(){
   // Pagination par JOURNÉES, pas par fenêtres de 7 jours : une seule semaine de
   // fin de session peut contenir 20 événements et remplir tout l'écran. On
   // affiche un nombre fixe de journées, comme les pétitions affichent 3 cartes.
-  const visible = newsItems.slice(0, newsShown);
-  const hasMore = newsItems.length > visible.length;
+  // Le Journal (28 déc. 2026, comme DossierBC) : les dernières motions, peu importe leur date.
+  // Sans ce fichier, on retombe sur celles des 14 derniers jours.
+  const enJournal = journalAccueil.length > 0;
+  const fil = enJournal ? journalAccueil : newsItems;
+  const visible = fil.slice(0, newsShown);
+  const hasMore = fil.length > visible.length;
   const moreBtn = isEn ? "+ Show more" : "+ Voir plus";
-  const noMore = !newsItems.length
+  const noMore = enJournal ? (isEn ? `The ${fil.length} most recent are shown.` : `Les ${fil.length} plus récentes sont affichées.`) : !newsItems.length
     ? (isEn ? 'No motion in the last 2 weeks.' : 'Aucune motion dans les 2 dernières semaines.')
     : (isEn ? 'Only the last 2 weeks are shown.' : 'Seules les 2 dernières semaines sont affichées.');
 
@@ -3671,7 +3676,7 @@ function renderNews(){
     <div class="news-item">
       <div class="news-date">${j.label}</div>
       <div class="news-body">${j.items.map(n => n.motion
-        ? `<details class="nb-motion" name="nb-motions"${n === newsItems[0] ? " open" : ""} ontoggle="motionSeule(this)"><summary>${isEn ? (n.textEn||n.text) : n.text}</summary><div class="nb-motion-corps">${detailMotion(n.motion, isEn)}</div></details>`
+        ? `<details class="nb-motion" name="nb-motions"${!enJournal && n === newsItems[0] ? " open" : ""} ontoggle="motionSeule(this)"><summary>${n.motion.bref ? `<span class="nb-motion-tete">${isEn ? n.motion.nomEn : n.motion.nom} <span class="nb-resultat nb-resultat-${/^adoptee/.test(n.motion.statut) ? 'oui' : n.motion.statut === 'rejetee' ? 'non' : 'autre'}">${isEn ? n.motion.resultatEn : n.motion.resultat}</span></span><span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${isEn ? n.motion.brefEn : n.motion.bref}` : isEn ? (n.textEn||n.text) : n.text}</summary><div class="nb-motion-corps">${detailMotion(n.motion, isEn)}</div></details>`
         : `<p>${isEn ? (n.textEn||n.text) : n.text}</p>`).join('')}</div>
     </div>
   `).join('') + (hasMore ? `<button class="bill-more" style="margin-top:14px; border:none; cursor:pointer;" onclick="loadMoreNews()">${moreBtn}</button>` : `<div class="no-results">${noMore}</div>`);
@@ -3687,8 +3692,8 @@ function detailMotion(m, isEn){
   const quand = d ? new Date(Number(d[1]), Number(d[2]) - 1, Number(d[3])).toLocaleDateString(isEn ? 'en-CA' : 'fr-CA', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
   const lien = isEn ? `Votes and Proceedings${quand ? ` of ${quand}` : ''} (PDF)` : `Procès-verbal${quand ? ` du ${quand.replace(/^1 /, '1er ')}` : ''} (PDF, en anglais)`;
   const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-  const auteur = m.auteur ? `<p class="nb-motion-source">${isEn ? 'Moved by' : 'Proposée par'} ${esc(m.auteur)}</p>` : '';
-  const texte = m.texte ? `<p class="nb-motion-texte" lang="en">${esc(m.texte)}</p>` : '';
+  const auteur = m.auteur ? `<p class="nb-motion-source">${isEn ? 'Moved by' : 'Proposée par'} ${esc((!isEn && m.auteurFr) || m.auteur)}</p>` : '';
+  const texte = m.texte ? `${m.amendement ? `<p class="nb-motion-langue">${isEn ? 'Official text, before the amendment:' : 'Texte officiel avant l’amendement, en anglais :'}</p>` : isEn ? '' : '<p class="nb-motion-langue">Texte officiel, en anglais :</p>'}<p class="nb-motion-texte" lang="en">${esc(m.texte)}</p>${m.amendement ? `<p class="nb-motion-langue">${isEn ? 'Amendment agreed to:' : 'Amendement adopté, en anglais :'}</p><p class="nb-motion-texte" lang="en">${esc(m.amendement)}</p>` : ''}` : '';
   return `${auteur}${texte}<p class="nb-motion-source">${isEn ? 'Source:' : 'Source :'} <a href="${url}" target="_blank" rel="noopener">${lien}</a></p>`;
 }
 
@@ -5002,41 +5007,68 @@ function renderBills(keyword){
 
 function renderApercuBills(){
   if(!document.getElementById('apercuBills')) return;   // vue absente de cette page
-  // N.-B. (maquette, 7 nov. 2026) : des rangées compactes — numéro, titre, étape — qui se
-  // déplient ; la première est ouverte. Le détail complet reste sur la fiche du projet.
-  // Une seule ouverte à la fois (Martin) : en ouvrir une referme les autres.
-  { const _e = document.getElementById('apercuBills'); if(_e){
-    _e.innerHTML = bills.slice(0,4).map((b, i) => ligneProjetAccueil(b, i === 0)).join('');
-    for(const d of _e.querySelectorAll('details.nb-ligne')) d.addEventListener('toggle', () => {
-      // isConnected : la liste est redessinée au changement de langue, et l'événement d'une
-      // ancienne rangée arrive après coup ; il ne doit pas refermer la nouvelle.
-      if(d.open && d.isConnected) for(const autre of _e.querySelectorAll('details.nb-ligne[open]')) if(autre !== d) autre.open = false;
-    });
-  } }
+  // Trois cartes (Martin, 28 déc. 2026), avec la date de la dernière activité.
+  document.getElementById('apercuBills')?.classList.add('ch-grid');
+  if(document.getElementById('apercuBills')) rendreCartesRecentes();
 }
-function ligneProjetAccueil(b, ouvert){
+// Trois cartes à la fois ; les flèches à droite du titre montrent les suivantes et bouclent.
+let recentsPage = 0;
+function rendreCartesRecentes(){
+  const el = document.getElementById('apercuBills');
+  const liste = bills.slice(0, 9), pages = Math.max(1, Math.ceil(liste.length / 3));
+  recentsPage = (recentsPage + pages) % pages;
+  const debut = recentsPage * 3, vus = liste.slice(debut, debut + 3);
+  reserverHauteurRecents(el, liste);
+  el.innerHTML = vus.map(carteProjetRecent).join('');
+  const pager = document.getElementById('recentsPager');
+  if(pager) pager.hidden = liste.length <= 3;
+  const rang = document.getElementById('recentsRang');
+  const isEn = currentLang === 'en';
+  if(rang) rang.textContent = isEn ? `${debut + 1} to ${debut + vus.length} of ${liste.length}` : `${debut + 1} à ${debut + vus.length} sur ${liste.length}`;
+  if(pager) pager.querySelectorAll('button').forEach((bt, i) => bt.setAttribute('aria-label',
+    (isEn ? ['Previous bills', 'Next bills'] : ['Projets précédents', 'Projets suivants'])[i]));
+}
+// La hauteur du plus long texte des neuf projets est réservée dans chaque carte : rien n'est coupé et
+// la boîte ne saute pas d'une page à l'autre. Remesuré si la largeur change (téléphone tourné, A+).
+let recentsLargeur = 0;
+function reserverHauteurRecents(el, liste){
+  if(!el.clientWidth) return;   // vue cachée : l'observateur rappelle quand elle s'ouvre
+  recentsLargeur = el.clientWidth;
+  el.innerHTML = liste.map(carteProjetRecent).join('');
+  for(const [jeton, sel] of [['--recents-officiel', '.sur-titre-officiel'], ['--recents-titre', '.ch-title']]){
+    el.style.setProperty(jeton, '0px');
+    const max = Math.max(0, ...[...el.querySelectorAll(sel)].map((x) => x.getBoundingClientRect().height));
+    if(max) el.style.setProperty(jeton, Math.ceil(max) + 'px'); else el.style.removeProperty(jeton);
+  }
+}
+{
+  const el = document.getElementById('apercuBills');
+  if(el && window.ResizeObserver) new ResizeObserver(() => {
+    if(el.clientWidth && el.clientWidth !== recentsLargeur && bills.length) rendreCartesRecentes();
+  }).observe(el);
+  // La police arrive parfois après le premier rendu : les lignes ne se coupent plus au même endroit.
+  document.fonts?.ready.then(() => { if(el && recentsLargeur && bills.length) rendreCartesRecentes(); });
+}
+function pagerRecents(pas){ recentsPage += pas; rendreCartesRecentes(); }
+function carteProjetRecent(b){
   const isEn = currentLang === 'en';
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
-  const etapes = isEn ? ['1st reading', '2nd reading · committee', '3rd reading'] : ['1<sup>re</sup> lecture', '2<sup>e</sup> lecture · comité', '3<sup>e</sup> lecture'];
-  const [etiquette, genre] = b.status === 'sanctionne' ? [statusLabel(b.status, b.step), 'sanctionne']
-    : b.status === 'laisse_de_cote' ? [statusLabel(b.status, b.step), 'arret']
-    : [etapes[Math.min(Math.max(displayStep(b.step) || 1, 1), 3) - 1], 'etape'];
-  const jour = (iso) => { const [a, m, j] = String(iso).split('-').map(Number); return new Date(a, m - 1, j).toLocaleDateString(isEn ? 'en-CA' : 'fr-CA', { day:'numeric', month:'short', year:'numeric' }); };
   const fiche = b.legislature && b.introSession ? `/projets-de-loi/${b.num}-${b.legislature}-${b.introSession}${paramLangue(true)}` : `/projets-de-loi?pl=${encodeURIComponent(b.num)}${paramLangue(false)}`;
-  const resume = (isEn ? b.enClairEn : null) || b.enClair;
-  // « En bref » : la phrase claire remplace le titre dans la rangée. Le titre officiel
-  // réapparaît dans le corps, sous le résumé. Un projet sans phrase garde son titre.
+  const etape = b.status === 'encours' && loiVivante(b) ? (isEn ? stepsEn : steps)[Math.max(0, Math.min(steps.length - 1, displayStep(b.step) - 1))] : statusLabel(b.status, b.step);
+  const [a, m, d] = String(b.lastActivity || '').split('-').map(Number);
+  const quand = a && m && d ? new Date(a, m - 1, d).toLocaleDateString(isEn ? 'en-CA' : 'fr-CA', { day:'numeric', month:'short' }) : '';
   const court = b.enBref && (isEn ? b.enBref.en : b.enBref.fr);
-  const v = b.dernierVote;
-  return `<details class="nb-ligne"${ouvert ? ' open' : ''}>
-    <summary><span class="nb-ligne-num">${isEn ? 'No.' : 'N°'} ${esc(String(b.num))}</span><span class="nb-ligne-titre">${court ? `<span class="sur-titre-officiel">${esc(b.titleEn || b.title)}${isEn ? '' : ' <span class="sur-titre-langue">(titre officiel, en anglais)</span>'}</span><span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${esc(court)}` : esc(isEn ? (b.titleEn || b.title) : b.title)}</span><span class="nb-ligne-etape nb-ligne-${genre}">${etiquette}</span><svg class="nb-ligne-fleche" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></summary>
-    <div class="nb-ligne-corps">
-      <div><div class="nb-ligne-sur">${isEn ? 'Plain language' : 'En clair'}</div><p>${resume ? esc(resume) : (isEn ? 'No plain-language summary yet: the official text, on assembly.ab.ca, is the reference.' : 'Pas encore de résumé en langage clair : le texte officiel, sur assembly.ab.ca, fait foi.')}</p></div>
-      <div class="nb-ligne-meta">${b.presentedOn ? `<div>${isEn ? 'Introduced' : 'Dépôt'} · ${jour(b.presentedOn)}</div>` : ''}${v ? `<div>${isEn ? 'Last vote' : 'Dernier vote'} · <b>${v.pour} ${isEn ? 'yea' : 'pour'} · ${v.contre} ${isEn ? 'nay' : 'contre'}</b></div>` : ''}<a href="${fiche}">${isEn ? 'Open the bill →' : 'Ouvrir la fiche →'}</a></div>
-    </div>
-  </details>`;
+  return `<div class="ch-card" onclick="if(!event.target.closest('a,button')) location.href='${fiche}'">
+    <div class="ch-top"><span class="ch-num">${isEn ? 'Bill' : 'PL Nº'} ${esc(b.num)}</span>${quand ? `<span class="ch-badge ch-rang" title="${isEn ? 'Last activity' : 'Dernière activité'}">${quand}</span>` : ''}</div>
+    ${court ? `<div class="sur-titre-officiel">${esc(b.titleEn || b.title)}${isEn ? '' : ' <span class="sur-titre-langue">(titre officiel, en anglais)</span>'}</div>` : ''}
+    <a class="ch-title${court ? ' ch-enbref' : ''}" href="${fiche}">${court ? `<span class="enbref-tag">${isEn ? 'In short' : 'En bref'} · </span>${esc(court)}` : esc((isEn && b.titleEn) || b.title)}</a>
+    <div class="ch-stage">${etape}</div>
+    <div class="ch-share"><span>${isEn ? 'Share:' : 'Partager :'}</span>
+      <button onclick="shareBill(${b.id}, 'x', event)" aria-label="${isEn ? 'Share on X' : 'Partager sur X'}">𝕏</button>
+      <button onclick="shareBill(${b.id}, 'fb', event)" aria-label="${isEn ? 'Share on Facebook' : 'Partager sur Facebook'}">FB</button>
+      <button onclick="shareBill(${b.id}, 'copy', event)" aria-label="${isEn ? 'Copy link' : 'Copier le lien'}">⧉</button></div>
+  </div>`;
 }
-
 // Projets « challengés » : affiche PUBLIQUEMENT les projets de loi ayant atteint
 // le seuil de demandes d'explications, via l'agrégat Supabase flag_counts() qui
 // ne renvoie QUE les totaux (jamais qui a demandé quoi). Robuste : si la fonction
@@ -5238,7 +5270,7 @@ function shareBill(billId, platform, evt){
   if(!b) return;
   const title = isEn ? (b.titleEn || b.title) : b.title;
   // L'adresse de la page du projet (scripts/build-bill-pages.js) : c'est elle que Google indexe.
-  const url = (b.legislature && b.introSession ? `https://dossieralberta.ca/projets-de-loi/${b.num}-${b.legislature}-${b.introSession}` : `https://dossieralberta.ca/projets-de-loi?pl=${encodeURIComponent(b.num)}`) + paramLangue(false);
+  const url = (b.legislature && b.introSession ? `https://dossieralberta.ca/projets-de-loi/${b.num}-${b.legislature}-${b.introSession}${paramLangue(true)}` : `https://dossieralberta.ca/projets-de-loi?pl=${encodeURIComponent(b.num)}${paramLangue(false)}`);
   const text = isEn
     ? `Bill no. ${b.num} — ${title}`
     : `Projet de loi n° ${b.num} — ${title}`;

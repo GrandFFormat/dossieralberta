@@ -303,15 +303,24 @@ function goToFederal(evt){
     <div class="nb-recents-projets">
     <div class="section-head" id="sec-projets-recents">
       <div>
-        <h2 data-i18n="h.billsrecent">Projets de loi récemment actifs</h2>
+        <div class="nb-kicker" data-i18n="kicker.projets">Projets de loi</div>
+        <h2 data-i18n="h.billsrecent">Récemment actifs à l’Assemblée</h2>
       </div>
-      <a class="nb-voir-tout" href="/projets-de-loi" data-i18n="apercu.voirtout">Voir tout →</a>
+      <div class="nb-recents-outils">
+        <div class="nb-pager" id="recentsPager" hidden>
+          <span id="recentsRang" aria-live="polite"></span>
+          <button type="button" onclick="pagerRecents(-1)" aria-label="Projets précédents">‹</button>
+          <button type="button" onclick="pagerRecents(1)" aria-label="Projets suivants">›</button>
+        </div>
+        <a class="nb-voir-tout" href="/projets-de-loi" data-i18n="apercu.voirtout">Voir tout →</a>
+      </div>
     </div>
     <div class="nb-recents-sub" data-i18n="apercu.recent.sub">Cliquez un projet pour voir son étape, les votes et son résumé en langage clair.</div>
     <div id="body-projets-recents">
     <div id="apercuBills"></div>
     <!--PRERENDU:apercuBills-->
     </div>
+    <p class="nb-agir nb-agir-recents"><span data-i18n="signales.agir">Pour agir officiellement :</span> <a href="/ministres" data-i18n="signales.depute">écrire à votre député·e</a></p>
     <p class="nb-recents-source" data-i18n="apercu.source">Source officielle : <a href="https://www.assembly.ab.ca/" target="_blank" rel="noopener">assembly.ab.ca</a></p>
     </div>
 
@@ -348,7 +357,7 @@ function goToFederal(evt){
     <div>
     <!-- Le flux RSS (api/feed-data.xml) reprend exactement ces événements ; il est réservé aux
          abonné·e·s depuis le 21 oct. 2026 (adresse personnelle dans Mon dossier). -->
-    <div class="section-head" id="sec-quoideneuf"><div><h2 data-i18n="h.quoideneuf">Quoi de neuf</h2><div class="sub" data-i18n="h.quoideneuf.sub">Les dernières motions à l'Assemblée</div><p class="nb-fil" data-i18n="quoideneuf.fil">Les 2 dernières semaines, du plus récent au plus ancien. Cliquez sur une motion pour voir sa source officielle.</p></div></div>
+    <div class="section-head" id="sec-quoideneuf"><div><h2 data-i18n="h.quoideneuf">Journal</h2><div class="sub" data-i18n="h.quoideneuf.sub">Ce qui s’est vraiment passé</div><p class="nb-fil" data-i18n="quoideneuf.fil">Les dernières motions à l’Assemblée, de la plus récente à la plus ancienne. « En bref » est notre résumé. Cliquez sur une motion pour voir son texte officiel, en anglais, et sa source.</p></div></div>
 
     <div id="body-quoideneuf">
     <div id="newsList"></div>
@@ -4780,7 +4789,7 @@ const deputeEmails = {
 
 /* NEWS_DATA_START — généré par scrapers/build-news-data.js à partir de data/motions.json
    et data/evenements.json. Ne pas éditer à la main : relancer le build.
-   Généré le 2026-12-27T19:10:08.978Z */
+   Généré le 2026-12-27T15:00:00.000Z */
 const newsItems = [];
 /* NEWS_DATA_END */
 

@@ -109,6 +109,7 @@ function extraireDonnees() {
   //   billsTitres  ce que la carte d'un vote prend dans un projet de loi : le titre dans les
   //                deux langues et le parrain. 143 projets complets pour ça, c'était 113 ko.
   const derives = {
+    journalAccueil: journalAccueil(valeurs),
     stats: {
       ministres: valeurs.ministers.length,
       projets: valeurs.bills.length,
@@ -133,7 +134,8 @@ function extraireDonnees() {
         } catch { return () => null; }
       };
       const fr = puces('data/bills-resumes-fr.json'), en = puces('data/bills-resumes-en.json');
-      return valeurs.bills.slice(0, 4).map((b) => {
+      // 9 projets : trois pages de trois cartes.
+      return valeurs.bills.slice(0, 9).map((b) => {
         const v = valeurs.votes.filter((x) => x.billId === b.id && x.totals).sort((a, c) => (a.date < c.date ? 1 : -1))[0];
         return { ...b, enClair: fr(b.id), enClairEn: en(b.id),
           dernierVote: v ? { date: v.date, pour: v.totals.pour, contre: v.totals.contre } : null };
@@ -176,6 +178,14 @@ function extraireDonnees() {
   return { tailles, valeurs, reecrits };
 }
 
+// Le Journal de l'accueil (28 déc. 2026) : les 40 dernières motions, sans la limite de 14 jours
+// du flux RSS. Écrites par scrapers/build-news-data.js. Pas de dépôts ni de sanctions : ils répétaient
+// « Récemment actifs » (Martin, 3 et 28 déc. 2026).
+function journalAccueil(valeurs) {
+  try { return JSON.parse(readFileSync('data/fil-motions.json', 'utf8')).slice(0, 40); }
+  catch { return valeurs.newsItems; }
+}
+
 // ---------------------------------------------------------------- les pages
 //
 // `donnees` : ce que la page va chercher au démarrage. Volontairement explicite plutôt que
@@ -195,7 +205,7 @@ function extraireDonnees() {
 const PAGES = [
   {
     fichier: 'index.html', vue: 'apercu', onglet: 'apercu', url: '/',
-    donnees: ['newsItems', 'petitions', 'apercuBills', 'deputesRaw', 'stats'],
+    donnees: ['newsItems', 'journalAccueil', 'petitions', 'apercuBills', 'deputesRaw', 'stats'],
     title: "L'Assemblée de l’Alberta en clair — DossierAlberta",
     desc: "Suivez l'Assemblée législative de l’Alberta en langage clair : projets de loi et leurs étapes, votes nominatifs de chaque député·e, Conseil exécutif.",
     frequence: 'daily', priorite: '1.0',
@@ -419,8 +429,8 @@ function prerendus(valeurs, en = false) {
     nouvellesLois: nouvellesLois(valeurs.bills),
     apercuBills: bloc('apercuBills', en ? 'Recently active bills' : 'Projets de loi récemment actifs', bills.slice(0, 4).map((b) => projet(b, en)),
       `${source}${en ? ":" : " :"} ${ASSNAT}.`),
-    newsList: bloc('newsItems', en ? 'What’s new at the Legislative Assembly' : 'Quoi de neuf à l’Assemblée législative',
-      [...valeurs.newsItems].sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 8)
+    newsList: bloc('newsItems', en ? 'Journal of the Legislative Assembly' : 'Journal de l’Assemblée législative',
+      journalAccueil(valeurs).slice(0, 8)
         .map((n) => `<span class="pr-meta">${ht((en ? n.labelEn : n.label) || d(n.date))} —</span> ${ht(en ? (n.textEn || n.text) : n.text)}`),
       `${source}${en ? ":" : " :"} ${ASSNAT}.`),
     ministresGrid: bloc('ministers', en ? 'Executive Council' : 'Conseil exécutif',

@@ -55,6 +55,9 @@ const SCRAPERS = [
   ['« En bref » des projets qui n’en ont pas', ['scrapers/ab-enbref.js'], { soft: true }],
   ['Scrape : votes nominatifs (Votes and Proceedings, assembly.ab.ca)', ['scrapers/votes.js']],
   ['Scrape : motions (Votes and Proceedings, assembly.ab.ca)', ['scrapers/motions.js'], { soft: true }],
+  // « En bref » des nouvelles motions, EN et FR (28 déc. 2026). Après motions.js. Sans nouvelle motion,
+  // aucun appel au modèle.
+  ['« En bref » des motions qui n’en ont pas', ['scrapers/ab-motions-enbref.js'], { soft: true }],
   // Le lobbying déclaré sur les projets de loi : le LUNDI seulement (Martin, 7 déc. 2026), dans l'envoi
   // du matin, donc sans construction Vercel de plus. LOBBY=1 force la lecture un autre jour. Après
   // bills.js : il rattache les numéros aux projets. Doux : une panne du registre ne bloque rien.

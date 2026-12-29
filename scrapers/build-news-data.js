@@ -12,6 +12,7 @@
 // la fiche du projet de loi.
 
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 
 const HTML_PATH = 'gabarit.html';   // le MODÈLE, jamais servi : les pages en sont tirées
 // Le XML vit sous api/ et NON à la racine : Vercel sert le système de fichiers
@@ -48,8 +49,8 @@ function main() {
   // le Feuilleton). Une motion paraît à la date de son règlement ; à débattre, à la date de son
   // premier Feuilleton. Le guid porte le statut : une motion adoptée revient dans le flux RSS.
   const items = [];
-  let motions = [];
-  try { motions = JSON.parse(readFileSync('data/motions.json', 'utf-8')).motions || []; }
+  let motions = [], session = '';
+  try { const j = JSON.parse(readFileSync('data/motions.json', 'utf-8')); motions = j.motions || []; session = `${j.legislature}-${j.session}`; }
   catch { throw new Error('data/motions.json absent ou illisible : lancer scrapers/motions.js'); }
   // Martin (3 déc. 2026) : une ligne courte, le sujet seulement ; le menu ne donne que la source.
   // Les motions n'ont pas de titre officiel : le sujet est le début du texte officiel, sans la
@@ -70,25 +71,43 @@ function main() {
     if (!mots.length) return '';
     return mots.join(' ').replace(/[,;:.]+$/, '');
   };
+  // « En bref » (Martin, 28 déc. 2026) : data/motions-enbref.json, une phrase claire par motion, EN et FR.
+  // L'empreinte du texte anglais la rend caduque si la motion est amendée : on revient alors à la
+  // citation du texte plutôt que de montrer un résumé qui ne correspond plus.
+  let phrases = {};
+  try { phrases = JSON.parse(readFileSync('data/motions-enbref.json', 'utf-8')); } catch {}
+  const enBref = (m) => {
+    const p = phrases[`${session}-${m.type}-${m.num}`];
+    return p && p.empreinte === createHash('sha1').update((m.texteEn || '') + (m.amendementEn || '')).digest('hex').slice(0, 12) ? p : null;
+  };
+  const auteurFr = (a) => String(a || '').replace(/\bHon\. /g, '').replace(/\bon behalf of\b/g, 'au nom de')
+    .replace(/\bMr\. /g, 'M. ').replace(/\b(?:Mrs\.|Ms\.?) /g, 'Mme ').replace(/^MLA (.+)$/, '$1, député·e');
+  let sansPhrase = 0;
   for (const m of motions) {
     const st = STATUT[m.statut];
     if (!st) continue;
     const date = m.statut === 'aDebattre' ? m.premiereParution : m.dateStatut;
     if (!date) continue;
     // Alberta : « Government Motions » ou « Motions Other Than Government Motions » (simples député·e·s,
-    // de tout parti). Le texte officiel n'existe qu'en anglais : la ligne française le cite tel quel.
+    // de tout parti). Le texte officiel n'existe qu'en anglais ; sans « En bref », on le cite tel quel.
     const typeFr = m.type === 'gouvernement' ? 'gouvernement' : 'député·e';
     const typeEn = m.type === 'gouvernement' ? 'Government' : 'Private Member';
     const sEn = court(sujet(m.dispositifEn, 'en').replace(/^the Legislative Assembly\s+/i, '').replace(/^\(a\)\s*/, ''), 150);
+    const bref = enBref(m), fr = bref?.fr, en = bref?.en;
+    if (!bref) sansPhrase++;
+    const nom = `Motion ${m.num} (${typeFr})`, nomEn = `Motion ${m.num} (${typeEn})`;
+    const tete = `${nom}, ${st[0]}`, teteEn = `${nomEn}, ${st[1]}`;
     items.push({
       date,
-      text: `Motion ${m.num} (${typeFr}), ${st[0]}${sEn ? ` : « ${sEn} » (en anglais)` : ''}`,
-      textEn: `Motion ${m.num} (${typeEn}), ${st[1]}${sEn ? `: ${sEn}` : ''}`,
+      text: `${tete}${fr ? ` : ${fr}` : sEn ? ` : « ${sEn} » (en anglais)` : ''}`,
+      textEn: `${teteEn}${en ? `: ${en}` : sEn ? `${m.amendementEn ? '. Original text' : ''}: ${sEn}` : ''}`,
       link: m.sourceEn || 'https://www.assembly.ab.ca/assembly-business/assembly-records/votes-and-proceedings',
       guid: `motion-${m.type}-${m.num}-${m.statut}-${date}`,
-      motion: { sourceFr: m.sourceEn || '', sourceEn: m.sourceEn || '', auteur: m.auteurEn || '', texte: m.texteEn || '' },
+      motion: { ...(bref ? { nom, nomEn, resultat: st[0], resultatEn: st[1], statut: m.statut, bref: fr, brefEn: en } : {}), sourceFr: m.sourceEn || '', sourceEn: m.sourceEn || '', auteur: m.auteurEn || '', auteurFr: auteurFr(m.auteurEn), texte: m.texteEn || '', ...(m.amendementEn ? { amendement: m.amendementEn } : {}) },
     });
   }
+
+  if (sansPhrase) console.log(`${sansPhrase} motion(s) sans « En bref » : le début du texte officiel est cité.`);
 
   // 4. Les grands événements de l'Assemblée (dissolution, élection, conseil des ministres…), écrits
   //    à la main dans data/evenements.json, chacun daté et sourcé (23 oct. 2026).
@@ -112,6 +131,9 @@ function main() {
   if (startIdx === -1 || endIdx === -1) {
     throw new Error(`Marqueurs NEWS_DATA_START/END introuvables dans ${HTML_PATH}`);
   }
+
+  // Le Journal de l'accueil français montre les dernières motions, peu importe leur date (28 déc. 2026).
+  writeFileSync('data/fil-motions.json', JSON.stringify(retenus, null, 1));
 
   // Martin (3 déc. 2026) : la page ne montre que les 14 derniers jours (2 semaines). Le robot passe chaque jour ;
   // le flux RSS garde tout l'historique.

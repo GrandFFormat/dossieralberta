@@ -118,7 +118,7 @@
      servies par le site, commun/polices/) : plus rien n'est chargé chez Google Fonts. -->
 <link rel="stylesheet" href="/commun/nb.css">
 </head>
-<body data-page="apercu" data-donnees="newsItems,petitions,apercuBills,deputesRaw,stats">
+<body data-page="apercu" data-donnees="newsItems,journalAccueil,petitions,apercuBills,deputesRaw,stats">
 <a class="saut-contenu" href="#contenu" data-i18n="saut.contenu">Aller au contenu</a>
 
 <!-- Ticker brutaliste : bande noire défilante — contenu rempli avec les VRAIES
@@ -323,9 +323,17 @@ function goToFederal(evt){
     <div class="nb-recents-projets">
     <div class="section-head" id="sec-projets-recents">
       <div>
-        <h2 data-i18n="h.billsrecent">Projets de loi récemment actifs</h2>
+        <div class="nb-kicker" data-i18n="kicker.projets">Projets de loi</div>
+        <h2 data-i18n="h.billsrecent">Récemment actifs à l’Assemblée</h2>
       </div>
-      <a class="nb-voir-tout" href="/projets-de-loi" data-i18n="apercu.voirtout">Voir tout →</a>
+      <div class="nb-recents-outils">
+        <div class="nb-pager" id="recentsPager" hidden>
+          <span id="recentsRang" aria-live="polite"></span>
+          <button type="button" onclick="pagerRecents(-1)" aria-label="Projets précédents">‹</button>
+          <button type="button" onclick="pagerRecents(1)" aria-label="Projets suivants">›</button>
+        </div>
+        <a class="nb-voir-tout" href="/projets-de-loi" data-i18n="apercu.voirtout">Voir tout →</a>
+      </div>
     </div>
     <div class="nb-recents-sub" data-i18n="apercu.recent.sub">Cliquez un projet pour voir son étape, les votes et son résumé en langage clair.</div>
     <div id="body-projets-recents">
@@ -340,6 +348,7 @@ function goToFederal(evt){
       <p class="pr-note">Source officielle : <a href="https://www.assembly.ab.ca/" rel="noopener">assembly.ab.ca</a>.</p>
     </div>
     </div>
+    <p class="nb-agir nb-agir-recents"><span data-i18n="signales.agir">Pour agir officiellement :</span> <a href="/ministres" data-i18n="signales.depute">écrire à votre député·e</a></p>
     <p class="nb-recents-source" data-i18n="apercu.source">Source officielle : <a href="https://www.assembly.ab.ca/" target="_blank" rel="noopener">assembly.ab.ca</a></p>
     </div>
 
@@ -376,13 +385,20 @@ function goToFederal(evt){
     <div>
     <!-- Le flux RSS (api/feed-data.xml) reprend exactement ces événements ; il est réservé aux
          abonné·e·s depuis le 21 oct. 2026 (adresse personnelle dans Mon dossier). -->
-    <div class="section-head" id="sec-quoideneuf"><div><h2 data-i18n="h.quoideneuf">Quoi de neuf</h2><div class="sub" data-i18n="h.quoideneuf.sub">Les dernières motions à l'Assemblée</div><p class="nb-fil" data-i18n="quoideneuf.fil">Les 2 dernières semaines, du plus récent au plus ancien. Cliquez sur une motion pour voir sa source officielle.</p></div></div>
+    <div class="section-head" id="sec-quoideneuf"><div><h2 data-i18n="h.quoideneuf">Journal</h2><div class="sub" data-i18n="h.quoideneuf.sub">Ce qui s’est vraiment passé</div><p class="nb-fil" data-i18n="quoideneuf.fil">Les dernières motions à l’Assemblée, de la plus récente à la plus ancienne. « En bref » est notre résumé. Cliquez sur une motion pour voir son texte officiel, en anglais, et sa source.</p></div></div>
 
     <div id="body-quoideneuf">
     <div id="newsList"></div>
     <div class="prerendu" data-prerendu="newsItems">
-      <ul aria-label="Quoi de neuf à l’Assemblée législative">
-
+      <ul aria-label="Journal de l’Assemblée législative">
+        <li><span class="pr-meta">1er décembre 2026 —</span> Motion 54 (gouvernement), adoptée : Terminer les travaux de l’automne 2026 dès que le gouvernement avise l’Assemblée que ses dossiers sont réglés.</li>
+        <li><span class="pr-meta">1er décembre 2026 —</span> Motion 53 (gouvernement), adoptée : Ajouter le jeudi, de 12 h à 16 h 30, aux plages horaires prévues à l’article 59.01(5) du Règlement de l’Assemblée.</li>
+        <li><span class="pr-meta">1er décembre 2026 —</span> Motion 52 (gouvernement), adoptée : Recommander que Terri Pelton garde son poste de défenseure des enfants et des jeunes jusqu’au 31 mars 2032.</li>
+        <li><span class="pr-meta">1er décembre 2026 —</span> Motion 51 (gouvernement), adoptée : Ne pas abroger certains articles d’une loi budgétaire de 2019, l’Ensuring Fiscal Sustainability Act, qui sont sur la liste de 2026 des lois à abroger.</li>
+        <li><span class="pr-meta">1er décembre 2026 —</span> Motion 50 (gouvernement), adoptée : Charger un comité de recruter la prochaine personne au poste de commissaire à l’information et à la protection de la vie privée.</li>
+        <li><span class="pr-meta">30 novembre 2026 —</span> Motion 516 (député·e), rejetée : Affirmer que les municipalités rurales ont un déficit d’infrastructures de plus de 17 milliards de dollars et demander au gouvernement plus d’argent pour les infrastructures et les eaux usées.</li>
+        <li><span class="pr-meta">26 novembre 2026 —</span> Motion 49 (gouvernement), adoptée : Invoquer la loi albertaine sur la souveraineté contre le retrait fédéral de la défense d’opinion religieuse de bonne foi en matière de propagande haineuse et demander au cabinet d’envisager de s’y opposer.</li>
+        <li><span class="pr-meta">23 novembre 2026 —</span> Motion 515 (député·e), rejetée : Demander au gouvernement d’agir pour que les compagnies pétrolières et gazières paient leurs impôts fonciers en retard et les loyers dus pour les terrains qu’elles utilisent.</li>
       </ul>
       <p class="pr-note">Source officielle : <a href="https://www.assembly.ab.ca/" rel="noopener">assembly.ab.ca</a>.</p>
     </div>

@@ -120,7 +120,7 @@
      servies par le site, commun/polices/) : plus rien n'est chargé chez Google Fonts. -->
 <link rel="stylesheet" href="/commun/nb.css">
 </head>
-<body data-page="apercu" data-donnees="newsItems,petitions,apercuBills,deputesRaw,stats" class="lang-en">
+<body data-page="apercu" data-donnees="newsItems,journalAccueil,petitions,apercuBills,deputesRaw,stats" class="lang-en">
 <a class="saut-contenu" href="#contenu" data-i18n="saut.contenu">Skip to content</a>
 
 <!-- Ticker brutaliste : bande noire défilante — contenu rempli avec les VRAIES
@@ -322,9 +322,17 @@ function goToFederal(evt){
     <div class="nb-recents-projets">
     <div class="section-head" id="sec-projets-recents">
       <div>
-        <h2 data-i18n="h.billsrecent">Recently active bills</h2>
+        <div class="nb-kicker" data-i18n="kicker.projets">Bills</div>
+        <h2 data-i18n="h.billsrecent">Recently active in the Assembly</h2>
       </div>
-      <a class="nb-voir-tout" href="/en/projets-de-loi" data-i18n="apercu.voirtout">See all →</a>
+      <div class="nb-recents-outils">
+        <div class="nb-pager" id="recentsPager" hidden="">
+          <span id="recentsRang" aria-live="polite"></span>
+          <button type="button" onclick="pagerRecents(-1)" aria-label="Projets précédents">‹</button>
+          <button type="button" onclick="pagerRecents(1)" aria-label="Projets suivants">›</button>
+        </div>
+        <a class="nb-voir-tout" href="/en/projets-de-loi" data-i18n="apercu.voirtout">See all →</a>
+      </div>
     </div>
     <div class="nb-recents-sub" data-i18n="apercu.recent.sub">Click a bill to see its stage, the votes and its plain-language summary.</div>
     <div id="body-projets-recents">
@@ -339,6 +347,7 @@ function goToFederal(evt){
       <p class="pr-note">Official source: <a href="https://www.assembly.ab.ca/" rel="noopener">assembly.ab.ca</a>.</p>
     </div>
     </div>
+    <p class="nb-agir nb-agir-recents"><span data-i18n="signales.agir">To act officially:</span> <a href="/en/ministres" data-i18n="signales.depute">write to your MLA</a></p>
     <p class="nb-recents-source" data-i18n="apercu.source">Official source: <a href="https://www.assembly.ab.ca/" target="_blank" rel="noopener">assembly.ab.ca</a></p>
     </div>
 
@@ -375,13 +384,20 @@ function goToFederal(evt){
     <div>
     <!-- Le flux RSS (api/feed-data.xml) reprend exactement ces événements ; il est réservé aux
          abonné·e·s depuis le 21 oct. 2026 (adresse personnelle dans Mon dossier). -->
-    <div class="section-head" id="sec-quoideneuf"><div><h2 data-i18n="h.quoideneuf">What's new</h2><div class="sub" data-i18n="h.quoideneuf.sub">The latest motions in the Assembly</div><p class="nb-fil" data-i18n="quoideneuf.fil">The last 2 weeks, newest first. Click a motion to see its official source.</p></div></div>
+    <div class="section-head" id="sec-quoideneuf"><div><h2 data-i18n="h.quoideneuf">Journal</h2><div class="sub" data-i18n="h.quoideneuf.sub">What actually happened</div><p class="nb-fil" data-i18n="quoideneuf.fil">The latest motions in the Assembly, newest first. “In short” is our summary. Click a motion to see its official text and its source.</p></div></div>
 
     <div id="body-quoideneuf">
     <div id="newsList"></div>
     <div class="prerendu" data-prerendu="newsItems">
-      <ul aria-label="What’s new at the Legislative Assembly">
-
+      <ul aria-label="Journal of the Legislative Assembly">
+        <li><span class="pr-meta">December 1, 2026 —</span> Motion 54 (Government), carried: End the 2026 fall sitting as soon as the government tells the Assembly its business is done.</li>
+        <li><span class="pr-meta">December 1, 2026 —</span> Motion 53 (Government), carried: Add Thursdays, noon to 4:30 p.m., to the time slots set out in Standing Order 59.01(5), one of the Assembly’s rules.</li>
+        <li><span class="pr-meta">December 1, 2026 —</span> Motion 52 (Government), carried: Recommend that Terri Pelton stay on as Child and Youth Advocate until March 31, 2032.</li>
+        <li><span class="pr-meta">December 1, 2026 —</span> Motion 51 (Government), carried: Keep certain sections of a 2019 budget law, the Ensuring Fiscal Sustainability Act, from being repealed. They are on the 2026 list of laws to be repealed.</li>
+        <li><span class="pr-meta">December 1, 2026 —</span> Motion 50 (Government), carried: Have a committee recruit the next Information and Privacy Commissioner.</li>
+        <li><span class="pr-meta">November 30, 2026 —</span> Motion 516 (Private Member), defeated: State that rural municipalities face an infrastructure deficit of more than $17 billion and urge the government to put more money into infrastructure and wastewater.</li>
+        <li><span class="pr-meta">November 26, 2026 —</span> Motion 49 (Government), carried: Use the Alberta sovereignty act against Ottawa’s removal of the good faith religious opinion defence for hate propaganda charges and urge cabinet to consider ways to oppose it.</li>
+        <li><span class="pr-meta">November 23, 2026 —</span> Motion 515 (Private Member), defeated: Urge the government to act so that oil and gas companies pay their overdue property taxes and the lease payments they owe.</li>
       </ul>
       <p class="pr-note">Official source: <a href="https://www.assembly.ab.ca/" rel="noopener">assembly.ab.ca</a>.</p>
     </div>

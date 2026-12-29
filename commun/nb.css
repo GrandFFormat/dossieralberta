@@ -63,7 +63,7 @@
      acadienne ; la rose sauvage remplace les vagues du N.-B. en anglais. Fleur de lys et rose découpées dans le drapeau franco-albertain officiel ; Rocheuses : dessin maison. Anglais (Martin) : les Rocheuses. */
   --nb-lys:url("/commun/lys-franco-albertain.png");   /* découpée dans le drapeau officiel (alberta.ca) */
   --nb-roc:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 100'%3E%3Cpath d='M0,35 40,12 75,24 90,35 155,5 200,26 220,37 252,25 262,27 277,37 317,20 360,30 L360,100 L0,100 Z' fill='%23fff' fill-opacity='.38'/%3E%3Cg fill='%23fff'%3E%3Cpolygon points='8,30 40,12 75,24 88,34 74,37 68,31 57,33 52,41 42,38 37,46 29,40 19,44 13,38'/%3E%3Cpolygon points='98,41 155,5 200,26 184,31 176,30 170,40 161,35 151,47 141,41 127,51 119,45 105,49'/%3E%3Cpolygon points='224,38 252,25 262,27 271,34 259,36 251,43 241,38'/%3E%3Cpolygon points='283,42 317,20 357,31 342,40 327,36 319,48 306,44 295,52'/%3E%3C/g%3E%3Cpath d='M0 66C70 50 130 52 190 68S310 72 360 54V100H0Z' fill='%23082566'/%3E%3C/svg%3E");
-  /* Français : la rose dans l'affiche, la fleur de lys dans la boîte et devant le nom (les 2 fleurs du drapeau). */
+  /* Français : la rose dans l'affiche, la fleur de lys dans la boîte (les 2 fleurs du drapeau). */
   --nb-hero-symbole:none;   /* la rose en couleur : voir la fin du fichier */
   --nb-hero-couleur:transparent;
   --nb-boite-symbole:var(--nb-lys);
@@ -344,10 +344,8 @@ h1, h2, h3, .hero-h1, .section-head h2, .view h2, .stat-cell b{
 .brand-text .brand-title{font-family:var(--nb-titre); font-weight:600; font-size:22px; letter-spacing:.02em; text-transform:none; white-space:nowrap;}
 .brand-blue{color:var(--nb-rouge-encre);}
 html[data-theme="dark"] .brand-blue{color:#8fa2ff;}
-/* La fleur de lys dorée devant le nom (Alberta, 3 déc. 2026 ; avant, l'étoile du N.-B.), à la place de la feuille d'érable de DQ (Martin,
-   7 nov. 2026). Décor seulement. La feuille d'érable reste après le nom : c'est la passerelle
-   vers DossierCanada (Martin, 8 nov. 2026). */
-.brand-text .brand-title::before{content:''; display:inline-block; width:.85em; height:.85em; vertical-align:-.08em; background:var(--gold); margin-right:8px; -webkit-mask:var(--nb-lys) center / contain no-repeat; mask:var(--nb-lys) center / contain no-repeat;}
+/* Rien devant le nom (Martin, 28 déc. 2026 : la fleur de lys est retirée). La feuille d'érable reste
+   après le nom : c'est la passerelle vers DossierCanada. */
 
 /* Les onglets : numérotés, le numéro en rouge ; l'onglet courant en bleu, sans pastille. */
 nav.tabs a{font-family:var(--nb-titre); font-weight:600; font-size:14px; padding:6px 6px; border-color:transparent;}
@@ -808,9 +806,6 @@ html[lang="en"][data-theme="dark"]{
 html[lang="en"][data-theme="dark"] .band-yellow{--gold:#0d3692; --gold-soft:#fff1d4;}
 html[lang="en"][data-theme="dark"] .band-blue{--gold:#feba35;}
 
-/* L'en-tête : pas de fleur de lys devant le nom. */
-html[lang="en"] .brand-text .brand-title::before{content:none;}
-
 /* L'affiche : chiffres sur l'or, chapô sans surligneur (la rose vient de --nb-symbole). */
 html[lang="en"] #view-apercu .hero-h1::after{right:-6px; bottom:-2px; width:250px; height:125px;}
 html[lang="en"] .nb-boite.promo-accueil::after{top:-6px; right:-10px; width:130px; height:65px;}
@@ -1149,3 +1144,111 @@ html[data-theme="dark"] .th-commerce{--th:#aeadf5;}
   max-width:58%; text-align:right; line-height:1.3;}
 .nl-etude-note2{margin-top:-6px;}
 @media (max-width:600px){ .nl-etude-liste{grid-template-columns:1fr;} }
+
+/* ==== ACCUEIL À LA FAÇON DE LA C.-B. (Martin, 28 déc. 2026) ====
+   Le titre dans une colonne mince à gauche, le contenu à droite ; le fil en frise. Les deux langues ; html[lang] garde
+   le poids des règles par langue plus haut. L'anglais a ses couleurs à la fin. */
+.nb-kicker{display:none;}
+html[lang] #view-apercu .nb-kicker{display:block; margin:0 0 10px; font-family:var(--nb-titre); font-weight:600; font-size:15px; line-height:1.2; letter-spacing:.13em; text-transform:uppercase; color:var(--nb-rouge-encre);}
+html[lang] .nb-recents{grid-template-columns:minmax(0,1fr); gap:40px; padding:64px 0 0;}
+html[lang] #view-apercu .nb-recents .section-head h2{font-size:clamp(28px,3.4vw,40px); line-height:.95; letter-spacing:0;}
+html[lang] .nb-recents-cote{grid-template-columns:repeat(2, minmax(0,1fr));}
+html[lang] #band-actu .actu-grid{padding:64px 0;}
+html[lang] #band-actu .actu-grid > div{grid-template-columns:minmax(0,1fr) minmax(0,3fr);}
+html[lang] #band-actu .section-head h2{margin:0 0 10px; font-family:var(--nb-titre); font-size:15px; line-height:1.2; letter-spacing:.13em; color:var(--nb-rouge-encre);}
+html[lang] #band-actu .section-head .sub{font-size:clamp(28px,3.4vw,40px); line-height:.95; letter-spacing:0; color:var(--ink);}
+html[lang] #band-actu .nb-fil{margin:14px 0 0; line-height:1.6; color:var(--slate); opacity:1;}
+html[lang] #body-quoideneuf{min-width:0; padding-left:40px; border-left:1px solid var(--ink);}
+html[lang] #band-actu .news-item{position:relative; display:block; padding:0 0 26px; border:0;}
+html[lang] #band-actu .news-item::before{content:''; position:absolute; left:-47px; top:3px; width:13px; height:13px; box-sizing:border-box; border-radius:50% !important; background:var(--card); border:1px solid var(--ink);}
+html[lang] #band-actu .news-item:first-child::before{background:var(--nb-rouge-encre);}
+html[lang] #band-actu .news-date{margin:0 0 6px; font-size:15px; color:var(--nb-rouge-encre);}
+html[lang] #band-actu :is(.news-body p, .nb-motion summary, .nb-motion-corps, .nb-motion-corps p){color:var(--ink);}
+html[lang] #band-actu .nb-motion summary::before{color:var(--nb-rouge-encre);}
+html[lang] #band-actu .nb-motion summary:focus-visible{outline-color:var(--nb-rouge-encre);}
+html[lang] #band-actu .nb-motion-corps p.nb-motion-source{background:var(--nb-surligne); color:var(--ink);}
+html[lang] #band-actu .nb-motion-source a{color:inherit;}
+html[lang] #band-actu :is(.no-results, .bill-more){color:var(--slate);}
+@media (max-width:900px){
+  html[lang] #band-actu .actu-grid > div{display:block;}
+  html[lang] #view-apercu .nb-recents{padding-top:40px;}
+  html[lang] #body-quoideneuf{margin-top:24px;}
+  html[lang] #band-actu .actu-grid{padding:40px 0;}
+}
+@media (max-width:640px){
+  html[lang] .nb-recents-cote{grid-template-columns:minmax(0,1fr);}
+  html[lang] #body-quoideneuf{padding-left:26px;}
+  html[lang] #band-actu .news-item::before{left:-33px;}
+}
+/* La mission : le bout de phrase et « ce site » surlignés, comme sur DossierBC (Martin, 28 déc. 2026). */
+html[lang] #band-mission .mission-statement{line-height:1.12;}
+html[lang] #band-mission .mission-statement .hl{background:var(--nb-surligne); color:var(--ink); padding:0 .12em; -webkit-box-decoration-break:clone; box-decoration-break:clone;}
+html[lang] #band-mission .compare-col:last-child .tag{display:inline-block; background:var(--nb-surligne); color:var(--ink); padding:2px 6px;}
+/* L'ordre de la C.-B. (Martin, 28 déc. 2026) : projets récents, Journal, puis les deux boîtes. Les
+   « plus consultés » ne sont plus montrés. */
+html[lang] #view-apercu #band-challenged{display:none;}
+@media (max-width:900px){ html[lang] #view-apercu.active{display:flex; flex-direction:column;} }
+html[lang] #view-apercu .nb-recents{display:contents;}
+html[lang] #view-apercu .nb-recents-projets{order:11; grid-column:1 / -1; padding-top:64px;}
+html[lang] #view-apercu #band-actu{order:12;}
+html[lang] #view-apercu .nb-recents-cote{order:13; grid-column:1 / -1;}
+html[lang] #view-apercu #band-mission{order:14;}
+@media (max-width:900px){ html[lang] #view-apercu .nb-recents-projets{padding-top:40px;} }
+/* « Récemment actifs » en trois cartes sur toute la largeur (Martin, 28 déc. 2026). */
+.nb-agir.nb-agir-recents, #view-apercu .nb-agir.nb-agir-recents{display:none;}
+html[lang] #view-apercu .nb-agir.nb-agir-recents{display:flex;}
+html[lang] .nb-recents-sub{font-size:13px; line-height:1.5; margin:0 0 18px;}
+html[lang] #apercuBills.ch-grid{display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:16px;}
+html[lang] #apercuBills a.ch-title{color:var(--ink); text-decoration:none;}
+html[lang] #apercuBills a.ch-title:hover{text-decoration:underline;}
+html[lang] .nb-recents-source{margin-top:8px;}
+@media (max-width:900px){ html[lang] #apercuBills.ch-grid{grid-template-columns:minmax(0,1fr);} }
+.nb-recents-outils{display:flex; align-items:center; gap:18px; flex:none;}
+.nb-pager{display:flex; align-items:center; gap:6px; font-size:13px; color:var(--slate); white-space:nowrap;}
+.nb-pager[hidden]{display:none;}
+.nb-pager span{margin-right:6px;}
+.nb-pager button{width:36px; height:36px; padding:0 0 3px; border:1px solid var(--nb-filet); background:var(--card); color:var(--nb-rouge-encre); font-size:24px; line-height:1; cursor:pointer;}
+.nb-pager button:hover{background:var(--nb-rouge); color:#fff;}
+html[lang] #view-apercu .nb-recents .section-head{align-items:flex-end;}
+@media (max-width:640px){ html[lang] #view-apercu .nb-recents .section-head{flex-wrap:wrap; gap:12px;} html[lang] .nb-recents-outils{width:100%; flex-direction:row-reverse; justify-content:space-between;} }
+html[lang] #view-apercu #band-actu{background:transparent; color:var(--ink);}
+/* L'anglais : texte foncé sur l'or du surligneur, dans les deux thèmes. */
+html[lang="en"] #band-actu .nb-motion-corps p.nb-motion-source{color:#1d1f20;}
+html[lang="en"] #band-mission :is(.mission-statement .hl, .compare-col:last-child .tag){color:#1d1f20;}
+#band-actu .nb-motion-corps p.nb-motion-langue{margin:8px 0 2px; font-size:12.5px; color:var(--slate);}
+/* Les cartes gardent la même hauteur d'une page à l'autre : la place du plus long texte est toujours
+   réservée (Martin, 28 déc. 2026). Rien n'est coupé : reserverHauteurRecents() (dq.js) mesure tous les
+   projets de la liste et pose les deux hauteurs ; les valeurs d'ici servent avant le script. */
+html[lang] #view-apercu #apercuBills .sur-titre-officiel{line-height:1.4; min-height:var(--recents-officiel, 2.8em); -webkit-line-clamp:none;}
+html[lang] #view-apercu #apercuBills .ch-title{line-height:1.4; min-height:var(--recents-titre, 7em); -webkit-line-clamp:none;}
+#band-actu .nb-motion-tete{display:block; font-size:13px; color:var(--slate);}
+#band-actu .nb-motion .enbref-tag{color:var(--nb-rouge-encre);}
+/* Le résultat d'une motion en pastille : verte adoptée, rouge rejetée, grise pour le reste. Le mot reste
+   écrit : la couleur seule ne dit rien à qui ne la voit pas (Martin, 28 déc. 2026). */
+#band-actu .nb-motion-tete{margin-bottom:3px;}
+.nb-resultat{display:inline-block; margin-left:4px; padding:1px 7px; font-size:12px; font-weight:700; line-height:1.45; background:#e4e5e8; color:#33363b;}
+.nb-resultat-oui{background:#d3ecdc; color:#14532b;}
+.nb-resultat-non{background:#f9d9dd; color:#8c1526;}
+html[data-theme="dark"] .nb-resultat{background:#44464a; color:#f0f0f1;}
+html[data-theme="dark"] .nb-resultat-oui{background:#1c5a34; color:#e2f6e9;}
+html[data-theme="dark"] .nb-resultat-non{background:#7d1c2c; color:#ffe6ea;}
+/* Téléphone : les montagnes ne touchent plus le titre de la boîte. */
+@media (max-width:640px){ html[lang="en"] #view-apercu .nb-boite.promo-accueil::after{width:90px; height:45px;} }
+/* Motions en plus gros caractères (Martin, 28 déc. 2026) : la phrase à 18 px, le reste suit. */
+html[lang] #band-actu .nb-motion summary{font-size:18px; line-height:1.5; padding-left:22px;}
+html[lang] #band-actu .nb-motion + .nb-motion{margin-top:16px;}
+html[lang] #band-actu .nb-motion-tete{font-size:15px;}
+html[lang] #band-actu .nb-resultat{font-size:14px;}
+html[lang] #band-actu .nb-motion .enbref-tag{font-size:15px;}
+html[lang] #band-actu .news-date{font-size:17px;}
+html[lang] #band-actu .nb-motion-corps{margin-left:22px;}
+html[lang] #band-actu .nb-motion-corps p{font-size:16px;}
+html[lang] #band-actu .nb-motion-corps p:is(.nb-motion-langue, .nb-motion-source){font-size:14.5px;}
+@media (max-width:640px){ html[lang] #band-actu .nb-motion summary{font-size:17px;} }
+/* Même chose dans les cartes « Récemment actifs » (Martin, 28 déc. 2026). */
+html[lang] #view-apercu #apercuBills .ch-title{font-size:17.5px;}
+html[lang] #view-apercu #apercuBills .enbref-tag{font-size:14px;}
+html[lang] #view-apercu #apercuBills .sur-titre-officiel{font-size:14px;}
+html[lang] #view-apercu #apercuBills .sur-titre-langue{font-size:13px;}
+html[lang] #view-apercu #apercuBills .ch-stage{font-size:13.5px;}
+html[lang] #view-apercu #apercuBills .ch-share :is(span, button){font-size:14px;}
