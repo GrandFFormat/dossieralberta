@@ -119,7 +119,7 @@
    "inscription": "Notice of Change",
    "date": "2025-12-01",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1655912": {
    "reg": "CL-14740-01",
@@ -179,7 +179,7 @@
    "inscription": "Notice of Change",
    "date": "2025-12-12",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1665170": {
    "reg": "CL-13845-03",
@@ -409,7 +409,7 @@
    "inscription": "Notice of Change",
    "date": "2025-12-22",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1676841": {
    "reg": "CL-14653-03",
@@ -419,7 +419,7 @@
    "inscription": "Notice of Change",
    "date": "2025-12-22",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1676946": {
    "reg": "CL-14416-04",
@@ -429,7 +429,7 @@
    "inscription": "Notice of Change",
    "date": "2025-12-22",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1676980": {
    "reg": "CL-14747-02",
@@ -439,7 +439,7 @@
    "inscription": "Notice of Change",
    "date": "2025-12-22",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1677824": {
    "reg": "CL-14190-03",
@@ -459,7 +459,7 @@
    "inscription": "Notice of Change",
    "date": "2025-12-23",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1677942": {
    "reg": "CL-14175-04",
@@ -469,7 +469,7 @@
    "inscription": "Notice of Change",
    "date": "2025-12-23",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1678163": {
    "reg": "CL-13768-06",
@@ -479,7 +479,7 @@
    "inscription": "Notice of Change",
    "date": "2025-12-23",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1678203": {
    "reg": "CL-13394-05",
@@ -489,7 +489,7 @@
    "inscription": "Notice of Change",
    "date": "2025-12-23",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1678900": {
    "reg": "CL-13031-05",
@@ -619,7 +619,7 @@
    "inscription": "Notice of Change",
    "date": "2025-12-31",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1681561": {
    "reg": "CL-13781-07",
@@ -629,7 +629,7 @@
    "inscription": "Notice of Change",
    "date": "2025-12-31",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1681582": {
    "reg": "CL-13717-06",
@@ -639,7 +639,7 @@
    "inscription": "Notice of Change",
    "date": "2025-12-31",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1681610": {
    "reg": "CL-11644-15",
@@ -649,7 +649,7 @@
    "inscription": "Notice of Change",
    "date": "2026-01-09",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1681701": {
    "reg": "CL-13770-06",
@@ -659,7 +659,7 @@
    "inscription": "Notice of Change",
    "date": "2025-12-31",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1681733": {
    "reg": "CL-14697-02",
@@ -669,7 +669,7 @@
    "inscription": "Notice of Change",
    "date": "2025-12-31",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1681749": {
    "reg": "CL-14536-02",
@@ -679,7 +679,7 @@
    "inscription": "Notice of Change",
    "date": "2025-12-31",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1681789": {
    "reg": "CL-12319-12",
@@ -769,7 +769,7 @@
    "inscription": "Notice of Change",
    "date": "2026-01-19",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1683259": {
    "reg": "CL-12625-06",
@@ -1389,7 +1389,7 @@
    "inscription": "Notice of Change",
    "date": "2026-02-23",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1717401": {
    "reg": "CL-14128-04",
@@ -1489,7 +1489,7 @@
    "inscription": "Initial Return",
    "date": "2026-02-27",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1721218": {
    "reg": "CL-14371-03",
@@ -1609,7 +1609,7 @@
    "inscription": "Initial Return",
    "date": "2026-03-10",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1727395": {
    "reg": "CL-14906-01",
@@ -1619,7 +1619,7 @@
    "inscription": "Initial Return",
    "date": "2026-03-10",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1728367": {
    "reg": "CL-14330-03",
@@ -1709,7 +1709,7 @@
    "inscription": "Initial Return",
    "date": "2026-03-24",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1737596": {
    "reg": "CL-14929-01",
@@ -1759,7 +1759,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-02",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1741222": {
    "reg": "CL-13735-04",
@@ -1809,7 +1809,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-02",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1742454": {
    "reg": "CL-14939-01",
@@ -1869,7 +1869,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-10",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1747027": {
    "reg": "CL-13808-05",
@@ -1879,7 +1879,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-10",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1747119": {
    "reg": "CL-13755-08",
@@ -1889,7 +1889,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-10",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1747313": {
    "reg": "CL-12272-13",
@@ -1899,7 +1899,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-10",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1747429": {
    "reg": "CL-12816-07",
@@ -1909,7 +1909,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-10",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1747460": {
    "reg": "CL-13855-06",
@@ -1919,7 +1919,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-10",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1747569": {
    "reg": "CL-12587-09",
@@ -1929,7 +1929,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-10",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1747633": {
    "reg": "CL-13748-05",
@@ -1939,7 +1939,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-10",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1747662": {
    "reg": "CL-12787-08",
@@ -1949,7 +1949,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-10",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1747686": {
    "reg": "CL-14011-05",
@@ -1959,7 +1959,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-10",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1747717": {
    "reg": "CL-14361-04",
@@ -1969,7 +1969,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-10",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1747967": {
    "reg": "CL-14055-04",
@@ -1979,7 +1979,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-10",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1748026": {
    "reg": "CL-12559-09",
@@ -1989,7 +1989,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-10",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1749479": {
    "reg": "CL-13139-08",
@@ -2029,7 +2029,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-16",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1754381": {
    "reg": "CL-14966-01",
@@ -2109,7 +2109,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-24",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1758072": {
    "reg": "CL-14608-05",
@@ -2119,7 +2119,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-24",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1758120": {
    "reg": "CL-13301-09",
@@ -2129,7 +2129,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-24",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1758196": {
    "reg": "CL-12630-11",
@@ -2139,7 +2139,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-24",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1758245": {
    "reg": "CL-14255-04",
@@ -2159,7 +2159,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-24",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1758449": {
    "reg": "CL-12835-09",
@@ -2169,7 +2169,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-24",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1758475": {
    "reg": "CL-12410-12",
@@ -2179,7 +2179,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-24",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1758509": {
    "reg": "CL-13612-06",
@@ -2189,7 +2189,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-24",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1758529": {
    "reg": "CL-13767-06",
@@ -2199,7 +2199,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-24",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1758550": {
    "reg": "CL-14473-03",
@@ -2209,7 +2209,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-24",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1758629": {
    "reg": "CL-13448-06",
@@ -2219,7 +2219,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-24",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1758653": {
    "reg": "CL-11810-15",
@@ -2229,7 +2229,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-24",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1758676": {
    "reg": "CL-10552-23",
@@ -2239,7 +2239,7 @@
    "inscription": "Notice of Change",
    "date": "2026-04-24",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1758966": {
    "reg": "CL-14448-02",
@@ -2329,7 +2329,7 @@
    "inscription": "Notice of Change",
    "date": "2026-05-01",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1761961": {
    "reg": "CL-12986-17",
@@ -2339,7 +2339,7 @@
    "inscription": "Notice of Change",
    "date": "2026-05-06",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1762722": {
    "reg": "CL-14991-01",
@@ -2539,7 +2539,7 @@
    "inscription": "Notice of Change",
    "date": "2026-05-14",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1770196": {
    "reg": "CL-15026-01",
@@ -2692,7 +2692,7 @@
    "inscription": "Semi-Annual Renewal",
    "date": "2026-05-20",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1773742": {
    "reg": "CL-14911-02",
@@ -2702,7 +2702,7 @@
    "inscription": "Notice of Change",
    "date": "2026-05-21",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1773786": {
    "reg": "CL-15035-01",
@@ -3001,7 +3001,7 @@
    "inscription": "Semi-Annual Renewal",
    "date": "2026-06-05",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1782004": {
    "reg": "CL-13952-04",
@@ -3227,7 +3227,7 @@
    "inscription": "Notice of Change",
    "date": "2026-06-12",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1784320": {
    "reg": "CL-14222-06",
@@ -3237,7 +3237,7 @@
    "inscription": "Notice of Change",
    "date": "2026-06-12",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1784663": {
    "reg": "CL-13087-10",
@@ -3257,7 +3257,7 @@
    "inscription": "Notice of Change",
    "date": "2026-06-12",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1784795": {
    "reg": "CL-15081-01",
@@ -3430,7 +3430,7 @@
    "inscription": "Notice of Change",
    "date": "2026-06-16",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1789016": {
    "reg": "CL-12930-16",
@@ -3440,7 +3440,7 @@
    "inscription": "Notice of Change",
    "date": "2026-06-16",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1789213": {
    "reg": "CL-14945-02",
@@ -3450,7 +3450,7 @@
    "inscription": "Notice of Change",
    "date": "2026-06-16",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1789362": {
    "reg": "CL-14832-02",
@@ -3480,7 +3480,7 @@
    "inscription": "Notice of Change",
    "date": "2026-06-16",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1789782": {
    "reg": "CL-14866-02",
@@ -3520,7 +3520,7 @@
    "inscription": "Notice of Change",
    "date": "2026-06-16",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1790647": {
    "reg": "OL-14424-05",
@@ -3530,7 +3530,7 @@
    "inscription": "Semi-Annual Renewal",
    "date": "2026-06-24",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1790684": {
    "reg": "OL-13522-07",
@@ -3637,7 +3637,7 @@
    "inscription": "Notice of Change",
    "date": "2026-06-17",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1791465": {
    "reg": "CL-14775-04",
@@ -3667,7 +3667,7 @@
    "inscription": "Notice of Change",
    "date": "2026-06-17",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1791628": {
    "reg": "CL-13561-10",
@@ -3697,7 +3697,7 @@
    "inscription": "Notice of Change",
    "date": "2026-06-17",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1791709": {
    "reg": "OL-11220-16",
@@ -3717,7 +3717,7 @@
    "inscription": "Semi-Annual Renewal",
    "date": "2026-06-17",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1791815": {
    "reg": "OL-10180-21",
@@ -3770,7 +3770,7 @@
    "inscription": "Notice of Change",
    "date": "2026-06-19",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1792695": {
    "reg": "CL-15108-01",
@@ -3970,7 +3970,7 @@
    "inscription": "Notice of Change",
    "date": "2026-06-23",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1795239": {
    "reg": "OL-14727-02",
@@ -4103,7 +4103,7 @@
    "inscription": "Notice of Change",
    "date": "2026-06-30",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1796273": {
    "reg": "OL-10340-20",
@@ -4143,7 +4143,7 @@
    "inscription": "Notice of Change",
    "date": "2026-06-30",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1796537": {
    "reg": "CL-14562-03",
@@ -4163,7 +4163,7 @@
    "inscription": "Notice of Change",
    "date": "2026-06-30",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1796779": {
    "reg": "OL-15118-01",
@@ -4283,7 +4283,7 @@
    "inscription": "Semi-Annual Renewal",
    "date": "2026-06-29",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1797742": {
    "reg": "OL-10196-24",
@@ -4357,7 +4357,7 @@
    "inscription": "Semi-Annual Renewal",
    "date": "2026-07-02",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1798435": {
    "reg": "CL-14401-04",
@@ -4503,7 +4503,7 @@
    "inscription": "Notice of Change",
    "date": "2026-08-07",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1800013": {
    "reg": "CL-15132-01",
@@ -4533,7 +4533,7 @@
    "inscription": "Notice of Change",
    "date": "2026-07-16",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1800566": {
    "reg": "OL-10246-31",
@@ -4596,7 +4596,7 @@
    "inscription": "Initial Return",
    "date": "2026-07-08",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1801586": {
    "reg": "OL-13055-08",
@@ -4626,7 +4626,7 @@
    "inscription": "Initial Return",
    "date": "2026-08-07",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1801670": {
    "reg": "CL-14031-06",
@@ -4836,7 +4836,7 @@
    "inscription": "Notice of Change",
    "date": "2026-07-11",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1803722": {
    "reg": "CL-13710-12",
@@ -4886,7 +4886,7 @@
    "inscription": "Notice of Change",
    "date": "2026-07-11",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1804848": {
    "reg": "CL-15062-02",
@@ -4896,7 +4896,7 @@
    "inscription": "Notice of Change",
    "date": "2026-07-11",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1804974": {
    "reg": "CL-14111-08",
@@ -4906,7 +4906,7 @@
    "inscription": "Notice of Change",
    "date": "2026-08-07",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1805081": {
    "reg": "CL-15138-01",
@@ -4916,7 +4916,7 @@
    "inscription": "Initial Return",
    "date": "2026-08-07",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1805257": {
    "reg": "CL-15140-01",
@@ -5261,7 +5261,7 @@
    "inscription": "Notice of Change",
    "date": "2026-07-16",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1810360": {
    "reg": "OL-10250-25",
@@ -5414,7 +5414,7 @@
    "inscription": "Notice of Change",
    "date": "2026-07-22",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1813328": {
    "reg": "OL-10114-39",
@@ -6314,7 +6314,7 @@
    "inscription": "Notice of Change",
    "date": "2026-08-07",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1819834": {
    "reg": "CL-15182-01",
@@ -6371,7 +6371,7 @@
    "inscription": "Semi-Annual Renewal",
    "date": "2026-08-07",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1820471": {
    "reg": "CL-14665-06",
@@ -6584,7 +6584,7 @@
    "inscription": "Initial Return",
    "date": "2026-08-18",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1822691": {
    "reg": "OL-10306-21",
@@ -6951,7 +6951,7 @@
    "inscription": "Initial Return",
    "date": "2026-08-18",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1828395": {
    "reg": "CL-14569-05",
@@ -6961,7 +6961,7 @@
    "inscription": "Notice of Change",
    "date": "2026-08-18",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1828502": {
    "reg": "CL-14570-04",
@@ -6981,7 +6981,7 @@
    "inscription": "Notice of Change",
    "date": "2026-08-18",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1828616": {
    "reg": "OL-13391-07",
@@ -7008,7 +7008,7 @@
    "inscription": "Notice of Change",
    "date": "2026-08-19",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1828802": {
    "reg": "CL-13954-09",
@@ -7652,7 +7652,7 @@
    "inscription": "Notice of Change",
    "date": "2026-09-02",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1835113": {
    "reg": "CL-14488-04",
@@ -7662,7 +7662,7 @@
    "inscription": "Notice of Change",
    "date": "2026-09-02",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1835503": {
    "reg": "CL-15226-01",
@@ -7967,7 +7967,7 @@
    "inscription": "Notice of Change",
    "date": "2026-09-14",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1838477": {
    "reg": "CL-14593-03",
@@ -8634,7 +8634,7 @@
    "inscription": "Notice of Change",
    "date": "2026-09-17",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1847755": {
    "reg": "OL-10952-19",
@@ -8754,7 +8754,7 @@
    "inscription": "Initial Return",
    "date": "2026-09-18",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1848491": {
    "reg": "OL-10409-48",
@@ -9106,7 +9106,7 @@
    "inscription": "Notice of Change",
    "date": "2026-09-26",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1851118": {
    "reg": "CL-15279-01",
@@ -9116,7 +9116,7 @@
    "inscription": "Initial Return",
    "date": "2026-09-25",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1851262": {
    "reg": "CL-15282-01",
@@ -9376,7 +9376,7 @@
    "inscription": "Notice of Change",
    "date": "2026-10-06",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1853714": {
    "reg": "CL-14025-04",
@@ -9635,7 +9635,7 @@
    "inscription": "Notice of Change",
    "date": "2026-10-06",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1855950": {
    "reg": "OL-14203-04",
@@ -10017,7 +10017,7 @@
    "inscription": "Initial Return",
    "date": "2026-10-13",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1859696": {
    "reg": "OL-10709-17",
@@ -10569,7 +10569,7 @@
    "inscription": "Notice of Change",
    "date": "2026-10-20",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1865045": {
    "reg": "OL-13408-07",
@@ -10801,7 +10801,7 @@
    "inscription": "Initial Return",
    "date": "2026-10-22",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1866432": {
    "reg": "CL-15328-01",
@@ -10874,7 +10874,7 @@
    "inscription": "Notice of Change",
    "date": "2026-10-22",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1866625": {
    "reg": "CL-15246-02",
@@ -10974,7 +10974,7 @@
    "inscription": "Initial Return",
    "date": "2026-10-28",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1867440": {
    "reg": "CL-13429-09",
@@ -11314,7 +11314,7 @@
    "inscription": "Notice of Change",
    "date": "2026-10-30",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1870116": {
    "reg": "CL-14687-02",
@@ -11364,7 +11364,7 @@
    "inscription": "Initial Return",
    "date": "2026-10-30",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1870690": {
    "reg": "OL-14688-03",
@@ -11594,7 +11594,7 @@
    "inscription": "Initial Return",
    "date": "2026-11-06",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1871947": {
    "reg": "CL-14659-04",
@@ -11917,7 +11917,7 @@
    "inscription": "Notice of Change",
    "date": "2026-11-06",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1873730": {
    "reg": "CL-15167-03",
@@ -12881,7 +12881,7 @@
    "inscription": "Notice of Change",
    "date": "2026-11-19",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1883145": {
    "reg": "CL-11770-14",
@@ -13426,7 +13426,7 @@
    "inscription": "Notice of Change",
    "date": "2026-11-27",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1886226": {
    "reg": "CL-12075-24",
@@ -13973,7 +13973,7 @@
    "inscription": "Notice of Change",
    "date": "2026-12-08",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1889949": {
    "reg": "OL-10499-98",
@@ -13992,6 +13992,16 @@
    "type": "Consultant Lobbyist",
    "inscription": "Notice of Change",
    "date": "2026-12-01",
+   "sujets": [],
+   "active": true
+  },
+  "1890431": {
+   "reg": "OL-14424-06",
+   "org": "Airbnb Canada Inc.",
+   "client": "",
+   "type": "Organization Lobbyist",
+   "inscription": "Semi-Annual Renewal",
+   "date": "2026-12-24",
    "sujets": [],
    "active": true
   },
@@ -14220,7 +14230,7 @@
    "inscription": "Notice of Change",
    "date": "2026-12-08",
    "sujets": [],
-   "active": true
+   "active": false
   },
   "1892149": {
    "reg": "OL-10315-60",
@@ -14822,6 +14832,16 @@
    "sujets": [],
    "active": true
   },
+  "1895711": {
+   "reg": "CL-15405-01",
+   "org": "Alberta Counsel",
+   "client": "Bow Valley Regional Housing",
+   "type": "Consultant Lobbyist",
+   "inscription": "Initial Return",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
   "1895747": {
    "reg": "CL-13685-14",
    "org": "Alberta Counsel",
@@ -14859,6 +14879,16 @@
    "type": "Consultant Lobbyist",
    "inscription": "Notice of Change",
    "date": "2026-12-09",
+   "sujets": [],
+   "active": true
+  },
+  "1895975": {
+   "reg": "CL-14028-09",
+   "org": "Alberta Counsel",
+   "client": "Christian Health Association of Alberta",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
    "sujets": [],
    "active": true
   },
@@ -15057,6 +15087,16 @@
    "sujets": [],
    "active": true
   },
+  "1897835": {
+   "reg": "CL-12615-08",
+   "org": "Prairie Sky Enterprises Ltd. (Prairie Sky Strategy)",
+   "client": "Hifi Engineering Inc.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
   "1897865": {
    "reg": "CL-14989-04",
    "org": "New West Public Affairs",
@@ -15117,6 +15157,26 @@
    "sujets": [],
    "active": true
   },
+  "1898124": {
+   "reg": "CL-13561-11",
+   "org": "2463763 Alberta Ltd. (operating as King Strategies)",
+   "client": "Applied Pharmaceutical Innovation",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-18",
+   "sujets": [],
+   "active": true
+  },
+  "1898150": {
+   "reg": "CL-14376-10",
+   "org": "2463763 Alberta Ltd. (operating as King Strategies)",
+   "client": "Edmonton Women's Shelters Ltd. o/a WIN House",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
   "1898183": {
    "reg": "OL-10279-115",
    "org": "ENMAX Corporation",
@@ -15127,6 +15187,16 @@
    "sujets": [],
    "active": true
   },
+  "1898361": {
+   "reg": "CL-13725-13",
+   "org": "2463763 Alberta Ltd. (operating as King Strategies)",
+   "client": "Become Health",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
   "1898392": {
    "reg": "CL-14487-06",
    "org": "2463763 Alberta Ltd. (operating as King Strategies)",
@@ -15134,6 +15204,16 @@
    "type": "Consultant Lobbyist",
    "inscription": "Notice of Change",
    "date": "2026-12-18",
+   "sujets": [],
+   "active": true
+  },
+  "1898419": {
+   "reg": "CL-14784-06",
+   "org": "2463763 Alberta Ltd. (operating as King Strategies)",
+   "client": "Calgary Health Foundation",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
    "sujets": [],
    "active": true
   },
@@ -15308,6 +15388,16 @@
    "type": "Consultant Lobbyist",
    "inscription": "Notice of Change",
    "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1899981": {
+   "reg": "OL-10838-18",
+   "org": "Athabasca University Students' Union",
+   "client": "",
+   "type": "Organization Lobbyist",
+   "inscription": "Semi-Annual Renewal",
+   "date": "2026-12-22",
    "sujets": [],
    "active": true
   },
@@ -15790,6 +15880,16 @@
    "sujets": [],
    "active": true
   },
+  "1903260": {
+   "reg": "OL-14734-03",
+   "org": "WSP Canada Inc.",
+   "client": "",
+   "type": "Organization Lobbyist",
+   "inscription": "Semi-Annual Renewal",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
   "1903319": {
    "reg": "OL-14742-03",
    "org": "Claystone Waste Ltd.",
@@ -15889,6 +15989,16 @@
    ],
    "active": true
   },
+  "1903774": {
+   "reg": "CL-14100-09",
+   "org": "Alberta Counsel",
+   "client": "CNIB Alberta and NWT",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
   "1903842": {
    "reg": "CL-14330-04",
    "org": "Global Public Affairs",
@@ -15909,6 +16019,66 @@
    "sujets": [],
    "active": true
   },
+  "1903973": {
+   "reg": "CL-14166-09",
+   "org": "Alberta Counsel",
+   "client": "Ducks Unlimited Canada",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1904034": {
+   "reg": "CL-12485-23",
+   "org": "Alberta Counsel",
+   "client": "Edmonton Chamber of Voluntary Organizations (ECVO)",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1904108": {
+   "reg": "CL-11205-20",
+   "org": "Alberta Counsel",
+   "client": "Edmonton Minor Soccer Association",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1904166": {
+   "reg": "CL-14651-05",
+   "org": "Alberta Counsel",
+   "client": "Town of Edson",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1904226": {
+   "reg": "CL-13435-13",
+   "org": "Alberta Counsel",
+   "client": "Enbridge Inc.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1904346": {
+   "reg": "CL-14836-03",
+   "org": "Alberta Counsel",
+   "client": "Father Lacombe Society",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
   "1904392": {
    "reg": "CL-15417-01",
    "org": "Upstream Strategy Group",
@@ -15916,6 +16086,16 @@
    "type": "Consultant Lobbyist",
    "inscription": "Initial Return",
    "date": "2026-12-17",
+   "sujets": [],
+   "active": true
+  },
+  "1904410": {
+   "reg": "CL-14631-06",
+   "org": "Alberta Counsel",
+   "client": "Fort McKay First Nation",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
    "sujets": [],
    "active": true
   },
@@ -15940,6 +16120,126 @@
      "texte": "Our aim is to ensure a cost effective and harmonized system for the end of life management of packaging, paper, waste materials, solvents, flammable liquids and pesticides."
     }
    ],
+   "active": true
+  },
+  "1904555": {
+   "reg": "CL-15355-02",
+   "org": "Alberta Counsel",
+   "client": "Gurdwara Guru Nanak Darbar Sikh Society",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1904592": {
+   "reg": "CL-15201-02",
+   "org": "Alberta Counsel",
+   "client": "HALO Air Ambulance",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1904634": {
+   "reg": "CL-14504-06",
+   "org": "Alberta Counsel",
+   "client": "Heart & Stroke Foundation of Canada",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1904694": {
+   "reg": "CL-14233-07",
+   "org": "Alberta Counsel",
+   "client": "Hindu Cultural Society of Central Alberta",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1904736": {
+   "reg": "CL-15307-02",
+   "org": "Alberta Counsel",
+   "client": "Indo-Canadian Film Foundation",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1904773": {
+   "reg": "CL-13087-12",
+   "org": "Alberta Counsel",
+   "client": "Innovative Fuel Systems",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1904826": {
+   "reg": "CL-14854-03",
+   "org": "Alberta Counsel",
+   "client": "The Inspections Group Inc.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1904866": {
+   "reg": "CL-14222-07",
+   "org": "Alberta Counsel",
+   "client": "Lac La Biche County",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1905005": {
+   "reg": "CL-13980-10",
+   "org": "Alberta Counsel",
+   "client": "City of Lacombe",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1905071": {
+   "reg": "CL-15190-02",
+   "org": "Alberta Counsel",
+   "client": "Liimra Partners Ltd.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1905112": {
+   "reg": "CL-12986-18",
+   "org": "Alberta Counsel",
+   "client": "Liricon Capital Inc.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1905175": {
+   "reg": "OL-14139-14",
+   "org": "South Bow USA Services Inc.",
+   "client": "",
+   "type": "Organization Lobbyist",
+   "inscription": "Semi-Annual Renewal",
+   "date": "2026-12-28",
+   "sujets": [],
    "active": true
   },
   "1905364": {
@@ -15989,6 +16289,16 @@
    "type": "Consultant Lobbyist",
    "inscription": "Notice of Change",
    "date": "2026-12-18",
+   "sujets": [],
+   "active": true
+  },
+  "1905517": {
+   "reg": "CL-14440-03",
+   "org": "Burson",
+   "client": "Claystone Waste Ltd.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
    "sujets": [],
    "active": true
   },
@@ -16052,6 +16362,16 @@
    "sujets": [],
    "active": true
   },
+  "1906169": {
+   "reg": "CL-10075-21",
+   "org": "Global Public Affairs",
+   "client": "ConocoPhillips Canada Resources Corp.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
   "1906288": {
    "reg": "OL-13522-08",
    "org": "The King's University Students' Association",
@@ -16101,10 +16421,840 @@
    "date": "2026-12-21",
    "sujets": [],
    "active": true
+  },
+  "1906832": {
+   "reg": "CL-12601-11",
+   "org": "Enterprise Canada Inc.",
+   "client": "Public Business Accountants' Society of Alberta",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1906875": {
+   "reg": "CL-14828-04",
+   "org": "Enterprise Canada Inc.",
+   "client": "Google Canada Corporation",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1906902": {
+   "reg": "OL-12081-18",
+   "org": "Waste Management of Canada Corporation",
+   "client": "",
+   "type": "Organization Lobbyist",
+   "inscription": "Semi-Annual Renewal",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1906952": {
+   "reg": "CL-14333-04",
+   "org": "Enterprise Canada Inc.",
+   "client": "Kids Help Phone",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1906990": {
+   "reg": "CL-14536-03",
+   "org": "Enterprise Canada Inc.",
+   "client": "McKesson Canada",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907021": {
+   "reg": "CL-13781-08",
+   "org": "Enterprise Canada Inc.",
+   "client": "Netflix Services Canada ULC",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907041": {
+   "reg": "CL-13717-07",
+   "org": "Enterprise Canada Inc.",
+   "client": "Google Cloud Canada Corporation",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907069": {
+   "reg": "CL-11644-16",
+   "org": "Enterprise Canada Inc.",
+   "client": "Labatt Brewing Company Limited",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907107": {
+   "reg": "CL-13770-07",
+   "org": "Enterprise Canada Inc.",
+   "client": "Intact Financial Corporation",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907139": {
+   "reg": "CL-14697-03",
+   "org": "Enterprise Canada Inc.",
+   "client": "DoorDash Inc.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907155": {
+   "reg": "CL-13416-06",
+   "org": "Enterprise Canada Inc.",
+   "client": "Northback Holdings Corporation",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907179": {
+   "reg": "CL-14902-02",
+   "org": "Enterprise Canada Inc.",
+   "client": "Moderna Biopharma Canada Corporation",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907228": {
+   "reg": "CL-14898-03",
+   "org": "Enterprise Canada Inc.",
+   "client": "EllisDon Inc.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907260": {
+   "reg": "CL-13696-10",
+   "org": "Enterprise Canada Inc.",
+   "client": "HealthPro Procurement Services Inc.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907295": {
+   "reg": "OL-14797-04",
+   "org": "Interac Corp.",
+   "client": "",
+   "type": "Organization Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907430": {
+   "reg": "CL-15279-02",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Alberta Cancer Foundation",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907495": {
+   "reg": "CL-13394-06",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Alberta Dental Association",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907547": {
+   "reg": "CL-12835-10",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Alberta’s Larger Hospital Foundations Coalition",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907572": {
+   "reg": "CL-13768-07",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Bally's Corporation",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907598": {
+   "reg": "CL-13612-07",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Battle River Power Coop.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907617": {
+   "reg": "CL-13767-07",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Chartered Professional Accountants of Alberta",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907639": {
+   "reg": "CL-13855-07",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Genome Alberta",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907668": {
+   "reg": "CL-14473-04",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Halliburton Group Canada",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907686": {
+   "reg": "CL-14488-05",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Insurance Brokers Association of Alberta",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907725": {
+   "reg": "CL-14225-04",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Lethbridge Polytechnic",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907756": {
+   "reg": "CL-13448-07",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "MIC Medical Imaging",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907780": {
+   "reg": "CL-12816-08",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Ronald McDonald House Charities Alberta Society",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907812": {
+   "reg": "CL-10552-24",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Rothmans, Benson & Hedges Inc.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907875": {
+   "reg": "CL-14414-05",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "The Alberta Association of Architects",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907894": {
+   "reg": "CL-12410-13",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "The Association of Alberta Registry Agents",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1907927": {
+   "reg": "CL-14682-05",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "The Westerner Exposition Association (Westerner Park)",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1908084": {
+   "reg": "CL-12713-11",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "United Farmers of Alberta Co-operative Ltd.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1908158": {
+   "reg": "CL-14747-03",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Avenue Living Asset Management Ltd.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1908191": {
+   "reg": "CL-14175-05",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Medicine Hat College",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1908221": {
+   "reg": "CL-15129-03",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Westmoreland Mining LLC",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1908284": {
+   "reg": "CL-13808-06",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Calgary Real Estate Board",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1908306": {
+   "reg": "CL-13037-13",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Community Rail Advocacy Alliance",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1908356": {
+   "reg": "CL-14411-06",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Brazeau County",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1908423": {
+   "reg": "CL-14885-02",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Caregivers Alberta",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1908451": {
+   "reg": "CL-14416-05",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Eavor Technologies Inc.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1908479": {
+   "reg": "CL-15421-01",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Alberta Dementia Task Force",
+   "type": "Consultant Lobbyist",
+   "inscription": "Initial Return",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1908567": {
+   "reg": "CL-15120-03",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Alberta Enterprise Corporation",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1908743": {
+   "reg": "CL-13755-09",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Alberta Mid-Sized Cities Mayors' Caucus",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1908865": {
+   "reg": "CL-12272-14",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Alberta Motor Transport Association",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-21",
+   "sujets": [],
+   "active": true
+  },
+  "1909720": {
+   "reg": "CL-14101-05",
+   "org": "Temple Scott Associates Inc.",
+   "client": "Salesforce, Inc.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1909754": {
+   "reg": "CL-12787-09",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "ARROW Utilities",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1909813": {
+   "reg": "CL-12587-10",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "City of Beaumont",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1909856": {
+   "reg": "CL-14361-05",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "City of Grande Prairie",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1909989": {
+   "reg": "CL-14928-02",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "City of Red Deer",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1910161": {
+   "reg": "OL-10851-24",
+   "org": "Aurora Cannabis Enterprises",
+   "client": "",
+   "type": "Organization Lobbyist",
+   "inscription": "Semi-Annual Renewal",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1910232": {
+   "reg": "CL-14899-03",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Civida",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1910257": {
+   "reg": "CL-12931-10",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "College of Physicians and Surgeons of Alberta",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1910307": {
+   "reg": "CL-15332-02",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "College of Registered Nurses of Alberta",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1910331": {
+   "reg": "CL-14882-03",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Data Systems Software for Healthcare Inc.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1910376": {
+   "reg": "CL-14906-02",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Edmonton Community Foundation",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1910712": {
+   "reg": "CL-14055-05",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "enCompass Community Safety Agency",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1910770": {
+   "reg": "CL-13169-08",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Ernst & Young LLP",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1910810": {
+   "reg": "CL-14608-06",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Maple Leaf Radiology Inc.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1910855": {
+   "reg": "CL-13301-10",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Northern Alberta Institute of Technology",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1910934": {
+   "reg": "CL-15134-02",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Palliser Grid Limited Partnership",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1911188": {
+   "reg": "CL-12630-12",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Pilgrims Hospice Society",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1911236": {
+   "reg": "CL-12991-07",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "PSPP Corporation",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1911259": {
+   "reg": "CL-14811-04",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "River Cree Development LP",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1911419": {
+   "reg": "CL-13748-06",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Solvet",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1911682": {
+   "reg": "CL-15346-02",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Sport Central Association",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1911829": {
+   "reg": "CL-14501-04",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "University Hospital Foundation",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1911855": {
+   "reg": "CL-14653-04",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Wild Rose Rural Electrification Association Ltd.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1911879": {
+   "reg": "CL-12559-10",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Women Building Futures",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1911908": {
+   "reg": "CL-15327-02",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Wood Buffalo Wellness Society",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1911969": {
+   "reg": "CL-14769-05",
+   "org": "Alberta Counsel",
+   "client": "Beaver County",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1912026": {
+   "reg": "CL-14111-09",
+   "org": "Alberta Counsel",
+   "client": "Luna Centre",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1912108": {
+   "reg": "CL-13518-11",
+   "org": "Alberta Counsel",
+   "client": "Regional Municipality of Wood Buffalo (RMWB)",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1912215": {
+   "reg": "CL-14911-03",
+   "org": "CSG Canadian Strategy Group LP",
+   "client": "Alberta College of Pharmacy",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1912272": {
+   "reg": "CL-15138-02",
+   "org": "Alberta Counsel",
+   "client": "Local HERO Foundation",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1912313": {
+   "reg": "CL-13080-13",
+   "org": "Alberta Counsel",
+   "client": "Municipal District of Bighorn",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1912385": {
+   "reg": "CL-12930-17",
+   "org": "Alberta Counsel",
+   "client": "Municipal District of Greenview",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1912490": {
+   "reg": "CL-14569-06",
+   "org": "Alberta Counsel",
+   "client": "Municipal District of Opportunity",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1912600": {
+   "reg": "CL-14945-03",
+   "org": "Alberta Counsel",
+   "client": "Makami College",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1912648": {
+   "reg": "CL-14738-05",
+   "org": "Alberta Counsel",
+   "client": "Mercer International Inc.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1912697": {
+   "reg": "CL-14548-06",
+   "org": "Alberta Counsel",
+   "client": "Cree-Ative Datacenter Corp on behalf of the Mihta Askiy Datacenter Limited Partnership",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1912755": {
+   "reg": "CL-13995-08",
+   "org": "Alberta Counsel",
+   "client": "Modus Structures Inc.",
+   "type": "Consultant Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-22",
+   "sujets": [],
+   "active": true
+  },
+  "1912818": {
+   "reg": "OL-10880-20",
+   "org": "Alberta Continuing Care Association",
+   "client": "",
+   "type": "Organization Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-23",
+   "sujets": [],
+   "active": true
+  },
+  "1913242": {
+   "reg": "OL-14816-03",
+   "org": "Society of Obstetricians and Gynaecologists of Canada",
+   "client": "",
+   "type": "Organization Lobbyist",
+   "inscription": "Notice of Change",
+   "date": "2026-12-23",
+   "sujets": [],
+   "active": true
   }
  },
- "scrapedAt": "2026-12-21T22:32:05.922Z",
- "total": 1213,
+ "scrapedAt": "2026-12-29T00:13:11.385Z",
+ "total": 1210,
  "aVerifier": [
   {
    "cle": "OL-10836|22",
