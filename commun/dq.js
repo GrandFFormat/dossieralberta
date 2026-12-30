@@ -4957,7 +4957,15 @@ function renderBills(keyword){
           ? `All ${list.length} shown` : `Les ${list.length} affichés`}</div>`);
       }
     }
-    // Martin, 29 déc. 2026 : la liste arrive toute fermée (avant, le premier projet s'ouvrait d'office).
+    // N.-B. (Martin, 7 nov. 2026) : le premier projet arrive ouvert, comme sur l'accueil ;
+    // l'accordéon de toggleBillSummary le referme quand on en ouvre un autre.
+    const premier = el.querySelector('.bill-summary');
+    if(premier && !document.querySelector('.bill-summary.open')){
+      premier.classList.add('open');
+      remplirResume(premier);
+      const h = document.getElementById('hint-' + premier.id);
+      if(h) h.textContent = t('btn.hideSummary');
+    }
     // La bande explicative suit le bouton : tant qu'on peut challenger, on explique ce que
     // ça veut dire. Pendant la dissolution, la deuxième ligne change — on ne promet pas une
     // pétition qu'aucune Assemblée ne peut recevoir avant la rentrée.
